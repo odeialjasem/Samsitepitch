@@ -1,0 +1,87 @@
+/* Concept: van livery. The page reads like a sign-written van door: name, trade, big phone number.
+   Job: someone in Cheadle with a dead boiler rings Adrian within 10 seconds.
+   Colours: livery #13294b, livery-tint #b9c6dd, signal #f2b705, white #fff, concrete #eef0f2, ink #111a2b, slate #4a5568
+   Type: Barlow Condensed 800 display, Public Sans body. Scale 1.333 from 17px: 17/23/30/40/53/71
+   Memorable element: the phone number as the headline. Everything else quiet. */
+:root{--livery:#13294b;--tint:#b9c6dd;--signal:#f2b705;--concrete:#eef0f2;--ink:#111a2b;--slate:#4a5568;--d:"Barlow Condensed",sans-serif}
+*{box-sizing:border-box;margin:0}
+body{font:400 1.0625rem/1.6 "Public Sans",sans-serif;color:var(--ink);background:#fff}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+h1,h2,h3{font-family:var(--d);font-weight:800;line-height:1.1;text-wrap:balance}
+h2{font-size:2.5rem;margin-bottom:1rem}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:4rem 0}
+
+/* Livery panel */
+.van{position:relative;overflow:hidden;background:var(--livery);color:#fff;padding:1.5rem 0 3.5rem}
+.van::before{content:"";position:absolute;left:-10%;right:-10%;bottom:1.25rem;height:1.25rem;background:var(--signal);transform:skewY(-3deg)}
+.van::after{content:"";position:absolute;left:-10%;right:-10%;bottom:3rem;height:3px;background:#fff;transform:skewY(-3deg)}
+.van .wrap{position:relative;z-index:1}
+.firm{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;font-family:var(--d);font-weight:600;font-size:1.4rem;letter-spacing:.02em}
+.firm small{font:400 .95rem "Public Sans",sans-serif;color:var(--tint)}
+.van h1{margin-top:3rem;font-size:clamp(1.9rem,5vw,3rem);font-weight:600;color:var(--tint)}
+.tel{display:inline-block;margin-top:.25rem;font-family:var(--d);font-weight:800;font-size:clamp(3.4rem,13vw,7.5rem);line-height:1;color:var(--signal);text-decoration:none;letter-spacing:-.01em}
+.tel:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+.tel:active{opacity:.85}
+.van p{max-width:34rem;margin:1.25rem 0 3rem;color:var(--tint);font-size:1.125rem}
+.van p a{color:#fff;font-weight:600}
+
+/* Proof line */
+.proof{border-bottom:1px solid var(--concrete);padding:1.5rem 0}
+.proof p{font-size:1.125rem;max-width:46rem}
+.proof b{font-weight:600}
+
+/* Text a photo */
+.photo{background:var(--concrete)}
+.photo .wrap{display:grid;gap:1.5rem}
+.photo p{color:var(--slate);max-width:36rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.5rem;border-radius:.25rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-dark{background:var(--livery);color:#fff}
+.btn-dark:hover{background:var(--ink)}
+.btn-signal{background:var(--signal);color:var(--ink)}
+
+/* Services */
+.services dl{display:grid;gap:0 3rem;margin-top:1.5rem}
+.services dl>div{padding:1rem 0;border-top:1px solid var(--concrete)}
+.services dt{font-family:var(--d);font-weight:800;font-size:1.6rem;line-height:1.2}
+.services dd{color:var(--slate)}
+
+/* Reviews */
+.reviews{background:var(--livery);color:#fff}
+.reviews h2{color:#fff}
+.reviews figure{margin-top:2rem}
+.reviews blockquote{font-family:var(--d);font-weight:600;font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.15}
+.reviews figcaption{margin-top:.5rem;color:var(--tint);font-size:.95rem}
+.reviews .more{display:inline-block;margin-top:2.5rem;color:var(--signal);font-weight:600}
+
+/* Area */
+.area p{color:var(--slate);max-width:36rem}
+.area ul{list-style:none;padding:0;margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font-family:var(--d);font-weight:600;font-size:1.5rem}
+
+footer{padding:2rem 0 7rem;font-size:.85rem;color:var(--slate);border-top:1px solid var(--concrete)}
+
+/* Mobile call bar */
+.callbar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--concrete)}
+
+/* Preview badge */
+.badge{position:fixed;left:.75rem;bottom:5.25rem;z-index:30;font:600 .8rem "Public Sans",sans-serif;border:0;border-radius:99px;padding:.5rem .85rem;background:var(--ink);color:#fff;cursor:pointer}
+.card{position:fixed;left:.75rem;right:.75rem;bottom:8rem;z-index:31;max-width:22rem;padding:1.1rem;border-radius:.375rem;background:#fff;box-shadow:0 8px 24px #111a2b33}
+.card[hidden]{display:none}
+.card p{font-size:.95rem}
+.card .row{display:flex;gap:.5rem;margin-top:.9rem}
+.card a{background:var(--livery);color:#fff;padding:.6rem .9rem;border-radius:.25rem;font-weight:600;text-decoration:none;font-size:.9rem}
+.card button{background:none;border:1px solid #cfd5dc;border-radius:.25rem;padding:.6rem .9rem;cursor:pointer;font:inherit;font-size:.9rem}
+
+@media (min-width:768px){
+  section{padding:5.5rem 0}
+  h2{font-size:3.1rem}
+  .photo .wrap{grid-template-columns:1.4fr 1fr;align-items:center}
+  .services dl{grid-template-columns:1fr 1fr}
+  .callbar{display:none}
+  .badge{bottom:1rem}
+  .card{bottom:4rem}
+  footer{padding-bottom:3rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
