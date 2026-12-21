@@ -17,6 +17,7 @@ RISKY = re.compile(r"gas safe|24[- ]?(?:hour|hr|/7)|\d+(?:\.\d)? from \d+|(?:\d+
                    re.I)
 
 
+PRIVACY = "samsitepitch.co.uk/#privacy"  # UK GDPR: tell people how their details are used
 MAX_GRADE = 5  # Flesch-Kincaid grade; reading age is about grade + 5, so 5 is roughly age 10
 
 
@@ -65,9 +66,11 @@ def check(mail, openers):
         err.append(f"placeholder left in: {ph}")
     links = re.findall(r"(?:https?://)?[\w.-]+\.(?:co\.uk|com|uk|net|org)(?:/[^\s]*)?", body)
     links = [l for l in links if "@" not in l and not l.lower().startswith(("sam@",))]
-    links = [l for l in links if "/" in l]
+    links = [l for l in links if "/" in l and PRIVACY not in l]
+    if PRIVACY not in body:
+        err.append(f"no privacy link ({PRIVACY})")
     if len(links) != 1:
-        err.append(f"{len(links)} links (need exactly 1)")
+        err.append(f"{len(links)} links (need exactly 1, plus the privacy link)")
     elif f"samsitepitch.co.uk/demo/{slug}" not in links[0]:
         err.append(f"link isn't this lead's demo: {links[0]}")
     low = body.lower()

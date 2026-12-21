@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-from lint_email import check  # noqa: E402
+from lint_email import PRIVACY, check  # noqa: E402
 
 
 def sourced(f):
@@ -52,7 +52,8 @@ def draft(f, angle):
     mobile = os.environ.get("SAM_MOBILE", "[mobile]")
     body = (f"Hi {first},\n\n{hook}\n\n{middle}\n\nWorth a look? No worries if not.\n\n"
             f"Sam\nSam Site Pitch · {mobile}\n"
-            f"Found your details on {{source}}. Reply \"no thanks\" and I won't email again.")
+            f"Found your details on {{source}}. Reply \"no thanks\" and I won't email again.\n"
+            f"How I use your details: {PRIVACY}")
     return subject, body
 
 
@@ -70,7 +71,8 @@ def main():
         print(f"Reply in the same thread (subject: Re: {(f.get('pitch') or {}).get('subject', 'your original subject')})\n")
         print(f"Hi {first}, just floating this back up. I've attached how your preview looks on a phone, "
               f"and I'm happy to change the photos or wording so it feels more like you. "
-              f"Want me to keep it live, or take it down?\n\nSam")
+              f"Want me to keep it live, or take it down?\n\nSam\n"
+              f"Reply \"no thanks\" and I won't email again. How I use your details: {PRIVACY}")
         print(f"\nAttach: followups/{a.slug}.png (make it with tools/followup_shot.py {a.slug})")
         return
     subject, body = draft(f, a.angle)
