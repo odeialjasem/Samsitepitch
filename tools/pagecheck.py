@@ -10,7 +10,7 @@ REQUIRED = {
 
 
 def static(html):
-    return [f"missing {name}" for name, rx in REQUIRED.items() if not re.search(rx, html)]
+    return [f"missing {name}" for name, rx in REQUIRED.items() if not re.search(rx, html)] + no_schema(html)
 
 
 def first_screen(path, width=360, limit=600):
@@ -28,3 +28,8 @@ def first_screen(path, width=360, limit=600):
             .map(a => a.getBoundingClientRect().top), Infinity)""")
         b.close()
     return [] if top < limit else [f"no call link in the first {limit}px at {width}px (first one at {top:.0f}px)"]
+
+
+def no_schema(html):
+    """Previews must not publish structured data about a business we don't represent."""
+    return ["has ld+json schema (add it only when the client goes live)"] if "application/ld+json" in html else []

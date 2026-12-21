@@ -44,6 +44,8 @@ def run(slugs, shots=None):
                 errors = []
                 pg.on("pageerror", lambda e: errors.append(f"script error: {str(e)[:80]}"))
                 pg.goto(page_file.as_uri())
+                if w == WIDTHS[0] and "application/ld+json" in page_file.read_text():
+                    errors.append("has ld+json schema on a preview")
                 pg.wait_for_timeout(600)
                 found = pg.evaluate(PROBE, w) + errors
                 if found:
