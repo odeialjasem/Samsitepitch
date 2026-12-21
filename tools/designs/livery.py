@@ -47,6 +47,7 @@ def render(f):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/base.css">
 <style>
 {CSS}</style>
 </head>
@@ -88,11 +89,7 @@ def render(f):
   <p>This is a preview Sam made for {e(f['name'])}. Like it? Get in touch.</p>
   <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject={mail}">Email Sam</a><button type="button">Close</button></div>
 </div>
-<script>
-const b=document.querySelector('.badge'),c=document.getElementById('pv');
-const t=o=>{{c.hidden=!o;b.setAttribute('aria-expanded',o)}};
-b.onclick=()=>t(c.hidden);c.querySelector('button').onclick=()=>t(false);
-</script>
+<script src="../../assets/badge.js" defer></script>
 </body>
 </html>
 """
