@@ -36,6 +36,8 @@ header a:not(.logo){font-weight:600;min-height:44px;display:inline-flex;align-it
 .btn{display:inline-flex;align-items:center;min-height:3rem;padding:0 1.4rem;border-radius:.3rem;font-weight:600;text-decoration:none;margin-top:2rem}
 .btn{background:var(--ink);color:#fff}
 .btn:hover{background:var(--tomato)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}.actions .btn{margin-top:0}
+.btn-line{background:#fff;color:var(--ink);border:2px solid var(--ink)}.btn-line:hover{background:var(--mist)}
 section{padding:3.5rem 0;border-top:1px solid var(--rule)}
 h2{font-size:2rem;margin-bottom:1rem}
 .cols{display:grid;gap:2rem}
@@ -66,7 +68,7 @@ footer{padding:2rem 0 3rem;font-size:.9rem;color:var(--stone)}
 <div class="hero"><div class="wrap">
   <h1>Websites for plumbers, heating engineers and local trades.</h1>
   <p>I'm Sam. I build simple, fast one-page websites that help people in your area find you and ring you. If I've emailed you a preview, this is me.</p>
-  <a class="btn" href="mailto:Sam@samsitepitch.co.uk?subject=About%20my%20preview">Email Sam</a>
+  <div class="actions"><a class="btn" href="mailto:Sam@samsitepitch.co.uk?subject=About%20my%20preview">Email Sam</a><a class="btn btn-line" href="tel:+447539399418">Ring or text 07539 399418</a></div>
 </div></div>
 
 <section><div class="wrap">
@@ -101,11 +103,11 @@ footer{padding:2rem 0 3rem;font-size:.9rem;color:var(--stone)}
   </dl>
   <div class="remove" id="remove">
     <strong>Want your preview taken down?</strong>
-    <p>Email <a href="mailto:Sam@samsitepitch.co.uk?subject=Please%20remove%20my%20preview">Sam@samsitepitch.co.uk</a> with the subject "Please remove my preview". I'll remove it and add you to the do-not-contact list.</p>
+    <p>Email <a href="mailto:Sam@samsitepitch.co.uk?subject=Please%20remove%20my%20preview">Sam@samsitepitch.co.uk</a> with the subject "Please remove my preview", or text STOP to <a href="sms:+447539399418">07539 399418</a>. I'll remove it and add you to the do-not-contact list.</p>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap">Sam Site Pitch · <a href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a></div></footer>
+<footer><div class="wrap">Sam Site Pitch · <a href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a> · <a href="tel:+447539399418">07539 399418</a></div></footer>
 </body>
 </html>

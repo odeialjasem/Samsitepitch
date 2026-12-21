@@ -6,6 +6,7 @@
 
 The key comes from the environment only. Never commit it.
 """
+import env  # noqa: F401  (loads .env)
 import json, os, pathlib, sys, urllib.parse, urllib.request
 
 LIB = pathlib.Path(__file__).resolve().parent.parent / "assets" / "photos"
@@ -41,10 +42,14 @@ def fetch(query, tag, count=10):
         if r["id"] in have:
             continue
         name = f"u-{r['id']}.jpg"
-        urllib.request.urlretrieve(r["urls"]["raw"] + "&w=1600&q=70&fm=jpg", LIB / name)
-        # Unsplash API guidelines: trigger the download endpoint when a photo is used
-        urllib.request.urlopen(urllib.request.Request(r["links"]["download_location"],
-                                                      headers={"Authorization": f"Client-ID {key}"}))
+        try:
+            # Unsplash API guidelines: trigger the download endpoint for every photo kept
+            urllib.request.urlopen(urllib.request.Request(r["links"]["download_location"],
+                                                          headers={"Authorization": f"Client-ID {key}"}))
+            urllib.request.urlretrieve(r["urls"]["raw"] + "&w=1400&q=68&fm=jpg", LIB / name)
+        except urllib.error.HTTPError as ex:
+            print(f"stopped at {r['id']}: HTTP {ex.code} (the free key allows 50 requests an hour)")
+            break
         items.append({"file": name, "alt": r.get("alt_description") or query, "tags": [tag],
                       "source": "Unsplash", "licence": "Unsplash License", "unsplash_id": r["id"],
                       "credit": r["user"]["name"], "used_in": []})

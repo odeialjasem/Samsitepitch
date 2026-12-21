@@ -77,5 +77,11 @@
       "source": "Which? Trusted Traders profile"
     }
   ],
-  "built_at": "2026-12-21T16:14:22"
+  "built_at": "2026-12-21T16:14:22",
+  "pitch": {
+    "angle": "trust",
+    "subject": "Your website, already built",
+    "drafted_at": "2026-12-21",
+    "lint": "pass"
+  }
 }

@@ -6,6 +6,7 @@ Sam's mobile comes from the SAM_MOBILE environment variable. If it isn't set, th
 [mobile] and the linter fails it, as it should. The draft is a starting point: read it, change it,
 make it sound like Sam.
 """
+import env  # noqa: F401  (loads .env)
 import argparse, datetime, json, os, pathlib, sys
 from urllib.parse import quote
 
