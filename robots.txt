@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /demo/
+Disallow: /tools/
+Disallow: /assets/photos/
+
+Sitemap: https://samsitepitch.co.uk/sitemap.xml

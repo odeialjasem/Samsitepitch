@@ -62,6 +62,8 @@ def main():
     if problems:
         sys.exit("page check failed: " + "; ".join(problems))
     out.write_text(html)
+    import write_config
+    write_config.main()  # keeps the new facts.json off the live site
     problems = first_screen(out)
     if problems:
         print("warning: " + "; ".join(problems))
