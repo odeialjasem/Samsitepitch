@@ -52,6 +52,8 @@ def check(mail, openers):
     words = len(re.findall(r"[A-Za-z0-9'£.?-]+", text))
     if not 50 <= words <= 90:
         err.append(f"{words} words (50-90)")
+    elif words > 80:
+        warn.append(f"{words} words: aim for 80 or under")
     g = grade(text)
     if g > MAX_GRADE + 2:
         err.append(f"reading grade {g:.1f}: too hard (aim for {MAX_GRADE} or under, about age 9-10)")
