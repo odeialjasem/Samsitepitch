@@ -3,7 +3,8 @@
   python3 tools/qa.py [slug ...] [--shots DIR]
 
 Fails (exit 1) on: sideways scroll, badge overlapping the call bar, wrapped button text,
-tap targets under 44px, script errors, or no call link in the first screen on phones.
+tap targets under 44px, script errors, no call link in the first screen on phones, or a first
+load on a phone (390px) over BUDGET_KB: HTML, CSS, JS, fonts and images, not the view counter.
 """
 import pathlib, sys, urllib.request
 from playwright.sync_api import sync_playwright
@@ -12,6 +13,19 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 WIDTHS = [360, 390, 768, 1440]
 AXE_URL = "https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js"
 AXE_FILE = pathlib.Path.home() / ".cache" / "axe-4.10.2.min.js"
+BUDGET_KB = 500
+NOT_COUNTED = ("gc.zgo.at", "goatcounter.com")
+
+
+def size(req):
+    """Bytes for one request: file size for local files, body size for network ones."""
+    if req.url.startswith("file://"):
+        f = pathlib.Path(urllib.request.url2pathname(req.url.split("?")[0][7:]))
+        return f.stat().st_size if f.exists() else 0
+    try:
+        return req.sizes()["responseBodySize"]
+    except Exception:
+        return 0
 
 
 def axe_source():
@@ -49,7 +63,7 @@ PROBE = """(w) => {
 
 
 def run(slugs, shots=None):
-    failed = 0
+    failed, weights = 0, {}
     with sync_playwright() as p:
         browser = p.chromium.launch()
         for slug in slugs:
@@ -60,19 +74,26 @@ def run(slugs, shots=None):
                 pg.emulate_media(reduced_motion="reduce")
                 errors = []
                 pg.on("pageerror", lambda e: errors.append(f"script error: {str(e)[:80]}"))
+                loaded = []
+                if w == 390:
+                    pg.on("requestfinished", lambda r: loaded.append(r))
                 pg.goto(page_file.as_uri())
                 if w == WIDTHS[0] and "application/ld+json" in page_file.read_text():
                     errors.append("has ld+json schema on a preview")
                 pg.wait_for_timeout(600)
                 found = pg.evaluate(PROBE, w) + errors
                 if w == 390:
+                    kb = sum(size(r) for r in loaded if not any(h in r.url for h in NOT_COUNTED)) / 1024
+                    if kb > BUDGET_KB:
+                        found.append(f"first load {kb:.0f} KB on a phone (budget {BUDGET_KB} KB)")
+                    weights[slug] = kb
                     found += axe(pg)
                 if found:
                     problems[w] = found
                 if shots and w in (390, 1440):
                     pg.screenshot(path=str(pathlib.Path(shots) / f"{slug}-{w}.png"))
                 pg.close()
-            print(("FAIL " if problems else "ok   ") + slug)
+            print(("FAIL " if problems else "ok   ") + f"{slug}  ({weights.get(slug, 0):.0f} KB)")
             for w, found in problems.items():
                 for msg in found:
                     print(f"       {w}px: {msg}")
