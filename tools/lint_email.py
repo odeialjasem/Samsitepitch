@@ -17,6 +17,27 @@ RISKY = re.compile(r"gas safe|24[- ]?(?:hour|hr|/7)|\d+(?:\.\d)? from \d+|(?:\d+
                    re.I)
 
 
+MAX_GRADE = 5  # Flesch-Kincaid grade; reading age is about grade + 5, so 5 is roughly age 10
+
+
+def syllables(word):
+    w = re.sub(r"[^a-z]", "", word.lower())
+    if not w:
+        return 0
+    w = re.sub(r"(?:[^laeiouy]es|ed|[^laeiouy]e)$", "", w) or w
+    return max(1, len(re.findall(r"[aeiouy]+", w)))
+
+
+def grade(text):
+    """Flesch-Kincaid grade of the message, ignoring links."""
+    text = re.sub(r"\S+\.(?:co\.uk|com|uk)\S*", "", text)
+    sentences = max(1, len(re.findall(r"[.!?]+(?:\s|$)", text)))
+    words = re.findall(r"[A-Za-z']+", text)
+    if not words:
+        return 0
+    return 0.39 * len(words) / sentences + 11.8 * sum(map(syllables, words)) / len(words) - 15.59
+
+
 def split(body):
     """Message text before the sign-off (a line that's just 'Sam' or 'Cheers,')."""
     m = re.search(r"\n\s*(?:Cheers,?|Thanks,?|Sam)\s*\n", body)
@@ -30,6 +51,11 @@ def check(mail, openers):
     words = len(re.findall(r"[A-Za-z0-9'£.?-]+", text))
     if not 50 <= words <= 90:
         err.append(f"{words} words (50-90)")
+    g = grade(text)
+    if g > MAX_GRADE + 2:
+        err.append(f"reading grade {g:.1f}: too hard (aim for {MAX_GRADE} or under, about age 9-10)")
+    elif g > MAX_GRADE:
+        warn.append(f"reading grade {g:.1f} (aim for {MAX_GRADE} or under): shorter sentences, plainer words")
     sw = subj.split()
     if not 2 <= len(sw) <= 6:
         err.append(f"subject is {len(sw)} words (2-6)")
@@ -81,7 +107,7 @@ def main(path):
     mails, openers, bad = json.loads(pathlib.Path(path).read_text()), set(), 0
     for m in mails:
         err, warn, words = check(m, openers)
-        print(f"{'FAIL' if err else 'ok  '}  {m['slug']} ({words} words): {m['subject']}")
+        print(f"{'FAIL' if err else 'ok  '}  {m['slug']} ({words} words, grade {grade(split(m['body'])[0]):.1f}): {m['subject']}")
         for x in err:
             print(f"        error: {x}")
         for x in warn:
