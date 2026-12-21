@@ -2,7 +2,7 @@
   "slug": "devine-plumbing-and-heating-services-ltd",
   "design": null,
   "name": "Devine Plumbing and Heating Services",
-  "legal_name": "Devine Plumbing and Heating Services Ltd",
+  "legal_name": "Devine Plumbing and Heating Services Limited",
   "first_name": null,
   "trade": null,
   "phone": "07738719004",
@@ -63,5 +63,6 @@
   "outreach": {
     "route": "route2",
     "note": "Yahoo address: O decided 21 Dec to skip email and contact by WhatsApp once the business SIM is active."
-  }
+  },
+  "company_number": "08945663"
 }

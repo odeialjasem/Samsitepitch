@@ -1,3 +1,5 @@
 __pycache__/
 followups/
 .env
+.qa.json
+.leads.json

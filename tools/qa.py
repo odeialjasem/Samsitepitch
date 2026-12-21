@@ -6,7 +6,7 @@ Fails (exit 1) on: sideways scroll, badge overlapping the call bar, wrapped butt
 tap targets under 44px, script errors, no call link in the first screen on phones, broken HTML (unclosed or
 mismatched tags, duplicate ids), or a first load on a phone (390px) over BUDGET_KB: HTML, CSS, JS, fonts and images, not the view counter.
 """
-import pathlib, sys, urllib.request
+import datetime, hashlib, json, pathlib, sys, urllib.request
 from playwright.sync_api import sync_playwright
 from pagecheck import wellformed
 
@@ -16,6 +16,16 @@ AXE_URL = "https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js"
 AXE_FILE = pathlib.Path.home() / ".cache" / "axe-4.10.2.min.js"
 BUDGET_KB = 500
 NOT_COUNTED = ("gc.zgo.at", "goatcounter.com")
+RESULTS = ROOT / ".qa.json"  # git-ignored: the last result per page, read by status.py
+
+
+def page_hash(slug):
+    return hashlib.sha1((ROOT / "demo" / slug / "index.html").read_bytes()).hexdigest()
+
+
+def save_results(results):
+    old = json.loads(RESULTS.read_text()) if RESULTS.exists() else {}
+    RESULTS.write_text(json.dumps({**old, **results}, indent=1) + "\n")
 
 
 def size(req):
@@ -64,7 +74,7 @@ PROBE = """(w) => {
 
 
 def run(slugs, shots=None):
-    failed, weights = 0, {}
+    failed, weights, results = 0, {}, {}
     with sync_playwright() as p:
         browser = p.chromium.launch()
         for slug in slugs:
@@ -101,7 +111,9 @@ def run(slugs, shots=None):
                 for msg in found:
                     print(f"       {w}px: {msg}")
             failed += bool(problems)
+            results[slug] = {"ok": not problems, "hash": page_hash(slug), "on": datetime.date.today().isoformat()}
         browser.close()
+    save_results(results)
     print(f"\n{len(slugs) - failed}/{len(slugs)} pages pass")
     return failed
 

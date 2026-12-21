@@ -2,7 +2,7 @@
   "slug": "bolton-plumbing-and-heating-ltd",
   "design": null,
   "name": "Bolton Plumbing and Heating",
-  "legal_name": "Bolton Plumbing and Heating Ltd",
+  "legal_name": "Bolton Plumbing and Heating Limited",
   "first_name": null,
   "trade": null,
   "phone": "01204427185",
@@ -79,5 +79,6 @@
       "source": "https://www.boltonplumbingandheating.co.uk/"
     }
   ],
-  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building.",
+  "company_number": "11387615"
 }
