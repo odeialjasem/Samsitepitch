@@ -1,0 +1,129 @@
+{
+  "slug": "connect-electric-bury-ltd",
+  "design": "inverter",
+  "name": "Connect Electric",
+  "legal_name": "Connect Electric (Bury) Limited",
+  "company_number": "07071086",
+  "first_name": "us",
+  "trade": "Electricians and solar repairs",
+  "phone": "01617666848",
+  "phone_display": "0161 766 6848",
+  "mobile": false,
+  "email": "info@connectelectric.co.uk",
+  "base": "Whitefield",
+  "areas": [
+    "Whitefield",
+    "Bury",
+    "Manchester"
+  ],
+  "area_note": "368 Bury New Road, Whitefield, M45 7SY. We work across Bury, Manchester and a bit beyond.",
+  "hours": "The phone's on from 8.30am to 5pm.",
+  "headline": "Sunny out, but your solar says zero?",
+  "intro": "We repair solar panels and inverters across Bury and Manchester. Ring us and tell us what the screen says.",
+  "fault": {
+    "title": "What it usually is",
+    "text": "Zero after dark is normal. Zero at lunchtime on a bright day needs a look.",
+    "items": [
+      [
+        "The inverter",
+        "The most common one. It's the box on the wall that turns what your panels make into power you can use, and it wears out before they do."
+      ],
+      [
+        "Birds and dirt",
+        "Birds nest under the panels and muck builds up on top. Bird mesh keeps them out."
+      ],
+      [
+        "An electrical fault",
+        "We're electricians, so we can trace the wiring as well as the panels."
+      ]
+    ]
+  },
+  "services": [
+    [
+      "New solar and batteries",
+      "Panels designed and fitted for homes and businesses. Add a battery and you can use your own power in the evening."
+    ],
+    [
+      "Rewires",
+      "Full house rewires, with skimming and finishing included in the quote if you want it."
+    ],
+    [
+      "Testing",
+      "Electrical inspection reports (EICRs) for homeowners, landlords and businesses."
+    ],
+    [
+      "Car chargers",
+      "Charging points for home and work, with or without a fixed cable."
+    ],
+    [
+      "CCTV",
+      "New camera systems, and old ones brought up to date. Homes, shops, pubs and bigger sites."
+    ]
+  ],
+  "times": {
+    "title": "How long will you be here?",
+    "items": [
+      [
+        "Fitting a car charger",
+        "2 to 3 hours",
+        "Usually. Then you can plug in at home."
+      ],
+      [
+        "Rewiring a house",
+        "About a week",
+        "It's loud and messy, and we won't pretend it isn't. If you're living there we go room by room."
+      ]
+    ]
+  },
+  "members": [
+    "Which? Trusted Trader since 2014",
+    "NAPIT member 14690",
+    "MCS certified for solar",
+    "TrustMark registered"
+  ],
+  "reviews": {
+    "score": "5.0",
+    "count": 56,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/connect-electric-bury-ltd/"
+  },
+  "claims": [
+    {
+      "text": "Rated 5.0 from 56 reviews on Which? Trusted Traders",
+      "source": "https://trustedtraders.which.co.uk/businesses/connect-electric-bury-ltd/"
+    },
+    {
+      "text": "Which? accredited in 2014; NAPIT No. 14690; MCS No. NAP 14690; TrustMark; phone hours 08:30 to 17:00; Whitefield office; electricians by trade",
+      "source": "https://www.connectelectric.co.uk/"
+    },
+    {
+      "text": "Inverter failure is the most common problem, then birds nesting and dirt; bird mesh; solar design, installation, repair and batteries",
+      "source": "https://www.connectelectric.co.uk/solar-panels-installation/"
+    },
+    {
+      "text": "Repairs for inverter problems, panel issues and electrical faults",
+      "source": "https://www.solarpanelsmanchester.com/book-your-solar-panels-repair/"
+    },
+    {
+      "text": "Rewire usually takes a full week, loud and messy, room to room if occupied; quote can include skimming and finishing",
+      "source": "https://www.connectelectric.co.uk/full-house-rewires/"
+    },
+    {
+      "text": "Charger installation typically 2 to 3 hours, tethered or untethered",
+      "source": "https://www.connectelectric.co.uk/electric-car-chargers-installation/"
+    },
+    {
+      "text": "EICRs for homeowners, landlords and businesses",
+      "source": "https://www.connectelectric.co.uk/electrical-testing-and-inspection/"
+    },
+    {
+      "text": "CCTV supplied, installed and modernised for homes, pubs, shops and larger sites",
+      "source": "https://www.connectelectric.co.uk/cctv-supply-and-install/"
+    },
+    {
+      "text": "Private limited company 07071086, active",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07071086"
+    }
+  ],
+  "built_at": "2026-12-21T22:57:26"
+}

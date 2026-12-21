@@ -13,6 +13,7 @@ exclude:
   - "demo/ace-plumbing-and-heating/facts.json"
   - "demo/bolton-plumbing-and-heating-ltd/facts.json"
   - "demo/c-and-j-plumbing-and-heating-limited/facts.json"
+  - "demo/connect-electric-bury-ltd/facts.json"
   - "demo/devine-plumbing-and-heating-services-ltd/facts.json"
   - "demo/genies-plumbing-and-heating-experts-limited/facts.json"
   - "demo/m-a-w-electrical-ltd/facts.json"

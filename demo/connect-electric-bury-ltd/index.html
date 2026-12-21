@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Connect Electric | Electricians and solar repairs in Whitefield</title>
+<meta name="description" content="Sunny out, but your solar says zero? We repair solar panels and inverters across Bury and Manchester. Ring us and tell us what the screen says.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;800&family=Chivo+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+/* Concept: a solar inverter on a sunny wall, and its screen says zero.
+   Colours: midday #ffd554, casing #f7f8f7, lcd #bccbb0, graphite #20262b, fault red #b3261e, slate #525c63
+   Type: Chivo 800 display and 400 body, Chivo Mono on the screen only. Scale 1.333 from 17px. Spacing on 8px.
+   Memorable element: the 0.0 on the screen. Everything below is plain rows. */
+:root{--brand:#20262b;--focus:#20262b;--line:#d3d8da;--sun:#ffd554;--ink:#20262b;--slate:#525c63;--m:"Chivo Mono",monospace}
+body{font:400 1.0625rem/1.6 Chivo,sans-serif;color:var(--ink);background:#fff}
+h1,h2{font-weight:800;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,4vw,2.4rem)}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:4rem 0}
+p{max-width:36rem;text-wrap:pretty}
+
+header{background:var(--sun);padding:1.25rem 0 2.5rem}
+header .wrap{display:grid;gap:2rem}
+.firm{font-weight:600;font-size:1.1rem}
+h1{margin-top:1.25rem;font-size:clamp(2.2rem,6vw,4rem);max-width:13ch}
+.intro{margin-top:.9rem}
+.ring{display:inline-block;margin-top:1.25rem;padding:.65rem 1.1rem;background:var(--ink);color:#fff;font-weight:800;font-size:1.4rem;line-height:1.3;text-decoration:none;border-radius:.4rem;white-space:nowrap}
+.ring:hover{background:#3a434a}
+.ring:active{transform:translateY(1px)}
+.rating{display:block;width:fit-content;margin-top:.5rem;padding:.6rem 0;font-weight:600;text-underline-offset:4px}
+
+.unit{justify-self:center;width:min(100%,24rem);padding:1.25rem 1.25rem 1rem;background:#f7f8f7;border-radius:1rem;box-shadow:inset 0 0 0 1px #fff,inset 0 -.4rem 0 #dfe3e2,0 1.2rem 1.6rem -.8rem #6b520099,0 0 0 1px #c9a22e}
+.lcd{padding:.9rem 1rem;background:#bccbb0;border-radius:.35rem;box-shadow:inset 0 .2rem .5rem #20262b66;font:500 .95rem/1.4 var(--m);color:#252d22}
+.lcd p{display:flex;justify-content:space-between}
+.lcd div{display:flex;align-items:flex-end;justify-content:center;gap:.75rem;margin:.9rem 0}
+.lcd svg{width:68%;fill:#252d22}
+.lcd b{font-weight:500;font-size:1.5rem;line-height:1}
+.leds{display:flex;gap:1.5rem;margin-top:.9rem;padding-bottom:.4rem;font-size:.9rem;color:var(--slate)}
+.leds span::before{content:"";display:inline-block;width:.6rem;height:.6rem;margin-right:.45rem;border-radius:50%;background:#c3cacc}
+.leds .on{color:#b3261e;font-weight:600}
+.leds .on::before{background:#d92d20}
+
+section p{margin-top:1rem}
+dl{border-top:2px solid var(--ink)}
+dl>div{padding:1.1rem 0;border-bottom:1px solid var(--line)}
+dt{font-weight:800;font-size:1.25rem;line-height:1.3}
+dd{margin:.35rem 0 0;max-width:38rem}
+.fault .wrap,.work .wrap{display:grid;gap:2rem}
+.work{background:#eef1f1}
+
+.times ul{list-style:none;padding:0;margin-top:2rem;display:grid;gap:2rem}
+.times span{font-weight:600}
+.times b{display:block;font-weight:800;font-size:2.4rem;line-height:1.15;letter-spacing:-.03em}
+.times li p{margin-top:.4rem}
+
+.area{background:var(--sun)}
+.area .wrap{display:grid;gap:2rem}
+.big{display:inline-block;margin-top:1rem;padding:.4rem 0;font-weight:800;font-size:clamp(2rem,6vw,3rem);line-height:1.1;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline}
+.members{list-style:none;padding:0}
+.members li{padding:.75rem 0;border-top:1px solid #20262b4d;font-weight:600}
+footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.25rem;font-weight:600;border-radius:.4rem;text-decoration:none;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-signal{background:var(--ink);color:#fff}
+.btn-line{box-shadow:inset 0 0 0 2px var(--ink)}
+
+@media (min-width:768px){
+  section{padding:6rem 0}
+  header{padding:2rem 0 5rem}
+  header .wrap{grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center}
+  h1{margin-top:2.5rem}
+  .intro{font-size:1.2rem}
+  .ring{font-size:1.75rem;padding:.7rem 1.4rem}
+  .unit{justify-self:end;margin-top:2rem}
+  .fault .wrap,.work .wrap{grid-template-columns:1fr 1.5fr;gap:4rem}
+  .times ul{grid-template-columns:1fr 1fr;gap:4rem}
+  .times b{font-size:3.2rem}
+  .area .wrap{grid-template-columns:1.4fr 1fr;gap:4rem}
+  footer{padding-bottom:4rem}
+}
+</style>
+<!-- og:start -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Connect Electric | Electricians and solar repairs in Whitefield">
+<meta property="og:description" content="Sunny out, but your solar says zero? We repair solar panels and inverters across Bury and Manchester. Ring us and tell us what the screen says.">
+<meta property="og:url" content="https://samsitepitch.co.uk/demo/connect-electric-bury-ltd/">
+<meta property="og:image" content="https://samsitepitch.co.uk/demo/connect-electric-bury-ltd/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#ffd554">
+<!-- og:end -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap">
+  <div class="say">
+    <p class="firm">Connect Electric, Whitefield</p>
+    <h1>Sunny out, but your solar says zero?</h1>
+    <p class="intro">We repair solar panels and inverters across Bury and Manchester. Ring us and tell us what the screen says.</p>
+    <a class="ring" href="tel:01617666848">0161 766 6848</a>
+    <a class="rating" href="https://trustedtraders.which.co.uk/businesses/connect-electric-bury-ltd/" rel="nofollow">Rated 5.0 from 56 reviews on Which?</a>
+  </div>
+  <div class="unit" role="img" aria-label="A solar inverter with its screen reading 0.0 kilowatts">
+    <div class="lcd"><p><span>Output now</span><span>12:40</span></p><div><svg viewBox="0 0 112 70" aria-hidden="true"><path d="M6 2h28l-5 6H11zM3 5l6 6v18l-4 4-2-2zM37 5l-6 6v18l4 4 2-2zM3 39l2-2 4 4v18l-6 6zM37 39l-2-2-4 4v18l6 6zM6 68h28l-5-6H11z"/><path d="M46 60h8v8h-8z"/><path transform="translate(60)" d="M6 2h28l-5 6H11zM3 5l6 6v18l-4 4-2-2zM37 5l-6 6v18l4 4 2-2zM3 39l2-2 4 4v18l-6 6zM37 39l-2-2-4 4v18l6 6zM6 68h28l-5-6H11z"/></svg><b>kW</b></div><p><span>Today</span><span>0.0 kWh</span></p></div>
+    <p class="leds"><span>Grid</span><span class="on">Fault</span></p>
+  </div>
+</div></header>
+<main id="main">
+<section class="fault"><div class="wrap">
+  <div><h2>What it usually is</h2><p>Zero after dark is normal. Zero at lunchtime on a bright day needs a look.</p></div>
+  <dl><div><dt>The inverter</dt><dd>The most common one. It&#x27;s the box on the wall that turns what your panels make into power you can use, and it wears out before they do.</dd></div><div><dt>Birds and dirt</dt><dd>Birds nest under the panels and muck builds up on top. Bird mesh keeps them out.</dd></div><div><dt>An electrical fault</dt><dd>We&#x27;re electricians, so we can trace the wiring as well as the panels.</dd></div></dl>
+</div></section>
+<section class="work"><div class="wrap">
+  <h2>We’re electricians first</h2>
+  <dl><div><dt>New solar and batteries</dt><dd>Panels designed and fitted for homes and businesses. Add a battery and you can use your own power in the evening.</dd></div><div><dt>Rewires</dt><dd>Full house rewires, with skimming and finishing included in the quote if you want it.</dd></div><div><dt>Testing</dt><dd>Electrical inspection reports (EICRs) for homeowners, landlords and businesses.</dd></div><div><dt>Car chargers</dt><dd>Charging points for home and work, with or without a fixed cable.</dd></div><div><dt>CCTV</dt><dd>New camera systems, and old ones brought up to date. Homes, shops, pubs and bigger sites.</dd></div></dl>
+</div></section>
+<section class="times"><div class="wrap">
+  <h2>How long will you be here?</h2>
+  <ul><li><span>Fitting a car charger</span><b>2 to 3 hours</b><p>Usually. Then you can plug in at home.</p></li><li><span>Rewiring a house</span><b>About a week</b><p>It&#x27;s loud and messy, and we won&#x27;t pretend it isn&#x27;t. If you&#x27;re living there we go room by room.</p></li></ul>
+</div></section>
+<section class="area" id="area"><div class="wrap">
+  <div><h2>Where to find us</h2>
+  <p>368 Bury New Road, Whitefield, M45 7SY. We work across Bury, Manchester and a bit beyond.</p><p>The phone&#x27;s on from 8.30am to 5pm.</p>
+  <a class="big" href="tel:01617666848">0161 766 6848</a></div>
+  <ul class="members"><li>Which? Trusted Trader since 2014</li><li>NAPIT member 14690</li><li>MCS certified for solar</li><li>TrustMark registered</li></ul>
+</div></section>
+</main>
+<footer><div class="wrap">Connect Electric (Bury) Limited · 0161 766 6848<br>Preview made by Sam Site Pitch. Not the official website of Connect Electric (Bury) Limited.</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01617666848">Call us</a><a class="btn btn-line" href="mailto:info@connectelectric.co.uk">Email</a></nav>
+<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
+  <p>This is a preview Sam made for Connect Electric. Like it? Get in touch.</p>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Connect%20Electric">Email Sam</a><button type="button">Close</button></div>
+</div>
+<script src="../../assets/badge.js" defer></script>
+<!-- views:start -->
+<script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
+<script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- views:end -->
+</body>
+</html>
