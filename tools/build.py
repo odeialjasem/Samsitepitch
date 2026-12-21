@@ -4,7 +4,7 @@ Usage:
   python3 tools/build.py demo/<slug>/facts.json            # writes demo/<slug>/index.html
   python3 tools/build.py <facts.json> --out <file.html>    # writes elsewhere (dry run)
 """
-import argparse, importlib, json, pathlib, sys
+import argparse, datetime, importlib, json, pathlib, sys
 
 REQUIRED = ["slug", "design", "name", "legal_name", "first_name", "phone", "phone_display",
             "base", "areas", "headline", "intro", "services"]
@@ -19,10 +19,31 @@ def load(path):
     return facts
 
 
+def recent_designs(slug):
+    """Designs of the most recently built other demos, newest first."""
+    built = []
+    for p in (ROOT / "demo").glob("*/facts.json"):
+        f = json.loads(p.read_text())
+        if f.get("slug") != slug and f.get("design") and f.get("built_at"):
+            built.append((f["built_at"], f["design"]))
+    return [d for _, d in sorted(built, reverse=True)]
+
+
+def check_variety(facts):
+    """Refuse a design used by any of the last N demos, N = min(3, number of designs - 1)."""
+    designs = [p.stem for p in (ROOT / "tools" / "designs").glob("*.py") if p.stem != "__init__"]
+    n = min(3, len(designs) - 1)
+    recent = recent_designs(facts["slug"])[:n]
+    if facts["design"] in recent:
+        sys.exit(f"design '{facts['design']}' was used in the last {n} demos ({', '.join(recent)}). "
+                 f"Pick another from: {', '.join(sorted(set(designs) - set(recent)))}, or pass --allow-repeat.")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("facts")
     ap.add_argument("--out")
+    ap.add_argument("--allow-repeat", action="store_true")
     a = ap.parse_args()
     sys.path.insert(0, str(ROOT / "tools"))
     facts = load(a.facts)
@@ -30,10 +51,15 @@ def main():
     errors, _ = check(pathlib.Path(a.facts)) if pathlib.Path(a.facts).name == "facts.json" else ([], [])
     if errors:
         sys.exit("refusing to build:\n  " + "\n  ".join(errors))
+    if not a.out and not a.allow_repeat:
+        check_variety(facts)
     design = importlib.import_module(f"designs.{facts['design']}")
     out = pathlib.Path(a.out) if a.out else ROOT / "demo" / facts["slug"] / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(design.render(facts))
+    if not a.out:
+        facts["built_at"] = datetime.datetime.now().isoformat(timespec="seconds")
+        pathlib.Path(a.facts).write_text(json.dumps(facts, indent=2, ensure_ascii=False) + "\n")
     print(f"built {out}")
 
 

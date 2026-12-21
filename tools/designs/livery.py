@@ -1,4 +1,7 @@
 """Design: van livery. The phone number is the headline, like a sign-written van door."""
+
+META = {"palette": "navy / signal yellow / white", "fonts": "Barlow Condensed + Public Sans",
+        "sections": ["hero", "proof", "text-a-photo", "services", "reviews", "area"]}
 from html import escape as e
 from pathlib import Path
 from urllib.parse import quote

@@ -1,0 +1,48 @@
+/* Concept: job sheet. The hero panel reads like a tradesperson's ruled job sheet: the facts a customer needs, filled in.
+   Colours: paper #fff, carbon #1d3c8f, rule #c9d3ea, stamp #b3261e, ink #14182b, mist #f3f5fb
+   Type: Familjen Grotesk 700 display, Source Sans 3 body. Scale 1.25 from 17px */
+:root{--brand:#1d3c8f;--focus:#b3261e;--line:#c9d3ea;--carbon:#1d3c8f;--rule:#c9d3ea;--stamp:#b3261e;--ink:#14182b;--mist:#f3f5fb;--d:"Familjen Grotesk",sans-serif}
+body{font:400 1.0625rem/1.6 "Source Sans 3",sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-family:var(--d);font-weight:700;line-height:1.1;text-wrap:balance;letter-spacing:-.015em}
+h2{font-size:2.2rem;margin-bottom:1rem}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:4rem 0}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.1rem;border-bottom:2px solid var(--carbon)}
+.top b{font-family:var(--d);font-size:1.25rem;color:var(--carbon)}
+.top a{font-weight:600;text-decoration:none}
+.hero .wrap{display:grid;gap:2.5rem;padding:3rem 0 4rem}
+.hero h1{font-size:clamp(2.6rem,7vw,4.4rem);color:var(--carbon)}
+.hero p{margin-top:1rem;max-width:32rem;font-size:1.15rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.4rem;border-radius:.25rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-signal{background:var(--carbon);color:#fff}
+.btn-signal:hover{background:var(--ink)}
+.btn-dark{border:2px solid var(--carbon);color:var(--carbon);background:#fff}
+.hero .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.sheet{border:2px solid var(--carbon);background:#fff;box-shadow:.5rem .5rem 0 var(--mist)}
+.sheet h2{font-size:1rem;letter-spacing:.06em;text-transform:uppercase;margin:0;padding:.7rem 1rem;background:var(--carbon);color:#fff}
+.sheet dl{margin:0}
+.sheet div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.8rem 1rem;border-bottom:1px solid var(--rule)}
+.sheet div:last-child{border-bottom:0}
+.sheet dt{color:#4b5578;font-size:.9rem}
+.sheet dd{font-weight:600}
+.sheet dd a{color:var(--stamp)}
+.services{background:var(--mist)}
+.services ol{list-style:none;padding:0;margin-top:1.5rem;display:grid;gap:0 3rem}
+.services li{padding:1rem 0;border-top:1px solid var(--rule)}
+.services h3{font-size:1.3rem}
+.services p{color:#4b5578}
+.reviews blockquote{font-family:var(--d);font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.2;color:var(--carbon);max-width:40rem}
+.reviews figure{margin-top:2rem}
+.reviews figcaption{margin-top:.4rem;color:#4b5578;font-size:.95rem}
+.reviews .more{display:inline-block;margin-top:2rem;font-weight:600;color:var(--stamp)}
+.area{border-top:2px solid var(--carbon)}
+.area p{max-width:36rem}
+.area ul{list-style:none;padding:0;margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.area li{border:1px solid var(--rule);padding:.35rem .8rem;border-radius:99px;font-weight:600}
+footer{padding:2rem 0 7rem;font-size:.85rem;color:#4b5578}
+@media (min-width:768px){
+  .hero .wrap{grid-template-columns:1.2fr 1fr;align-items:center;padding:5rem 0}
+  .services ol{grid-template-columns:1fr 1fr}
+  footer{padding-bottom:3rem}
+}

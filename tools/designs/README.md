@@ -1,0 +1,10 @@
+# Designs
+
+Each design is `<name>.py` (with `META` and `render(facts)`) plus `<name>.css`. Pick one by setting `"design"` in a demo's `facts.json`.
+
+| Design | Concept | Palette | Fonts |
+|---|---|---|---|
+| livery | Sign-written van: the phone number is the headline | navy / signal yellow / white | Barlow Condensed + Public Sans |
+| jobsheet | A ruled job sheet in the hero holds the key facts | white / carbon blue / stamp red | Familjen Grotesk + Source Sans 3 |
+
+**Variety rule:** `build.py` won't use a design that appears in the last N built demos, where N = min(3, number of designs - 1). Add designs to make the rule stricter. Before adding one, run it through `.claude/skills/demo-site/checklist.md` in the workspace.
