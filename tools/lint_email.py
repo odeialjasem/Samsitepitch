@@ -17,6 +17,8 @@ RISKY = re.compile(r"gas safe|24[- ]?(?:hour|hr|/7)|\d+(?:\.\d)? from \d+|(?:\d+
                    re.I)
 
 
+OPT_OUT = re.compile(r"leave you be|won't bother you|left you alone")  # n8n's Lint Gate uses the same list
+ROBOTIC = re.compile(r"(?:reply|text)(?: with)? \W?(?:stop|no thanks)|unsubscribe")
 PRIVACY = "samsitepitch.co.uk/#privacy"  # UK GDPR: tell people how their details are used
 MAX_GRADE = 5  # Flesch-Kincaid grade; reading age is about grade + 5, so 5 is roughly age 10
 
@@ -79,10 +81,12 @@ def check(mail, openers):
     err += [f"banned phrase: {b}" for b in BANNED if b in low]
     if "—" in body or " – " in body:
         err.append("long dash")
-    if re.search(r"\b\w+, \w+(?: \w+)?,? and \w+", text):
+    if re.search(r"\b\w+, \w+(?: \w+)?,? and \w+", text.rsplit("\n\n", 1)[0]):  # the last line is the question
         warn.append("possible list of three")
-    if not re.search(r"won't (?:email|contact|message)|no thanks|stop", low):
-        err.append("no opt-out line")
+    if not OPT_OUT.search(low):
+        err.append("no easy way to say no")
+    if ROBOTIC.search(low):
+        err.append("robotic opt-out line: put it in the question, in plain words")
     if not re.search(r"found (?:you|your details)", low):
         err.append("no 'where I found you' line")
     if not re.search(r"\?\s*(?:no worries|$)", text.strip(), re.I | re.M) and text.count("?") == 0:

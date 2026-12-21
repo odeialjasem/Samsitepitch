@@ -50,17 +50,16 @@ def draft(f, angle):
     else:
         sys.exit("angle must be trust, searcher or own-words")
     mobile = os.environ.get("SAM_MOBILE", "[mobile]")
-    body = (f"Hi {first},\n\n{hook}\n\n{middle}\n\nWorth a look? No worries if not.\n\n"
+    body = (f"Hi {first},\n\n{hook}\n\n{middle}\n\nWorth a look? If not, just say and I'll leave you be.\n\n"
             f"Sam\nSam Site Pitch · {mobile}\n"
-            f"Found your details on {{source}}. Reply \"no thanks\" and I won't email again.\n"
-            f"How I use your details: {PRIVACY}")
+            f"I found you on {{source}}. How I look after your details: {PRIVACY}")
     return subject, body
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
-    ap.add_argument("--angle", required=True)
+    ap.add_argument("--angle", choices=["trust", "searcher", "own-words"])
     ap.add_argument("--source", default=None, help="where you found their details")
     ap.add_argument("--followup", action="store_true", help="print the one follow-up instead")
     a = ap.parse_args()
@@ -69,12 +68,14 @@ def main():
     if a.followup:
         first = f.get("first_name") or "there"
         print(f"Reply in the same thread (subject: Re: {(f.get('pitch') or {}).get('subject', 'your original subject')})\n")
-        print(f"Hi {first}, just floating this back up. I've attached how your preview looks on a phone, "
+        print(f"Hi {first}, I've attached how your preview looks on a phone, "
               f"and I'm happy to change the wording or colours so it feels more like you. "
-              f"Want me to keep it live, or take it down?\n\nSam\n"
-              f"Reply \"no thanks\" and I won't email again. How I use your details: {PRIVACY}")
+              f"Want me to keep it live, or take it down? If you'd rather I left you alone, just say.\n\nSam\n"
+              f"How I look after your details: {PRIVACY}")
         print(f"\nAttach: followups/{a.slug}.png (make it with tools/followup_shot.py {a.slug})")
         return
+    if not a.angle:
+        ap.error("--angle is needed for a first email")
     subject, body = draft(f, a.angle)
     src = a.source or (f.get("reviews") or {}).get("source") or "[source]"
     body = body.replace("{source}", src)
