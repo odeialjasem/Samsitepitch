@@ -128,9 +128,9 @@
   },
   {
     "file": "u-QdECiEXGCBU.jpg",
-    "alt": "white and black electric fireplace",
+    "alt": "Blue gas flame on a burner",
     "tags": [
-      "boiler"
+      "gas"
     ],
     "source": "Unsplash",
     "licence": "Unsplash License",
@@ -140,7 +140,7 @@
   },
   {
     "file": "u-7cNw5DZAVkc.jpg",
-    "alt": "a machine with wires",
+    "alt": "Boiler room pipework, valves and a gas meter",
     "tags": [
       "boiler"
     ],
@@ -152,9 +152,9 @@
   },
   {
     "file": "u-SYdhFwICWJU.jpg",
-    "alt": "white and black water heater",
+    "alt": "Gas meter on a white wall",
     "tags": [
-      "boiler"
+      "gas"
     ],
     "source": "Unsplash",
     "licence": "Unsplash License",
@@ -164,7 +164,7 @@
   },
   {
     "file": "u-gPu0ZXk6O5w.jpg",
-    "alt": "silver round coin on white plastic case",
+    "alt": "Thermostatic valve on a radiator",
     "tags": [
       "radiator"
     ],
@@ -188,7 +188,7 @@
   },
   {
     "file": "u-uWEiopM2nKs.jpg",
-    "alt": "a couple of white vases sit on a table",
+    "alt": "White radiator beside a blue armchair",
     "tags": [
       "radiator"
     ],
@@ -200,25 +200,13 @@
   },
   {
     "file": "u-l4VElKnNckI.jpg",
-    "alt": "a room with a chair and a table",
+    "alt": "White radiators in a small sitting room",
     "tags": [
       "radiator"
     ],
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "l4VElKnNckI",
-    "credit": "e24",
-    "used_in": []
-  },
-  {
-    "file": "u-NEjlmppwZ80.jpg",
-    "alt": "a bed with a large headboard",
-    "tags": [
-      "radiator"
-    ],
-    "source": "Unsplash",
-    "licence": "Unsplash License",
-    "unsplash_id": "NEjlmppwZ80",
     "credit": "e24",
     "used_in": []
   },
@@ -298,7 +286,7 @@
   },
   {
     "file": "u-Uwq_F5G4yOo.jpg",
-    "alt": "white and brown spiral light",
+    "alt": "Coil of copper pipe",
     "tags": [
       "pipework"
     ],
@@ -346,26 +334,14 @@
   },
   {
     "file": "u-x5poguT0ra0.jpg",
-    "alt": "a man is washing his hands in a copper faucet",
+    "alt": "Hand under a running copper tap",
     "tags": [
-      "pipework"
+      "tap"
     ],
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "x5poguT0ra0",
     "credit": "Ultimate Safaris Namibia",
-    "used_in": []
-  },
-  {
-    "file": "u-3vlGNkDep4E.jpg",
-    "alt": "A row of white vans parked in a lot in M\u00f6ssingen, Germany",
-    "tags": [
-      "van"
-    ],
-    "source": "Unsplash",
-    "licence": "Unsplash License",
-    "unsplash_id": "3vlGNkDep4E",
-    "credit": "Markus Winkler",
     "used_in": []
   },
   {
@@ -465,22 +441,10 @@
     "used_in": []
   },
   {
-    "file": "u-Cx5Lk7Rv-vE.jpg",
-    "alt": "a man holding a wrench in front of a wall of tools",
-    "tags": [
-      "tools"
-    ],
-    "source": "Unsplash",
-    "licence": "Unsplash License",
-    "unsplash_id": "Cx5Lk7Rv-vE",
-    "credit": "Anton Savinov",
-    "used_in": []
-  },
-  {
     "file": "u-2VCtLsPEaWI.jpg",
-    "alt": "white and black cat on white radiator heater",
+    "alt": "Cat asleep on a warm white radiator",
     "tags": [
-      "engineer"
+      "radiator"
     ],
     "source": "Unsplash",
     "licence": "Unsplash License",
@@ -490,9 +454,9 @@
   },
   {
     "file": "u-ihx1LdtnGXw.jpg",
-    "alt": "white radiator heater beside brown wooden window",
+    "alt": "White column radiator under a window",
     "tags": [
-      "engineer"
+      "radiator"
     ],
     "source": "Unsplash",
     "licence": "Unsplash License",
@@ -510,6 +474,54 @@
     "licence": "Unsplash License",
     "unsplash_id": "kB67fMuSiIs",
     "credit": "Marc Zeman",
+    "used_in": []
+  },
+  {
+    "file": "u-3_nf1qKJGf4.jpg",
+    "alt": "Hand adjusting a wall thermostat",
+    "tags": [
+      "thermostat"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "3_nf1qKJGf4",
+    "credit": "HUUM",
+    "used_in": []
+  },
+  {
+    "file": "u-c314Gh8dXAo.jpg",
+    "alt": "Plumber fixing the waste pipe under a sink",
+    "tags": [
+      "engineer"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "c314Gh8dXAo",
+    "credit": "Timur Shakerzianov",
+    "used_in": []
+  },
+  {
+    "file": "u-kxuz4YrLxSc.jpg",
+    "alt": "Plumber tightening a fitting under a sink",
+    "tags": [
+      "engineer"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "kxuz4YrLxSc",
+    "credit": "Timur Shakerzianov",
+    "used_in": []
+  },
+  {
+    "file": "u-U0jpGKtMtWE.jpg",
+    "alt": "Boiler room pipework with valves and a pump",
+    "tags": [
+      "boiler"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "U0jpGKtMtWE",
+    "credit": "Immo Wegmann",
     "used_in": []
   }
 ]

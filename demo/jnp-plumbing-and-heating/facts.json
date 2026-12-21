@@ -33,23 +33,6 @@
     ]
   ],
   "reviews": null,
-  "claims": [
-    {
-      "text": "Rated 5.0 on Google",
-      "source": null
-    },
-    {
-      "text": "All work guaranteed",
-      "source": null
-    },
-    {
-      "text": "On-time guarantee",
-      "source": null
-    },
-    {
-      "text": "Local to Taunton",
-      "source": null
-    }
-  ],
+  "claims": [],
   "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
 }

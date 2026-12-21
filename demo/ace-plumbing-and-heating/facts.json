@@ -43,10 +43,6 @@
   "reviews": null,
   "claims": [
     {
-      "text": "Rated 4.9 on Google",
-      "source": null
-    },
-    {
       "text": "Established for over 21 years",
       "source": "https://www.aceplumbingandheating.com/"
     },
@@ -56,7 +52,7 @@
     },
     {
       "text": "Local to Bridgwater",
-      "source": null
+      "source": "https://www.aceplumbingandheating.com/"
     }
   ],
   "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."

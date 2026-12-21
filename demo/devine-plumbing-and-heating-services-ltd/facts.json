@@ -43,32 +43,20 @@
   "reviews": null,
   "claims": [
     {
-      "text": "Gas Safe registered",
-      "source": null
-    },
-    {
       "text": "Which? Trusted Trader",
       "source": "https://trustedtraders.which.co.uk/businesses/devine-plumbing-and-heating-services-ltd/"
     },
     {
       "text": "You deal with Ian",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/devine-plumbing-and-heating-services-ltd/"
     },
     {
       "text": "Honest, fair prices",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/devine-plumbing-and-heating-services-ltd/"
     },
     {
       "text": "Local to Sale",
-      "source": null
-    },
-    {
-      "text": "Boilers, cookers and gas fires are worked on by a Gas Safe registered engineer, so you know the job is safe and legal",
-      "source": null
-    },
-    {
-      "text": "Gas Safe registered",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/devine-plumbing-and-heating-services-ltd/"
     }
   ],
   "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building.",

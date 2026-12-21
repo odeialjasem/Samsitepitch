@@ -33,27 +33,6 @@
     ]
   ],
   "reviews": null,
-  "claims": [
-    {
-      "text": "Rated 5.0 on Google",
-      "source": null
-    },
-    {
-      "text": "Established for 12 years",
-      "source": null
-    },
-    {
-      "text": "25+ years' experience",
-      "source": null
-    },
-    {
-      "text": "Your needs come first",
-      "source": null
-    },
-    {
-      "text": "Local to Bridgwater",
-      "source": null
-    }
-  ],
+  "claims": [],
   "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
 }
