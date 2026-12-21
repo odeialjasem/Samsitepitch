@@ -111,6 +111,8 @@ footer{padding:2rem 0 7rem;font-size:.85rem;color:var(--muted)}
 @keyframes drift{to{transform:scale(1.08) translateX(-2%)}}
 @keyframes pulse{0%{box-shadow:0 0 0 0 #ffc629aa}70%,100%{box-shadow:0 0 0 14px #ffc62900}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.skip{position:absolute;left:-999px;top:.5rem;z-index:100;background:#fff;color:#111;padding:.6rem 1rem;border-radius:.3rem;font-weight:600}.skip:focus{left:.5rem}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 </style>
 <!-- og:start -->
 <meta property="og:type" content="website">
@@ -125,6 +127,7 @@ footer{padding:2rem 0 7rem;font-size:.85rem;color:var(--muted)}
 <!-- og:end -->
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <svg width="0" height="0" style="position:absolute"><symbol id="ph" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol></svg>
 
 <header class="top"><div class="wrap">
@@ -132,7 +135,7 @@ footer{padding:2rem 0 7rem;font-size:.85rem;color:var(--muted)}
   <a class="top-tel" href="tel:07984018474">07984 018474</a>
 </div></header>
 
-<main>
+<main id="main">
 <section class="hero" style="padding:0">
   <img src="img/photo-1.jpg" alt="" fetchpriority="high">
   <div class="wrap">

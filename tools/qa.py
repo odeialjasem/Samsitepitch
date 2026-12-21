@@ -5,11 +5,28 @@
 Fails (exit 1) on: sideways scroll, badge overlapping the call bar, wrapped button text,
 tap targets under 44px, script errors, or no call link in the first screen on phones.
 """
-import pathlib, sys
+import pathlib, sys, urllib.request
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WIDTHS = [360, 390, 768, 1440]
+AXE_URL = "https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js"
+AXE_FILE = pathlib.Path.home() / ".cache" / "axe-4.10.2.min.js"
+
+
+def axe_source():
+    if not AXE_FILE.exists():
+        AXE_FILE.parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(AXE_URL, AXE_FILE)
+    return AXE_FILE.read_text()
+
+
+def axe(pg):
+    """Serious and critical accessibility violations, via axe-core."""
+    pg.add_script_tag(content=axe_source())
+    res = pg.evaluate("() => axe.run(document, {resultTypes: ['violations']})")
+    return [f"a11y {v['impact']}: {v['id']} ({len(v['nodes'])}x) {v['help']}"
+            for v in res["violations"] if v["impact"] in ("serious", "critical")]
 PROBE = """(w) => {
   const out = [], vis = el => el && el.offsetParent !== null && getComputedStyle(el).visibility !== 'hidden';
   const r = el => el.getBoundingClientRect();
@@ -48,6 +65,8 @@ def run(slugs, shots=None):
                     errors.append("has ld+json schema on a preview")
                 pg.wait_for_timeout(600)
                 found = pg.evaluate(PROBE, w) + errors
+                if w == 390:
+                    found += axe(pg)
                 if found:
                     problems[w] = found
                 if shots and w in (390, 1440):

@@ -6,7 +6,7 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import quote
 
-from designs.parts import badge, callbar, footer_note
+from designs.parts import SKIP_LINK, badge, callbar, footer_note
 
 CSS = (Path(__file__).with_name("livery.css")).read_text()
 
@@ -57,6 +57,7 @@ def render(f):
 {CSS}</style>
 </head>
 <body>
+{SKIP_LINK}
 
 <header class="van">
   <div class="wrap">
@@ -67,7 +68,7 @@ def render(f):
   </div>
 </header>
 
-<main>
+<main id="main">
 <div class="proof"><div class="wrap"><p>{proof}</p></div></div>
 {photo_section}
 <section class="services"><div class="wrap">

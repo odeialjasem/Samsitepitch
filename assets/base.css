@@ -2,6 +2,8 @@
 *{box-sizing:border-box;margin:0}
 a{color:inherit}
 a:focus-visible,button:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:.5rem;z-index:100;background:#fff;color:#111;padding:.6rem 1rem;border-radius:.3rem;font-weight:600}
+.skip:focus{left:.5rem}
 img{display:block;max-width:100%;height:auto}
 
 /* Mobile call bar: always visible on phones, hidden from 768px */

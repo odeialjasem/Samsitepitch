@@ -20,3 +20,6 @@ def badge(f):
 
 def footer_note(f):
     return f"Preview made by Sam Site Pitch. Not the official website of {e(f['legal_name'])}."
+
+
+SKIP_LINK = '<a class="skip" href="#main">Skip to main content</a>'

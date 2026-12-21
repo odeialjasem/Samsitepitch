@@ -3,7 +3,7 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import quote
 
-from designs.parts import badge, callbar, footer_note
+from designs.parts import SKIP_LINK, badge, callbar, footer_note
 
 META = {"palette": "white / carbon blue / stamp red", "fonts": "Familjen Grotesk + Source Sans 3",
         "sections": ["hero+sheet", "services", "reviews", "area"]}
@@ -46,8 +46,9 @@ def render(f):
 {CSS}</style>
 </head>
 <body>
+{SKIP_LINK}
 <header class="top"><div class="wrap"><b>{e(f['name'])}</b><a href="tel:{tel}">{shown}</a></div></header>
-<main>
+<main id="main">
 <section class="hero"><div class="wrap">
   <div>
     <h1>{e(f['headline'])}</h1>

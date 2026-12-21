@@ -41,6 +41,7 @@ a[href^="tel:"]:hover::after,button[type=submit]:hover::after{transform:translat
 <!-- og:end -->
 </head>
 <body class="bg-white text-slate-800 antialiased">
+<a class="skip" href="#top">Skip to main content</a>
 <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
   <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
     <a href="#top" class="text-base font-extrabold tracking-tight text-slate-900 sm:text-lg">Bolton Plumbing and Heating Ltd</a>
@@ -199,6 +200,7 @@ d.classList.add('js');var io=new IntersectionObserver(function(es){es.forEach(fu
 document.querySelectorAll('main section:not(:first-child) > div').forEach(function(el){el.classList.add('rv');io.observe(el);});})();
 </script>
 <style id="sp-badge-css">
+.skip{position:absolute;left:-999px;top:.5rem;z-index:100;background:#fff;color:#111;padding:.6rem 1rem;border-radius:.3rem;font-weight:600}.skip:focus{left:.5rem}
 #sp-pill{min-height:44px}
 header nav a{display:inline-flex;align-items:center;min-height:44px}
 #sp-badge{position:fixed;left:12px;bottom:calc(var(--sp-b,16px) + env(safe-area-inset-bottom,0px));z-index:45;font:500 13px/1.35 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0f172a;max-width:calc(100vw - 24px);animation:sp-in .5s ease-out 1s both}
