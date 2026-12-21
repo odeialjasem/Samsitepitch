@@ -44,7 +44,7 @@
   "claims": [
     {
       "text": "Gas Safe registered",
-      "source": null
+      "source": "https://www.boltonplumbingandheating.co.uk/"
     },
     {
       "text": "Evening line, 5pm to 8am",
@@ -60,23 +60,23 @@
     },
     {
       "text": "Anyone working on your gas boiler or appliances must be on the Gas Safe Register by law, so you know the work is legal and safe",
-      "source": null
+      "source": "https://www.boltonplumbingandheating.co.uk/"
     },
     {
       "text": "Gas Safe registered",
-      "source": null
+      "source": "https://www.boltonplumbingandheating.co.uk/"
     },
     {
       "text": "Gas work carried out by Gas Safe registered engineers",
-      "source": null
+      "source": "https://www.boltonplumbingandheating.co.uk/"
     },
     {
       "text": "New boilers fitted, breakdowns fixed and yearly services by Gas Safe registered engineers",
-      "source": null
+      "source": "https://www.boltonplumbingandheating.co.uk/"
     },
     {
       "text": "Their Gas Safe registered engineers handle everything from a new boiler or bathroom to a burst pipe or blocked drain, with a separate evening number from 5pm to 8am for when something goes wrong after hours",
-      "source": null
+      "source": "https://www.boltonplumbingandheating.co.uk/"
     }
   ],
   "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
