@@ -7,6 +7,7 @@ Warnings: facts files that aren't ready yet, listing what's missing.
 import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+OPTIONAL = {"reviews", "proof"}  # null means "none known"; designs leave the section out
 RISKY = re.compile(r"gas safe|24 ?h|24/7|emergency|insured|guarantee|accredit|approved|trusted trader|years", re.I)
 
 
@@ -20,7 +21,7 @@ def check(path):
         errors.append("slug doesn't match folder")
     if f.get("phone") and not re.fullmatch(r"0\d{10}", f["phone"]):
         errors.append(f"phone {f['phone']!r} isn't an 11-digit UK number")
-    nulls = [k for k, v in f.items() if v is None and not k.startswith("_")]
+    nulls = [k for k, v in f.items() if v is None and not k.startswith("_") and k not in OPTIONAL]
     unsourced = [c["text"][:60] for c in f.get("claims", []) if not c.get("source")]
     risky = [t for t in unsourced if RISKY.search(t)]
     ready = bool(f.get("design"))

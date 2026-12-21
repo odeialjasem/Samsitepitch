@@ -61,6 +61,11 @@ def main():
     problems = static(html)
     if problems:
         sys.exit("page check failed: " + "; ".join(problems))
+    if out.exists():  # keep the view counter a rebuild would otherwise drop
+        from analytics import MARK
+        kept = MARK.search(out.read_text())
+        if kept:
+            html = html.replace("</body>", kept.group(0) + "</body>", 1)
     out.write_text(html)
     import write_config
     write_config.main()  # keeps the new facts.json off the live site
