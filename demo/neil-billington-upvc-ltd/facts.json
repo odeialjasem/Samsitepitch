@@ -1,0 +1,82 @@
+{
+  "slug": "neil-billington-upvc-ltd",
+  "design": "frontdoor",
+  "name": "Neil Billington UPVC",
+  "legal_name": "Neil Billington UPVC Ltd",
+  "company_number": "10523681",
+  "first_name": "Neil",
+  "trade": "Windows and doors",
+  "phone": "07780740706",
+  "phone_display": "07780 740706",
+  "mobile": true,
+  "email": "neil@neilbillington.co.uk",
+  "base": "Warrington",
+  "areas": [
+    "Warrington"
+  ],
+  "area_note": "Based in Winwick, Warrington. Further out? Ring Neil and ask.",
+  "hours": "Monday to Friday, 8am to 5pm.",
+  "headline": "What colour's your next front door?",
+  "intro": "Neil fits doors, windows and rooflines in Warrington. Text him a photo of your old one, or ring for a free quote.",
+  "colour_note": "Just to get you started. Ask Neil what the makers offer.",
+  "story": {
+    "title": "They moved house. They rang Neil again.",
+    "quote": "When we decided to install one at the new house we didn’t even look around as Neil did such a good job previously.",
+    "who": "Rockdoor customer, February 2024. Which? Trusted Traders review, shown on Neil's own website."
+  },
+  "services": [
+    [
+      "Front and back doors",
+      "Neil's an approved Rockdoor installer. Pick the style and colour, and he'll do the rest."
+    ],
+    [
+      "Windows",
+      "Double glazing made to measure, from plain grey frames to older heritage styles."
+    ],
+    [
+      "Bi-fold doors",
+      "For a brighter room that opens out."
+    ],
+    [
+      "Fascias, soffits and gutters",
+      "New rooflines in a range of colours, with next to no upkeep."
+    ]
+  ],
+  "about": {
+    "title": "Over 30 years in the trade",
+    "text": "Neil's a Which? Trusted Trader and FENSA registered. The business has been going since 2008."
+  },
+  "tidy": {
+    "quote": "All the team were tidy and efficient and all mess was removed every night.",
+    "who": "Customer, October 2023. Which? Trusted Traders review, shown on Neil's own website."
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 83,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/neil-billington-upvc/"
+  },
+  "claims": [
+    {
+      "text": "Rated 5.0 from 83 reviews on Which? Trusted Traders",
+      "source": "https://trustedtraders.which.co.uk/businesses/neil-billington-upvc/"
+    },
+    {
+      "text": "Established 2008; over 30 years industry experience; FENSA registered; Rockdoor approved installer; free no-obligation quote; both review quotes",
+      "source": "https://neilbillington.co.uk/"
+    },
+    {
+      "text": "Made-to-measure double glazing, grey to heritage; doors; bi-folds; rooflines in a range of colours, virtually maintenance free",
+      "source": "https://neilbillington.co.uk/services"
+    },
+    {
+      "text": "Based in Winwick, Warrington; Monday to Friday 8am to 5pm",
+      "source": "https://neilbillington.co.uk/contact-us"
+    },
+    {
+      "text": "Private limited company 10523681, active",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/10523681"
+    }
+  ],
+  "built_at": "2026-12-21T23:00:19"
+}

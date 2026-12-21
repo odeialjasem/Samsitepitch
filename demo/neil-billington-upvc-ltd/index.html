@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Neil Billington UPVC | Windows and doors in Warrington</title>
+<meta name="description" content="What colour&#x27;s your next front door? Neil fits doors, windows and rooflines in Warrington. Text him a photo of your old one, or ring for a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700&family=Albert+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+/* Concept: stand at your own front door and try it in another colour. The page's accent is whatever you pick.
+   Colours: cloud #e4e9ed, white frame, ink #1d2328, slate #55606a, door blue #28527e / green #24533f / red #8c2126 / grey #454c52 / black #1c1d20
+   Type: Gabarito 700 display, Albert Sans body. Scale 1.333 from 17px. Spacing on 8px.
+   Memorable element: the door. Everything else is quiet type. */
+:root{--door:#28527e;--brand:var(--door);--focus:#1d2328;--line:#cfd6db;--cloud:#e4e9ed;--ink:#1d2328;--slate:#55606a;--d:Gabarito,sans-serif}
+:root:has(#d-green:checked){--door:#24533f}
+:root:has(#d-red:checked){--door:#8c2126}
+:root:has(#d-grey:checked){--door:#454c52}
+:root:has(#d-black:checked){--door:#1c1d20}
+body{font:400 1.0625rem/1.6 "Albert Sans",sans-serif;color:var(--ink);background:#fff}
+h1,h2{font-family:var(--d);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4vw,2.6rem)}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:4rem 0}
+p{max-width:36rem;text-wrap:pretty}
+
+header{background:linear-gradient(var(--cloud) calc(100% - 1.6rem),#c3cacf 0);padding-top:1.25rem}
+header .wrap{display:grid;grid-template-columns:7.5rem 1fr;column-gap:1.25rem}
+.say{grid-column:1/-1}
+.firm{font-weight:600;font-size:1.1rem}
+h1{margin-top:1rem;font-size:clamp(2.3rem,7vw,4.4rem);max-width:12ch}
+.intro{margin-top:.75rem}
+.ring{display:inline-block;margin-top:1rem;padding:.7rem 1.1rem;background:var(--door);color:#fff;font:700 1.3rem/1.3 var(--d);text-decoration:none;border-radius:.6rem;white-space:nowrap;transition:background .25s}
+.ring:hover{filter:brightness(1.15)}
+.ring:active{transform:translateY(1px)}
+.rating{display:block;width:fit-content;margin-top:.25rem;padding:.6rem 0;font-weight:600;text-underline-offset:4px}
+
+fieldset{border:0;padding:0;margin-top:1.25rem;min-width:0}
+legend{font-weight:600;padding:0 0 .25rem}
+label{display:flex;align-items:center;gap:.7rem;min-height:2.75rem;cursor:pointer}
+label.blue{--c:#28527e}label.green{--c:#24533f}label.red{--c:#8c2126}label.grey{--c:#454c52}label.black{--c:#1c1d20}
+input{appearance:none;flex:none;width:2rem;height:2rem;margin:0;border-radius:.4rem;background:var(--c);cursor:pointer}
+input:checked{box-shadow:0 0 0 3px var(--cloud),0 0 0 6px var(--ink)}
+input:focus-visible{outline:3px solid var(--ink);outline-offset:7px}
+fieldset p{margin:.75rem 0 2.5rem;font-size:.9rem;line-height:1.4;color:var(--slate)}
+.door{align-self:end;margin-top:1.25rem}
+.door svg{display:block;width:100%;max-width:19rem;margin-left:auto;filter:drop-shadow(0 .3rem .5rem #1d232826)}
+.slab{fill:var(--door);transition:fill .25s}
+
+.story h2{color:var(--door);max-width:16ch}
+figure{margin-top:1.5rem}
+blockquote{font-size:1.3rem;line-height:1.5;max-width:44rem;text-wrap:pretty}
+figcaption{margin-top:.6rem;color:var(--slate)}
+
+.fits{background:var(--door);color:#fff;transition:background .25s}
+.fits dl{display:grid;gap:2rem;margin-top:2rem}
+.fits dt{font:700 1.45rem/1.2 var(--d)}
+.fits dd{margin:.4rem 0 0;max-width:32rem}
+.about p{margin-top:1rem}
+.area{background:var(--cloud)}
+.area p{margin-top:1rem}
+.big{display:inline-block;margin-top:1rem;padding:.4rem 0;font:700 clamp(2.2rem,7vw,3.6rem)/1.1 var(--d);color:var(--door);text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline}
+footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.25rem;font-weight:600;border-radius:.6rem;text-decoration:none;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-signal{background:var(--door);color:#fff}
+.btn-line{box-shadow:inset 0 0 0 2px var(--ink)}
+
+@media (min-width:768px){
+  section{padding:6rem 0}
+  header{padding-top:2rem}
+  header .wrap{grid-template-columns:minmax(0,1fr) 7rem minmax(12rem,34%);column-gap:clamp(1.25rem,3vw,2.5rem)}
+  .say{grid-column:1;padding-bottom:5rem}
+  h1{margin-top:2.5rem}
+  .intro{font-size:1.2rem}
+  .ring{font-size:clamp(1.3rem,2.2vw,1.6rem)}
+  fieldset{align-self:end}
+  fieldset p{margin-bottom:3.5rem}
+  .door{margin-top:1rem}
+  .door svg{max-width:none}
+  .story .wrap,.about .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem}
+  .about .wrap{grid-template-columns:1fr 1fr}
+  .story figure,.about figure{margin-top:0}
+  .story blockquote{font-size:1.6rem;line-height:1.4}
+  .fits dl{grid-template-columns:1fr 1fr;gap:2.5rem 4rem}
+  footer{padding-bottom:4rem}
+}
+</style>
+<!-- og:start -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Neil Billington UPVC | Windows and doors in Warrington">
+<meta property="og:description" content="What colour&#x27;s your next front door? Neil fits doors, windows and rooflines in Warrington. Text him a photo of your old one, or ring for a free quote.">
+<meta property="og:url" content="https://samsitepitch.co.uk/demo/neil-billington-upvc-ltd/">
+<meta property="og:image" content="https://samsitepitch.co.uk/demo/neil-billington-upvc-ltd/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#ffffff">
+<!-- og:end -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap">
+  <div class="say">
+    <p class="firm">Neil Billington UPVC, Warrington</p>
+    <h1>What colour&#x27;s your next front door?</h1>
+    <p class="intro">Neil fits doors, windows and rooflines in Warrington. Text him a photo of your old one, or ring for a free quote.</p>
+    <a class="ring" href="tel:07780740706">Ring Neil <span>07780 740706</span></a>
+    <a class="rating" href="https://trustedtraders.which.co.uk/businesses/neil-billington-upvc/" rel="nofollow">Rated 5.0 from 83 reviews on Which?</a>
+  </div>
+  <fieldset><legend>Try a colour</legend><label class="blue"><input type="radio" name="door" id="d-blue" checked><span>Blue</span></label><label class="green"><input type="radio" name="door" id="d-green"><span>Green</span></label><label class="red"><input type="radio" name="door" id="d-red"><span>Red</span></label><label class="grey"><input type="radio" name="door" id="d-grey"><span>Grey</span></label><label class="black"><input type="radio" name="door" id="d-black"><span>Black</span></label><p>Just to get you started. Ask Neil what the makers offer.</p></fieldset>
+  <div class="door"><svg viewBox="0 0 300 470" role="img" aria-label="A panelled front door with a glazed top, in the colour you pick">
+<defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfeaf0"/><stop offset=".45" stop-color="#b7cad5"/><stop offset=".5" stop-color="#d3e0e8"/><stop offset="1" stop-color="#a5bbc8"/></linearGradient></defs>
+<path fill="#fff" d="M18 0h264v448H18z"/><path fill="#d5dbdf" d="M18 0h5v448h-5zM277 0h5v448h-5zM36 16h228v4H36z"/><path class="slab" d="M38 20h224v428H38z"/><path fill="#0003" d="M38 20h4v428h-4zM38 20h224v4H38z"/>
+<g fill="#00000038"><path d="M66 48h76v150H66zM158 48h76v150h-76zM66 268h76v136H66zM158 268h76v136h-76z"/></g>
+<path fill="url(#gl)" d="M71 53h66v140H71zM163 53h66v140h-66z"/>
+<g class="slab"><path d="M71 273h66v126H71zM163 273h66v126h-66z"/></g><g fill="#ffffff1f"><path d="M80 282h48v108H80zM172 282h48v108h-48z"/></g>
+<g fill="#c9ced2"><path d="M112 224h76v18h-76z"/><rect x="238" y="214" width="10" height="52" rx="3"/><rect x="222" y="226" width="22" height="7" rx="3"/></g><path fill="#8b949a" d="M116 232h68v2h-68zM240 250h6v8h-6zM38 436h224v12H38z"/>
+<path fill="#c3cacf" d="M0 448h300v22H0z"/><path fill="#a9b2b8" d="M0 464h300v6H0z"/></svg></div>
+</div></header>
+<main id="main">
+<section class="story"><div class="wrap"><h2>They moved house. They rang Neil again.</h2>
+  <figure><blockquote>“When we decided to install one at the new house we didn’t even look around as Neil did such a good job previously.”</blockquote><figcaption>Rockdoor customer, February 2024. Which? Trusted Traders review, shown on Neil&#x27;s own website.</figcaption></figure>
+</div></section>
+<section class="fits"><div class="wrap">
+  <h2>What Neil fits</h2>
+  <dl><div><dt>Front and back doors</dt><dd>Neil&#x27;s an approved Rockdoor installer. Pick the style and colour, and he&#x27;ll do the rest.</dd></div><div><dt>Windows</dt><dd>Double glazing made to measure, from plain grey frames to older heritage styles.</dd></div><div><dt>Bi-fold doors</dt><dd>For a brighter room that opens out.</dd></div><div><dt>Fascias, soffits and gutters</dt><dd>New rooflines in a range of colours, with next to no upkeep.</dd></div></dl>
+</div></section>
+<section class="about"><div class="wrap"><div><h2>Over 30 years in the trade</h2><p>Neil&#x27;s a Which? Trusted Trader and FENSA registered. The business has been going since 2008.</p></div><figure><blockquote>“All the team were tidy and efficient and all mess was removed every night.”</blockquote><figcaption>Customer, October 2023. Which? Trusted Traders review, shown on Neil&#x27;s own website.</figcaption></figure></div></section>
+<section class="area" id="area"><div class="wrap">
+  <h2>Quotes are free</h2>
+  <p>Based in Winwick, Warrington. Further out? Ring Neil and ask.</p><p>Monday to Friday, 8am to 5pm.</p>
+  <a class="big" href="tel:07780740706">07780 740706</a>
+</div></section>
+</main>
+<footer><div class="wrap">Neil Billington UPVC Ltd · 07780 740706<br>Preview made by Sam Site Pitch. Not the official website of Neil Billington UPVC Ltd.</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:07780740706">Call Neil</a><a class="btn btn-line" href="sms:07780740706">Text a photo</a></nav>
+<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
+  <p>This is a preview Sam made for Neil Billington UPVC. Like it? Get in touch.</p>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Neil%20Billington%20UPVC">Email Sam</a><button type="button">Close</button></div>
+</div>
+<script src="../../assets/badge.js" defer></script>
+<!-- views:start -->
+<script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
+<script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- views:end -->
+</body>
+</html>
