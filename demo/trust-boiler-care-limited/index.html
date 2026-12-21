@@ -176,11 +176,52 @@
   </div>
   <div class="mx-auto mt-12 max-w-6xl border-t border-white/10 px-4 py-6 text-xs sm:px-6">Draft preview prepared by Sam &middot; Sam@samsitepitch.co.uk. Website concept by Sam@samsitepitch.co.uk. This is not the official website of Trust Boiler Care Limited. Not yet published. Photos: Unsplash (illustrative stock images).</div>
 </footer>
-<div class="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 gap-2 border-t border-slate-200 bg-white p-3 md:hidden"><a href="tel:07984018474" class="flex items-center justify-center gap-2 rounded-xl bg-accent py-3 font-semibold text-onaccent"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call now</a><a href="#quote" class="flex items-center justify-center rounded-xl bg-dark py-3 font-semibold text-white">Get a quote</a></div>
+<div id="callbar" class="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 gap-2 border-t border-slate-200 bg-white p-3 md:hidden"><a href="tel:07984018474" class="flex items-center justify-center gap-2 rounded-xl bg-accent py-3 font-semibold text-onaccent"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call now</a><a href="#quote" class="flex items-center justify-center rounded-xl bg-dark py-3 font-semibold text-white">Get a quote</a></div>
 <script>
 (function(){if(!("IntersectionObserver" in window))return;document.documentElement.classList.add("js");var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll("main section:not(:first-child)").forEach(function(el){el.classList.add("reveal");o.observe(el);});})();
 (function(){var f=document.getElementById('quote-form');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();
 var n=document.getElementById('form-note');n.classList.remove('hidden');n.scrollIntoView({behavior:'smooth',block:'nearest'});});})();
+</script>
+<style id="sp-badge-css">
+#sp-badge{position:fixed;left:12px;bottom:calc(var(--sp-b,16px) + env(safe-area-inset-bottom,0px));z-index:45;font:500 13px/1.35 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0f172a;max-width:calc(100vw - 24px);animation:sp-in .5s ease-out 1s both}
+#sp-badge *{box-sizing:border-box}
+#sp-pill{display:inline-flex;align-items:center;gap:7px;padding:7px 12px 7px 9px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(15,23,42,.92);color:#fff;font:inherit;font-size:12px;cursor:pointer;box-shadow:0 6px 20px -6px rgba(15,23,42,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .2s,box-shadow .2s}
+#sp-pill:hover{transform:translateY(-1px);box-shadow:0 10px 24px -8px rgba(15,23,42,.6)}
+#sp-pill:active{transform:scale(.97)}
+#sp-pill:focus-visible,#sp-panel a:focus-visible,#sp-close:focus-visible{outline:3px solid #38bdf8;outline-offset:2px}
+#sp-dot{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:sp-ping 2.6s ease-out infinite}
+#sp-panel{position:absolute;left:0;bottom:calc(100% + 8px);width:280px;max-width:calc(100vw - 24px);padding:14px 14px 12px;border-radius:16px;background:#fff;border:1px solid #e2e8f0;box-shadow:0 18px 40px -12px rgba(15,23,42,.35);opacity:0;transform:translateY(6px) scale(.98);transform-origin:bottom left;visibility:hidden;transition:opacity .2s,transform .2s,visibility 0s .2s}
+#sp-badge.open #sp-panel{opacity:1;transform:none;visibility:visible;transition:opacity .2s,transform .2s}
+#sp-panel p{margin:0 26px 10px 0;color:#334155}
+#sp-panel strong{color:#0f172a}
+#sp-panel a{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;background:#0f172a;color:#fff;text-decoration:none;font-weight:600;font-size:13px}
+#sp-panel a:hover{background:#1e293b}
+#sp-panel small{display:block;margin-top:8px;color:#64748b;font-size:11.5px;word-break:break-all}
+#sp-close{position:absolute;top:8px;right:8px;width:28px;height:28px;border:0;border-radius:8px;background:transparent;color:#64748b;font-size:18px;line-height:1;cursor:pointer}
+#sp-close:hover{background:#f1f5f9;color:#0f172a}
+@keyframes sp-in{from{opacity:0;transform:translateY(8px)}}
+@keyframes sp-ping{70%,100%{box-shadow:0 0 0 7px rgba(52,211,153,0)}}
+@media (prefers-reduced-motion:reduce){#sp-badge,#sp-dot{animation:none}#sp-pill,#sp-panel,#sp-badge.open #sp-panel{transition:none}}
+@media print{#sp-badge{display:none}}
+</style>
+<div id="sp-badge">
+  <div id="sp-panel" role="dialog" aria-label="About this preview">
+    <button id="sp-close" type="button" aria-label="Close">&times;</button>
+    <p>This is a preview Sam made for <strong>Trust Boiler Care Limited</strong>. Like it? Get in touch.</p>
+    <a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Trust%20Boiler%20Care%20Limited"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email Sam</a>
+    <small>Sam@samsitepitch.co.uk</small>
+  </div>
+  <button id="sp-pill" type="button" aria-expanded="false" aria-controls="sp-panel"><span id="sp-dot" aria-hidden="true"></span>Preview by Sam Site Pitch</button>
+</div>
+<script id="sp-badge-js">
+(function(){var b=document.getElementById('sp-badge');if(!b)return;var p=document.getElementById('sp-pill'),c=document.getElementById('sp-close');
+function lift(){var bar=document.querySelector('#callbar,.fixed.inset-x-0.bottom-0'),h=0;if(bar&&getComputedStyle(bar).display!=='none')h=bar.offsetHeight;b.style.setProperty('--sp-b',(h?h+10:16)+'px');}
+function set(o){b.classList.toggle('open',o);p.setAttribute('aria-expanded',o);}
+p.addEventListener('click',function(){set(!b.classList.contains('open'));});
+c.addEventListener('click',function(){set(false);p.focus();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.classList.contains('open')){set(false);p.focus();}});
+document.addEventListener('click',function(e){if(!b.contains(e.target))set(false);});
+lift();window.addEventListener('resize',lift);})();
 </script>
 </body>
 </html>
