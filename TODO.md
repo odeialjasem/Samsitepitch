@@ -31,7 +31,7 @@ From an audit of every demo, the live domain and the outreach pipeline on 21 Dec
 - [x] **16. Cut font weight.** Load at most 2 families and 3 weights, with `font-display: swap` and a preconnect, and preload only the display font. Stop using Inter: it's on the overused list and is in all 9 Tailwind demos. *(Done: the 9 older demos load no web fonts at all, and Inter was only named in their font stacks, so it's now removed. They use the system font. `livery` is cut from 4 weights to 3 (Barlow Condensed 800, Public Sans 400 and 600), `jobsheet` and the homepage load 3, and all use `display=swap` plus preconnect. Font files weren't preloaded, because Google Fonts file URLs change. Self-host them if that's ever needed.)*
 
 ## Cold messaging
-- [ ] **17. Add `tools/lint_email.py` and run it before any draft can be marked `approved`.** It checks:
+- [x] **17. Add `tools/lint_email.py` and run it before any draft can be marked `approved`.** It checks:
   - 50-90 words, and a subject of 2-6 words in sentence case
   - no `[placeholder]` or `{field}` left in
   - exactly one link, and it must be this lead's own demo
@@ -40,6 +40,8 @@ From an audit of every demo, the live domain and the outreach pipeline on 21 Dec
   - every claim also appears in that demo's `facts.json`
 
   n8n now blocks placeholders. This catches everything else earlier.
+
+  *(Done: on the 21 Dec drafts it fails all 5 for the `[mobile]` placeholder. With a number filled in, 4 pass, and Genie's fails because "24-hour" has no source in its facts file. Item 25 adds the n8n side.)*
 - [ ] **18. Generate each email from the same `facts.json` as the demo,** with the angle (trust, searchers or their own words) chosen and recorded per lead. The email then can't promise something the demo doesn't show. Recording the angle also makes it possible to A/B test angles across batches.
 - [ ] **19. Add cookieless view counts to demo pages,** such as GoatCounter, with one counter per slug and no cookies or personal data. The emails stay plain text with tracking off, which keeps deliverability high. Knowing a demo was opened lets you send the follow-up to warm leads first. This was growth idea 4.
 - [ ] **20. Auto-make a phone screenshot of each demo for the follow-up email.** The research says a follow-up should add something new, and a picture of their own site on a phone is the strongest new thing. Have `qa.py` save `followup.png` at 390px, and use it in the 3-working-day follow-up, sent in the same thread using the stored `message_id`.
