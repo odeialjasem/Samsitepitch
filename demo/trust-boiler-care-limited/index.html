@@ -144,6 +144,7 @@ footer{padding:2rem 0 7rem;font-size:.85rem;color:var(--slate);border-top:1px so
 </div>
 <script src="../../assets/badge.js" defer></script>
 <!-- views:start -->
+<script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
 <script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <!-- views:end -->
 </body>
