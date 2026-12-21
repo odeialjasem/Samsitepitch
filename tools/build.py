@@ -24,8 +24,12 @@ def main():
     ap.add_argument("facts")
     ap.add_argument("--out")
     a = ap.parse_args()
-    facts = load(a.facts)
     sys.path.insert(0, str(ROOT / "tools"))
+    facts = load(a.facts)
+    from check_facts import check
+    errors, _ = check(pathlib.Path(a.facts)) if pathlib.Path(a.facts).name == "facts.json" else ([], [])
+    if errors:
+        sys.exit("refusing to build:\n  " + "\n  ".join(errors))
     design = importlib.import_module(f"designs.{facts['design']}")
     out = pathlib.Path(a.out) if a.out else ROOT / "demo" / facts["slug"] / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,75 @@
+{
+  "slug": "a-stewart-plumber-and-heating",
+  "design": null,
+  "name": "A. Stewart Plumber and Heating",
+  "legal_name": "A. Stewart Plumber and Heating",
+  "first_name": null,
+  "trade": null,
+  "phone": "07590729084",
+  "phone_display": "07590 729084",
+  "mobile": true,
+  "email": "info@astewartplumbingandheating.co.uk",
+  "base": null,
+  "areas": [],
+  "area_note": "Service area Serving Taunton and beyond Taunton, North Petherton, Bridgwater, Wellington, Wiveliscombe, Milverton, Minehead, Exeter and Bristol. A. Stewart Plumber and Heating 31 Marden Grove, Taunton TA1 2RT 07590 729084 info@astewartplumbingandheating.co.uk",
+  "headline": "Plumbing and heating in Taunton",
+  "intro": null,
+  "services": [
+    [
+      "Gas boilers and appliances",
+      "Servicing and installation of natural gas and LPG boilers, cookers, hobs, fires and water heaters."
+    ],
+    [
+      "Oil boilers",
+      "Oil and bio-liquid boiler servicing and installations, carried out as an OFTEC-registered business."
+    ],
+    [
+      "Landlord gas safety checks",
+      "Annual gas safety checks and certificates for each appliance in your rental property, for landlords and letting agents."
+    ],
+    [
+      "Plumbing and heating",
+      "From a dripping tap to a fully planned and fitted central heating system, no job is too small."
+    ]
+  ],
+  "reviews": null,
+  "claims": [
+    {
+      "text": "Rated 4.9 on Google",
+      "source": null
+    },
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    },
+    {
+      "text": "OFTEC registered",
+      "source": null
+    },
+    {
+      "text": "Established in 2010",
+      "source": null
+    },
+    {
+      "text": "Minimum 7-year Vaillant warranty",
+      "source": null
+    },
+    {
+      "text": "Free estimates and quotes",
+      "source": null
+    },
+    {
+      "text": "Anyone working on your gas boiler or appliances must be on the Gas Safe Register by law, so you know the work is legal and safe",
+      "source": null
+    },
+    {
+      "text": "As a Gas Safe and OFTEC registered business, gas and oil work can be signed off for you and your property",
+      "source": null
+    },
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    }
+  ],
+  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+}

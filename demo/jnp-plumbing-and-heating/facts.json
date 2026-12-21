@@ -1,0 +1,55 @@
+{
+  "slug": "jnp-plumbing-and-heating",
+  "design": null,
+  "name": "JNP Plumbing & Heating",
+  "legal_name": "JNP Plumbing & Heating",
+  "first_name": null,
+  "trade": null,
+  "phone": "01823215006",
+  "phone_display": "01823 215006",
+  "mobile": false,
+  "email": "jnpplumbing@rocketmail.com",
+  "base": null,
+  "areas": [],
+  "area_note": "Service area Serving Taunton and beyond A range of areas across Devon and Somerset. JNP Plumbing & Heating 11a Mountfields Road, Taunton TA1 3BL 01823 215006 jnpplumbing@rocketmail.com",
+  "headline": "Plumbing and heating in Taunton",
+  "intro": null,
+  "services": [
+    [
+      "Central heating",
+      "Boiler faults, repairs, installs and servicing, so your heating keeps working when you need it."
+    ],
+    [
+      "Bathrooms",
+      "Baths, showers and other sanitary items installed for you."
+    ],
+    [
+      "Plumbing",
+      "Leaky taps, overflowing toilets and other everyday plumbing jobs."
+    ],
+    [
+      "Appliance installation",
+      "Dishwashers, cookers, washing machines and other domestic appliances installed."
+    ]
+  ],
+  "reviews": null,
+  "claims": [
+    {
+      "text": "Rated 5.0 on Google",
+      "source": null
+    },
+    {
+      "text": "All work guaranteed",
+      "source": null
+    },
+    {
+      "text": "On-time guarantee",
+      "source": null
+    },
+    {
+      "text": "Local to Taunton",
+      "source": null
+    }
+  ],
+  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+}

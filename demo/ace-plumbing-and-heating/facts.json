@@ -1,0 +1,63 @@
+{
+  "slug": "ace-plumbing-and-heating",
+  "design": null,
+  "name": "Ace Plumbing & Heating",
+  "legal_name": "Ace Plumbing & Heating",
+  "first_name": null,
+  "trade": null,
+  "phone": "07863111412",
+  "phone_display": "07863 111412",
+  "mobile": true,
+  "email": "wesley@aceplumbingandheating.com",
+  "base": null,
+  "areas": [],
+  "area_note": "Service area Serving Bridgwater Based in Bridgwater. Ace Plumbing & Heating 51 Kidsbury Road, Bridgwater TA6 7AQ 07863 111412 wesley@aceplumbingandheating.com",
+  "headline": "Heating and plumbing in Bridgwater",
+  "intro": null,
+  "services": [
+    [
+      "Central heating systems",
+      "New and upgraded central heating systems to keep your home warm."
+    ],
+    [
+      "Boiler upgrades and servicing",
+      "Boiler upgrades and regular servicing to help your boiler run safely and efficiently."
+    ],
+    [
+      "Landlord gas safety inspections",
+      "Gas safety inspections for landlords and rental properties."
+    ],
+    [
+      "Underfloor heating",
+      "Even, comfortable warmth from the floor up."
+    ],
+    [
+      "Fire surrounds and gas fires",
+      "Gas fires and fire surrounds fitted to finish off a room."
+    ],
+    [
+      "Full bathroom refurbishments",
+      "Complete bathroom refurbishments, from start to finish."
+    ]
+  ],
+  "reviews": null,
+  "claims": [
+    {
+      "text": "Rated 4.9 on Google",
+      "source": null
+    },
+    {
+      "text": "Established for over 21 years",
+      "source": null
+    },
+    {
+      "text": "30+ years in the trade",
+      "source": null
+    },
+    {
+      "text": "Local to Bridgwater",
+      "source": null
+    }
+  ],
+  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+}

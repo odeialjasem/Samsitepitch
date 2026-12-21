@@ -1,0 +1,83 @@
+{
+  "slug": "genies-plumbing-and-heating-experts-limited",
+  "design": null,
+  "name": "Genie's Plumbing & Heating Experts",
+  "legal_name": "Genie's Plumbing & Heating Experts Limited",
+  "first_name": null,
+  "trade": null,
+  "phone": "07833606982",
+  "phone_display": "07833 606982",
+  "mobile": true,
+  "email": "geniesplumbingandheating@gmail.com",
+  "base": null,
+  "areas": [],
+  "area_note": "Service area Serving Heald Green, Cheadle and beyond Heald Green, Cheadle, Stockport, Altrincham, Hale, Macclesfield and across Cheshire and Greater Manchester. Genie's Plumbing & Heating Experts Limited 21 Bradshaw Hall Lane, Heald Green, Cheadle, SK8 3AG 07833 606982 geniesplumbingandheating@gmail",
+  "headline": "Plumbing and heating in Heald Green, Cheadle",
+  "intro": null,
+  "services": [
+    [
+      "Boiler installation and repair",
+      "New boilers fitted and breakdowns fixed, from replacements to annual servicing."
+    ],
+    [
+      "Central heating and radiators",
+      "Upgrades, maintenance and power flushing so every room warms up properly."
+    ],
+    [
+      "Landlord gas safety certificates",
+      "Gas safety testing and certificates for landlords and homeowners."
+    ],
+    [
+      "Gas cookers",
+      "Safe installation of gas cookers by a registered engineer."
+    ],
+    [
+      "Blocked drains and toilets",
+      "Blockages, dripping taps and everyday plumbing sorted quickly."
+    ],
+    [
+      "Bathrooms and wet rooms",
+      "Bathroom and wet room installations, plus unvented cylinders and water softeners."
+    ]
+  ],
+  "reviews": null,
+  "claims": [
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    },
+    {
+      "text": "WRAS approved",
+      "source": null
+    },
+    {
+      "text": "24hr emergency call-out",
+      "source": null
+    },
+    {
+      "text": "No-obligation quotes",
+      "source": null
+    },
+    {
+      "text": "Which? Trusted Trader",
+      "source": null
+    },
+    {
+      "text": "Local to Heald Green, Cheadle",
+      "source": null
+    },
+    {
+      "text": "Boiler gone off or a leak at midnight? Jay's team takes emergency calls 24 hours a day, 7 days a week",
+      "source": null
+    },
+    {
+      "text": "Every gas job is carried out by a Gas Safe registered engineer, so your boiler and appliances are safe and legal",
+      "source": null
+    },
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    }
+  ],
+  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+}

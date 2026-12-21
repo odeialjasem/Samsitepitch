@@ -1,0 +1,83 @@
+{
+  "slug": "c-and-j-plumbing-and-heating-limited",
+  "design": null,
+  "name": "C. & J. Plumbing & Heating",
+  "legal_name": "C. & J. Plumbing & Heating Limited",
+  "first_name": null,
+  "trade": null,
+  "phone": "01942811541",
+  "phone_display": "01942 811541",
+  "mobile": false,
+  "email": "cj.plumbing1211@gmail.com",
+  "base": null,
+  "areas": [],
+  "area_note": "Service area Serving Westhoughton, Bolton and beyond Westhoughton, Bolton and across Greater Manchester and the North West C. & J. Plumbing & Heating Limited Showroom, 12 Marsden Street, Westhoughton, Bolton, BL5 3AQ 01942 811541 cj.plumbing1211@gmail.com Mon, Tue, Thu, Fri: 8am-5pm Wed and Sat: 9am",
+  "headline": "Plumbing and heating in Westhoughton, Bolton",
+  "intro": null,
+  "services": [
+    [
+      "Boiler installation",
+      "New boilers fitted by Worcester Bosch accredited installers, sized properly for your home."
+    ],
+    [
+      "Boiler repair and servicing",
+      "Breakdowns sorted and yearly services carried out by Gas Safe registered engineers."
+    ],
+    [
+      "Radiators and central heating",
+      "New radiators, full central heating systems and fixes for cold spots or noisy pipes."
+    ],
+    [
+      "Unvented cylinders",
+      "Installation and maintenance of unvented hot water cylinders."
+    ],
+    [
+      "Gas fires and stoves",
+      "Gas fire repair and servicing, plus multifuel stoves and fire surrounds from the showroom."
+    ]
+  ],
+  "reviews": null,
+  "claims": [
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    },
+    {
+      "text": "Worcester Bosch accredited installer",
+      "source": null
+    },
+    {
+      "text": "Endorsed by Which? Trusted Traders",
+      "source": null
+    },
+    {
+      "text": "Family business, around 30 years",
+      "source": null
+    },
+    {
+      "text": "Showroom in Westhoughton",
+      "source": null
+    },
+    {
+      "text": "Local to Westhoughton, Bolton",
+      "source": null
+    },
+    {
+      "text": "Anyone working on your gas boiler or appliances must be on the Gas Safe Register by law, so you know the work is legal and safe",
+      "source": null
+    },
+    {
+      "text": "Breakdowns sorted and yearly services carried out by Gas Safe registered engineers",
+      "source": null
+    },
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    },
+    {
+      "text": "The team are Worcester Bosch accredited installers and their engineers are Gas Safe registered",
+      "source": null
+    }
+  ],
+  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "devine-plumbing-and-heating-services-ltd",
+  "design": null,
+  "name": "Devine Plumbing and Heating Services",
+  "legal_name": "Devine Plumbing and Heating Services Ltd",
+  "first_name": null,
+  "trade": null,
+  "phone": "07738719004",
+  "phone_display": "07738 719004",
+  "mobile": true,
+  "email": "devineplumbingservices@yahoo.co.uk",
+  "base": null,
+  "areas": [],
+  "area_note": "Service area Serving Sale and beyond Sale, Chorlton, Didsbury, Withington, Fallowfield and across Cheshire and Greater Manchester. Devine Plumbing and Heating Services Ltd 22 Lynn Avenue, Sale, M33 7BW 07738 719 004 devineplumbingservices@yahoo.co.uk Mon-Fri: 8am-6pm",
+  "headline": "Plumbing and heating in Sale",
+  "intro": null,
+  "services": [
+    [
+      "Boiler servicing and repair",
+      "Annual servicing and breakdown repairs, with useful advice on keeping your boiler going."
+    ],
+    [
+      "Boiler installation",
+      "New boilers fitted and set up properly for your home."
+    ],
+    [
+      "Central heating",
+      "Installation, servicing and power flushing so every radiator heats up."
+    ],
+    [
+      "Gas fires and cookers",
+      "Gas cooker installation and gas fire repairs and servicing."
+    ],
+    [
+      "Gas safety checks",
+      "Gas safety testing and inspection for homeowners and landlords."
+    ],
+    [
+      "Unvented cylinders and underfloor heating",
+      "Installation and maintenance of unvented hot water cylinders and underfloor heating."
+    ]
+  ],
+  "reviews": null,
+  "claims": [
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    },
+    {
+      "text": "Which? Trusted Trader",
+      "source": null
+    },
+    {
+      "text": "You deal with Ian",
+      "source": null
+    },
+    {
+      "text": "Honest, fair prices",
+      "source": null
+    },
+    {
+      "text": "Local to Sale",
+      "source": null
+    },
+    {
+      "text": "Boilers, cookers and gas fires are worked on by a Gas Safe registered engineer, so you know the job is safe and legal",
+      "source": null
+    },
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    }
+  ],
+  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "trust-boiler-care-limited",
+  "design": "livery",
+  "name": "Trust Boiler Care",
+  "legal_name": "Trust Boiler Care Limited",
+  "first_name": "Adrian",
+  "trade": "Heating engineer",
+  "phone": "07984018474",
+  "phone_display": "07984 018474",
+  "mobile": true,
+  "email": "adgas321@gmail.com",
+  "base": "Cheadle, SK8",
+  "areas": ["Cheadle", "Stockport", "Gatley", "Bramhall", "Wythenshawe"],
+  "area_note": "Based in Cheadle and covering South Manchester.",
+  "headline": "Boiler repairs, servicing and new boilers.",
+  "intro": "Heating engineer for over 25 years, working across Cheadle and South Manchester.",
+  "proof": "Every job starts with a free itemised quote, so you see the price line by line before any work begins.",
+  "services": [
+    ["Boiler repair", "Breakdowns found and fixed."],
+    ["Boiler servicing", "A yearly service helps keep it safe and running through winter."],
+    ["New boilers", "Supplied and fitted, with an itemised quote first."],
+    ["Radiators and central heating", "Cold radiators, new rads and heating work around the home."],
+    ["Power flushing", "Clears sludge so radiators heat up properly again."],
+    ["Unvented cylinders", "Installation and maintenance."]
+  ],
+  "reviews": {
+    "score": "5.0",
+    "count": 109,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/",
+    "quotes": [
+      ["He was quick, reliable and extremely knowledgeable.", "Customer in Greater Manchester"],
+      ["He fixed it straight away and had a very happy customer!", "Customer in Cheshire East"]
+    ]
+  },
+  "claims": [
+    {"text": "Which? Trusted Trader, rated 5.0 from 109 reviews", "source": "https://trustedtraders.which.co.uk/"},
+    {"text": "Over 25 years in the industry", "source": "Which? Trusted Traders profile"},
+    {"text": "Free itemised quotes", "source": "Which? Trusted Traders profile"}
+  ]
+}

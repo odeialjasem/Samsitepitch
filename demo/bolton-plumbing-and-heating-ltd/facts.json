@@ -1,0 +1,83 @@
+{
+  "slug": "bolton-plumbing-and-heating-ltd",
+  "design": null,
+  "name": "Bolton Plumbing and Heating",
+  "legal_name": "Bolton Plumbing and Heating Ltd",
+  "first_name": null,
+  "trade": null,
+  "phone": "01204427185",
+  "phone_display": "01204 427185",
+  "mobile": false,
+  "email": "info@boltonplumbingandheating.co.uk",
+  "base": null,
+  "areas": [],
+  "area_note": "Service area Serving Bromley Cross, Bolton and beyond Bromley Cross, Bolton and the surrounding area Bolton Plumbing and Heating Ltd 482 Darwen Road, Bromley Cross, Bolton, BL7 9DX 01204 427185 info@boltonplumbingandheating.co.uk Office line: 8am-5pm Evening line: 5pm-8am (07770 919745)",
+  "headline": "Plumbing and heating in Bromley Cross, Bolton",
+  "intro": null,
+  "services": [
+    [
+      "Boiler installation, repair and servicing",
+      "New boilers fitted, breakdowns fixed and yearly services by Gas Safe registered engineers."
+    ],
+    [
+      "Emergency plumbing",
+      "Leaks and burst pipes dealt with, with an evening line from 5pm to 8am."
+    ],
+    [
+      "Central heating and radiators",
+      "Radiators, heating systems and hot water tanks fitted and repaired."
+    ],
+    [
+      "Bathroom installation",
+      "Full bathroom installs from a local team."
+    ],
+    [
+      "Drain unblocking",
+      "Blocked sinks, toilets and drains cleared."
+    ],
+    [
+      "Gas engineering",
+      "Gas work carried out by Gas Safe registered engineers."
+    ]
+  ],
+  "reviews": null,
+  "claims": [
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    },
+    {
+      "text": "Evening line, 5pm to 8am",
+      "source": null
+    },
+    {
+      "text": "Local to Bromley Cross",
+      "source": null
+    },
+    {
+      "text": "Local to Bromley Cross, Bolton",
+      "source": null
+    },
+    {
+      "text": "Anyone working on your gas boiler or appliances must be on the Gas Safe Register by law, so you know the work is legal and safe",
+      "source": null
+    },
+    {
+      "text": "Gas Safe registered",
+      "source": null
+    },
+    {
+      "text": "Gas work carried out by Gas Safe registered engineers",
+      "source": null
+    },
+    {
+      "text": "New boilers fitted, breakdowns fixed and yearly services by Gas Safe registered engineers",
+      "source": null
+    },
+    {
+      "text": "Their Gas Safe registered engineers handle everything from a new boiler or bathroom to a burst pipe or blocked drain, with a separate evening number from 5pm to 8am for when something goes wrong after hours",
+      "source": null
+    }
+  ],
+  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+}
