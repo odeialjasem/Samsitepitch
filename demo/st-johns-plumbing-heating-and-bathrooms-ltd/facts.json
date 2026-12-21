@@ -1,0 +1,113 @@
+{
+  "slug": "st-johns-plumbing-heating-and-bathrooms-ltd",
+  "design": "glaze",
+  "name": "St John's Plumbing, Heating & Bathrooms",
+  "legal_name": "St John's Plumbing, Heating and Bathrooms Limited",
+  "company_number": "04618501",
+  "first_name": "Paul",
+  "trade": "Plumber and heating engineer",
+  "phone": "07973510823",
+  "phone_display": "07973 510823",
+  "mobile": true,
+  "email": "paulstjohns@aol.com",
+  "base": "Milnrow, Rochdale",
+  "areas": [
+    "Rochdale",
+    "Milnrow",
+    "Heywood",
+    "Middleton",
+    "Oldham",
+    "Bury",
+    "Whitefield",
+    "Manchester"
+  ],
+  "area_note": "Based in Milnrow and working across Rochdale and Greater Manchester.",
+  "headline": "Plumbing, heating and bathrooms in Rochdale.",
+  "intro": "Leaks, boilers, new bathrooms and wet rooms. Emergency plumbing jobs taken on.",
+  "feature": {
+    "title": "Wet rooms and walk-in showers",
+    "text": "Is getting in and out of the bath hard work? Paul designs and fits wet rooms, walk-in showers and bathing aids around the person who'll be using them.",
+    "note": "Paul has worked with Rochdale council as an approved contractor, fitting specialist bathrooms and wet rooms.",
+    "photo": "img/shower.jpg",
+    "alt": "Walk-in shower with white marble tiles and a rainfall shower head",
+    "caption": "Stock photo for this preview. Paul's own jobs would go here.",
+    "quote": [
+      "We now have a safe shower that is modern and beautiful and does not look like a ‘Mobility’ room.",
+      "Customer in Greater Manchester, June 2023"
+    ]
+  },
+  "services": [
+    [
+      "Boilers",
+      "New boilers fitted and existing ones serviced. Approved installer for Viessmann and Worcester Bosch."
+    ],
+    [
+      "Radiators and central heating",
+      "Radiators, full heating systems and power flushing."
+    ],
+    [
+      "Plumbing",
+      "Leaks, toilets, showers and general plumbing, including emergencies."
+    ],
+    [
+      "Full bathrooms",
+      "Help with the design, then the fitting and the tiling."
+    ],
+    [
+      "Gas cookers and fires",
+      "Cookers fitted and repaired. Gas fires repaired and serviced."
+    ],
+    [
+      "Gas safety checks",
+      "Testing and inspection of gas appliances."
+    ]
+  ],
+  "safety": "Smell gas? Ring the National Gas Emergency Service first, on 0800 111 999. It's free, day or night.",
+  "story": {
+    "title": "Navy engineer first, Rochdale plumber since 1995",
+    "text": "Paul Hill started out as a marine engineer in the Royal Navy, then worked as a technical engineer at Comet. St John's followed in 1995, and it's still a small family business."
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 28,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/",
+    "quotes": [
+      [
+        "He arrived on time and finished the job within an hour, just before the coldest day of the year.",
+        "Customer in Greater Manchester, December 2022"
+      ],
+      [
+        "Paul arrives as a tradesman and leaves as a friend.",
+        "Customer in Greater Manchester, March 2019"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Which? Trusted Trader, rated 5.0 from 28 reviews",
+      "source": "https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/"
+    },
+    {
+      "text": "Family business established 1995; Royal Navy marine engineer, then Comet",
+      "source": "https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/"
+    },
+    {
+      "text": "Approved Viessmann and Worcester Bosch installer",
+      "source": "https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/"
+    },
+    {
+      "text": "Approved contractor working with Rochdale MBC on specialist bathrooms and wet rooms",
+      "source": "https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/"
+    },
+    {
+      "text": "Emergency plumbing services",
+      "source": "https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/"
+    },
+    {
+      "text": "Active private limited company, 04618501",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/04618501"
+    }
+  ],
+  "built_at": "2026-12-21T21:34:41"
+}

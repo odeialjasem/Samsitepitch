@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>St John&#x27;s Plumbing, Heating &amp; Bathrooms | Milnrow, Rochdale</title>
+<meta name="description" content="Plumbing, heating and bathrooms in Rochdale. Leaks, boilers, new bathrooms and wet rooms. Emergency plumbing jobs taken on.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Hepta+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+/* Concept: a glazed-tile shopfront, like an old mill-town wall. The phone number is set one digit per tile.
+   Colours: oxblood #6d1a26, joint #5c1420, tile #fff, grout #dfe3e3, ink #231a1c, slate #55595b
+   Type: Hepta Slab 700 display, Hanken Grotesk body. Scale 1.333 from 17px. Spacing on 8px.
+   Memorable element: the number tiles. Everything else quiet. */
+:root{--brand:#6d1a26;--focus:#e0a100;--line:#dfe3e3;--ox:#6d1a26;--grout:#dfe3e3;--ink:#231a1c;--slate:#55595b;--d:"Hepta Slab",serif}
+body{font:400 1.0625rem/1.6 "Hanken Grotesk",sans-serif;color:var(--ink);background:#fff}
+h1,h2,dt{font-family:var(--d);font-weight:700;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,4vw,2.4rem);margin-bottom:1rem}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:4rem 0}
+p{max-width:36rem;text-wrap:pretty}
+
+.wall{color:#fff;padding:1.5rem 0 2.5rem;border-bottom:.75rem solid var(--ink);background:var(--ox) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='96'%3E%3Cpath fill='%235c1420' d='M0 0h192v96H0z'/%3E%3Cg fill='%236d1a26'%3E%3Cpath d='M1 1h94v46H1zM49 49h94v46H49z'/%3E%3Cpath fill='%23701c28' d='M97 1h94v46H97z'/%3E%3Cpath fill='%236a1824' d='M145 49h47v46h-47zM0 49h47v46H0z'/%3E%3C/g%3E%3Cpath stroke='%23fff' stroke-opacity='.09' d='M3 2.5h90M99 2.5h90M51 50.5h90M147 50.5h45M0 50.5h45'/%3E%3C/svg%3E")}
+.firm{font:700 1.15rem/1.3 var(--d);text-wrap:balance}
+.wall h1{margin-top:1.75rem;font-size:clamp(2rem,6.4vw,3.8rem);max-width:17ch}
+.intro{margin-top:1.25rem;font-size:1.15rem}
+.number{display:inline-flex;flex-wrap:wrap;gap:.25rem .25rem;margin-top:1.75rem;text-decoration:none}
+.set{display:flex;gap:.25rem}
+.number i{display:grid;place-items:center;width:min(3.1rem,(100vw - 2.5rem - 1.25rem)/6);aspect-ratio:5/6;background:#fff;color:var(--ox);font:700 clamp(1.7rem,8vw,2.1rem)/1 var(--d);box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 3px var(--ox)}
+.number:hover i{background:var(--grout)}
+.number:active{transform:translateY(1px)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.5rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-tile{background:#fff;color:var(--ox)}
+.btn-tile:hover{background:var(--grout)}
+.btn-line{border:2px solid currentColor}
+.btn-signal{background:var(--ox);color:#fff}
+.btn-signal:hover{background:var(--ink)}
+.callbar .btn-line{color:var(--ox)}
+.actions{display:none;gap:.75rem;margin-top:1.5rem}
+.rating{display:inline-block;margin-top:1rem;padding:.6rem 0;font-weight:600;text-underline-offset:4px}
+
+.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+figcaption{margin-top:.5rem;color:var(--slate);font-size:.95rem}
+.feature .wrap{display:grid;gap:2rem}
+.feature blockquote{font-family:var(--d);font-weight:700;font-size:1.3rem;line-height:1.35;color:var(--ox)}
+.feature div div figure{margin:1.75rem 0}
+
+.services{background:var(--grout)}
+.services dl{display:grid;gap:0 4rem;margin-top:1.5rem}
+.services dl>div{padding:1.1rem 0;border-top:2px solid #fff}
+.services dt{font-size:1.2rem}
+.services dd{margin-top:.25rem;max-width:30rem}
+.safety{margin-top:1.5rem;padding:1rem 1.25rem;background:#fff;font-weight:600}
+
+.story p{font-size:1.25rem;line-height:1.55;max-width:40rem}
+.reviews{padding-top:0}
+.quotes{display:grid;gap:2rem;padding-top:2rem;border-top:2px solid var(--ink)}
+.reviews blockquote{font-size:1.35rem;line-height:1.45;max-width:30rem}
+.more{display:inline-block;margin-top:1.5rem;padding:.6rem 0;font-weight:600;color:var(--ox)}
+
+.area{border-top:2px solid var(--grout)}
+.area ul{list-style:none;padding:3px;margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--grout)}
+.area li{padding:1rem;background:#fff;font-family:var(--d);font-weight:700}
+footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate);border-top:2px solid var(--grout)}
+
+@media (min-width:768px){
+  section{padding:6rem 0}
+  .wall{padding:2rem 0 4rem}
+  .wall h1{margin-top:3.5rem}
+  .number{gap:.75rem;margin-top:2.25rem}
+  .number i{width:clamp(3.4rem,6.6vw,4.9rem);font-size:clamp(2.2rem,4.6vw,3.4rem)}
+  .actions{display:flex}
+  .feature .wrap{grid-template-columns:1.15fr 1fr;gap:4rem;align-items:center}
+  .services dl,.quotes{grid-template-columns:1fr 1fr}
+  .story .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:4rem}
+  .area ul{grid-template-columns:repeat(4,1fr)}
+  footer{padding-bottom:4rem}
+}
+</style>
+<!-- og:start -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="St John&#x27;s Plumbing, Heating &amp; Bathrooms | Milnrow, Rochdale">
+<meta property="og:description" content="Plumbing, heating and bathrooms in Rochdale. Leaks, boilers, new bathrooms and wet rooms. Emergency plumbing jobs taken on.">
+<meta property="og:url" content="https://samsitepitch.co.uk/demo/st-johns-plumbing-heating-and-bathrooms-ltd/">
+<meta property="og:image" content="https://samsitepitch.co.uk/demo/st-johns-plumbing-heating-and-bathrooms-ltd/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- og:end -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="wall"><div class="wrap">
+  <p class="firm">St John&#x27;s Plumbing, Heating &amp; Bathrooms</p>
+  <h1>Plumbing, heating and bathrooms in Rochdale.</h1>
+  <a class="number" href="tel:07973510823" aria-label="Call Paul on 07973 510823"><span class="set"><i>0</i><i>7</i><i>9</i><i>7</i><i>3</i></span><span class="set"><i>5</i><i>1</i><i>0</i><i>8</i><i>2</i><i>3</i></span></a>
+  <p class="intro">Leaks, boilers, new bathrooms and wet rooms. Emergency plumbing jobs taken on.</p>
+  <div class="actions"><a class="btn btn-tile" href="tel:07973510823">Call Paul</a><a class="btn btn-line" href="sms:07973510823">Text a photo</a></div>
+  <a class="rating" href="https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/" rel="nofollow">5.0 from 28 reviews on Which?</a>
+</div></header>
+<main id="main">
+<section class="feature"><div class="wrap">
+  <figure class="photo"><img src="img/shower-1400.webp" srcset="img/shower-800.webp 800w, img/shower-1400.webp 1400w" sizes="(min-width: 1024px) 50vw, 100vw" width="1400" height="933" alt="Walk-in shower with white marble tiles and a rainfall shower head" loading="lazy"><figcaption>Stock photo for this preview. Paul&#x27;s own jobs would go here.</figcaption></figure>
+  <div><h2>Wet rooms and walk-in showers</h2><p>Is getting in and out of the bath hard work? Paul designs and fits wet rooms, walk-in showers and bathing aids around the person who&#x27;ll be using them.</p><figure><blockquote>“We now have a safe shower that is modern and beautiful and does not look like a ‘Mobility’ room.”</blockquote><figcaption>Customer in Greater Manchester, June 2023</figcaption></figure><p>Paul has worked with Rochdale council as an approved contractor, fitting specialist bathrooms and wet rooms.</p></div>
+</div></section>
+<section class="services"><div class="wrap">
+  <h2>Other work Paul takes on</h2>
+  <dl><div><dt>Boilers</dt><dd>New boilers fitted and existing ones serviced. Approved installer for Viessmann and Worcester Bosch.</dd></div><div><dt>Radiators and central heating</dt><dd>Radiators, full heating systems and power flushing.</dd></div><div><dt>Plumbing</dt><dd>Leaks, toilets, showers and general plumbing, including emergencies.</dd></div><div><dt>Full bathrooms</dt><dd>Help with the design, then the fitting and the tiling.</dd></div><div><dt>Gas cookers and fires</dt><dd>Cookers fitted and repaired. Gas fires repaired and serviced.</dd></div><div><dt>Gas safety checks</dt><dd>Testing and inspection of gas appliances.</dd></div></dl>
+  <p class="safety">Smell gas? Ring the National Gas Emergency Service first, on 0800 111 999. It&#x27;s free, day or night.</p>
+</div></section>
+<section class="story"><div class="wrap"><h2>Navy engineer first, Rochdale plumber since 1995</h2><p>Paul Hill started out as a marine engineer in the Royal Navy, then worked as a technical engineer at Comet. St John&#x27;s followed in 1995, and it&#x27;s still a small family business.</p></div></section>
+<section class="reviews"><div class="wrap">
+  <h2>What customers told Which?</h2>
+  <div class="quotes"><figure><blockquote>“He arrived on time and finished the job within an hour, just before the coldest day of the year.”</blockquote><figcaption>Customer in Greater Manchester, December 2022</figcaption></figure><figure><blockquote>“Paul arrives as a tradesman and leaves as a friend.”</blockquote><figcaption>Customer in Greater Manchester, March 2019</figcaption></figure></div>
+  <a class="more" href="https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/" rel="nofollow">Read all 28 reviews</a>
+</div></section>
+<section class="area" id="area"><div class="wrap">
+  <h2>Where Paul works</h2>
+  <p>Based in Milnrow and working across Rochdale and Greater Manchester. If your town isn't here, ring and ask.</p>
+  <ul><li>Rochdale</li><li>Milnrow</li><li>Heywood</li><li>Middleton</li><li>Oldham</li><li>Bury</li><li>Whitefield</li><li>Manchester</li></ul>
+</div></section>
+</main>
+<footer><div class="wrap">St John&#x27;s Plumbing, Heating and Bathrooms Limited · <a href="tel:07973510823">07973 510823</a><br>Preview made by Sam Site Pitch. Not the official website of St John&#x27;s Plumbing, Heating and Bathrooms Limited.</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:07973510823">Call Paul</a><a class="btn btn-line" href="sms:07973510823">Text a photo</a></nav>
+<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
+  <p>This is a preview Sam made for St John&#x27;s Plumbing, Heating &amp; Bathrooms. Like it? Get in touch.</p>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20St%20John%27s%20Plumbing%2C%20Heating%20%26%20Bathrooms">Email Sam</a><button type="button">Close</button></div>
+</div>
+<script src="../../assets/badge.js" defer></script>
+<!-- views:start -->
+<script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- views:end -->
+</body>
+</html>
