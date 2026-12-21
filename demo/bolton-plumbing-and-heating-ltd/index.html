@@ -156,22 +156,18 @@ a[href^="tel:"]:hover::after,button[type=submit]:hover::after{transform:translat
   <div class="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-5">
     <div class="lg:col-span-2">
       <p class="text-sm font-semibold uppercase tracking-widest text-accent">Get in touch</p>
-      <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">Request a quote</h2>
+      <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">Get a price</h2>
       <p class="mt-4 text-slate-300">Tell us what you need and we'll get back to you. Prefer to talk? Give us a call.</p>
       <div class="mt-8 space-y-3">
         <a href="tel:01204427185" class="flex items-center gap-3 rounded-xl bg-accent px-5 py-4 font-semibold text-onaccent"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call 01204 427185</a>
         <a href="mailto:info@boltonplumbingandheating.co.uk" class="flex items-center gap-3 break-all rounded-xl bg-white/10 px-5 py-4 font-semibold text-white ring-1 ring-white/20"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>info@boltonplumbingandheating.co.uk</a>
       </div>
     </div>
-    <form id="quote-form" class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10 sm:p-8 lg:col-span-3" novalidate>
-      <div class="grid gap-4 sm:grid-cols-2"><label class="block"><span class="text-sm font-medium text-slate-200">Your name</span><input name="name" type="text" autocomplete="name" class="mt-1.5 w-full rounded-xl border-0 bg-white/10 px-4 py-3 text-white placeholder-slate-400 ring-1 ring-white/20 focus:ring-2 focus:ring-accent"></label><label class="block"><span class="text-sm font-medium text-slate-200">Phone</span><input name="phone" type="tel" autocomplete="tel" class="mt-1.5 w-full rounded-xl border-0 bg-white/10 px-4 py-3 text-white placeholder-slate-400 ring-1 ring-white/20 focus:ring-2 focus:ring-accent"></label><label class="block"><span class="text-sm font-medium text-slate-200">Email</span><input name="email" type="email" autocomplete="email" class="mt-1.5 w-full rounded-xl border-0 bg-white/10 px-4 py-3 text-white placeholder-slate-400 ring-1 ring-white/20 focus:ring-2 focus:ring-accent"></label><label class="block"><span class="text-sm font-medium text-slate-200">Postcode</span><input name="postcode" type="text" autocomplete="postal-code" class="mt-1.5 w-full rounded-xl border-0 bg-white/10 px-4 py-3 text-white placeholder-slate-400 ring-1 ring-white/20 focus:ring-2 focus:ring-accent"></label></div>
-      <label class="mt-4 block"><span class="text-sm font-medium text-slate-200">What do you need?</span>
-        <select name="service" class="mt-1.5 w-full rounded-xl border-0 bg-white/10 px-4 py-3 text-white ring-1 ring-white/20 focus:ring-2 focus:ring-accent"><option>Boiler installation, repair and servicing</option><option>Emergency plumbing</option><option>Central heating and radiators</option><option>Bathroom installation</option><option>Drain unblocking</option><option>Gas engineering</option><option>Something else</option></select></label>
-      <label class="mt-4 block"><span class="text-sm font-medium text-slate-200">Details</span>
-        <textarea name="message" rows="4" class="mt-1.5 w-full rounded-xl border-0 bg-white/10 px-4 py-3 text-white ring-1 ring-white/20 focus:ring-2 focus:ring-accent"></textarea></label>
-      <button type="submit" class="mt-6 w-full rounded-xl bg-accent px-6 py-3.5 font-semibold text-onaccent transition hover:brightness-110">Request a quote</button>
-      <p id="form-note" class="mt-4 hidden rounded-xl bg-amber-50 p-4 text-sm text-slate-800" role="status">This is a preview, so the form doesn't send anything yet. It will be connected when the site goes live. For now, please call 01204 427185.</p>
-    </form>
+    <div class="lg:col-span-3 rounded-2xl bg-white/5 p-8 ring-1 ring-white/10">
+      <h3 class="text-xl font-bold text-white">The quickest way to a price</h3>
+      <ol class="mt-4 list-decimal space-y-3 pl-5 text-slate-300"><li>Ring and say what the job is and where.</li><li>Have a photo ready if you can.</li><li>You'll get a time to come out.</li></ol>
+      <a href="tel:01204427185" class="mt-6 inline-flex items-center rounded-xl bg-accent px-5 py-4 font-semibold text-onaccent">Call 01204 427185</a>
+    </div>
   </div>
 </section>
 </main>
@@ -187,10 +183,6 @@ a[href^="tel:"]:hover::after,button[type=submit]:hover::after{transform:translat
   <div class="mx-auto mt-12 max-w-6xl border-t border-white/10 px-4 py-6 text-xs sm:px-6">Draft preview prepared by Sam &middot; Sam@samsitepitch.co.uk. Website concept by Sam@samsitepitch.co.uk. This is not the official website of Bolton Plumbing and Heating Ltd. Not yet published. Photos: Unsplash (illustrative stock images).</div>
 </footer>
 <div id="callbar" class="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 gap-2 border-t border-slate-200 bg-white p-3 md:hidden"><a href="tel:01204427185" class="fx-pulse flex items-center justify-center gap-2 rounded-xl bg-accent py-3 font-semibold text-onaccent"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call now</a><a href="#quote" class="flex items-center justify-center rounded-xl bg-dark py-3 font-semibold text-white">Get a quote</a></div>
-<script>
-(function(){var f=document.getElementById('quote-form');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();
-var n=document.getElementById('form-note');n.classList.remove('hidden');n.scrollIntoView({behavior:'smooth',block:'nearest'});});})();
-</script>
 <script>
 (function(){var d=document.documentElement;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 d.classList.add('js');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
