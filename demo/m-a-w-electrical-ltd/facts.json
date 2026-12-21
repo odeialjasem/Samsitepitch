@@ -1,0 +1,128 @@
+{
+  "slug": "m-a-w-electrical-ltd",
+  "design": "fuseboard",
+  "name": "MAW Electrical",
+  "legal_name": "M.A.W. Electrical Limited",
+  "company_number": "04575516",
+  "first_name": "Mike",
+  "trade": "Electrician",
+  "phone": "01516457202",
+  "phone_display": "0151 645 7202",
+  "mobile": false,
+  "email": "info@maw-electrical.co.uk",
+  "base": "Bebington, Wirral",
+  "areas": [
+    "Wirral",
+    "Liverpool",
+    "Cheshire",
+    "North Wales"
+  ],
+  "area_note": "Working across Wirral, Liverpool, Cheshire and North Wales.",
+  "shop": "167 Old Chester Road, Bebington, Wirral, CH63 8NE",
+  "headline": "Wirral electricians, from one light fitting to a full rewire.",
+  "intro": "Homes, landlords and businesses. Ring the shop and tell Mike's team what's up.",
+  "services": [
+    [
+      "Fuse boards",
+      "Old fuse boards swapped for modern consumer units, fitted to current regulations. Usually done in a morning."
+    ],
+    [
+      "Rewiring",
+      "Full and part rewires, with a certificate when the work's finished."
+    ],
+    [
+      "Testing",
+      "Electrical inspection reports (EICRs) for homes, landlords and businesses. Free estimates, often over the phone."
+    ],
+    [
+      "EV chargers",
+      "Electric car chargers fitted at homes and business premises."
+    ],
+    [
+      "Fire alarms",
+      "Fire alarms planned, fitted, tested and looked after. Extinguishers supplied and serviced too."
+    ],
+    [
+      "CCTV",
+      "Camera systems for homes, shops, schools and care homes."
+    ],
+    [
+      "PAT testing",
+      "Portable appliances tested for businesses, with a full record and a reminder when the next test is due."
+    ]
+  ],
+  "safety": "Burning smell or a hot socket? Turn the power off at your main switch first, then ring.",
+  "faq": {
+    "title": "Does your fuse board need changing?",
+    "text": "Breakers that keep tripping, fuses that keep blowing, or a board more than 20 years old are all good reasons to get it looked at. Quotes are free.",
+    "items": [
+      [
+        "How long does it take?",
+        "Usually a morning. Some jobs take longer."
+      ],
+      [
+        "Will my power be off?",
+        "Yes, while the work's being done. Charge your phone and boil the kettle first."
+      ],
+      [
+        "Do I get a certificate?",
+        "Yes. MAW are ECA approved electricians and every installation is certified."
+      ]
+    ]
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 81,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/m-a-w-electrical-ltd/",
+    "quotes": [
+      [
+        "They explained everything they were doing in a way that a layperson can understand and left us not only with a full repair, but also a better understanding of our fusebox.",
+        "Customer in Merseyside, August 2026"
+      ],
+      [
+        "Mike and Sam have done a fantastic job rewiring our kitchen, excellent customer service, reliable and conscientious.",
+        "Customer in Merseyside, July 2025"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Rated 5.0 from 81 reviews on Which? Trusted Traders",
+      "source": "https://trustedtraders.which.co.uk/businesses/m-a-w-electrical-ltd/"
+    },
+    {
+      "text": "ECA approved; every installation certified; fuse board change usually takes a morning; free quotes",
+      "source": "https://maw-electrical.co.uk/upgrade-your-consumer-unit-fuse-board/"
+    },
+    {
+      "text": "Full and part rewires, with a certificate",
+      "source": "https://maw-electrical.co.uk/services/rewiring/"
+    },
+    {
+      "text": "Inspection reports, free estimates often over the phone",
+      "source": "https://maw-electrical.co.uk/services/electrical-test-inspection/"
+    },
+    {
+      "text": "Fire alarms and extinguishers",
+      "source": "https://maw-electrical.co.uk/services/fire/"
+    },
+    {
+      "text": "Serves Wirral, Liverpool, Cheshire and North Wales; one light fitting to industrial plant; EV charger installers",
+      "source": "https://maw-electrical.co.uk/"
+    },
+    {
+      "text": "Review quotes",
+      "source": "https://maw-electrical.co.uk/testimonials/"
+    },
+    {
+      "text": "Shop at 167 Old Chester Road",
+      "source": "https://maw-electrical.co.uk/contact-us/"
+    },
+    {
+      "text": "Private limited company 04575516; Michael Andrew Wignal is an officer",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/04575516"
+    }
+  ],
+  "built_at": "2026-12-21T22:38:56"
+}

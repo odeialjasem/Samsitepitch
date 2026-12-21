@@ -14,6 +14,7 @@ exclude:
   - "demo/c-and-j-plumbing-and-heating-limited/facts.json"
   - "demo/devine-plumbing-and-heating-services-ltd/facts.json"
   - "demo/genies-plumbing-and-heating-experts-limited/facts.json"
+  - "demo/m-a-w-electrical-ltd/facts.json"
   - "demo/st-johns-plumbing-heating-and-bathrooms-ltd/facts.json"
   - "demo/tone-heating-ltd/facts.json"
   - "demo/trust-boiler-care-limited/facts.json"
