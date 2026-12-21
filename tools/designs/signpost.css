@@ -1,0 +1,44 @@
+/* Concept: signpost. Areas covered on a primary-route direction sign: green panel, white towns, yellow route panel.
+   Colours: route #00653a, yellow #ffd200, white #fff, tarmac #23272a, kerb #eceeed
+   Type: Overpass 800 display (highway-sign lineage), Atkinson Hyperlegible body. Scale 1.25 from 17px */
+:root{--brand:#00653a;--focus:#23272a;--line:#cfd4d2;--route:#00653a;--yellow:#ffd200;--tarmac:#23272a;--kerb:#eceeed;--d:"Overpass",sans-serif}
+body{font:400 1.0625rem/1.6 "Atkinson Hyperlegible",sans-serif;color:var(--tarmac);background:#fff}
+h1,h2,h3{font-family:var(--d);font-weight:800;line-height:1.08;text-wrap:balance}
+h2{font-size:2rem;margin-bottom:1.25rem}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:4rem 0}
+.top{background:var(--tarmac);color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:.9rem}
+.top b{font-family:var(--d);font-size:1.15rem}
+.top a{color:var(--yellow);font-weight:700;text-decoration:none}
+.hero{padding:0}
+.hero .wrap{display:grid;gap:2rem;padding:2rem 0 3rem}
+.hero h1{font-size:clamp(2.4rem,7vw,4.2rem)}
+.hero p{margin-top:1rem;max-width:32rem;font-size:1.15rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.4rem;border-radius:.35rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-signal{background:var(--route);color:#fff}
+.btn-signal:hover{background:var(--tarmac)}
+.btn-plain{border:2px solid var(--tarmac);color:var(--tarmac);background:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.sign{background:var(--route);color:#fff;border:.4rem solid var(--route);outline:3px solid #fff;outline-offset:-.75rem;border-radius:.9rem;padding:1.5rem 1.6rem 1.75rem}
+.route{display:inline-block;background:var(--yellow);color:var(--tarmac);font-family:var(--d);font-weight:800;padding:.15rem .6rem;border-radius:.2rem;margin-bottom:1rem}
+.sign ul{list-style:none;padding:0}
+.sign li{font-family:var(--d);font-weight:800;font-size:clamp(1.5rem,5vw,2.1rem);line-height:1.35}
+.services{background:var(--kerb)}
+.services ul{list-style:none;padding:0;display:grid;gap:1.5rem 3rem}
+.services h3{font-size:1.25rem;padding-left:.75rem;border-left:5px solid var(--yellow)}
+.services p{padding-left:1.05rem;margin-top:.25rem}
+.proof{margin-top:2rem;max-width:36rem;font-weight:700}
+.reviews blockquote{font-size:1.35rem;line-height:1.4;max-width:36rem}
+.reviews figure{margin-top:1.5rem}
+.reviews figcaption{margin-top:.3rem;color:#5a6064;font-size:.95rem}
+.reviews .more{display:inline-block;margin-top:1.75rem;font-weight:700;color:var(--route)}
+.contact{background:var(--tarmac);color:#fff}
+.contact .big{display:inline-block;margin-top:1rem;font-family:var(--d);font-weight:800;font-size:clamp(2rem,8vw,3.4rem);color:var(--yellow);text-decoration:none}
+footer{padding:2rem 0 7rem;font-size:.85rem;color:#5a6064}
+@media (min-width:768px){
+  .hero .wrap{grid-template-columns:1.25fr 1fr;align-items:center;padding:5rem 0}
+  .services ul{grid-template-columns:1fr 1fr}
+  footer{padding-bottom:3rem}
+}

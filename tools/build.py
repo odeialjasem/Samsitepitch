@@ -31,7 +31,7 @@ def recent_designs(slug):
 
 def check_variety(facts):
     """Refuse a design used by any of the last N demos, N = min(3, number of designs - 1)."""
-    designs = [p.stem for p in (ROOT / "tools" / "designs").glob("*.py") if p.stem != "__init__"]
+    designs = [p.stem for p in (ROOT / "tools" / "designs").glob("*.py") if p.stem not in ("__init__", "parts")]
     n = min(3, len(designs) - 1)
     recent = recent_designs(facts["slug"])[:n]
     if facts["design"] in recent:
