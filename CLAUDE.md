@@ -1,0 +1,29 @@
+# CLAUDE.md: samsitepitch (demo sites)
+
+GitHub Pages repo for samsitepitch.co.uk. Every demo is a preview built for a UK heating or plumbing limited company, served at `/demo/<slug>/` with `noindex`. Business rules (who counts as a lead, sending, email wording) live in the workspace CLAUDE.md; this file covers the tools here.
+
+## Pipeline for a new demo
+1. **Facts first.** Create `demo/<slug>/facts.json` (copy `tools/samples/trust-boiler-care-limited.json`). Every claim needs a `source` URL; Gas Safe, Which?, years, 24-hour, guarantees and similar are refused without one. `reviews` and `proof` may be `null`.
+2. `python3 tools/check_facts.py` must show `ok` for the slug.
+3. `python3 tools/build.py demo/<slug>/facts.json` writes the page, `og.jpg` and `favicon.svg`. It refuses a design used in the last 3 demos (`--allow-repeat` overrides). Designs: `tools/designs/README.md`.
+4. `python3 tools/images.py <slug>` if the page has photos (WebP, sizes, deletes unused).
+5. `python3 tools/qa.py <slug> --shots <dir>` and look at the 390 and 1440 screenshots.
+6. Email: `SAM_MOBILE=... python3 tools/write_email.py <slug> --angle trust|searcher|own-words`, then `python3 tools/lint_email.py <drafts.json>`. Zero errors before O sees it.
+
+## Rules
+- Never edit a generated page by hand: change `facts.json` or the design, then rebuild.
+- Never claim anything about a business that isn't in its own sources. A false Gas Safe claim is illegal.
+- No `ld+json` schema, no business's own photos, no Tailwind CDN, no stock-photo-behind-overlay heroes.
+- Every page keeps the call bar, the "Preview by Sam Site Pitch" badge (above the call bar) and the "Not the official website" note. `pagecheck.static()` enforces this.
+- Phone first load stays under 500 KB (`qa.py` fails it).
+- Keys only from env (`UNSPLASH_ACCESS_KEY`, `SAM_MOBILE`), never committed.
+- Private files (tools, TODO.md, facts.json, this file) are kept off the live site by `tools/write_config.py`; re-run it after adding a top-level file.
+
+## Checks
+- `.githooks/pre-push` runs `check_facts.py` and `qa.py` (`git config core.hooksPath .githooks`).
+- `.github/workflows/checks.yml` runs facts, HTML well-formedness and email lint on every push.
+- Pushing from the codespace: `env -u GITHUB_TOKEN git -c credential.helper= -c 'credential.https://github.com.helper=!gh auth git-credential' push origin main`.
+- Nothing is pushed live until O says so.
+
+## Other tools
+`og.py` (link previews), `analytics.py add samsitepitch` (GoatCounter, cookieless), `photos.py` (photo library), `followup_shot.py` (screenshot for a follow-up), `migrate/` (one-off fixes for the older hand-built demos).
