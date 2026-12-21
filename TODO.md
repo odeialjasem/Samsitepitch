@@ -41,7 +41,7 @@ From an audit of every demo, the live domain and the outreach pipeline on 21 Dec
 
   n8n now blocks placeholders. This catches everything else earlier.
 
-  *(Done: on the 21 Dec drafts it fails all 5 for the `[mobile]` placeholder. With a number filled in, 4 pass, and Genie's fails because "24-hour" has no source in its facts file. Item 25 adds the n8n side.)*
+  *(Done: on the 21 Dec drafts it fails all 5 for the `[mobile]` placeholder. With a number filled in, only Trust and Bolton pass. Devine, Genie's and C&J fail because their Which?, 24-hour and Worcester Bosch claims have no source yet. Adding sources to those `facts.json` files clears them. Item 25 adds the n8n side.)*
 - [ ] **18. Generate each email from the same `facts.json` as the demo,** with the angle (trust, searchers or their own words) chosen and recorded per lead. The email then can't promise something the demo doesn't show. Recording the angle also makes it possible to A/B test angles across batches.
 - [ ] **19. Add cookieless view counts to demo pages,** such as GoatCounter, with one counter per slug and no cookies or personal data. The emails stay plain text with tracking off, which keeps deliverability high. Knowing a demo was opened lets you send the follow-up to warm leads first. This was growth idea 4.
 - [ ] **20. Auto-make a phone screenshot of each demo for the follow-up email.** The research says a follow-up should add something new, and a picture of their own site on a phone is the strongest new thing. Have `qa.py` save `followup.png` at 390px, and use it in the 3-working-day follow-up, sent in the same thread using the stored `message_id`.
