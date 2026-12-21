@@ -10,5 +10,6 @@ Each design is `<name>.py` (with `META` and `render(facts)`) plus `<name>.css`. 
 | signpost | Areas covered on a primary-route direction sign | route green / route yellow / tarmac | Overpass + Atkinson Hyperlegible |
 | glaze | Glazed-tile shopfront: the phone number is set one digit per tile | oxblood glaze / white tile / grout grey | Hepta Slab + Hanken Grotesk |
 | fuseboard | A consumer unit: breakers are numbered services, the red main switch makes the call | plaster / board white / switch red | Red Hat Display + Red Hat Text |
+| eaves | The page is a house: tap the part of the slate roof that needs work, details on the wall below (roofers) | sky / heather slate / brick | Besley + Instrument Sans |
 
 **Variety rule:** `build.py` won't use a design that appears in the last N built demos, where N = min(3, number of designs - 1). Add designs to make the rule stricter. Before adding one, run it through `.claude/skills/demo-site/checklist.md` in the workspace.

@@ -1,0 +1,137 @@
+{
+  "slug": "thomas-roofing-ltd",
+  "design": "eaves",
+  "name": "Thomas Roofing",
+  "legal_name": "Thomas Roofing Limited",
+  "company_number": "08700125",
+  "first_name": "us",
+  "trade": "Roofer",
+  "phone": "08002707258",
+  "phone_display": "0800 270 7258",
+  "mobile": false,
+  "email": "thomasroofinguk@gmail.com",
+  "base": "Deeside",
+  "areas": [
+    "Deeside",
+    "Chester",
+    "Cheshire",
+    "North Wales",
+    "Wirral"
+  ],
+  "area_note": "Based in Deeside, working across Chester, Cheshire, North Wales and the Wirral. Not sure if you're too far out? Ring and ask.",
+  "headline": "Which bit of your roof needs looking at?",
+  "intro": "Tap it below, or ring free for a quote. We cover Chester, North Wales and the Wirral.",
+  "services": [
+    [
+      "Slates and tiles",
+      "Slipped tiles, storm damage, full re-roofs. If the weather's bad we'll make the loose parts safe first, then come back to finish the job."
+    ],
+    [
+      "Flat roofs",
+      "Rubber (EPDM) and fibreglass (GRP) roofs for garages and extensions. We can often repair one section, so you don't pay for a whole new roof."
+    ],
+    [
+      "Velux windows",
+      "Certified Velux installers. We fit new ones, and sort out leaks, draughts and condensation on the ones you've got."
+    ],
+    [
+      "Chimneys and lead",
+      "Repointing, new lead flashing, pots and cowls. We can steady a loose stack or take it down."
+    ],
+    [
+      "Gutters and fascias",
+      "Gutters cleared, repaired or replaced, and matched to the house. Fascias and soffits in wood or uPVC."
+    ],
+    [
+      "Solar panels",
+      "Dirt and bird droppings cleaned off your panels."
+    ]
+  ],
+  "spots": [
+    "tiles",
+    "flat",
+    "window",
+    "chimney",
+    "gutter",
+    "solar"
+  ],
+  "promises": [
+    "Quotes are free, with no obligation.",
+    "We won't quote for work your roof doesn't need.",
+    "Insurance-backed guarantees when you ask for one.",
+    "Members of the Confederation of Roofing Contractors and Trading Standards' Buy with Confidence scheme."
+  ],
+  "hours": [
+    [
+      "Monday",
+      "8am to 3pm"
+    ],
+    [
+      "Tuesday, Wednesday, Friday",
+      "8am to 4pm"
+    ],
+    [
+      "Thursday",
+      "8am to 5pm"
+    ],
+    [
+      "Weekend",
+      "Closed"
+    ]
+  ],
+  "reviews": {
+    "score": "5.0",
+    "count": 67,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/thomas-roofing-limited/",
+    "quotes": [
+      [
+        "He took care to find good condition recovered slates so the patch is not noticeable.",
+        "Chimney taken down and the roof patched. Review on Thomas Roofing's own website."
+      ],
+      [
+        "The guys were really pleasant and efficient despite the extreme heat (and also the unexpected rain) on the two days they were here, and kept us informed of progress.",
+        "Flat garage roof replaced with rubber. Review on Thomas Roofing's own website."
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Rated 5.0 from 67 reviews on Which? Trusted Traders",
+      "source": "https://trustedtraders.which.co.uk/businesses/thomas-roofing-limited/"
+    },
+    {
+      "text": "Free no-obligation quotes; never quote for unnecessary work; insurance backed guarantees on request; Confederation of Roofing Contractors member; EPDM and GRP flat roofs repaired by section; certified Velux installers; opening hours; Deeside address",
+      "source": "https://www.thomasroofing.org.uk/"
+    },
+    {
+      "text": "Storm damage made safe first, then finished later; re-roofs; Chester, North Wales and Wirral",
+      "source": "https://www.thomasroofing.org.uk/pitch-and-flat-roofing"
+    },
+    {
+      "text": "Fascias and soffits in wood or uPVC; guttering matched to the property; gutters cleaned",
+      "source": "https://www.thomasroofing.org.uk/fascias-guttering-and-cleaning"
+    },
+    {
+      "text": "Velux repairs: condensation, leaks, draughts",
+      "source": "https://www.thomasroofing.org.uk/velux-windows"
+    },
+    {
+      "text": "Chimneys stabilised or removed, repointing, lead flashing, cowls; chimney review",
+      "source": "https://www.thomasroofing.org.uk/chimney-and-leadwork"
+    },
+    {
+      "text": "Solar panel cleaning, bird droppings",
+      "source": "https://www.thomasroofing.org.uk/solar-panel-cleaning"
+    },
+    {
+      "text": "Trading Standards Buy with Confidence member; flat garage roof review",
+      "source": "https://www.thomasroofing.org.uk/contact"
+    },
+    {
+      "text": "Private limited company 08700125, active",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/08700125"
+    }
+  ],
+  "built_at": "2026-12-21T22:50:59"
+}
