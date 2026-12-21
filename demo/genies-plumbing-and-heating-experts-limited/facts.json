@@ -1,92 +1,80 @@
 {
   "slug": "genies-plumbing-and-heating-experts-limited",
-  "design": null,
-  "name": "Genie's Plumbing & Heating Experts",
+  "design": "signpost",
+  "name": "Genie's Plumbing & Heating",
   "legal_name": "Genie's Plumbing & Heating Experts Limited",
-  "first_name": null,
-  "trade": null,
+  "first_name": "Jay",
+  "trade": "Plumber and heating engineer",
   "phone": "07833606982",
   "phone_display": "07833 606982",
   "mobile": true,
   "email": "geniesplumbingandheating@gmail.com",
-  "base": null,
-  "areas": [],
-  "area_note": "Service area Serving Heald Green, Cheadle and beyond Heald Green, Cheadle, Stockport, Altrincham, Hale, Macclesfield and across Cheshire and Greater Manchester. Genie's Plumbing & Heating Experts Limited 21 Bradshaw Hall Lane, Heald Green, Cheadle, SK8 3AG 07833 606982 geniesplumbingandheating@gmail",
-  "headline": "Plumbing and heating in Heald Green, Cheadle",
-  "intro": null,
+  "base": "Heald Green, Cheadle",
+  "areas": [
+    "Heald Green",
+    "Cheadle",
+    "Stockport",
+    "Altrincham",
+    "Hale",
+    "Macclesfield"
+  ],
+  "area_note": "Based in Heald Green, covering Cheshire and Greater Manchester.",
+  "headline": "No heating? Call Jay, day or night.",
+  "intro": "24-hour emergency call-outs from Heald Green. Gas Safe registered, with a no-obligation quote before the work starts.",
   "services": [
     [
-      "Boiler installation and repair",
-      "New boilers fitted and breakdowns fixed, from replacements to annual servicing."
+      "Boilers",
+      "New boilers, breakdowns and yearly services."
     ],
     [
-      "Central heating and radiators",
-      "Upgrades, maintenance and power flushing so every room warms up properly."
+      "Heating and radiators",
+      "Repairs, upgrades and power flushing."
     ],
     [
-      "Landlord gas safety certificates",
-      "Gas safety testing and certificates for landlords and homeowners."
-    ],
-    [
-      "Gas cookers",
-      "Safe installation of gas cookers by a registered engineer."
+      "Landlord gas certificates",
+      "Gas safety checks and certificates for landlords and homeowners."
     ],
     [
       "Blocked drains and toilets",
-      "Blockages, dripping taps and everyday plumbing sorted quickly."
+      "Blockages, dripping taps and everyday plumbing."
+    ],
+    [
+      "Gas cookers",
+      "Fitted by a Gas Safe registered engineer."
     ],
     [
       "Bathrooms and wet rooms",
-      "Bathroom and wet room installations, plus unvented cylinders and water softeners."
+      "Fitted, along with unvented cylinders and water softeners."
     ]
   ],
-  "reviews": null,
+  "reviews": {
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/",
+    "quotes": [
+      [
+        "He was polite and helpful and said he could come that day",
+        "Customer in Greater Manchester, on Which? Trusted Traders"
+      ],
+      [
+        "Timely and high quality job - definitely recommend!",
+        "Customer, on Which? Trusted Traders"
+      ]
+    ]
+  },
   "claims": [
     {
-      "text": "Gas Safe registered",
+      "text": "Gas Safe registered; no-obligation quotes; Which? Trusted Trader; services; review quotes",
       "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
     },
     {
-      "text": "WRAS approved",
-      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
-    },
-    {
-      "text": "24hr emergency call-out",
+      "text": "24-hour emergency call-out",
       "source": "https://www.trustatrader.com/traders/genies-plumbing-heating-experts-limited-24-hour-emergency-services-stockport-west"
     },
     {
-      "text": "No-obligation quotes",
-      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
-    },
-    {
-      "text": "Which? Trusted Trader",
-      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
-    },
-    {
-      "text": "Local to Heald Green, Cheadle",
-      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
-    },
-    {
-      "text": "Boiler gone off or a leak at midnight? Jay's team takes emergency calls 24 hours a day, 7 days a week",
-      "source": "https://www.trustatrader.com/traders/genies-plumbing-heating-experts-limited-24-hour-emergency-services-stockport-west"
-    },
-    {
-      "text": "Every gas job is carried out by a Gas Safe registered engineer, so your boiler and appliances are safe and legal",
-      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
-    },
-    {
-      "text": "Gas Safe registered",
-      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
-    },
-    {
-      "text": "24-hour emergency services",
-      "source": "https://www.trustatrader.com/traders/genies-plumbing-heating-experts-limited-24-hour-emergency-services-stockport-west"
-    },
-    {
-      "text": "Which? Trusted Trader",
-      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
+      "text": "Active private limited company 14269204",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14269204"
     }
   ],
-  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building.",
-  "company_number": "14269204"
+  "company_number": "14269204",
+  "built_at": "2026-12-21T22:44:37"
 }

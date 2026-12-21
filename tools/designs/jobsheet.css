@@ -47,3 +47,4 @@ footer{padding:2rem 0 7rem;font-size:.85rem;color:#4b5578}
   .services ol{grid-template-columns:1fr 1fr}
   footer{padding-bottom:3rem}
 }
+.top a{white-space:nowrap}

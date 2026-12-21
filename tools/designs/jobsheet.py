@@ -1,4 +1,8 @@
-"""Design: job sheet. A ruled sheet in the hero holds the facts a customer needs."""
+"""Design: job sheet. A ruled sheet in the hero holds the facts a customer needs.
+
+Optional facts: lines, a list of [label, number, number as shown], when a firm has more than one phone line;
+after_hours, [button text, number], which replaces the second button.
+"""
 from html import escape as e
 from pathlib import Path
 from urllib.parse import quote
@@ -14,8 +18,10 @@ def render(f):
     tel, shown, first = f["phone"], e(f["phone_display"]), e(f["first_name"])
     sms = f"sms:{tel}" if f.get("mobile") else ""
     r = f.get("reviews") or {}
-    rows = [("Call", f'<a href="tel:{tel}">{shown}</a>'), ("Engineer", f"{first}, {e(f.get('trade') or '')}"),
-            ("Areas", e(", ".join(f["areas"])))]
+    rows = [(e(k), f'<a href="tel:{n}">{e(s)}</a>') for k, n, s in f.get("lines") or [("Call", tel, f["phone_display"])]]
+    if f.get("trade"):
+        rows.append(("Engineer", f"{first}, {e(f['trade'])}"))
+    rows.append(("Areas", e(", ".join(f["areas"]))))
     if r:
         rows.append(("Reviews", f"{e(r['score'])} from {r['count']} on {e(r['source'])}"))
     if f.get("proof"):
@@ -30,6 +36,9 @@ def render(f):
   <a class="more" href="{e(r['url'])}" rel="nofollow">Read all {r['count']} reviews on {e(r['source'])}</a>
 </div></section>"""
     second = f'<a class="btn btn-dark" href="{sms}">Text a photo</a>' if sms else '<a class="btn btn-dark" href="#area">Areas covered</a>'
+    if f.get("after_hours"):
+        label, number = f["after_hours"]
+        second = f'<a class="btn btn-dark" href="tel:{number}">{e(label)}</a>'
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>

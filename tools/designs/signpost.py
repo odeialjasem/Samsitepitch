@@ -20,7 +20,7 @@ def render(f):
                      for q, w in r.get("quotes", []))
     reviews = "" if not quotes else f"""
 <section class="reviews"><div class="wrap">
-  <h2>{e(r['score'])} from {r['count']} reviews on {e(r['source'])}</h2>{quotes}
+  <h2>{e(r['score']) + ' from ' + str(r['count']) + ' reviews on ' + e(r['source']) if r.get('score') else 'What customers told ' + e(r['source'])}</h2>{quotes}
   <a class="more" href="{e(r['url'])}" rel="nofollow">Read them all</a>
 </div></section>"""
     proof = f"<p class=\"proof\">{e(f['proof'])}</p>" if f.get("proof") else ""

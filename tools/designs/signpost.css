@@ -42,3 +42,4 @@ footer{padding:2rem 0 7rem;font-size:.85rem;color:#5a6064}
   .services ul{grid-template-columns:1fr 1fr}
   footer{padding-bottom:3rem}
 }
+.top a{white-space:nowrap}

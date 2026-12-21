@@ -1,84 +1,84 @@
 {
   "slug": "bolton-plumbing-and-heating-ltd",
-  "design": null,
+  "design": "jobsheet",
   "name": "Bolton Plumbing and Heating",
   "legal_name": "Bolton Plumbing and Heating Limited",
-  "first_name": null,
-  "trade": null,
+  "first_name": "the team",
+  "trade": "",
   "phone": "01204427185",
   "phone_display": "01204 427185",
   "mobile": false,
   "email": "info@boltonplumbingandheating.co.uk",
-  "base": null,
-  "areas": [],
-  "area_note": "Service area Serving Bromley Cross, Bolton and beyond Bromley Cross, Bolton and the surrounding area Bolton Plumbing and Heating Ltd 482 Darwen Road, Bromley Cross, Bolton, BL7 9DX 01204 427185 info@boltonplumbingandheating.co.uk Office line: 8am-5pm Evening line: 5pm-8am (07770 919745)",
-  "headline": "Plumbing and heating in Bromley Cross, Bolton",
-  "intro": null,
+  "base": "Bromley Cross, Bolton",
+  "areas": [
+    "Bromley Cross",
+    "Bolton",
+    "Surrounding area"
+  ],
+  "area_note": "Based at 482 Darwen Road, Bromley Cross, BL7 9DX, and working across Bolton.",
+  "headline": "Burst pipe tonight? Ring the evening line.",
+  "intro": "Neighbours, not a faceless firm. A Gas Safe registered team on Darwen Road, with one number for the day and another for 5pm to 8am.",
   "services": [
     [
-      "Boiler installation, repair and servicing",
-      "New boilers fitted, breakdowns fixed and yearly services by Gas Safe registered engineers."
+      "Leaks and burst pipes",
+      "Emergency plumbing, day or evening."
     ],
     [
-      "Emergency plumbing",
-      "Leaks and burst pipes dealt with, with an evening line from 5pm to 8am."
+      "Boilers",
+      "New boilers, breakdowns and yearly services by Gas Safe registered engineers."
     ],
     [
-      "Central heating and radiators",
-      "Radiators, heating systems and hot water tanks fitted and repaired."
+      "Radiators and hot water",
+      "Heating systems, radiators and hot water tanks fitted and repaired."
     ],
     [
-      "Bathroom installation",
-      "Full bathroom installs from a local team."
+      "Bathrooms",
+      "Full bathrooms fitted."
     ],
     [
-      "Drain unblocking",
-      "Blocked sinks, toilets and drains cleared."
+      "Blocked drains",
+      "Sinks, toilets and drains cleared."
     ],
     [
-      "Gas engineering",
-      "Gas work carried out by Gas Safe registered engineers."
+      "Gas work",
+      "Carried out by Gas Safe registered engineers."
     ]
   ],
   "reviews": null,
   "claims": [
     {
-      "text": "Gas Safe registered",
+      "text": "Gas Safe registered; services; Darwen Road address",
       "source": "https://www.boltonplumbingandheating.co.uk/"
     },
     {
-      "text": "Evening line, 5pm to 8am",
+      "text": "Evening line 5pm to 8am on 07770 919745, office line 8am to 5pm; emergency plumbing",
       "source": "https://www.boltonplumbingandheating.co.uk/"
     },
     {
-      "text": "Local to Bromley Cross",
+      "text": "Neighbours, not a faceless corporation (paraphrase of their own words)",
       "source": "https://www.boltonplumbingandheating.co.uk/"
     },
     {
-      "text": "Local to Bromley Cross, Bolton",
-      "source": "https://www.boltonplumbingandheating.co.uk/"
-    },
-    {
-      "text": "Anyone working on your gas boiler or appliances must be on the Gas Safe Register by law, so you know the work is legal and safe",
-      "source": "https://www.boltonplumbingandheating.co.uk/"
-    },
-    {
-      "text": "Gas Safe registered",
-      "source": "https://www.boltonplumbingandheating.co.uk/"
-    },
-    {
-      "text": "Gas work carried out by Gas Safe registered engineers",
-      "source": "https://www.boltonplumbingandheating.co.uk/"
-    },
-    {
-      "text": "New boilers fitted, breakdowns fixed and yearly services by Gas Safe registered engineers",
-      "source": "https://www.boltonplumbingandheating.co.uk/"
-    },
-    {
-      "text": "Their Gas Safe registered engineers handle everything from a new boiler or bathroom to a burst pipe or blocked drain, with a separate evening number from 5pm to 8am for when something goes wrong after hours",
-      "source": "https://www.boltonplumbingandheating.co.uk/"
+      "text": "Active private limited company 11387615",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/11387615"
     }
   ],
-  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building.",
-  "company_number": "11387615"
+  "company_number": "11387615",
+  "lines": [
+    [
+      "5pm to 8am",
+      "07770919745",
+      "07770 919745"
+    ],
+    [
+      "8am to 5pm",
+      "01204427185",
+      "01204 427185"
+    ]
+  ],
+  "after_hours": [
+    "Call after 5pm",
+    "07770919745"
+  ],
+  "built_at": "2026-12-21T22:44:29"
 }

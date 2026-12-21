@@ -1,88 +1,86 @@
 {
   "slug": "c-and-j-plumbing-and-heating-limited",
-  "design": null,
-  "name": "C. & J. Plumbing & Heating",
+  "design": "counter",
+  "name": "C&J Plumbing & Heating",
   "legal_name": "C. & J. Plumbing & Heating Limited",
-  "first_name": null,
-  "trade": null,
+  "first_name": "C&J",
+  "trade": "Heating engineers",
   "phone": "01942811541",
   "phone_display": "01942 811541",
   "mobile": false,
   "email": "cj.plumbing1211@gmail.com",
-  "base": null,
-  "areas": [],
-  "area_note": "Service area Serving Westhoughton, Bolton and beyond Westhoughton, Bolton and across Greater Manchester and the North West C. & J. Plumbing & Heating Limited Showroom, 12 Marsden Street, Westhoughton, Bolton, BL5 3AQ 01942 811541 cj.plumbing1211@gmail.com Mon, Tue, Thu, Fri: 8am-5pm Wed and Sat: 9am",
-  "headline": "Plumbing and heating in Westhoughton, Bolton",
-  "intro": null,
+  "base": "Westhoughton, Bolton",
+  "areas": [
+    "Westhoughton",
+    "Bolton",
+    "Greater Manchester",
+    "The North West"
+  ],
+  "area_note": "The showroom is at 12 Marsden Street, Westhoughton, BL5 3AQ. Open 8am to 5pm on Monday, Tuesday, Thursday and Friday, and 9am to 1pm on Wednesday and Saturday.",
+  "headline": "Boilers, heating and gas fires in Westhoughton.",
+  "intro": "Worcester Bosch accredited and Gas Safe registered. A family business of around 30 years, with a showroom you can walk into.",
   "services": [
     [
-      "Boiler installation",
-      "New boilers fitted by Worcester Bosch accredited installers, sized properly for your home."
+      "New boilers",
+      "Fitted by Worcester Bosch accredited installers."
     ],
     [
-      "Boiler repair and servicing",
-      "Breakdowns sorted and yearly services carried out by Gas Safe registered engineers."
+      "Boiler repairs",
+      "Breakdowns and yearly services, by Gas Safe registered engineers."
     ],
     [
-      "Radiators and central heating",
-      "New radiators, full central heating systems and fixes for cold spots or noisy pipes."
+      "Central heating",
+      "New radiators and full heating systems."
     ],
     [
-      "Unvented cylinders",
-      "Installation and maintenance of unvented hot water cylinders."
+      "Hot water cylinders",
+      "Unvented cylinders fitted and maintained."
     ],
     [
-      "Gas fires and stoves",
-      "Gas fire repair and servicing, plus multifuel stoves and fire surrounds from the showroom."
+      "Gas fires",
+      "Repaired and serviced."
+    ],
+    [
+      "Stoves and surrounds",
+      "Multifuel stoves and fire surrounds, on show in Westhoughton."
     ]
   ],
-  "reviews": null,
+  "reviews": {
+    "score": "4.8",
+    "count": 28,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-limited/",
+    "quotes": [
+      [
+        "They set about the job without fuss and worked professionally throughout the day.",
+        "Customer, on Which? Trusted Traders"
+      ],
+      [
+        "The excellent team worked perfectly together, and with great efficiency.",
+        "Customer, on Which? Trusted Traders"
+      ]
+    ]
+  },
   "claims": [
     {
-      "text": "Gas Safe registered",
+      "text": "Gas Safe registered; Worcester Bosch accredited installer; endorsed by Which? Trusted Traders",
       "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
     },
     {
-      "text": "Worcester Bosch accredited installer",
-      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
-    },
-    {
-      "text": "Endorsed by Which? Trusted Traders",
-      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
-    },
-    {
-      "text": "Family business, around 30 years",
+      "text": "Family business, around 30 years; showroom, address and opening hours; services",
       "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-limited/"
     },
     {
-      "text": "Showroom in Westhoughton",
+      "text": "Rated 4.8 from 28 reviews (seen 21 Dec 2026)",
       "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-limited/"
     },
     {
-      "text": "Local to Westhoughton, Bolton",
-      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-limited/"
-    },
-    {
-      "text": "Anyone working on your gas boiler or appliances must be on the Gas Safe Register by law, so you know the work is legal and safe",
-      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
-    },
-    {
-      "text": "Breakdowns sorted and yearly services carried out by Gas Safe registered engineers",
-      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
-    },
-    {
-      "text": "Gas Safe registered",
-      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
-    },
-    {
-      "text": "The team are Worcester Bosch accredited installers and their engineers are Gas Safe registered",
-      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
-    },
-    {
-      "text": "Worcester Bosch accredited installer",
-      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
+      "text": "Active private limited company 04737840",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/04737840"
     }
   ],
-  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building.",
-  "company_number": "04737840"
+  "company_number": "04737840",
+  "shop": "12 Marsden Street, Westhoughton, Bolton, BL5 3AQ",
+  "proof": "Thinking about a new boiler or a stove? Call in on Marsden Street and talk it through face to face.",
+  "built_at": "2026-12-21T22:44:33"
 }
