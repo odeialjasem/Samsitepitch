@@ -44,7 +44,7 @@
   "claims": [
     {
       "text": "Gas Safe registered",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
     },
     {
       "text": "WRAS approved",
@@ -52,7 +52,7 @@
     },
     {
       "text": "24hr emergency call-out",
-      "source": null
+      "source": "https://www.trustatrader.com/traders/genies-plumbing-heating-experts-limited-24-hour-emergency-services-stockport-west"
     },
     {
       "text": "No-obligation quotes",
@@ -60,7 +60,7 @@
     },
     {
       "text": "Which? Trusted Trader",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
     },
     {
       "text": "Local to Heald Green, Cheadle",
@@ -68,15 +68,23 @@
     },
     {
       "text": "Boiler gone off or a leak at midnight? Jay's team takes emergency calls 24 hours a day, 7 days a week",
-      "source": null
+      "source": "https://www.trustatrader.com/traders/genies-plumbing-heating-experts-limited-24-hour-emergency-services-stockport-west"
     },
     {
       "text": "Every gas job is carried out by a Gas Safe registered engineer, so your boiler and appliances are safe and legal",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
     },
     {
       "text": "Gas Safe registered",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
+    },
+    {
+      "text": "24-hour emergency services",
+      "source": "https://www.trustatrader.com/traders/genies-plumbing-heating-experts-limited-24-hour-emergency-services-stockport-west"
+    },
+    {
+      "text": "Which? Trusted Trader",
+      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
     }
   ],
   "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."

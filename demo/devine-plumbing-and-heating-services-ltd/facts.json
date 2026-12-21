@@ -48,7 +48,7 @@
     },
     {
       "text": "Which? Trusted Trader",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/devine-plumbing-and-heating-services-ltd/"
     },
     {
       "text": "You deal with Ian",
@@ -71,5 +71,9 @@
       "source": null
     }
   ],
-  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building.",
+  "outreach": {
+    "route": "route2",
+    "note": "Yahoo address: O decided 21 Dec to skip email and contact by WhatsApp once the business SIM is active."
+  }
 }

@@ -40,15 +40,15 @@
   "claims": [
     {
       "text": "Gas Safe registered",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
     },
     {
       "text": "Worcester Bosch accredited installer",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
     },
     {
       "text": "Endorsed by Which? Trusted Traders",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
     },
     {
       "text": "Family business, around 30 years",
@@ -64,19 +64,23 @@
     },
     {
       "text": "Anyone working on your gas boiler or appliances must be on the Gas Safe Register by law, so you know the work is legal and safe",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
     },
     {
       "text": "Breakdowns sorted and yearly services carried out by Gas Safe registered engineers",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
     },
     {
       "text": "Gas Safe registered",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
     },
     {
       "text": "The team are Worcester Bosch accredited installers and their engineers are Gas Safe registered",
-      "source": null
+      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
+    },
+    {
+      "text": "Worcester Bosch accredited installer",
+      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-ltd/"
     }
   ],
   "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."

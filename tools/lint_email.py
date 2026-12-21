@@ -13,7 +13,7 @@ BANNED = ["hope this email finds you", "came across", "reach out", "touch base",
           "innovative", "digital age", "don't hesitate", "amazing", "incredible", "delve", "pivotal",
           "at your earliest convenience", "free website", "quick question", "just bumping", "never heard back",
           "optimize", "solution", "game-changer", "boost"]
-RISKY = re.compile(r"gas safe|24[- ]?(?:hour|hr|/7)|\d+(?:\.\d)? from \d+|\d+\+? years|which\?|checkatrade|worcester bosch|accredit",
+RISKY = re.compile(r"gas safe|24[- ]?(?:hour|hr|/7)|\d+(?:\.\d)? from \d+|(?:\d+\+?|ten|twenty|thirty|forty|fifty) years|which\?|checkatrade|worcester bosch|accredit",
                    re.I)
 
 
