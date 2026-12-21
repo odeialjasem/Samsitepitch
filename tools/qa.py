@@ -3,11 +3,12 @@
   python3 tools/qa.py [slug ...] [--shots DIR]
 
 Fails (exit 1) on: sideways scroll, badge overlapping the call bar, wrapped button text,
-tap targets under 44px, script errors, no call link in the first screen on phones, or a first
-load on a phone (390px) over BUDGET_KB: HTML, CSS, JS, fonts and images, not the view counter.
+tap targets under 44px, script errors, no call link in the first screen on phones, broken HTML (unclosed or
+mismatched tags, duplicate ids), or a first load on a phone (390px) over BUDGET_KB: HTML, CSS, JS, fonts and images, not the view counter.
 """
 import pathlib, sys, urllib.request
 from playwright.sync_api import sync_playwright
+from pagecheck import wellformed
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WIDTHS = [360, 390, 768, 1440]
@@ -78,8 +79,10 @@ def run(slugs, shots=None):
                 if w == 390:
                     pg.on("requestfinished", lambda r: loaded.append(r))
                 pg.goto(page_file.as_uri())
-                if w == WIDTHS[0] and "application/ld+json" in page_file.read_text():
-                    errors.append("has ld+json schema on a preview")
+                if w == WIDTHS[0]:
+                    errors += [f"html: {m}" for m in wellformed(page_file.read_text())]
+                    if "application/ld+json" in page_file.read_text():
+                        errors.append("has ld+json schema on a preview")
                 pg.wait_for_timeout(600)
                 found = pg.evaluate(PROBE, w) + errors
                 if w == 390:
