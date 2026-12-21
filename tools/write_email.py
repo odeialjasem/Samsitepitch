@@ -70,7 +70,7 @@ def main():
         first = f.get("first_name") or "there"
         print(f"Reply in the same thread (subject: Re: {(f.get('pitch') or {}).get('subject', 'your original subject')})\n")
         print(f"Hi {first}, just floating this back up. I've attached how your preview looks on a phone, "
-              f"and I'm happy to change the photos or wording so it feels more like you. "
+              f"and I'm happy to change the wording or colours so it feels more like you. "
               f"Want me to keep it live, or take it down?\n\nSam\n"
               f"Reply \"no thanks\" and I won't email again. How I use your details: {PRIVACY}")
         print(f"\nAttach: followups/{a.slug}.png (make it with tools/followup_shot.py {a.slug})")

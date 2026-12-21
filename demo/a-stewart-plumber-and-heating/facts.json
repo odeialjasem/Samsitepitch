@@ -1,60 +1,71 @@
 {
   "slug": "a-stewart-plumber-and-heating",
-  "design": null,
+  "design": "livery",
   "name": "A. Stewart Plumber and Heating",
   "legal_name": "A. Stewart Plumbing & Heating Services Limited",
   "company_number": "17150604",
-  "first_name": null,
-  "trade": null,
+  "first_name": "Ashley",
+  "trade": "Plumber and heating engineer",
   "phone": "07590729084",
   "phone_display": "07590 729084",
   "mobile": true,
   "email": "info@astewartplumbingandheating.co.uk",
-  "base": null,
-  "areas": [],
-  "area_note": "Service area Serving Taunton and beyond Taunton, North Petherton, Bridgwater, Wellington, Wiveliscombe, Milverton, Minehead, Exeter and Bristol. A. Stewart Plumber and Heating 31 Marden Grove, Taunton TA1 2RT 07590 729084 info@astewartplumbingandheating.co.uk",
-  "headline": "Plumbing and heating in Taunton",
-  "intro": null,
+  "base": "Taunton",
+  "areas": [
+    "Taunton",
+    "North Petherton",
+    "Bridgwater",
+    "Wellington",
+    "Wiveliscombe",
+    "Milverton",
+    "Minehead",
+    "Exeter",
+    "Bristol"
+  ],
+  "area_note": "Ashley lives in Taunton and works across Somerset, down to Exeter and up to Bristol.",
+  "headline": "Gas, oil and LPG boilers in Taunton.",
+  "intro": "A Taunton plumber and heating engineer. No job is too small, from a dripping tap to a full central heating system.",
   "services": [
     [
-      "Gas boilers and appliances",
-      "Servicing and installation of natural gas and LPG boilers, cookers, hobs, fires and water heaters."
+      "Gas boilers",
+      "Natural gas and LPG boilers installed and serviced."
     ],
     [
       "Oil boilers",
-      "Oil and bio-liquid boiler servicing and installations, carried out as an OFTEC-registered business."
+      "Oil and bio-liquid boilers installed and serviced."
     ],
     [
-      "Landlord gas safety checks",
-      "Annual gas safety checks and certificates for each appliance in your rental property, for landlords and letting agents."
+      "Landlord gas checks",
+      "Yearly gas safety checks and certificates for rented homes."
     ],
     [
-      "Plumbing and heating",
-      "From a dripping tap to a fully planned and fitted central heating system, no job is too small."
+      "Cookers, hobs and fires",
+      "Gas appliances and water heaters fitted and serviced."
+    ],
+    [
+      "Central heating",
+      "Full systems planned and fitted."
+    ],
+    [
+      "Plumbing",
+      "Dripping taps and everyday jobs."
     ]
   ],
   "reviews": null,
   "claims": [
     {
-      "text": "Gas Safe registered",
+      "text": "Gas Safe and OFTEC registered; gas, LPG, oil and bio-liquid work; landlord checks; estimate or quote first",
       "source": "https://astewartplumbingandheating.co.uk/"
     },
     {
-      "text": "OFTEC registered",
+      "text": "Ashley Stewart lives in Taunton; areas covered; no job too small",
       "source": "https://astewartplumbingandheating.co.uk/"
     },
     {
-      "text": "Anyone working on your gas boiler or appliances must be on the Gas Safe Register by law, so you know the work is legal and safe",
-      "source": "https://astewartplumbingandheating.co.uk/"
-    },
-    {
-      "text": "As a Gas Safe and OFTEC registered business, gas and oil work can be signed off for you and your property",
-      "source": "https://astewartplumbingandheating.co.uk/"
-    },
-    {
-      "text": "Gas Safe registered",
-      "source": "https://astewartplumbingandheating.co.uk/"
+      "text": "Active private limited company 17150604, director Ashley Stewart",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/17150604"
     }
   ],
-  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+  "proof": "Gas Safe and OFTEC registered, so Ashley can work on gas and oil. You get an estimate or quote first.",
+  "built_at": "2026-12-21T22:46:04"
 }

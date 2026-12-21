@@ -1,60 +1,63 @@
 {
   "slug": "ace-plumbing-and-heating",
-  "design": null,
+  "design": "glaze",
   "name": "Ace Plumbing & Heating",
   "legal_name": "Ace Plumbing & Heating (B/W) Limited",
   "company_number": "12054730",
-  "first_name": null,
-  "trade": null,
+  "first_name": "Wesley",
+  "trade": "Heating and plumbing contractor",
   "phone": "07863111412",
   "phone_display": "07863 111412",
   "mobile": true,
   "email": "wesley@aceplumbingandheating.com",
-  "base": null,
-  "areas": [],
-  "area_note": "Service area Serving Bridgwater Based in Bridgwater. Ace Plumbing & Heating 51 Kidsbury Road, Bridgwater TA6 7AQ 07863 111412 wesley@aceplumbingandheating.com",
-  "headline": "Heating and plumbing in Bridgwater",
-  "intro": null,
+  "base": "Bridgwater",
+  "areas": [
+    "Bridgwater"
+  ],
+  "area_note": "Based in Bridgwater.",
+  "headline": "Heating, plumbing and bathrooms in Bridgwater.",
+  "intro": "Boilers, underfloor heating, gas fires and full bathrooms, from a Bridgwater firm that has been going for over 21 years.",
   "services": [
     [
-      "Central heating systems",
-      "New and upgraded central heating systems to keep your home warm."
+      "Boilers",
+      "Upgrades and regular servicing."
     ],
     [
-      "Boiler upgrades and servicing",
-      "Boiler upgrades and regular servicing to help your boiler run safely and efficiently."
-    ],
-    [
-      "Landlord gas safety inspections",
-      "Gas safety inspections for landlords and rental properties."
+      "Central heating",
+      "New systems, and upgrades to the one you have."
     ],
     [
       "Underfloor heating",
-      "Even, comfortable warmth from the floor up."
+      "Warm floors, with no radiators taking up the walls."
     ],
     [
-      "Fire surrounds and gas fires",
-      "Gas fires and fire surrounds fitted to finish off a room."
+      "Gas fires",
+      "Fires and fire surrounds fitted."
     ],
     [
-      "Full bathroom refurbishments",
-      "Complete bathroom refurbishments, from start to finish."
+      "Bathrooms",
+      "Full refurbishments, from start to finish."
+    ],
+    [
+      "Landlord gas checks",
+      "Gas safety inspections for rented homes."
     ]
   ],
   "reviews": null,
   "claims": [
     {
-      "text": "Established for over 21 years",
+      "text": "Established over 21 years; over 30 years of experience; services; based in Bridgwater",
       "source": "https://www.aceplumbingandheating.com/"
     },
     {
-      "text": "30+ years in the trade",
-      "source": "https://www.aceplumbingandheating.com/"
-    },
-    {
-      "text": "Local to Bridgwater",
-      "source": "https://www.aceplumbingandheating.com/"
+      "text": "Active private limited company 12054730, director first name Wesley",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/12054730"
     }
   ],
-  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building."
+  "story": {
+    "title": "Over 30 years in the trade",
+    "text": "Ace has been a Bridgwater heating and plumbing contractor for more than 21 years, with over 30 years of experience behind it."
+  },
+  "safety": "Smell gas? Ring the National Gas Emergency Service first, on 0800 111 999. It's free, day or night.",
+  "built_at": "2026-12-21T22:46:08"
 }

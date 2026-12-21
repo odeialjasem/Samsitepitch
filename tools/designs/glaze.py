@@ -39,6 +39,7 @@ def render(f):
     safety = f'<p class="safety">{e(f["safety"])}</p>' if f.get("safety") else ""
     about = "" if not story else f"""
 <section class="story"><div class="wrap"><h2>{e(story['title'])}</h2><p>{e(story['text'])}</p></div></section>"""
+    towns = "" if len(f["areas"]) < 2 else f"<ul>{''.join(f'<li>{e(a)}</li>' for a in f['areas'])}</ul>"
     rating = (f'<a class="rating" href="{e(r["url"])}" rel="nofollow">{e(r["score"])} from {r["count"]} reviews on Which?</a>'
               if r else "")
     reviews = "" if not r.get("quotes") else f"""
@@ -74,14 +75,14 @@ def render(f):
 </div></header>
 <main id="main">{feature(f.get('feature'))}
 <section class="services"><div class="wrap">
-  <h2>Other work {first} takes on</h2>
+  <h2>{'Other work' if f.get('feature') else 'Work'} {first} takes on</h2>
   <dl>{services}</dl>
   {safety}
 </div></section>{about}{reviews}
 <section class="area" id="area"><div class="wrap">
   <h2>Where {first} works</h2>
   <p>{e(f.get('area_note', ''))} If your town isn't here, ring and ask.</p>
-  <ul>{''.join(f'<li>{e(a)}</li>' for a in f['areas'])}</ul>
+  {towns}
 </div></section>
 </main>
 <footer><div class="wrap">{e(f['legal_name'])} · <a href="tel:{tel}">{shown}</a><br>{footer_note(f)}</div></footer>
