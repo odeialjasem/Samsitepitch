@@ -3,6 +3,8 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import quote
 
+from designs.parts import badge, callbar, footer_note
+
 META = {"palette": "white / carbon blue / stamp red", "fonts": "Familjen Grotesk + Source Sans 3",
         "sections": ["hero+sheet", "services", "reviews", "area"]}
 CSS = Path(__file__).with_name("jobsheet.css").read_text()
@@ -65,14 +67,9 @@ def render(f):
   <ul>{''.join(f'<li>{e(a)}</li>' for a in f['areas'])}</ul>
 </div></section>
 </main>
-<footer><div class="wrap">{e(f['legal_name'])} · {shown}<br>Preview made by Sam Site Pitch. Not the official website of {e(f['legal_name'])}.</div></footer>
-<nav class="callbar"><a class="btn btn-signal" href="tel:{tel}">Call {first}</a>{second}</nav>
-<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
-<div class="card" id="pv" hidden>
-  <p>This is a preview Sam made for {e(f['name'])}. Like it? Get in touch.</p>
-  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject={quote('Website for ' + f['name'])}">Email Sam</a><button type="button">Close</button></div>
-</div>
-<script src="../../assets/badge.js" defer></script>
+<footer><div class="wrap">{e(f['legal_name'])} · {shown}<br>{footer_note(f)}</div></footer>
+{callbar(f, second)}
+{badge(f)}
 </body>
 </html>
 """

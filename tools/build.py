@@ -56,7 +56,15 @@ def main():
     design = importlib.import_module(f"designs.{facts['design']}")
     out = pathlib.Path(a.out) if a.out else ROOT / "demo" / facts["slug"] / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(design.render(facts))
+    html = design.render(facts)
+    from pagecheck import first_screen, static
+    problems = static(html)
+    if problems:
+        sys.exit("page check failed: " + "; ".join(problems))
+    out.write_text(html)
+    problems = first_screen(out)
+    if problems:
+        print("warning: " + "; ".join(problems))
     if not a.out:
         facts["built_at"] = datetime.datetime.now().isoformat(timespec="seconds")
         pathlib.Path(a.facts).write_text(json.dumps(facts, indent=2, ensure_ascii=False) + "\n")

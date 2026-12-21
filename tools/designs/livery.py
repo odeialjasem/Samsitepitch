@@ -6,6 +6,8 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import quote
 
+from designs.parts import badge, callbar, footer_note
+
 CSS = (Path(__file__).with_name("livery.css")).read_text()
 
 
@@ -80,19 +82,11 @@ def render(f):
 </div></section>
 </main>
 
-<footer><div class="wrap">{e(f['legal_name'])} · {shown}{' · <a href="mailto:' + e(f['email']) + '">' + e(f['email']) + '</a>' if f.get('email') else ''}<br>Preview made by Sam Site Pitch. Not the official website of {e(f['legal_name'])}.</div></footer>
+<footer><div class="wrap">{e(f['legal_name'])} · {shown}{' · <a href="mailto:' + e(f['email']) + '">' + e(f['email']) + '</a>' if f.get('email') else ''}<br>{footer_note(f)}</div></footer>
 
-<nav class="callbar">
-  <a class="btn btn-signal" href="tel:{tel}">Call {first}</a>
-  {second}
-</nav>
+{callbar(f, second)}
 
-<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
-<div class="card" id="pv" hidden>
-  <p>This is a preview Sam made for {e(f['name'])}. Like it? Get in touch.</p>
-  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject={mail}">Email Sam</a><button type="button">Close</button></div>
-</div>
-<script src="../../assets/badge.js" defer></script>
+{badge(f)}
 </body>
 </html>
 """
