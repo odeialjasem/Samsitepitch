@@ -2,6 +2,7 @@
 exclude:
   - "tools"
   - ".githooks"
+  - "followups"
   - "TODO.md"
   - "README.md"
   - "assets/photos/manifest.json"

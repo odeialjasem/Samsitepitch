@@ -60,9 +60,18 @@ def main():
     ap.add_argument("slug")
     ap.add_argument("--angle", required=True)
     ap.add_argument("--source", default=None, help="where you found their details")
+    ap.add_argument("--followup", action="store_true", help="print the one follow-up instead")
     a = ap.parse_args()
     path = ROOT / "demo" / a.slug / "facts.json"
     f = json.loads(path.read_text())
+    if a.followup:
+        first = f.get("first_name") or "there"
+        print(f"Reply in the same thread (subject: Re: {(f.get('pitch') or {}).get('subject', 'your original subject')})\n")
+        print(f"Hi {first}, just floating this back up. I've attached how your preview looks on a phone, "
+              f"and I'm happy to change the photos or wording so it feels more like you. "
+              f"Want me to keep it live, or take it down?\n\nSam")
+        print(f"\nAttach: followups/{a.slug}.png (make it with tools/followup_shot.py {a.slug})")
+        return
     subject, body = draft(f, a.angle)
     src = a.source or (f.get("reviews") or {}).get("source") or "[source]"
     body = body.replace("{source}", src)
