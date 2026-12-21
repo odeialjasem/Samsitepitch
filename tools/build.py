@@ -64,6 +64,9 @@ def main():
     out.write_text(html)
     import write_config
     write_config.main()  # keeps the new facts.json off the live site
+    if not a.out:
+        import og
+        og.main([facts["slug"]])
     problems = first_screen(out)
     if problems:
         print("warning: " + "; ".join(problems))
