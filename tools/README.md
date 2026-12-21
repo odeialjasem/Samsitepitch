@@ -5,3 +5,6 @@
 - `samples/`: example facts files.
 
 Every demo is built from these tools. Don't hand-edit generated HTML: change the facts file or the design, then rebuild.
+- `check_facts.py`: lints every `facts.json`.
+- `qa.py [slug ...] [--shots DIR]`: browser QA at 360, 390, 768 and 1440px. It checks sideways scroll, the badge overlapping the call bar, wrapped buttons, tap targets (44px on touch, 24px on desktop), script errors, and that a call link is in the first screen.
+- `.githooks/pre-push` runs both and blocks a bad push. Enable it with `git config core.hooksPath .githooks`.

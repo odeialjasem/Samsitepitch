@@ -1,0 +1,71 @@
+"""Browser QA for every demo (or the slugs given).
+
+  python3 tools/qa.py [slug ...] [--shots DIR]
+
+Fails (exit 1) on: sideways scroll, badge overlapping the call bar, wrapped button text,
+tap targets under 44px, script errors, or no call link in the first screen on phones.
+"""
+import pathlib, sys
+from playwright.sync_api import sync_playwright
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+WIDTHS = [360, 390, 768, 1440]
+PROBE = """(w) => {
+  const out = [], vis = el => el && el.offsetParent !== null && getComputedStyle(el).visibility !== 'hidden';
+  const r = el => el.getBoundingClientRect();
+  if (document.documentElement.scrollWidth > w + 1) out.push(`sideways scroll (${document.documentElement.scrollWidth}px wide)`);
+  const bar = document.querySelector('.callbar, #callbar'), badge = document.querySelector('.badge, #sp-pill');
+  if (vis(bar) && vis(badge)) { const a = r(bar), b = r(badge); if (b.bottom > a.top + 1) out.push('badge overlaps call bar'); }
+  const taps = [...document.querySelectorAll('a.btn, button, .callbar a, #callbar a, header nav a, #sp-pill')].filter(vis);
+  for (const el of taps) {
+    const box = r(el), name = (el.textContent || el.getAttribute('aria-label') || '').trim().slice(0, 24);
+    const min = w < 1024 ? 43.5 : 24; if (box.height < min && box.width > 0) out.push(`tap target ${Math.round(box.height)}px tall (min ${Math.ceil(min)}): "${name}"`);
+    const lh = parseFloat(getComputedStyle(el).lineHeight) || 20;
+    if (el.matches('a.btn, .callbar a, #callbar a') && box.height > lh * 2.2 + 24) out.push(`button text wraps: "${name}"`);
+  }
+  if (w < 768) {
+    const tel = [...document.querySelectorAll('a[href^="tel:"]')].filter(a => vis(a) && !a.closest('.callbar, #callbar'));
+    if (!tel.length || Math.min(...tel.map(a => r(a).top)) > 600) out.push('no call link in the first 600px');
+  }
+  return [...new Set(out)];
+}"""
+
+
+def run(slugs, shots=None):
+    failed = 0
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        for slug in slugs:
+            page_file = ROOT / "demo" / slug / "index.html"
+            problems = {}
+            for w in WIDTHS:
+                pg = browser.new_page(viewport={"width": w, "height": 900}, is_mobile=w < 768)
+                pg.emulate_media(reduced_motion="reduce")
+                errors = []
+                pg.on("pageerror", lambda e: errors.append(f"script error: {str(e)[:80]}"))
+                pg.goto(page_file.as_uri())
+                pg.wait_for_timeout(600)
+                found = pg.evaluate(PROBE, w) + errors
+                if found:
+                    problems[w] = found
+                if shots and w in (390, 1440):
+                    pg.screenshot(path=str(pathlib.Path(shots) / f"{slug}-{w}.png"))
+                pg.close()
+            print(("FAIL " if problems else "ok   ") + slug)
+            for w, found in problems.items():
+                for msg in found:
+                    print(f"       {w}px: {msg}")
+            failed += bool(problems)
+        browser.close()
+    print(f"\n{len(slugs) - failed}/{len(slugs)} pages pass")
+    return failed
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    shots = None
+    if "--shots" in args:
+        i = args.index("--shots"); shots = args[i + 1]; del args[i:i + 2]
+        pathlib.Path(shots).mkdir(parents=True, exist_ok=True)
+    slugs = args or sorted(d.name for d in (ROOT / "demo").iterdir() if (d / "index.html").exists())
+    sys.exit(1 if run(slugs, shots) else 0)

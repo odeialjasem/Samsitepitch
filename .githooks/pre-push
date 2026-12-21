@@ -1,0 +1,6 @@
+#!/bin/sh
+# Blocks a push if any demo fails the facts lint or browser QA.
+# Enable once per clone: git config core.hooksPath .githooks
+set -e
+python3 tools/check_facts.py
+python3 tools/qa.py
