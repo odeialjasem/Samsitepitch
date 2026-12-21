@@ -46,8 +46,13 @@ h2{font-size:2rem;margin-bottom:1rem}
 .privacy dt{font-weight:600}
 .privacy dd{color:var(--stone)}
 .remove{margin-top:2rem;padding:1.25rem;border-left:4px solid var(--tomato);background:#fff;max-width:44rem}
+.example .wrap{display:grid;gap:2rem;align-items:center}
+.example p+p{margin-top:1rem}
+.example figure{justify-self:center;width:min(260px,70vw)}
+.example img{width:100%;height:auto;border:6px solid var(--ink);border-radius:1.4rem}
+.example figcaption{margin-top:.6rem;font-size:.85rem;color:var(--stone);text-align:center}
 footer{padding:2rem 0 3rem;font-size:.9rem;color:var(--stone)}
-@media (min-width:768px){.cols{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:768px){.cols{grid-template-columns:repeat(3,1fr)}.example .wrap{grid-template-columns:1fr auto}}
 </style>
 </head>
 <body>
@@ -71,6 +76,15 @@ footer{padding:2rem 0 3rem;font-size:.9rem;color:var(--stone)}
     <div><h3>You tell me what to change</h3><p>Your photos, your wording, your areas. Nothing goes live as your website unless you want it to.</p></div>
     <div><h3>Or you say no thanks</h3><p>That's fine. Reply and I'll take the preview down and won't contact you again.</p></div>
   </div>
+</div></section>
+
+<section class="example"><div class="wrap">
+  <div>
+    <h2>What a preview looks like</h2>
+    <p>One page, built for phones, because that's where people look when the boiler stops. The phone number is up top, there's a call button that stays on screen, and the towns you cover are easy to find.</p>
+    <p>Each preview gets its own look. Real previews are only sent to the business they're for, so this one is for a made-up firm.</p>
+  </div>
+  <figure><img src="/assets/preview-example.webp" width="390" height="780" loading="lazy" alt="Phone screenshot of an example preview for a made-up firm, Brookfold Heating: a headline about boiler repairs, Call and Text a photo buttons, and a job sheet with the phone number."><figcaption>Example for a made-up business</figcaption></figure>
 </div></section>
 
 <section class="privacy" id="privacy"><div class="wrap">

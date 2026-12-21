@@ -1,0 +1,51 @@
+{
+  "slug": "_sample",
+  "design": "jobsheet",
+  "name": "Brookfold Heating",
+  "legal_name": "Brookfold Heating Ltd (a made-up business)",
+  "first_name": "Dan",
+  "trade": "Heating engineer",
+  "phone": "07700900461",
+  "phone_display": "07700 900461",
+  "mobile": true,
+  "email": "",
+  "base": "Anytown",
+  "areas": [
+    "Anytown",
+    "Northfield",
+    "Eastbridge",
+    "Hollins"
+  ],
+  "area_note": "A made-up business, shown as an example.",
+  "headline": "Boiler repairs and servicing in Anytown.",
+  "intro": "An example preview for a made-up heating firm, the same way Sam builds one for a real business.",
+  "proof": "Free quotes before any work starts.",
+  "services": [
+    [
+      "Boiler repair",
+      "Breakdowns found and fixed."
+    ],
+    [
+      "Boiler servicing",
+      "A yearly service helps keep it safe and running through winter."
+    ],
+    [
+      "New boilers",
+      "Supplied and fitted, with an itemised quote first."
+    ],
+    [
+      "Radiators and central heating",
+      "Cold radiators, new rads and heating work around the home."
+    ],
+    [
+      "Power flushing",
+      "Clears sludge so radiators heat up properly again."
+    ],
+    [
+      "Unvented cylinders",
+      "Installation and maintenance."
+    ]
+  ],
+  "reviews": null,
+  "claims": []
+}
