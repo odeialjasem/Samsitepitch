@@ -1,0 +1,104 @@
+"""Turn a demo into a client's finished site, ready to upload to their own web address.
+
+  python3 tools/golive.py <slug> <domain> [--goatcounter CODE]     # the real thing
+  python3 tools/golive.py <slug> example.co.uk --practice          # a rehearsal, still hidden from Google
+
+Writes clients/<slug>/ (git-ignored). Never changes the demo. The real thing refuses to run until facts.json has:
+  "client_confirmed": "YYYY-MM-DD"        the client said in writing that every fact is right
+  "registered_office": "address"          UK company websites must show it
+  "registered_in": "England and Wales"    or Scotland, or Northern Ireland
+"""
+import argparse, datetime, json, pathlib, re, shutil, sys
+from html import escape as e
+
+from analytics import MARK, snippet
+from check_facts import check
+from designs.parts import badge, footer_note
+from pagecheck import wellformed
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+NEEDED = ("client_confirmed", "registered_office", "registered_in", "company_number")
+LEFTOVERS = re.compile(r"sam ?site ?pitch|preview|noindex|stock photo|not the official|\.\./", re.I)
+
+
+def swap(page, old, new, what):
+    if page.count(old) != 1:
+        sys.exit(f"expected exactly one {what} in the page, found {page.count(old)}. Rebuild the demo first.")
+    return page.replace(old, new)
+
+
+def schema(f, url):
+    """Business details for Google. No review score: Google doesn't allow a firm to mark up its own."""
+    data = {"@context": "https://schema.org", "@type": "LocalBusiness", "name": f["name"], "legalName": f["legal_name"],
+            "url": url, "image": url + "og.jpg", "telephone": "+44" + f["phone"][1:], "areaServed": f["areas"]}
+    if f.get("shop"):
+        data["address"] = f["shop"]
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+
+
+def convert(f, page, domain, practice, code):
+    url = f"https://{domain}/"
+    base = (ROOT / "assets" / "base.css").read_text()
+    base = re.sub(r"/\* Preview badge.*?(?=@media \(min-width:768px\))", "", base, flags=re.S)
+    base = re.sub(r"\n  \.(?:badge|card)\{[^}]*\}", "", base)
+    page = MARK.sub("", page)
+    page = swap(page, badge(f) + "\n", "", "preview badge")
+    page = swap(page, '<link rel="stylesheet" href="../../assets/base.css">\n', f"<style>\n{base}</style>\n", "base.css link")
+    page = page.replace(f"https://samsitepitch.co.uk/demo/{f['slug']}/", url)
+    if not practice:
+        page = swap(page, '<meta name="robots" content="noindex">\n', "", "noindex tag")
+    office = f"Registered in {f.get('registered_in', '[country]')}, company number {f.get('company_number', '[number]')}. Registered office: {f.get('registered_office', '[address]')}."
+    page = swap(page, footer_note(f), e(office), "footer note")
+    page = re.sub(r"/\* Concept:.*?\*/\n", "", page, flags=re.S)
+    page = page.replace("</head>", f'<link rel="canonical" href="{url}">\n' + schema(f, url) + "</head>", 1)
+    if code:
+        page = page.replace("</body>", snippet(code) + "</body>", 1)
+    return page
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slug")
+    ap.add_argument("domain")
+    ap.add_argument("--practice", action="store_true")
+    ap.add_argument("--goatcounter", help="a GoatCounter code for this client (their own, not samsitepitch)")
+    a = ap.parse_args()
+    if not re.fullmatch(r"(?:[a-z0-9-]+\.)+[a-z]{2,}", a.domain):
+        sys.exit("give the bare domain, e.g. smithplumbing.co.uk")
+    if a.goatcounter and (a.goatcounter == "samsitepitch" or not re.fullmatch(r"[a-z0-9-]+", a.goatcounter)):
+        sys.exit("give the client their own GoatCounter code")
+    demo = ROOT / "demo" / a.slug
+    f = json.loads((demo / "facts.json").read_text())
+    if not f.get("design"):
+        sys.exit("this is an older hand-made demo. Rebuild it with a design first (see tools/designs/README.md).")
+    problems = check(demo / "facts.json")[0]
+    if not a.practice:
+        problems += [f'facts.json needs "{k}"' for k in NEEDED if not f.get(k)]
+    if problems:
+        sys.exit("not ready:\n  " + "\n  ".join(problems))
+    page = convert(f, (demo / "index.html").read_text(), a.domain, a.practice, a.goatcounter)
+    left = sorted({m.group(0) for m in LEFTOVERS.finditer(page)} - ({"noindex"} if a.practice else set()))
+    bad = wellformed(page) + [f'still says "{x}"' for x in left]
+    if bad and not a.practice:
+        sys.exit("not ready:\n  " + "\n  ".join(bad))
+    out = ROOT / "clients" / a.slug
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    (out / "index.html").write_text(page)
+    for item in demo.iterdir():
+        if item.name == "img":
+            shutil.copytree(item, out / "img")
+        elif item.suffix in (".jpg", ".svg", ".png"):
+            shutil.copy(item, out)
+    allow = "Disallow: /" if a.practice else f"Allow: /\nSitemap: https://{a.domain}/sitemap.xml"
+    (out / "robots.txt").write_text(f"User-agent: *\n{allow}\n")
+    (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                                     f"<url><loc>https://{a.domain}/</loc><lastmod>{datetime.date.today()}</lastmod></url></urlset>\n")
+    for x in bad:
+        print("fix before the real thing:", x)
+    print(f"{'PRACTICE copy' if a.practice else 'READY'}: clients/{a.slug}/ ({len(list(out.rglob('*')))} files) for https://{a.domain}/")
+
+
+if __name__ == "__main__":
+    main()

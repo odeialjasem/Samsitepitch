@@ -4,6 +4,7 @@ exclude:
   - ".githooks"
   - ".github"
   - "followups"
+  - "clients"
   - "TODO.md"
   - "README.md"
   - "CLAUDE.md"
