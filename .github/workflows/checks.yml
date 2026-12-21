@@ -1,0 +1,28 @@
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  facts-and-emails:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Facts are sourced
+        run: python3 tools/check_facts.py
+      - name: Pages are well-formed
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys
+          sys.path.insert(0, "tools")
+          from pagecheck import wellformed
+          bad = 0
+          for f in sorted(pathlib.Path("demo").glob("*/index.html")) + [pathlib.Path("index.html"), pathlib.Path("404.html")]:
+              for m in wellformed(f.read_text()):
+                  print(f"{f}: {m}"); bad = 1
+          sys.exit(bad)
+          PY
+      - name: Email drafts pass the rules
+        run: for f in tools/samples/emails-*.json; do python3 tools/lint_email.py "$f" || exit 1; done
