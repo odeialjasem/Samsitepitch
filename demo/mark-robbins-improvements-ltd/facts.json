@@ -1,0 +1,212 @@
+{
+  "slug": "mark-robbins-improvements-ltd",
+  "trade": "Windows and doors",
+  "work_title": "Windows, doors and what goes round them",
+  "work_text": "One window that won't shut, or the whole house.",
+  "explain": {
+    "title": "Before you get a quote",
+    "text": "Three things worth doing with a cup of tea.",
+    "items": [
+      [
+        "Count them up",
+        "How many windows and doors, and roughly how big."
+      ],
+      [
+        "Stand by each one",
+        "Draughts, mist between the panes, handles that stick. Write down which."
+      ],
+      [
+        "Check the rules",
+        "In a conservation area or a listed building, ask the council before you change the windows."
+      ]
+    ]
+  },
+  "advice": "Not sure if it needs replacing? Ring and ask.",
+  "topics": [
+    "New windows",
+    "New front door",
+    "Patio or bifold doors",
+    "Conservatory",
+    "Repair",
+    "Something else"
+  ],
+  "form_hint": "How many, and what's wrong with them?",
+  "ask_title": "Ask for a quote",
+  "ask_text": "Rough numbers are fine. We can measure up later.",
+  "colour_note": "Just a taste. Ask which colours you can have.",
+  "reviews_title": "What people say",
+  "design": "frontdoor",
+  "name": "Mark Robbins Improvements",
+  "legal_name": "Mark Robbins Improvements Limited",
+  "first_name": "Mark",
+  "phone": "01458445565",
+  "phone_display": "01458 445565",
+  "email": "mark@markrobbinsltd.co.uk",
+  "base": "Street, Somerset",
+  "headline": "Pick your front door before you ring.",
+  "intro": "Mark Robbins fits composite doors, windows and conservatories from a showroom on the High Street in Street.",
+  "services": [
+    [
+      "Composite front doors",
+      "Solidor doors, in plenty of colours and styles.",
+      "front",
+      [
+        "Come and see them in the showroom"
+      ]
+    ],
+    [
+      "Windows",
+      "New double glazing for one room or the whole house.",
+      "windows",
+      [
+        "Measured before anything's made"
+      ]
+    ],
+    [
+      "Patio doors",
+      "More light in the kitchen, and a way out to the garden.",
+      "patio",
+      [
+        "Sliding or folding, ask which would suit"
+      ]
+    ],
+    [
+      "Conservatories",
+      "A new one, or a better roof on the one you've got.",
+      "conserv",
+      [
+        "Ask what would make yours usable all year"
+      ]
+    ]
+  ],
+  "links": {
+    "#about": "About Mark"
+  },
+  "areas": [
+    "Street",
+    "Glastonbury",
+    "Somerset"
+  ],
+  "area_title": "In and around Street",
+  "area_note": "The showroom's at 157a High Street, BA16 0ND.",
+  "mobile": false,
+  "company_number": "07755401",
+  "photos": {
+    "windows": {
+      "file": "u-VdT0JXy630A.jpg",
+      "alt": "A cottage with a bow window on each side of the door"
+    },
+    "front": {
+      "file": "u-LYdXESrw4dY.jpg",
+      "alt": "A glazed front door set into a brick wall"
+    },
+    "patio": {
+      "file": "u-NwW0XgGjDks.jpg",
+      "alt": "Wide glass doors opening onto a garden"
+    },
+    "conserv": {
+      "file": "u-B1ivqMFqbtA.jpg",
+      "alt": "A conservatory on the back of a white house"
+    },
+    "explain": {
+      "file": "u-Q4UcaP7tR4s.jpg",
+      "alt": "A green panelled front door with brass fittings"
+    },
+    "street": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "A stone cottage with white windows"
+    }
+  },
+  "faqs": [
+    [
+      "Can I see the doors before I choose?",
+      "Yes, there's a showroom at 157a High Street in Street."
+    ],
+    [
+      "Is the work guaranteed?",
+      "Yes, with an insurance-backed guarantee."
+    ],
+    [
+      "Why is there mist between the panes?",
+      "The seal's gone on that glass unit. Ask if the glass can be changed without a new frame."
+    ],
+    [
+      "Do I need planning permission?",
+      "Usually not for replacement windows and doors, unless the building's listed or in some conservation areas."
+    ],
+    [
+      "What's a composite door?",
+      "A front door made of several materials pressed together. It looks like timber, but doesn't need painting."
+    ],
+    [
+      "Do new windows need a certificate?",
+      "Yes. Replacement windows have to meet Building Regulations, so ask any installer what paperwork you'll get."
+    ],
+    [
+      "Are you checked by anyone?",
+      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
+    ]
+  ],
+  "reviews": {
+    "score": "4.66",
+    "count": 119,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/mark-robbins-improvements-ltd/10327/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "4.66 out of 5",
+      "From 119 reviews"
+    ],
+    [
+      "Solidor",
+      "Installer"
+    ],
+    [
+      "Showroom",
+      "High Street, Street"
+    ]
+  ],
+  "topline": [
+    "Trading Standards approved",
+    "Street, Somerset"
+  ],
+  "about": {
+    "title": "Come and try the handles",
+    "text": [
+      "You'll find the showroom at 157a High Street, Street. It's easier to choose a door when you can open and shut one.",
+      "Our guarantees are insurance backed, so you're covered even if something happened to us."
+    ],
+    "facts": [
+      "4.66 from 119 Trading Standards reviews",
+      "Showroom on the High Street",
+      "Insurance-backed guarantee",
+      "Solidor installer"
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: windows, doors; rated 4.66 from 119 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/mark-robbins-improvements-ltd/10327/"
+    },
+    {
+      "text": "Solidor installer, showroom, insurance-backed guarantee, windows and conservatories",
+      "source": "http://www.markrobbinsltd.co.uk"
+    },
+    {
+      "text": "Active company 07755401",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07755401"
+    }
+  ],
+  "built_at": "2026-12-22T02:03:02",
+  "door": "green",
+  "colours": {
+    "--stone": "#e8ede4"
+  }
+}

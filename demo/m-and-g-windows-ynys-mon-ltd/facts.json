@@ -1,0 +1,224 @@
+{
+  "slug": "m-and-g-windows-ynys-mon-ltd",
+  "trade": "Windows and doors",
+  "work_title": "Windows, doors and what goes round them",
+  "work_text": "One window that won't shut, or the whole house.",
+  "explain": {
+    "title": "Before you get a quote",
+    "text": "Three things worth doing with a cup of tea.",
+    "items": [
+      [
+        "Count them up",
+        "How many windows and doors, and roughly how big."
+      ],
+      [
+        "Stand by each one",
+        "Draughts, mist between the panes, handles that stick. Write down which."
+      ],
+      [
+        "Check the rules",
+        "In a conservation area or a listed building, ask the council before you change the windows."
+      ]
+    ]
+  },
+  "advice": "Not sure if it needs replacing? Ring and ask.",
+  "topics": [
+    "New windows",
+    "New front door",
+    "Patio or bifold doors",
+    "Conservatory",
+    "Repair",
+    "Something else"
+  ],
+  "form_hint": "How many, and what's wrong with them?",
+  "ask_title": "Ask for a quote",
+  "ask_text": "Rough numbers are fine. We can measure up later.",
+  "colour_note": "Just a taste. Ask which colours you can have.",
+  "reviews_title": "What people say",
+  "design": "frontdoor",
+  "name": "M&G Windows",
+  "legal_name": "M & G Windows (Ynys Mon) Limited",
+  "first_name": "M&G",
+  "phone": "01248422325",
+  "phone_display": "01248 422325",
+  "email": "contact@mgwindows.com",
+  "base": "Gaerwen, Anglesey",
+  "headline": "Windows that stand up to Anglesey weather.",
+  "intro": "M&G has fitted windows, doors and conservatories on Anglesey and across North Wales for 20 years.",
+  "services": [
+    [
+      "Windows",
+      "New double glazing for one room or the whole house.",
+      "windows",
+      [
+        "Measured before anything's made"
+      ]
+    ],
+    [
+      "Front doors",
+      "The first thing people see, and the thing that keeps the draught out.",
+      "front",
+      [
+        "Lots of colours to pick from"
+      ]
+    ],
+    [
+      "Conservatories",
+      "A new one, or a better roof on the one you've got.",
+      "conserv",
+      [
+        "Ask what would make yours usable all year"
+      ]
+    ],
+    [
+      "Warm conservatory roofs",
+      "A solid Guardian roof in place of glass or plastic, so the room isn't too hot in summer or too cold in winter.",
+      "warm",
+      [
+        "Keeps the walls you've got"
+      ]
+    ],
+    [
+      "Gutters and boards",
+      "Rainwater systems to go with the new windows.",
+      "roofline",
+      [
+        "Done at the same time"
+      ]
+    ]
+  ],
+  "links": {
+    "#about": "About M&G"
+  },
+  "areas": [
+    "Gaerwen",
+    "Anglesey",
+    "North Wales"
+  ],
+  "area_title": "Anglesey and North Wales",
+  "area_note": "Based in Gaerwen.",
+  "mobile": false,
+  "company_number": "02838609",
+  "photos": {
+    "windows": {
+      "file": "u-VdT0JXy630A.jpg",
+      "alt": "A cottage with a bow window on each side of the door"
+    },
+    "front": {
+      "file": "u-LYdXESrw4dY.jpg",
+      "alt": "A glazed front door set into a brick wall"
+    },
+    "conserv": {
+      "file": "u-B1ivqMFqbtA.jpg",
+      "alt": "A conservatory on the back of a white house"
+    },
+    "explain": {
+      "file": "u-Q4UcaP7tR4s.jpg",
+      "alt": "A green panelled front door with brass fittings"
+    },
+    "roofline": {
+      "file": "u-Mjiz3aXo_sQ.jpg",
+      "alt": "The edge of a roof with a dark gutter"
+    },
+    "street": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "A stone cottage with white windows"
+    },
+    "warm": {
+      "file": "u-ljX2si20Vek.jpg",
+      "alt": "A glass-roofed sunroom with wicker sofas"
+    }
+  },
+  "faqs": [
+    [
+      "My conservatory's freezing. What can I do?",
+      "A solid, insulated roof makes the biggest difference. We fit the Guardian warm roof on conservatories you already have."
+    ],
+    [
+      "How long's the guarantee?",
+      "10 years."
+    ],
+    [
+      "Why is there mist between the panes?",
+      "The seal's gone on that glass unit. Ask if the glass can be changed without a new frame."
+    ],
+    [
+      "Do I need planning permission?",
+      "Usually not for replacement windows and doors, unless the building's listed or in some conservation areas."
+    ],
+    [
+      "What's a composite door?",
+      "A front door made of several materials pressed together. It looks like timber, but doesn't need painting."
+    ],
+    [
+      "Do new windows need a certificate?",
+      "Yes. Replacement windows have to meet Building Regulations, so ask any installer what paperwork you'll get."
+    ],
+    [
+      "Are you checked by anyone?",
+      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
+    ]
+  ],
+  "reviews": {
+    "score": "4.59",
+    "count": 52,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/m-g-windows-ynys-mon-ltd/8723/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "4.59 out of 5",
+      "From 52 reviews"
+    ],
+    [
+      "20 years",
+      "In North Wales"
+    ],
+    [
+      "10 years",
+      "Guarantee"
+    ]
+  ],
+  "topline": [
+    "Trading Standards approved",
+    "Gaerwen, Anglesey"
+  ],
+  "about": {
+    "title": "An Anglesey firm, in Gaerwen",
+    "text": [
+      "You'll find us on the industrial estate in Gaerwen.",
+      "We've been fitting uPVC windows, doors and conservatories around Anglesey and North Wales for 20 years."
+    ],
+    "facts": [
+      "4.59 from 52 Trading Standards reviews",
+      "20 years' experience",
+      "10-year guarantee",
+      "Freephone 0800 074 8831"
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: windows, building; rated 4.59 from 52 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/m-g-windows-ynys-mon-ltd/8723/"
+    },
+    {
+      "text": "20 years, Anglesey and North Wales, windows, doors, conservatories, Guardian roofs, 10 year guarantee, 0800 number",
+      "source": "http://www.mgwindows.com"
+    },
+    {
+      "text": "Active company 02838609",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/02838609"
+    }
+  ],
+  "built_at": "2026-12-22T02:02:59",
+  "door": "blue",
+  "colours": {
+    "--stone": "#e2ebf0"
+  }
+}

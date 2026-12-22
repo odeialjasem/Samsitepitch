@@ -1,0 +1,203 @@
+{
+  "slug": "darren-bird-construction-ltd",
+  "design": "setts",
+  "colours": {
+    "--brand": "#8a4b2a",
+    "--dark": "#3b2519",
+    "--buff": "#f2ece4",
+    "--focus": "#3b2519"
+  },
+  "name": "Darren Bird Construction",
+  "legal_name": "Darren Bird Construction Limited",
+  "first_name": "Darren",
+  "trade": "Driveways and drains",
+  "phone": "01424717572",
+  "phone_display": "01424 717572",
+  "email": "dbclimited@gmail.com",
+  "base": "Hastings",
+  "headline": "Hastings drives, and the drains under them.",
+  "intro": "We're a small family business, laying drives and sorting drains since 2007.",
+  "pattern_note": "Just to get you thinking. Ask Darren what suits your ground.",
+  "work_title": "Above ground and below it",
+  "work_text": "Hastings has hills, so where the water goes matters.",
+  "services": [
+    [
+      "Driveways",
+      "Dug out, built up and finished.",
+      "drive",
+      [
+        "Pick a pattern above"
+      ]
+    ],
+    [
+      "Paths and patios",
+      "Paving for the front, side and back.",
+      "patio",
+      [
+        "Ask about steps for a sloping garden"
+      ]
+    ],
+    [
+      "Drains",
+      "Laid, repaired or moved.",
+      "drains",
+      [
+        "Best done before the drive goes down"
+      ]
+    ],
+    [
+      "Drainage for drives",
+      "A way for the rain to get off your drive that isn't your front door.",
+      "channel",
+      [
+        "Planned in from the start"
+      ]
+    ]
+  ],
+  "explain": {
+    "title": "Sort the water first",
+    "text": "It's the bit people forget, and it's the bit that ruins drives.",
+    "items": [
+      [
+        "Watch it when it rains",
+        "See where the puddles sit. Take a photo."
+      ],
+      [
+        "Know the rule",
+        "If you pave more than five square metres of front garden, the rain has to soak away or drain on your own land. If not, you'll need planning permission."
+      ],
+      [
+        "Check the drains now",
+        "It's a lot cheaper to fix one before there's a new drive on top."
+      ]
+    ]
+  },
+  "advice": "Not sure? Ring Darren.",
+  "topics": [
+    "New driveway",
+    "Path or patio",
+    "Blocked or broken drain",
+    "Drainage",
+    "Something else"
+  ],
+  "form_hint": "What's there now?",
+  "ask_title": "Tell Darren about the job",
+  "ask_text": "Rough size, and whether it's on a slope.",
+  "areas": [
+    "Hastings",
+    "East Sussex"
+  ],
+  "area_note": "Based in Hastings.",
+  "mobile": false,
+  "company_number": "06124083",
+  "photos": {
+    "hero": {
+      "file": "u-wII2zC7DZUY.jpg",
+      "alt": "Red block paving laid in a herringbone pattern"
+    },
+    "drive": {
+      "file": "u-RBsD3Lm887g.jpg",
+      "alt": "Tall wooden gates across a paved drive"
+    },
+    "patio": {
+      "file": "u-95qt6si3oTc.jpg",
+      "alt": "A sandstone patio with wooden seats"
+    },
+    "drains": {
+      "file": "u-7GNNwetwAm4.jpg",
+      "alt": "A round iron drain cover set in tarmac"
+    },
+    "channel": {
+      "file": "u-4A3TyUSBCbM.jpg",
+      "alt": "Rainwater running into a drain"
+    },
+    "explain": {
+      "file": "u-A3hLGUxSY3c.jpg",
+      "alt": "Grey block paving with moss in the joints"
+    },
+    "street": {
+      "file": "u-Vl0QaoLmHNE.jpg",
+      "alt": "A brick cottage with white windows"
+    }
+  },
+  "faqs": [
+    [
+      "Do I need planning permission for a drive?",
+      "Often not, if rain can soak away or drains on your own land. The Planning Portal explains it."
+    ],
+    [
+      "Can you lay a drive on a slope?",
+      "Ask Darren to come and look. The drainage is the important part."
+    ],
+    [
+      "Can you fix the drain and the drive together?",
+      "Yes, we do both. It's the best time to do it."
+    ],
+    [
+      "Do I need a dropped kerb?",
+      "Yes, if you'll be driving over the pavement. You apply to the council for that."
+    ],
+    [
+      "Are you checked by anyone?",
+      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
+    ]
+  ],
+  "reviews": {
+    "score": "4.91",
+    "count": 32,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/darren-bird-construction-ltd/25084/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "4.91 out of 5",
+      "From 32 reviews"
+    ],
+    [
+      "Since 2007",
+      "Family run"
+    ],
+    [
+      "Drives and drains",
+      "From one firm"
+    ]
+  ],
+  "topline": [
+    "Trading Standards approved",
+    "Hastings, East Sussex"
+  ],
+  "about": {
+    "title": "A small family business",
+    "text": [
+      "Darren Bird Construction is based in Hastings and has been trading since 2007.",
+      "The team had years of experience working for other firms before that."
+    ],
+    "facts": [
+      "4.91 from 32 Trading Standards reviews",
+      "Trading since 2007",
+      "Small and family run",
+      "Driveways and drains"
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: driveways, drains; rated 4.91 from 32 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/darren-bird-construction-ltd/25084/"
+    },
+    {
+      "text": "Small family run business in Hastings, trading since 2007",
+      "source": "https://www.buywithconfidence.gov.uk/profile/darren-bird-construction-ltd/25084/"
+    },
+    {
+      "text": "Active company 06124083",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/06124083"
+    }
+  ],
+  "built_at": "2026-12-22T02:02:59"
+}
