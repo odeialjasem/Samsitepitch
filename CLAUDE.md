@@ -29,3 +29,5 @@ GitHub Pages repo for samsitepitch.co.uk. Every demo is a preview built for a UK
 `og.py` (link previews), `analytics.py add samsitepitch` (GoatCounter, cookieless), `photos.py` (photo library), `followup_shot.py` (screenshot for a follow-up), `migrate/` (one-off fixes for the older hand-built demos).
 
 **Speed (22 Dec 2026):** fonts live in `assets/fonts` and are added by `tools/fonts.py`, and `base.css` is written into each page, so a page waits for nothing outside our site. Test with `tools/speed.py`. After editing `assets/base.css`, rebuild every page.
+
+**Privacy and accessibility (22 Dec 2026):** every demo footer links to `/#privacy`, which has a "Don't count my visits" button. Visit counting (`assets/views.js`) relies on the UK statistics exception, so keep that notice and button, and use the totals only to improve the previews, never to chase someone for opening one. New third parties, forms or cookies need the notice updated first. The audit is in the private `claude-workspace/docs/compliance-check-2026-12-22.md`.

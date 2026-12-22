@@ -4,3 +4,4 @@ followups/
 .qa.json
 .leads.json
 clients/
+tools/samples/emails-2*.json

@@ -2,7 +2,7 @@
 
 - `build.py <facts.json> [--out file]`: builds a demo page from a facts file. If you don't pass `--out`, it writes `demo/<slug>/index.html`.
 - `designs/<name>.py` + `.css`: one module per design concept. Each one exposes `render(facts) -> html`.
-- `samples/`: example facts files.
+- `samples/`: example facts files and one made-up email. The real drafts live in the private `claude-workspace/data/`; `emails-2*.json` here is a link to them and never committed.
 
 Every demo is built from these tools. Don't hand-edit generated HTML: change the facts file or the design, then rebuild.
 - `check_facts.py`: lints every `facts.json`.
