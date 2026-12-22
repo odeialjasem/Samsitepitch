@@ -14,7 +14,9 @@ h1{font-size:clamp(2.6rem,5.2vw,4.7rem);line-height:1.04}
 main>.hero{padding:0;display:grid}
 .room{position:relative;height:21rem;order:2}
 .room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
-:root:has(#w-sage:checked) .room .sage,:root:has(#w-ink:checked) .room .ink,:root:has(#w-brick:checked) .room .brick,:root:has(#w-ochre:checked) .room .ochre,:root:has(#w-white:checked) .room .white{opacity:1}
+.room img:not(:first-child){display:none}
+.ready .room img{display:block}
+:root:has(#w-sage:checked) .room .sage,:root:has(#w-ink:checked) .room .ink,:root:has(#w-brick:checked) .room .brick,:root:has(#w-ochre:checked) .room .ochre,:root:has(#w-white:checked) .room .white{display:block;opacity:1}
 .say{padding:1.75rem 1.25rem}
 fieldset{order:3;border:0;min-width:0;margin:0;padding:1.4rem 1.25rem 2rem;background:var(--sheet)}
 legend{float:left;width:100%;font:400 1.4rem/1.2 var(--d)}

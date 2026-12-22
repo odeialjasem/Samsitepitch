@@ -6,3 +6,5 @@ document.querySelectorAll('form.quote').forEach(form => form.addEventListener('s
   location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(d.get('Job') + ', ' + (d.get('Postcode') || d.get('Name')))}&body=${encodeURIComponent(body)}`;
 }));
 document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => a.closest('details').open = false));
+// Door and wall colours nobody has picked yet wait until the page has finished
+addEventListener('load', () => document.documentElement.classList.add('ready'));
