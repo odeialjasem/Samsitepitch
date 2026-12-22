@@ -13,7 +13,7 @@ from html import escape as e
 
 from analytics import MARK, snippet
 from check_facts import check
-from designs.parts import badge, footer_note
+from designs.parts import STOCK_NOTE, badge, footer_note
 from pagecheck import wellformed
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -43,12 +43,13 @@ def convert(f, page, domain, practice, code):
     base = re.sub(r"\n  \.(?:badge|card)\{[^}]*\}", "", base)
     page = MARK.sub("", page)
     page = swap(page, badge(f) + "\n", "", "preview badge")
-    page = swap(page, shared, base, "copy of base.css").replace("../../assets/fonts/", "fonts/")
+    page = swap(page, shared, base, "copy of base.css").replace("../../assets/", "assets/")
     page = page.replace(f"https://samsitepitch.co.uk/demo/{f['slug']}/", url)
     if not practice:
         page = swap(page, '<meta name="robots" content="noindex">\n', "", "noindex tag")
     office = f"Registered in {f.get('registered_in', '[country]')}, company number {f.get('company_number', '[number]')}. Registered office: {f.get('registered_office', '[address]')}."
     page = swap(page, footer_note(f), e(office), "footer note")
+    page = page.replace(STOCK_NOTE, "Some photos are stock pictures.")
     page = re.sub(r"/\* Concept:.*?\*/\n", "", page, flags=re.S)
     page = page.replace("</head>", f'<link rel="canonical" href="{url}">\n' + schema(f, url) + "</head>", 1)
     if code:
@@ -86,9 +87,9 @@ def main():
         shutil.rmtree(out)
     out.mkdir(parents=True)
     (out / "index.html").write_text(page)
-    (out / "fonts").mkdir()
-    for name in set(re.findall(r"fonts/([\w-]+\.woff2)", page)):
-        shutil.copy(ROOT / "assets" / "fonts" / name, out / "fonts")
+    for name in set(re.findall(r"assets/([\w/-]+\.\w+)", page)):  # fonts, site.js, and door or room photos
+        (out / "assets" / name).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(ROOT / "assets" / name, out / "assets" / name)
     for item in demo.iterdir():
         if item.name == "img":
             shutil.copytree(item, out / "img")
