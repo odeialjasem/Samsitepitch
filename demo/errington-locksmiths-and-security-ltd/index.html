@@ -31,7 +31,12 @@ img{display:block;max-width:100%;height:auto}
 .card p{font-size:.95rem}
 .card .row{display:flex;gap:.5rem;margin-top:.9rem}
 .card a{background:var(--brand,#111);color:#fff;padding:.6rem .9rem;border-radius:.25rem;font-weight:600;text-decoration:none;font-size:.9rem}
-.card button{background:none;border:1px solid #cfd5dc;border-radius:.25rem;padding:.6rem .9rem;cursor:pointer;font:inherit;font-size:.9rem}
+.card button{color:inherit;background:none;border:1px solid #cfd5dc;border-radius:.25rem;padding:.6rem .9rem;cursor:pointer;font:inherit;font-size:.9rem}
+.card .visits{margin-top:1rem;padding-top:.9rem;border-top:1px solid #cfd5dc}
+.card .visits p{font-size:.85rem}
+.card .visits a{all:revert;color:inherit;font-weight:600}
+.card .visits button{margin-top:.6rem}
+.open-visits{background:none;border:0;padding:0;min-height:2.75rem;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 
 @media (min-width:48em){
   .callbar{display:none}
@@ -324,13 +329,15 @@ main>.members{border-bottom:1px solid var(--line)}
   <div><p class="logo">Errington Locksmiths</p><p>Milton Keynes</p></div>
   <nav aria-label="Footer"><a href="#work">What we do</a><a href="#help">Locked out?</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
   <div><a href="tel:01908632651">01908 632651</a><a href="mailto:info@erringtonlocksmiths.co.uk">info@erringtonlocksmiths.co.uk</a></div>
-  <p class="small">Errington Locksmiths and Security Limited, company 10999495.<br>Preview made by Sam Site Pitch. Not the official website of Errington Locksmiths and Security Limited. <a href="../../#privacy">Privacy, and how to have this taken down</a>. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+  <p class="small">Errington Locksmiths and Security Limited, company 10999495.<br>Preview made by Sam Site Pitch. Not the official website of Errington Locksmiths and Security Limited. <a href="../../#privacy">Privacy, and how to have this taken down</a>. <button type="button" class="open-visits" aria-controls="pv">Cookies and visits</button>. Photos are stock pictures for this preview. Your own jobs would go here.</p>
 </div></footer>
 <nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01908632651">Call Errington</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
 <button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
 <div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
   <p>This is a preview Sam made for Errington Locksmiths. Like it? Get in touch.</p>
-  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Errington%20Locksmiths">Email Sam</a><button type="button">Close</button></div>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Errington%20Locksmiths">Email Sam</a><button type="button" class="shut">Close</button></div>
+  <div class="visits"><p>No cookies here. I count visits and call or text taps, only to make previews better. <a href="../../#privacy">How it works</a></p>
+  <button type="button" class="nocount">Don't count me</button><p role="status"></p></div>
 </div>
 <script src="../../assets/badge.js" defer></script>
 <script src="../../assets/site.js" defer></script>

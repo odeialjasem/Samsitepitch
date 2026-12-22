@@ -14,16 +14,21 @@ def badge(f):
     return f"""<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
 <div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
   <p>{words}</p>
-  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject={subject}">Email Sam</a><button type="button">Close</button></div>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject={subject}">Email Sam</a><button type="button" class="shut">Close</button></div>
+  <div class="visits"><p>No cookies here. I count visits and call or text taps, only to make previews better. <a href="../../#privacy">How it works</a></p>
+  <button type="button" class="nocount">Don't count me</button><p role="status"></p></div>
 </div>
 <script src="../../assets/badge.js" defer></script>"""
 
 
+VISITS = '<button type="button" class="open-visits" aria-controls="pv">Cookies and visits</button>.'
+
+
 def footer_note(f):
     if f.get("example"):
-        return 'An example made by Sam Site Pitch. Not the official website of a real firm. <a href="../../">See who Sam is</a>. <a href="../../#privacy">Privacy</a>.'
+        return 'An example made by Sam Site Pitch. Not the official website of a real firm. <a href="../../">See who Sam is</a>. <a href="../../#privacy">Privacy</a>. ' + VISITS
     return (f"Preview made by Sam Site Pitch. Not the official website of {e(f['legal_name'])}. "
-            '<a href="../../#privacy">Privacy, and how to have this taken down</a>.')
+            '<a href="../../#privacy">Privacy, and how to have this taken down</a>. ' + VISITS)
 
 
 SKIP_LINK = '<a class="skip" href="#main">Skip to main content</a>'
