@@ -2,7 +2,7 @@
 document.querySelectorAll('form.quote').forEach(form => form.addEventListener('submit', ev => {
   ev.preventDefault();
   const d = new FormData(form);
-  const body = [...d].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n');
+  const body = [...d].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\r\n');
   location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(d.get('Job') + ', ' + (d.get('Postcode') || d.get('Name')))}&body=${encodeURIComponent(body)}`;
 }));
 document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => a.closest('details').open = false));

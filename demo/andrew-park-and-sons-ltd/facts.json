@@ -1,36 +1,30 @@
 {
   "slug": "andrew-park-and-sons-ltd",
   "trade": "Roofers",
-  "work_title": "Roofs, from the ridge to the gutter",
-  "work_text": "Slates, gutters and what's underneath them.",
   "services": [
     [
-      "Repairs",
-      "Slipped tiles, cracked slates and leaks tracked down.",
-      "tiles",
-      [
-        "A photo from the ground helps"
-      ]
+      "Roofs",
+      "Repairs, re-slating and new roofs.",
+      "roofers",
+      []
     ],
     [
-      "New roofs",
-      "The old one off and a new one on.",
+      "Slates and tiles",
+      "Slipped, cracked or missing.",
       "slate",
       [
-        "Tiles or slates"
+        "A photo from the ground helps"
       ]
     ],
     [
       "Gutters",
       "Cleared, repaired or replaced.",
       "gutter",
-      [
-        "Leaking joins too"
-      ]
+      []
     ],
     [
       "Fascias and soffits",
-      "The boards along the edge of the roof.",
+      "The boards along the edge of the roof, in uPVC.",
       "fascia",
       [
         "Often done with the gutters"
@@ -38,68 +32,29 @@
     ],
     [
       "Metal cladding",
-      "For walls and roofs on homes and other buildings.",
+      "For walls and roofs.",
       "clad",
-      [
-        "Ask about sheds and workshops"
-      ]
+      []
     ],
     [
-      "Joinery and plastering",
-      "The inside put right after the outside's been fixed.",
-      "inside",
-      [
-        "No second firm to find"
-      ]
+      "Plastering",
+      "The ceiling put right after the leak.",
+      "ceiling",
+      []
     ]
   ],
-  "explain": {
-    "title": "Water coming in?",
-    "text": "Three things to do before anyone gets there.",
-    "items": [
-      [
-        "Move what matters",
-        "Then put a bucket under the drip."
-      ],
-      [
-        "Look in the loft, if it's safe",
-        "The leak's often higher up than the stain on the ceiling."
-      ],
-      [
-        "Stay off the roof",
-        "Take a photo from the ground instead."
-      ]
-    ]
-  },
-  "advice": "Not sure which bit it is? Ring and describe it.",
   "topics": [
-    "Leak",
-    "New roof",
-    "Chimney or lead",
+    "A leak",
+    "Slates or tiles",
+    "A new roof",
     "Gutters",
     "Fascias and soffits",
-    "Something else"
+    "Plastering or joinery"
   ],
   "form_hint": "What have you noticed?",
   "ask_title": "Tell us about the roof",
-  "ask_text": "Where it's coming in, and how long it's been doing it.",
-  "spots": [
-    "tiles",
-    "slate",
-    "chimney",
-    "gutter",
-    "fascia"
-  ],
-  "design": "livery",
-  "colours": {
-    "--dark": "#27332b",
-    "--brand": "#27332b",
-    "--signal": "#d9a441",
-    "--concrete": "#f0f1ec",
-    "--ink": "#1f2722",
-    "--wall": "#c9d1d7",
-    "--focus": "#27332b"
-  },
+  "ask_text": "Where it’s coming in, and how long for.",
+  "design": "scene",
   "name": "Andrew Park & Sons",
   "legal_name": "Andrew Park and Sons Limited",
   "first_name": "Andrew Park",
@@ -108,11 +63,7 @@
   "email": "admin@andrewparkandsons.com",
   "base": "Strathaven, South Lanarkshire",
   "headline": "Roofing Strathaven since 1925.",
-  "intro": "Andrew Park & Sons does roofing, guttering, joinery and plastering across Strathaven and South Lanarkshire.",
-  "sign": "Since 1925",
-  "links": {
-    "#help": "Leaking roof?"
-  },
+  "intro": "Slates, gutters and the ceiling underneath. Tap where the trouble is.",
   "areas": [
     "Strathaven",
     "South Lanarkshire"
@@ -121,114 +72,100 @@
   "mobile": false,
   "company_number": "SC021565",
   "photos": {
-    "tiles": {
-      "file": "u-sKiCvM6sPtU.jpg",
-      "alt": "Two roofers working on a slate roof"
+    "hero": {
+      "file": "u-3-O7XTJo9qk.jpg",
+      "alt": "A row of stone cottages with slate roofs",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "slate": {
       "file": "u-t7XtmgozucU.jpg",
-      "alt": "Grey slates on a pitched roof"
-    },
-    "chimney": {
-      "file": "u-82iGblefU9w.jpg",
-      "alt": "A brick chimney with five clay pots"
+      "alt": "Grey slates on a pitched roof",
+      "sizes": "100vw"
     },
     "gutter": {
       "file": "u-kBc9SXXjezA.jpg",
-      "alt": "A gutter along the edge of a tiled roof"
+      "alt": "A gutter running along the edge of a tiled roof",
+      "sizes": "100vw"
     },
-    "fascia": {
-      "file": "u-Mjiz3aXo_sQ.jpg",
-      "alt": "The edge of a roof with a dark gutter"
-    },
-    "explain": {
-      "file": "u-SIsnZPHUzbM.jpg",
-      "alt": "An old copper downpipe on a stone wall"
-    },
-    "hero": {
-      "file": "u-XxsVlMQ_ukc.jpg",
-      "alt": "A row of stone houses with rows of chimney pots"
-    },
-    "street": {
-      "file": "u-Z25_izWJl3U.jpg",
-      "alt": "Stone houses in a Scottish town with hills behind"
+    "ceiling": {
+      "file": "u-Re1O5byZ8bY.jpg",
+      "alt": "Hands spreading plaster with a wide knife",
+      "sizes": "100vw"
     },
     "clad": {
       "file": "u-lhmVFSc0Dag.jpg",
-      "alt": "Ribbed grey metal cladding"
+      "alt": "Ribbed grey metal cladding",
+      "sizes": "100vw"
     },
-    "inside": {
-      "file": "u-Re1O5byZ8bY.jpg",
-      "alt": "Hands spreading plaster with a wide knife"
+    "roofers": {
+      "file": "u-wsY_cS4k-ko.jpg",
+      "alt": "Scaffolding along the edge of a slate roof",
+      "sizes": "100vw"
+    },
+    "fascia": {
+      "file": "u-Mjiz3aXo_sQ.jpg",
+      "alt": "The edge of a roof with a dark gutter",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs behind a stone wall",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-XxsVlMQ_ukc.jpg",
+      "alt": "A row of stone houses with rows of chimney pots",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     }
   },
-  "faqs": [
-    [
-      "Can you fix the ceiling after the leak?",
-      "Yes. We do plastering and joinery as well as the roof."
-    ],
-    [
-      "Do I need a whole new roof?",
-      "Not always. Plenty of leaks come down to a few tiles, a gutter or some lead."
-    ],
-    [
-      "Why's my gutter dripping?",
-      "Usually a blockage or a worn joint. Both can often be put right without a new gutter."
-    ],
-    [
-      "What's a fascia?",
-      "The long flat board the gutter's fixed to. The soffit is the board underneath it."
-    ],
-    [
-      "Can I send a photo?",
-      "Yes, please do. One from the ground is fine."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
-    "score": "4.86",
-    "count": 85,
-    "source": "Buy With Confidence",
-    "url": "https://www.buywithconfidence.gov.uk/profile/andrew-park-sons-ltd/10377/",
-    "short": "Buy With Confidence",
-    "quotes": []
-  },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.86 out of 5",
-      "From 85 reviews"
-    ],
-    [
-      "Since 1925",
-      "In Strathaven"
-    ],
-    [
-      "The Currie family",
-      "Since 1993"
+    "score": "5.0",
+    "count": 4,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Andrew%20Park%20%26%20Sons%20Ltd&query_place_id=ChIJ9cl11BoWiEgR_DrBexvMN14",
+    "short": "Google",
+    "quotes": [
+      [
+        "I had a full re-slating of the roof of my Victorian sandstone property undertaken and am delighted with every aspect of the work carried out. I was extremely impressed by the entire workforce and the process from initial contact to completion of the work was smooth and efficient.",
+        "Kkremember",
+        5
+      ],
+      [
+        "After two completely independent glowing recommendations for Andrew Park we picked them to replace our 170 year old roof. They were absolutely wonderful. A fantastic job, on time, within budget and the team of people were respectful and tidy.",
+        "Stephen H",
+        5
+      ],
+      [
+        "Roof replaced with a great team of workers quickly and cleanly.",
+        "Esther D",
+        5
+      ]
     ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Strathaven, South Lanarkshire"
-  ],
+  },
   "about": {
-    "title": "A hundred years up the same ladders",
+    "title": "A hundred years on",
     "text": [
-      "Andrew Park & Sons was established in 1925. The Currie family has run it since 1993.",
-      "You'll find us at 22 Commercial Road in Strathaven."
+      "You’ll find us at 22 Commercial Road in Strathaven.",
+      "Trading Standards approves us through its Buy With Confidence scheme. The reviews there come from customers."
     ],
     "facts": [
-      "4.86 from 85 Trading Standards reviews",
-      "Established 1925",
-      "Family run",
-      "Roofing, joinery and plastering"
+      [
+        "Since 1925",
+        "Roofing in Strathaven"
+      ],
+      [
+        "The Currie family",
+        "Running it since 1993"
+      ],
+      [
+        "One firm",
+        "Roof, plaster and joinery"
+      ]
     ]
   },
   "claims": [
@@ -243,7 +180,97 @@
     {
       "text": "Active company SC021565",
       "source": "https://find-and-update.company-information.service.gov.uk/company/SC021565"
+    },
+    {
+      "text": "Google: 5 from 4 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Andrew%20Park%20%26%20Sons%20Ltd&query_place_id=ChIJ9cl11BoWiEgR_DrBexvMN14"
     }
   ],
-  "built_at": "2026-12-22T03:03:00"
+  "built_at": "2026-12-22T19:24:27",
+  "summary": "Roofing, guttering, cladding, plastering and joinery in Strathaven, since 1925.",
+  "scene": {
+    "look": "dark",
+    "accent": "#2E7D5B",
+    "fonts": "schibsted",
+    "order": "wide",
+    "tool": {
+      "title": "Where’s the trouble?",
+      "kind": "pick",
+      "options": [
+        [
+          "The roof",
+          "hero",
+          "Look from the street",
+          "A slipped slate shows up well in a photo from the ground. Stay off the ladder."
+        ],
+        [
+          "Slates",
+          "slate",
+          "One, or the lot",
+          "A few slipped slates can be put back. A tired roof can’t be patched for ever."
+        ],
+        [
+          "Gutter",
+          "gutter",
+          "It’s usually a joint",
+          "Or it’s blocked. Both can often be sorted without a new gutter."
+        ],
+        [
+          "The ceiling",
+          "ceiling",
+          "Roof first, then plaster",
+          "We do both, so the stain goes as well as the leak."
+        ]
+      ]
+    },
+    "work": {
+      "title": "The roof, and what’s under it",
+      "lead": "Roofing, guttering, cladding, plastering and joinery, large or small."
+    },
+    "moment": [
+      "moment",
+      "1925",
+      "The year Andrew Park & Sons started. The Currie family took it on in 1993 and still run it."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "There’s a wet patch above the bay window.",
+          "Is it worse when the wind’s from one side?"
+        ],
+        [
+          "Yes, when it’s from the west.",
+          "Then we’ll start with the slates and the lead on that side."
+        ]
+      ],
+      "more": [
+        [
+          "Can an old slate roof be saved?",
+          "Often. If most of the slates are sound, the slipped ones can go back."
+        ],
+        [
+          "What’s a fascia?",
+          "The long flat board the gutter’s fixed to. The soffit is the board underneath it."
+        ],
+        [
+          "Can you fix the ceiling afterwards?",
+          "Yes. We do the plastering and the joinery too."
+        ],
+        [
+          "Are you checked by anyone?",
+          "Yes. Trading Standards approves us through its Buy With Confidence scheme."
+        ]
+      ]
+    },
+    "rating": {
+      "score": "4.86",
+      "count": 85,
+      "source": "Buy With Confidence",
+      "url": "https://www.buywithconfidence.gov.uk/profile/andrew-park-sons-ltd/10377/",
+      "short": "Buy With Confidence"
+    }
+  }
 }

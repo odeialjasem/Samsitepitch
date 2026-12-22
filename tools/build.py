@@ -56,11 +56,15 @@ def place_photos(facts, folder):
     images.run(facts["slug"])
 
 
+OLD_STYLE = set("cores counter eaves frontdoor fuseboard glaze hearth inverter jobsheet livery plan setts signpost swatch".split())
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("facts")
     ap.add_argument("--out")
     ap.add_argument("--allow-repeat", action="store_true")
+    ap.add_argument("--old-style", action="store_true", help="only if O asks for one of the old designs")
     a = ap.parse_args()
     sys.path.insert(0, str(ROOT / "tools"))
     facts = load(a.facts)
@@ -68,6 +72,9 @@ def main():
     errors, _ = check(pathlib.Path(a.facts)) if pathlib.Path(a.facts).name == "facts.json" else ([], [])
     if errors:
         sys.exit("refusing to build:\n  " + "\n  ".join(errors))
+    if not a.old_style and not (ROOT / "demo" / facts["slug"] / "index.html").exists() and facts["design"] in OLD_STYLE:
+        sys.exit(f"'{facts['design']}' is one of the old block-style designs, which O doesn't like. New firms get a page in the style of "
+                 "n-t-building-and-maintenance-limited and darren-bird-construction-ltd: see 'The standard' in CLAUDE.md section 5.")
     if not a.out and not a.allow_repeat:
         check_variety(facts)
     design = importlib.import_module(f"designs.{facts['design']}")

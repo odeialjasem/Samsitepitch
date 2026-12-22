@@ -18,9 +18,13 @@ def rate(f, cls=""):
             f'<a href="{e(r["url"])}" rel="nofollow">{r["count"]} reviews on {e(r["short"])}</a></section>')
 
 
+def number(x):
+    return f'<a href="tel:{x.replace(" ", "")}">{x}</a>' if x.replace(" ", "").isdigit() and len(x) > 9 else e(x)
+
+
 def who(f):
     a = f["about"]
-    facts = "".join(f"<li><b>{e(x)}</b>{e(y)}</li>" for x, y in a["facts"])
+    facts = "".join(f'<li><b>{number(x)}</b>{e(y)}</li>' for x, y in a["facts"])
     return (f'<section class="who in" id="about"><div><h2>{e(a["title"])}</h2></div><div>{"".join(f"<p>{e(p)}</p>" for p in a["text"])}</div>'
             f'<div class="full"><ul>{facts}</ul></div></section>')
 

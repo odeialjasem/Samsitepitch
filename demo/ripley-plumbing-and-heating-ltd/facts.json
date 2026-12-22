@@ -1,14 +1,6 @@
 {
   "slug": "ripley-plumbing-and-heating-ltd",
-  "design": "jobsheet",
-  "colours": {
-    "--brand": "#0c5a58",
-    "--dark": "#07393a",
-    "--stamp": "#d0451b",
-    "--mist": "#ecf4f2",
-    "--focus": "#d0451b",
-    "--ink": "#12282a"
-  },
+  "design": "scene",
   "name": "Ripley Plumbing & Heating",
   "legal_name": "Ripley Plumbing & Heating Limited",
   "first_name": "Ripley",
@@ -18,42 +10,22 @@
   "mobile": true,
   "email": "e-mail@ripleyph.co.uk",
   "base": "Willingdon, Eastbourne",
-  "headline": "282 reviews. Now it's your boiler's turn.",
-  "intro": "Ripley's Gas Safe registered engineers fit, service and fix boilers and plumbing around Eastbourne.",
-  "links": {
-    "#help": "No heating?"
-  },
-  "sheet_note": "Two numbers, same firm",
-  "lines": [
-    [
-      "Ring or text",
-      "07868544408",
-      "07868 544408"
-    ],
-    [
-      "If that's busy",
-      "07980300349",
-      "07980 300349"
-    ]
-  ],
-  "work_title": "Boilers, bathrooms and the pipes between",
-  "work_text": "All from one Eastbourne firm.",
+  "headline": "282 reviews. Now it’s your boiler’s turn.",
+  "intro": "Boilers, heating and plumbing around Eastbourne.",
   "services": [
     [
       "New boilers",
-      "We specialise in fitting them.",
+      "The job we specialise in.",
       "boiler",
       [
-        "Tell us how many radiators you've got"
+        "Tell us how many radiators you’ve got"
       ]
     ],
     [
       "Boiler servicing",
-      "A yearly check, before the cold weather finds the problem for you.",
+      "A yearly check, before the cold finds the problem for you.",
       "service",
-      [
-        "Good to book in the summer"
-      ]
+      []
     ],
     [
       "Landlord certificates",
@@ -67,50 +39,28 @@
       "Bathrooms",
       "New bathrooms and showers.",
       "bath",
-      [
-        "Plumbing done by the same firm"
-      ]
+      []
     ],
     [
       "Plumbing",
       "Leaks, taps, toilets and radiators.",
-      "plumb",
+      "leak",
       [
-        "Stopcock off first if it's bad"
+        "Stopcock off first if it’s bad"
       ]
     ]
   ],
-  "explain": {
-    "title": "No heating?",
-    "text": "Try these first. You might not need us.",
-    "items": [
-      [
-        "Check the pressure",
-        "The dial on most boilers should sit between 1 and 2 bar when it's cold."
-      ],
-      [
-        "Check the timer and thermostat",
-        "Flat batteries in a thermostat catch a lot of people out."
-      ],
-      [
-        "Frozen outside pipe?",
-        "If it's been icy, the plastic pipe outside may have frozen. Warm water, not boiling, can thaw it."
-      ]
-    ]
-  },
-  "advice": "Something else? Ring or text.",
   "topics": [
+    "No heating or hot water",
     "New boiler",
     "Boiler service",
-    "No heating or hot water",
     "Landlord certificate",
     "Bathroom",
-    "Leak",
-    "Something else"
+    "A leak"
   ],
-  "form_hint": "What's it doing?",
-  "ask_title": "Book something in",
-  "ask_text": "If it's urgent, ring instead.",
+  "form_hint": "What’s going on?",
+  "ask_title": "Tell us what it’s doing",
+  "ask_text": "The make of the boiler helps, if you can see it.",
   "areas": [
     "Eastbourne",
     "Willingdon",
@@ -120,64 +70,56 @@
   "company_number": "09192077",
   "photos": {
     "hero": {
-      "file": "u-3_nf1qKJGf4.jpg",
-      "alt": "A hand setting a heating control on the wall"
+      "file": "u-2VCtLsPEaWI.jpg",
+      "alt": "Cat asleep on a warm white radiator",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     },
-    "boiler": {
-      "file": "u-TtN_obfWlGw.jpg",
-      "alt": "Brass fittings, valves and tools on a workbench"
+    "cold": {
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "White column radiator under a window",
+      "sizes": "100vw"
     },
     "service": {
-      "file": "u-Rmu0QRyZFkY.jpg",
-      "alt": "Pliers on a folded towel"
+      "file": "u-7cNw5DZAVkc.jpg",
+      "alt": "Boiler room pipework, valves and a gas meter",
+      "sizes": "100vw"
     },
     "lets": {
-      "file": "u-_UZddLgqz5M.jpg",
-      "alt": "A freshly finished room with a wooden floor"
+      "file": "u-SYdhFwICWJU.jpg",
+      "alt": "Gas meter on a white wall",
+      "sizes": "100vw"
     },
     "bath": {
-      "file": "u-8WG4EXvdM4M.jpg",
-      "alt": "A small white bathroom with a glass shower"
+      "file": "u-ckdoA-tv9uw.jpg",
+      "alt": "Bathroom with a walk-in shower and two basins",
+      "sizes": "100vw"
     },
-    "plumb": {
-      "file": "u-d5yfKfMSk9o.jpg",
-      "alt": "Two basins with brushed taps and arched mirrors"
+    "leak": {
+      "file": "u-c314Gh8dXAo.jpg",
+      "alt": "Plumber fixing the waste pipe under a sink",
+      "sizes": "100vw"
     },
-    "explain": {
-      "file": "u-ihx1LdtnGXw.jpg",
-      "alt": "A white column radiator under a window"
+    "boiler": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
     },
-    "street": {
+    "moment": {
       "file": "u-crpGIXfVgd8.jpg",
-      "alt": "A street of painted houses in a seaside town"
+      "alt": "A street of painted houses in a seaside town",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-l4VElKnNckI.jpg",
+      "alt": "White radiators in a small sitting room",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     }
   },
-  "faqs": [
-    [
-      "Are your engineers Gas Safe registered?",
-      "Yes. You can check any engineer on the Gas Safe Register website, and ask to see their card."
-    ],
-    [
-      "I smell gas. Who do I ring?",
-      "Ring the gas emergency line first, free, on 0800 111 999. Open the windows and don't use any switches."
-    ],
-    [
-      "I'm a landlord. Can you do the gas safety check?",
-      "Yes, we do landlords' gas safety certificates."
-    ],
-    [
-      "My boiler's lost pressure. Is that serious?",
-      "Often not. Many boilers can be topped up with the filling loop, and the manual shows how. If it keeps dropping, ring us."
-    ],
-    [
-      "Do you service boilers?",
-      "Yes, servicing as well as new boilers."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
     "score": "4.97",
     "count": 282,
@@ -186,39 +128,25 @@
     "short": "Buy With Confidence",
     "quotes": []
   },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.97 out of 5",
-      "From 282 reviews"
-    ],
-    [
-      "Gas Safe",
-      "Registered engineers"
-    ],
-    [
-      "Boiler specialists",
-      "Installed and serviced"
-    ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Eastbourne, East Sussex"
-  ],
   "about": {
-    "title": "Eastbourne's own",
+    "title": "Eastbourne’s own",
     "text": [
-      "Ripley Plumbing & Heating is based in Willingdon, Eastbourne.",
-      "282 customers have left reviews with Trading Standards, and they average 4.97 out of 5."
+      "Ripley Plumbing & Heating is based in Willingdon, on the edge of Eastbourne.",
+      "Trading Standards approves us through its Buy With Confidence scheme. The reviews there come from customers."
     ],
     "facts": [
-      "4.97 from 282 Trading Standards reviews",
-      "Gas Safe registered engineers",
-      "Boilers fitted and serviced",
-      "Landlord gas safety certificates"
+      [
+        "Gas Safe",
+        "Registered heating engineers"
+      ],
+      [
+        "Boilers",
+        "Fitted and serviced"
+      ],
+      [
+        "07980 300349",
+        "The second phone, if the first is busy"
+      ]
     ]
   },
   "claims": [
@@ -237,7 +165,90 @@
     {
       "text": "Active company 09192077",
       "source": "https://find-and-update.company-information.service.gov.uk/company/09192077"
+    },
+    {
+      "text": "Specialist boiler installers",
+      "source": "https://www.ripleyph.co.uk/"
     }
   ],
-  "built_at": "2026-12-22T03:03:05"
+  "built_at": "2026-12-22T19:24:56",
+  "summary": "Boilers, servicing, bathrooms and plumbing around Eastbourne, from Gas Safe registered engineers.",
+  "scene": {
+    "look": "light",
+    "accent": "#B4532F",
+    "fonts": "schibsted",
+    "order": "pair",
+    "tool": {
+      "title": "What’s the house doing?",
+      "kind": "pick",
+      "options": [
+        [
+          "All warm",
+          "hero",
+          "Keep it that way",
+          "A yearly service is easier to book before the cold comes."
+        ],
+        [
+          "Stone cold",
+          "cold",
+          "Check the pressure first",
+          "Most boilers want the dial between 1 and 2 bar when they’re cold. Then ring us."
+        ],
+        [
+          "Dripping",
+          "leak",
+          "Turn the water off",
+          "The stopcock’s often under the kitchen sink. Then ring."
+        ],
+        [
+          "It’s a rental",
+          "lets",
+          "Yearly gas safety check",
+          "We do landlords’ gas safety certificates, and the boiler service."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Boilers, bathrooms and the pipes between",
+      "lead": "Gas Safe registered engineers. Fitting boilers is the speciality."
+    },
+    "moment": [
+      "moment",
+      "282",
+      "That’s how many customers have left a review with Trading Standards. The average is 4.97 out of 5."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Two phones, same firm. Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "The radiators are cold but there’s hot water.",
+          "All of them, or just upstairs?"
+        ],
+        [
+          "All of them.",
+          "Have a look at the thermostat batteries while I’m on the phone."
+        ]
+      ],
+      "more": [
+        [
+          "I can smell gas. Who do I ring?",
+          "Not us first. Ring the gas emergency line free on 0800 111 999, open the windows and leave the switches alone."
+        ],
+        [
+          "Are your engineers Gas Safe registered?",
+          "Yes. Ask to see the card, or look them up on the Gas Safe Register."
+        ],
+        [
+          "The boiler keeps losing pressure. Is that bad?",
+          "Once isn’t. If it keeps dropping, there’s a reason, so ring us."
+        ],
+        [
+          "Are you checked by anyone?",
+          "Yes. Trading Standards approves us through its Buy With Confidence scheme."
+        ]
+      ]
+    }
+  }
 }

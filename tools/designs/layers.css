@@ -1,5 +1,5 @@
 /* You go in through the drain cover and down through the drive. Words sit on the quiet part of each photo. */
-:root{--hedge:#22301F;--stone:#3F4345;--block:#B4AFA5;--paper:#F7F7F4;--ink:#1B1D1A;--quiet:#565A54;--deep:#141813;--gt:#F3F5F0;--gq:#CBD0C8;--gut:max(1.25rem,(100vw - 1280px)/2);--d:"Schibsted Grotesk",sans-serif;
+:root{--dark:#22301F;--brand:#22301F;--r:12px;--hedge:#22301F;--stone:#3F4345;--block:#B4AFA5;--paper:#F7F7F4;--ink:#1B1D1A;--quiet:#565A54;--deep:#141813;--gt:#F3F5F0;--gq:#CBD0C8;--gut:max(1.25rem,(100vw - 1280px)/2);--d:"Schibsted Grotesk",sans-serif;
 --glass:linear-gradient(168deg,rgb(84 90 84/.86),rgb(48 54 49/.91) 45%,rgb(34 39 35/.95))}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{font:400 1.125rem/1.6 "Public Sans",sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}

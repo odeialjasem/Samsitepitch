@@ -43,6 +43,17 @@ class Reviews(unittest.TestCase):
     def test_real_reviewers_never_get_a_stock_face(self):
         self.assertNotIn("<img", from_facts(facts([["Good job.", "Peter"]])))
 
+    def test_two_or_more_become_a_button(self):
+        two = from_facts(facts([["Good job.", "Peter"], ["Tidy work, and he swept up after.", "Sue. From Bell's website."]]))
+        self.assertIn('class="rv-open" href="#reviews-all"', two)
+        self.assertIn("Sue, from their website", two)
+        self.assertEqual(two.count('id="reviews"'), 1)
+        self.assertNotIn("rv-open", from_facts(facts([["Good job.", "Peter"]])))
+
+    def test_button_never_cuts_a_comment_short(self):
+        long = "word " * 60
+        self.assertIn("“Short one.”", from_facts(facts([[long, "Peter"], ["Short one.", "Sue"]])))
+
     def test_words_are_escaped(self):
         self.assertNotIn("<script>x", section([{"text": "<script>x</script>", "name": "A"}], "Which?", scripts=False))
 

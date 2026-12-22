@@ -1,5 +1,5 @@
 /* The sky in the photo is the page. The headline sits in it and the chimneys stand up beside the words. */
-:root{--slate:#2B2D30;--brick:#8A4632;--white:#FAFAF8;--stone:#E9E8E4;--ink:#1D1E20;--quiet:#55575B;--gt:#F6F3F1;--gq:#D3CCC8;--gut:max(1.25rem,(100vw - 1280px)/2);
+:root{--dark:#2B2D30;--brand:#8A4632;--r:14px;--slate:#2B2D30;--brick:#8A4632;--white:#FAFAF8;--stone:#E9E8E4;--ink:#1D1E20;--quiet:#55575B;--gt:#F6F3F1;--gq:#D3CCC8;--gut:max(1.25rem,(100vw - 1280px)/2);
 --glass:linear-gradient(168deg,rgb(92 85 82/.87),rgb(58 53 52/.91) 45%,rgb(44 40 40/.95))}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:2rem}
 body{font:400 1.125rem/1.6 "Hanken Grotesk",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}

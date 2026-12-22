@@ -1,41 +1,19 @@
 {
   "slug": "icknield-home-improvements-ltd",
   "trade": "Windows and doors",
-  "work_title": "Windows, doors and what goes round them",
-  "work_text": "One window that won't shut, or the whole house.",
-  "explain": {
-    "title": "Before you get a quote",
-    "text": "Three things worth doing with a cup of tea.",
-    "items": [
-      [
-        "Count them up",
-        "How many windows and doors, and roughly how big."
-      ],
-      [
-        "Stand by each one",
-        "Draughts, mist between the panes, handles that stick. Write down which."
-      ],
-      [
-        "Check the rules",
-        "In a conservation area or a listed building, ask the council before you change the windows."
-      ]
-    ]
-  },
-  "advice": "Not sure if it needs replacing? Ring and ask.",
   "topics": [
-    "New windows",
-    "New front door",
-    "Patio or bifold doors",
-    "Conservatory",
-    "Repair",
-    "Something else"
+    "Windows",
+    "A front door",
+    "Patio doors",
+    "Building work",
+    "More than one"
   ],
-  "form_hint": "How many, and what's wrong with them?",
-  "ask_title": "Ask for a quote",
-  "ask_text": "Rough numbers are fine. We can measure up later.",
+  "form_hint": "What would you change?",
+  "ask_title": "Tell us about the house",
+  "ask_text": "Which room, and which way it faces.",
   "colour_note": "Just a taste. Ask which colours you can have.",
   "reviews_title": "What people say",
-  "design": "frontdoor",
+  "design": "scene",
   "name": "Icknield Home Improvements",
   "legal_name": "Icknield Home Improvements Ltd",
   "first_name": "Icknield",
@@ -43,45 +21,38 @@
   "phone_display": "01582 401617",
   "email": "icknieldhomeimprovements@gmail.com",
   "base": "Luton",
-  "headline": "New windows for Luton homes.",
-  "intro": "Icknield fits windows and doors and does the building work around them. Ring for a chat about yours.",
+  "headline": "New windows. Bigger ones, if you like.",
+  "intro": "Windows, doors and building work in Luton. Tap what you’d change.",
   "services": [
-    [
-      "Windows",
-      "New double glazing for one room or the whole house.",
-      "windows",
-      [
-        "Measured before anything's made"
-      ]
-    ],
-    [
-      "Front doors",
-      "The first thing people see, and the thing that keeps the draught out.",
-      "front",
-      [
-        "Lots of colours to pick from"
-      ]
-    ],
     [
       "Patio doors",
       "More light in the kitchen, and a way out to the garden.",
       "patio",
       [
-        "Sliding or folding, ask which would suit"
+        "Measure the gap before you ring"
       ]
     ],
     [
+      "Windows",
+      "New double glazing for one room or the whole house.",
+      "windows",
+      []
+    ],
+    [
+      "Front doors",
+      "The first thing people see.",
+      "door",
+      []
+    ],
+    [
       "Building work",
-      "Openings made wider, brickwork made good, and home improvements beyond the windows.",
+      "The other half of the job when a window gets bigger.",
       "build",
       [
         "One firm for both halves of the job"
       ]
     ]
   ],
-  "links": {
-    "#about": "About us"
-  },
   "areas": [
     "Luton",
     "Bedfordshire"
@@ -91,57 +62,47 @@
   "mobile": false,
   "company_number": "08112934",
   "photos": {
-    "windows": {
-      "file": "u-VdT0JXy630A.jpg",
-      "alt": "A cottage with a bow window on each side of the door"
-    },
-    "front": {
-      "file": "u-LYdXESrw4dY.jpg",
-      "alt": "A glazed front door set into a brick wall"
+    "hero": {
+      "file": "u-fHYztTcPZvU.jpg",
+      "alt": "A brick house with pale blue windows and front door",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "patio": {
       "file": "u-NwW0XgGjDks.jpg",
-      "alt": "Wide glass doors opening onto a garden"
+      "alt": "Wide glass doors opening onto a garden",
+      "sizes": "100vw"
     },
-    "explain": {
-      "file": "u-Q4UcaP7tR4s.jpg",
-      "alt": "A green panelled front door with brass fittings"
+    "door": {
+      "file": "u-LYdXESrw4dY.jpg",
+      "alt": "A glazed front door with a wreath, set in red brick",
+      "sizes": "100vw"
     },
     "build": {
       "file": "u-i6V6diaf71A.jpg",
-      "alt": "Hands laying a block onto fresh mortar"
+      "alt": "Hands laying a block onto fresh mortar",
+      "sizes": "100vw"
     },
-    "street": {
-      "file": "u-bBdA8WKhPBY.jpg",
-      "alt": "A street of red-brick terraced houses"
+    "windows": {
+      "file": "u-Vl0QaoLmHNE.jpg",
+      "alt": "A brick cottage with white windows and a white front door",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-hQYGBi01P74.jpg",
+      "alt": "Wheelbarrow and rubble outside a house being altered",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "White sash-style windows in a stone cottage",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-v-wkJZ4Dbac.jpg",
+      "alt": "Brick terraced houses with a climber over the doors",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     }
   },
-  "faqs": [
-    [
-      "Can you make a window into a door?",
-      "That's building work as well as fitting, and we do both. Ring and tell us which wall."
-    ],
-    [
-      "Why is there mist between the panes?",
-      "The seal's gone on that glass unit. Ask if the glass can be changed without a new frame."
-    ],
-    [
-      "Do I need planning permission?",
-      "Usually not for replacement windows and doors, unless the building's listed or in some conservation areas."
-    ],
-    [
-      "What's a composite door?",
-      "A front door made of several materials pressed together. It looks like timber, but doesn't need painting."
-    ],
-    [
-      "Do new windows need a certificate?",
-      "Yes. Replacement windows have to meet Building Regulations, so ask any installer what paperwork you'll get."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
     "score": "4.75",
     "count": 65,
@@ -150,38 +111,25 @@
     "short": "Buy With Confidence",
     "quotes": []
   },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.75 out of 5",
-      "From 65 reviews"
-    ],
-    [
-      "Windows and building",
-      "From one firm"
-    ],
-    [
-      "Luton",
-      "Based on Bushmead Road"
-    ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Luton, Bedfordshire"
-  ],
   "about": {
     "title": "A Luton firm for windows and building",
     "text": [
-      "Icknield Home Improvements is based on Bushmead Road in Luton.",
-      "We fit windows and we build, so you don't need one firm to make the hole and another to fill it."
+      "Icknield Home Improvements is on Bushmead Road in Luton.",
+      "Trading Standards approves us through its Buy With Confidence scheme. The reviews there come from customers."
     ],
     "facts": [
-      "4.75 from 65 Trading Standards reviews",
-      "Windows, doors and building work",
-      "Based in Luton"
+      [
+        "Windows and doors",
+        "For one room or the whole house"
+      ],
+      [
+        "Building work",
+        "From the same firm"
+      ],
+      [
+        "Luton",
+        "And around Bedfordshire"
+      ]
     ]
   },
   "claims": [
@@ -195,8 +143,84 @@
     }
   ],
   "door": "grey",
-  "colours": {
-    "--stone": "#e9ebee"
-  },
-  "built_at": "2026-12-22T02:50:46"
+  "built_at": "2026-12-22T19:24:44",
+  "summary": "Windows, doors and building work in Luton and around Bedfordshire.",
+  "scene": {
+    "look": "dark",
+    "accent": "#5F8FA3",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What would you change?",
+      "kind": "pick",
+      "options": [
+        [
+          "The windows",
+          "hero",
+          "One room or every room",
+          "Tell us how many, and which rooms."
+        ],
+        [
+          "The front door",
+          "door",
+          "It keeps the draught out too",
+          "A composite door looks like timber and doesn’t need painting."
+        ],
+        [
+          "Open up the back",
+          "patio",
+          "That’s two trades",
+          "Someone to widen the wall and someone to fit the doors. Here it’s one firm."
+        ],
+        [
+          "The brickwork",
+          "build",
+          "We build as well",
+          "So a bigger window doesn’t mean finding a second firm."
+        ]
+      ]
+    },
+    "work": {
+      "title": "The hole and what goes in it",
+      "lead": "Windows, doors and the building work round them, all from one Luton firm."
+    },
+    "moment": [
+      "moment",
+      "One firm",
+      "Making a window bigger takes a builder and a window fitter. You’d only ring one number."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "Could the dining room window be a door?",
+          "Which way does it face?"
+        ],
+        [
+          "Out to the garden.",
+          "Send us the width. We’d come and look at the wall above it first."
+        ]
+      ],
+      "more": [
+        [
+          "Why is there mist between the panes?",
+          "The seal’s gone on that glass. Ask if the glass can be changed without a new frame."
+        ],
+        [
+          "Do I need planning permission?",
+          "Usually not for new windows and doors. Check first if the house is listed or in a conservation area."
+        ],
+        [
+          "Do new windows need a certificate?",
+          "They have to meet Building Regulations, so ask any installer what paperwork you’ll get."
+        ],
+        [
+          "Are you checked by anyone?",
+          "Yes. Trading Standards approves us through its Buy With Confidence scheme."
+        ]
+      ]
+    }
+  }
 }

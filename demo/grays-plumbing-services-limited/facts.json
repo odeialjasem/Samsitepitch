@@ -1,55 +1,26 @@
 {
   "slug": "grays-plumbing-services-limited",
-  "work_title": "What we do in a bathroom",
-  "work_text": "New suite, new tiles, or the shower that's never been right.",
-  "explain": {
-    "title": "Planning a new bathroom",
-    "text": "Sort these out first and the rest gets easier.",
-    "items": [
-      [
-        "Bath, shower or both?",
-        "Think about who'll use it in ten years, not just now."
-      ],
-      [
-        "Leave the pipes if you can",
-        "Keeping the toilet where it is can save a lot of work."
-      ],
-      [
-        "Plan for no bathroom",
-        "Ask how long you'll be without it, and what'll still work each night."
-      ]
-    ]
-  },
-  "advice": "Got a picture you've saved? Send it over.",
   "topics": [
-    "New bathroom",
-    "Shower",
+    "A new bathroom",
+    "A shower",
     "Tiling",
-    "Leak or repair",
+    "A repair or leak",
     "Something else"
   ],
-  "form_hint": "What's there now, and what would you like?",
-  "ask_title": "Tell us about your bathroom",
-  "ask_text": "A photo and a rough size is plenty.",
-  "design": "glaze",
-  "colours": {
-    "--brand": "#2d4a7a",
-    "--dark": "#1a2c4b",
-    "--joint": "#223a61",
-    "--grout": "#eff0f2",
-    "--focus": "#1a2c4b",
-    "--ink": "#1d232c"
-  },
+  "form_hint": "What’s there now?",
+  "ask_title": "Tell Gary about the job",
+  "ask_text": "For a bathroom, the rough size helps.",
+  "design": "scene",
   "name": "Gray's Plumbing Services",
   "legal_name": "Gray's Plumbing Services Limited",
-  "first_name": "Gray's",
+  "first_name": "Gary",
   "trade": "Plumbing and bathrooms",
   "phone": "01698285421",
   "phone_display": "01698 285421",
   "email": "info@graysplumbingservices.co.uk",
   "base": "Quarter, Hamilton",
-  "headline": "New bathroom, or just a drip?",
-  "intro": "Gray's does plumbing, bathrooms and tiling around Hamilton. Big job or small, start with a phone call.",
+  "headline": "Plumber and tiler. One phone call.",
+  "intro": "Bathrooms, tiling and plumbing around Hamilton.",
   "services": [
     [
       "Bathrooms",
@@ -63,9 +34,7 @@
       "Showers",
       "New showers, or the old one put right.",
       "shower",
-      [
-        "Walk-in or over the bath"
-      ]
+      []
     ],
     [
       "Tiling",
@@ -78,9 +47,9 @@
     [
       "Plumbing repairs",
       "Dripping taps, slow drains and leaks.",
-      "taps",
+      "tap",
       [
-        "Turn the stopcock off first if it's bad"
+        "Stopcock off first if it’s bad"
       ]
     ]
   ],
@@ -94,9 +63,6 @@
       "Wall and floor tiling"
     ]
   },
-  "links": {
-    "#work": "What we do"
-  },
   "areas": [
     "Quarter",
     "Hamilton",
@@ -107,104 +73,109 @@
   "company_number": "SC267409",
   "photos": {
     "hero": {
-      "file": "u-d5yfKfMSk9o.jpg",
-      "alt": "Two basins with brushed taps and arched mirrors"
+      "file": "u-ODU4mXpF-5I.jpg",
+      "alt": "A long grey bathroom with a white bath under the window",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     },
-    "feature": {
-      "file": "u-8WG4EXvdM4M.jpg",
-      "alt": "A small white bathroom with a glass shower"
+    "shower": {
+      "file": "u-a5t48en12Ek.jpg",
+      "alt": "Dark tiled bathroom with a glass shower",
+      "sizes": "100vw"
+    },
+    "tiles": {
+      "file": "u-Ks7telPjAGk.jpg",
+      "alt": "A tiled bathroom with a glass shower",
+      "sizes": "100vw"
+    },
+    "tap": {
+      "file": "u-x5poguT0ra0.jpg",
+      "alt": "Hand under a running copper tap",
+      "sizes": "100vw"
+    },
+    "boiler": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
     },
     "suite": {
       "file": "u-Dk_o7KQyGkI.jpg",
-      "alt": "A bathroom with a freestanding bath and a glass shower"
+      "alt": "Bathroom with a freestanding bath and glass shower",
+      "sizes": "100vw"
     },
-    "tiles": {
-      "file": "u-a5t48en12Ek.jpg",
-      "alt": "A dark tiled bathroom with a glass shower"
+    "moment": {
+      "file": "6868f8d5f9.jpg",
+      "alt": "Copper pipes in an opened wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     },
-    "shower": {
-      "file": "u-VCUbsNJdZpQ.jpg",
-      "alt": "A rainfall shower head on white marble tiles"
+    "talk": {
+      "file": "u-kxuz4YrLxSc.jpg",
+      "alt": "Plumber tightening a fitting under a sink",
+      "sizes": "100vw"
     },
-    "taps": {
-      "file": "u-c314Gh8dXAo.jpg",
-      "alt": "A plumber fixing the waste pipe under a sink"
-    },
-    "explain": {
-      "file": "u-ckdoA-tv9uw.jpg",
-      "alt": "A bathroom with a walk-in shower and two basins"
-    },
-    "street": {
-      "file": "u-3-O7XTJo9qk.jpg",
-      "alt": "A row of stone cottages with slate roofs"
+    "end": {
+      "file": "u-XxsVlMQ_ukc.jpg",
+      "alt": "A row of stone houses with rows of chimney pots",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     }
   },
-  "faqs": [
-    [
-      "There's water coming through. What do I do?",
-      "Turn off the stopcock first. It's often under the kitchen sink. Then ring."
-    ],
-    [
-      "Can you make the bathroom easier to use?",
-      "Ask about a walk-in shower instead of a bath. It's a common change."
-    ],
-    [
-      "Do I have to buy the suite myself?",
-      "Ask us when you ring. If you've already got one in mind, send a picture."
-    ],
-    [
-      "Can the shower go where the bath is?",
-      "Often, yes. The waste pipe is what decides it."
-    ],
-    [
-      "How do I get a price?",
-      "Ring, or send a photo and the rough size. Then we'll come and see it."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
-    "score": "4.87",
-    "count": 35,
-    "source": "Buy With Confidence",
-    "url": "https://www.buywithconfidence.gov.uk/profile/grays-plumbing-services-ltd/10393/",
-    "short": "Buy With Confidence",
-    "quotes": []
-  },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.87 out of 5",
-      "From 35 reviews"
-    ],
-    [
-      "Plumbing and tiling",
-      "From one firm"
-    ],
-    [
-      "Quarter",
-      "Near Hamilton"
+    "score": "5.0",
+    "count": 25,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Gray%27s%20Plumbing%20services&query_place_id=ChIJZ0KvW9YViEgRS4RIIPZ2lCE",
+    "short": "Google",
+    "quotes": [
+      [
+        "they managed to create a beautiful bathroom in a very small space! Excellent workmanship and communication throughout, nothing was a bother to them.",
+        "William C",
+        5
+      ],
+      [
+        "They made a great job tidied up every night gave us a few ideas what we could do were here every day on time would certainly use them again",
+        "Richard M",
+        5
+      ],
+      [
+        "Before any work began, Gary took the time to sketch out different bathroom layouts and walk us through several configurations that would best suit our needs.",
+        "Jamie B",
+        5
+      ],
+      [
+        "Communication was excellent throughout too - we always knew what was happening and when.",
+        "Jason T",
+        5
+      ],
+      [
+        "Fantastic job, very neat. Very reasonable price too..",
+        "Ian W",
+        5
+      ],
+      [
+        "Gary arrived when he said he would and took the time to understand the root cause of the issue before recommending a solution.",
+        "John A",
+        5
+      ]
     ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Hamilton, South Lanarkshire"
-  ],
+  },
   "about": {
     "title": "From Quarter, just outside Hamilton",
     "text": [
-      "Gray's Plumbing Services is based on Limekilnburn Road in Quarter.",
-      "We do the plumbing, the bathroom and the tiles."
+      "Gray’s Plumbing Services is on Limekilnburn Road in Quarter.",
+      "Trading Standards approves us through its Buy With Confidence scheme. The reviews there come from customers."
     ],
     "facts": [
-      "4.87 from 35 Trading Standards reviews",
-      "Plumbing, bathrooms and tiling",
-      "Based near Hamilton"
+      [
+        "Plumbing",
+        "Repairs, showers and suites"
+      ],
+      [
+        "Tiling",
+        "Walls and floors"
+      ],
+      [
+        "Hamilton",
+        "And South Lanarkshire"
+      ]
     ]
   },
   "claims": [
@@ -215,7 +186,97 @@
     {
       "text": "Active company SC267409",
       "source": "https://find-and-update.company-information.service.gov.uk/company/SC267409"
+    },
+    {
+      "text": "Google: 5 from 25 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Gray%27s%20Plumbing%20services&query_place_id=ChIJZ0KvW9YViEgRS4RIIPZ2lCE"
     }
   ],
-  "built_at": "2026-12-22T03:03:14"
+  "built_at": "2026-12-22T19:24:40",
+  "summary": "Bathrooms, tiling and plumbing repairs around Hamilton, from one firm.",
+  "scene": {
+    "look": "dark",
+    "accent": "#B8763E",
+    "fonts": "schibsted",
+    "order": "pair",
+    "tool": {
+      "title": "Which one do you need?",
+      "kind": "pick",
+      "options": [
+        [
+          "Both",
+          "hero",
+          "That’s a bathroom",
+          "The pipes and the tiles, from the same firm. Nobody to chase in between."
+        ],
+        [
+          "The tiler",
+          "tiles",
+          "Walls and floors",
+          "Bathrooms and kitchens, splashbacks too."
+        ],
+        [
+          "The plumber",
+          "tap",
+          "Drips, leaks and slow drains",
+          "If it’s bad, turn the stopcock off first. Then ring."
+        ],
+        [
+          "A shower",
+          "shower",
+          "New, or put right",
+          "Walk-in or over the bath."
+        ]
+      ]
+    },
+    "work": {
+      "title": "The pipes and the tiles",
+      "lead": "Most bathrooms need a plumber and a tiler. Here they’re the same firm."
+    },
+    "moment": [
+      "moment",
+      "Pipes first",
+      "They go in behind the wall, and the tiles go on top. It helps when it’s the same firm."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "The bathroom’s tiny. Is it worth doing?",
+          "Usually. How big is it, roughly?"
+        ],
+        [
+          "About two metres by one and a half.",
+          "Ring us with that, and we’ll come and see it."
+        ]
+      ],
+      "more": [
+        [
+          "There’s water coming through. What do I do?",
+          "Stopcock off first. It’s often under the kitchen sink. Then ring."
+        ],
+        [
+          "Can the shower go where the bath is?",
+          "Often, yes. The waste pipe is what decides it."
+        ],
+        [
+          "Do I need a separate tiler?",
+          "No. We do the tiling as well as the plumbing."
+        ],
+        [
+          "Are you checked by anyone?",
+          "Yes. Trading Standards approves us through its Buy With Confidence scheme."
+        ]
+      ]
+    },
+    "rating": {
+      "score": "4.87",
+      "count": 35,
+      "source": "Buy With Confidence",
+      "url": "https://www.buywithconfidence.gov.uk/profile/grays-plumbing-services-ltd/10393/",
+      "short": "Buy With Confidence"
+    }
+  }
 }

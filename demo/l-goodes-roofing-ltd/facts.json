@@ -1,39 +1,33 @@
 {
   "slug": "l-goodes-roofing-ltd",
   "trade": "Roofers",
-  "work_title": "Roofs, from the ridge to the gutter",
-  "work_text": "Tap a part of the roof above, or have a look here.",
   "services": [
     [
       "Repairs",
       "Slipped tiles, cracked slates and leaks tracked down.",
-      "tiles",
-      [
-        "A photo from the ground helps"
-      ]
-    ],
-    [
-      "New roofs",
-      "The old one off and a new one on.",
       "slate",
       [
-        "Tiles or slates"
+        "A photo from the ground helps"
       ]
     ],
     [
       "Chimneys and lead",
       "Pointing, pots and the flashing round the stack.",
       "chimney",
-      [
-        "A common place for leaks"
-      ]
+      []
     ],
     [
       "Gutters",
       "Cleared, repaired or replaced.",
       "gutter",
+      []
+    ],
+    [
+      "New roofs",
+      "The old one off and a new one on.",
+      "roofers",
       [
-        "Leaking joins too"
+        "Tiles or slates"
       ]
     ],
     [
@@ -45,86 +39,28 @@
       ]
     ]
   ],
-  "explain": {
-    "title": "Water coming in?",
-    "text": "Three things to do before anyone gets there.",
-    "items": [
-      [
-        "Move what matters",
-        "Then put a bucket under the drip."
-      ],
-      [
-        "Look in the loft, if it's safe",
-        "The leak's often higher up than the stain on the ceiling."
-      ],
-      [
-        "Stay off the roof",
-        "Take a photo from the ground instead."
-      ]
-    ]
-  },
-  "advice": "Not sure which bit it is? Ring and describe it.",
   "topics": [
-    "Leak",
-    "New roof",
-    "Chimney or lead",
-    "Gutters",
-    "Fascias and soffits",
+    "A leak",
+    "Slipped tiles",
+    "Chimney",
+    "Gutter",
+    "A new roof",
     "Something else"
   ],
   "form_hint": "What have you noticed?",
-  "ask_title": "Tell us about the roof",
-  "ask_text": "Where it's coming in, and how long it's been doing it.",
-  "spots": [
-    "tiles",
-    "slate",
-    "chimney",
-    "gutter",
-    "fascia"
-  ],
-  "design": "eaves",
-  "colours": {
-    "--brand": "#7a3b1d",
-    "--dark": "#33261f",
-    "--sky": "#dfe7e2",
-    "--focus": "#33261f"
-  },
+  "ask_title": "Tell Lee about the roof",
+  "ask_text": "Where it’s coming in, and how long for.",
+  "design": "scene",
   "name": "L Goodes Roofing",
   "legal_name": "L Goodes Roofing Limited",
-  "first_name": "L Goodes",
+  "first_name": "Lee",
   "phone": "07754400351",
   "phone_display": "07754 400351",
   "mobile": true,
   "email": "lgoodesroofing@gmail.com",
   "base": "Alton, Hampshire",
-  "headline": "Alton roofer. Tap what's wrong.",
-  "intro": "L Goodes Roofing looks after roofs in and around Alton. Text a photo of yours, or just ring.",
-  "taps": [
-    [
-      "chimney",
-      "Chimney",
-      24,
-      25
-    ],
-    [
-      "tiles",
-      "Tiles",
-      42,
-      48
-    ],
-    [
-      "gutter",
-      "Gutter",
-      66,
-      66
-    ],
-    [
-      "fascia",
-      "Fascia",
-      60,
-      83
-    ]
-  ],
+  "headline": "Alton roofer. Tap what’s leaking.",
+  "intro": "Roofs, chimneys and gutters around Alton. Text a photo of yours, or just ring.",
   "areas": [
     "Alton",
     "Hampshire"
@@ -132,101 +68,85 @@
   "area_note": "Based in Alton. Ring if you're not sure we reach you.",
   "company_number": "11483998",
   "photos": {
-    "tiles": {
-      "file": "u-sKiCvM6sPtU.jpg",
-      "alt": "Two roofers working on a slate roof"
-    },
-    "slate": {
-      "file": "u-t7XtmgozucU.jpg",
-      "alt": "Grey slates on a pitched roof"
+    "hero": {
+      "file": "u-W9_OfuYmF4E.jpg",
+      "alt": "Brick houses with tiled roofs, chimneys and white windows",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "chimney": {
       "file": "u-82iGblefU9w.jpg",
-      "alt": "A brick chimney with five clay pots"
+      "alt": "A brick chimney with five clay pots",
+      "sizes": "100vw"
     },
     "gutter": {
       "file": "u-kBc9SXXjezA.jpg",
-      "alt": "A gutter along the edge of a tiled roof"
+      "alt": "A gutter running along the edge of a tiled roof",
+      "sizes": "100vw"
     },
     "fascia": {
       "file": "u-Mjiz3aXo_sQ.jpg",
-      "alt": "The edge of a roof with a dark gutter"
+      "alt": "The edge of a roof with a dark gutter",
+      "sizes": "100vw"
     },
-    "explain": {
-      "file": "u-SIsnZPHUzbM.jpg",
-      "alt": "An old copper downpipe on a stone wall"
+    "slate": {
+      "file": "u-t7XtmgozucU.jpg",
+      "alt": "Grey slates on a pitched roof",
+      "sizes": "100vw"
     },
-    "hero": {
+    "roofers": {
+      "file": "u-OnwxQNEbPco.jpg",
+      "alt": "Two roofers passing tiles on a half-finished roof",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-iJjMzdVa5EE.jpg",
+      "alt": "A tiled roof with dormer windows and tall chimneys",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-Mb_r0CIDFh8.jpg",
+      "alt": "House with scaffolding all round it",
+      "sizes": "100vw"
+    },
+    "end": {
       "file": "u-dVwW8RunvUk.jpg",
-      "alt": "A brick house with tiled roofs and tall chimneys"
-    },
-    "street": {
-      "file": "u-Ohac9uCXB8g.jpg",
-      "alt": "Brick cottages with climbing plants"
+      "alt": "A brick house with tiled roofs and tall chimneys",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     }
   },
-  "faqs": [
-    [
-      "Do I need a whole new roof?",
-      "Not always. Plenty of leaks come down to a few tiles, a gutter or some lead."
-    ],
-    [
-      "Why's my gutter dripping?",
-      "Usually a blockage or a worn joint. Both can often be put right without a new gutter."
-    ],
-    [
-      "What's a fascia?",
-      "The long flat board the gutter's fixed to. The soffit is the board underneath it."
-    ],
-    [
-      "Can I send a photo?",
-      "Yes, please do. One from the ground is fine."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
-    "score": "4.96",
-    "count": 25,
-    "source": "Buy With Confidence",
-    "url": "https://www.buywithconfidence.gov.uk/profile/l-goodes-roofing-limited/31031/",
-    "short": "Buy With Confidence",
-    "quotes": []
-  },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.96 out of 5",
-      "From 25 reviews"
-    ],
-    [
-      "Text a photo",
-      "07754 400351"
-    ],
-    [
-      "Alton",
-      "Hampshire"
+    "score": "5.0",
+    "count": 2,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=L%20Goodes%20Roofing%20Limited&query_place_id=ChIJoWbkg907dEgREzCsRUJ7KEc",
+    "short": "Google",
+    "quotes": [
+      [
+        "Lee was excellent from start to finish. Incredibly polite and friendly, has done a great job on our roof and has gone above and beyond with our needs and issues.",
+        "Matt B",
+        5
+      ]
     ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Alton, Hampshire"
-  ],
+  },
   "about": {
     "title": "A local roofer in Alton",
     "text": [
-      "L Goodes Roofing is based on Victoria Road in Alton.",
-      "You can ring or text the same number. A photo from the ground is often enough to start with."
+      "L Goodes Roofing is on Victoria Road in Alton.",
+      "Trading Standards approves us through its Buy With Confidence scheme. The reviews there come from customers."
     ],
     "facts": [
-      "4.96 from 25 Trading Standards reviews",
-      "Based in Alton",
-      "Ring or text"
+      [
+        "Ring or text",
+        "The same number does both"
+      ],
+      [
+        "Alton",
+        "And around Hampshire"
+      ],
+      [
+        "Since 2018",
+        "When the company started"
+      ]
     ]
   },
   "claims": [
@@ -237,7 +157,107 @@
     {
       "text": "Active company 11483998",
       "source": "https://find-and-update.company-information.service.gov.uk/company/11483998"
+    },
+    {
+      "text": "Company incorporated 2018",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/11483998"
+    },
+    {
+      "text": "Google: 5 from 2 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=L%20Goodes%20Roofing%20Limited&query_place_id=ChIJoWbkg907dEgREzCsRUJ7KEc"
     }
   ],
-  "built_at": "2026-12-22T03:03:36"
+  "built_at": "2026-12-22T19:24:48",
+  "summary": "Roof repairs, chimneys, gutters and new roofs in and around Alton.",
+  "scene": {
+    "look": "dark",
+    "accent": "#C0562F",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Tap the part that’s leaking",
+      "kind": "pick",
+      "options": [
+        [
+          "Tiles",
+          "hero",
+          "Often just a few",
+          "Tiles slip one at a time. A photo from the ground shows a lot."
+        ],
+        [
+          "Chimney",
+          "chimney",
+          "A common place for leaks",
+          "Look for damp on the wall below it. It might be the lead or the pointing."
+        ],
+        [
+          "Gutter",
+          "gutter",
+          "Blocked, or a worn joint",
+          "If it drips in one spot, it’s usually the joint."
+        ],
+        [
+          "Edge of the roof",
+          "fascia",
+          "Fascias and soffits",
+          "The boards the gutter’s fixed to. Peeling or soft ones need a look."
+        ],
+        [
+          "No idea",
+          "slate",
+          "Send a photo",
+          "Stand in the road and get the whole roof in. Then ring or text."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Roofs, from the ridge to the gutter",
+      "lead": "You can ring or text the same number, and send a photo with it."
+    },
+    "moment": [
+      "moment",
+      "Look up",
+      "Once after a storm is enough. Stay on the ground and take a photo of anything that’s moved."
+    ],
+    "talk": {
+      "title": "How a text might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "There’s a brown ring on the bedroom ceiling.",
+          "Got a photo of the roof above it?"
+        ],
+        [
+          "Just sent it.",
+          "Two tiles have slipped, left of the chimney. That could be your ring."
+        ]
+      ],
+      "more": [
+        [
+          "Do I need a whole new roof?",
+          "Not always. Plenty of leaks come down to a few tiles, a gutter or some lead."
+        ],
+        [
+          "It’s coming in now. What do I do?",
+          "Move what matters and put a bucket under it. Don’t go up on the roof."
+        ],
+        [
+          "What’s a soffit?",
+          "The board under the edge of the roof. The fascia is the one the gutter’s fixed to."
+        ],
+        [
+          "Are you checked by anyone?",
+          "Yes. Trading Standards approves us through its Buy With Confidence scheme."
+        ]
+      ]
+    },
+    "rating": {
+      "score": "4.96",
+      "count": 25,
+      "source": "Buy With Confidence",
+      "url": "https://www.buywithconfidence.gov.uk/profile/l-goodes-roofing-limited/31031/",
+      "short": "Buy With Confidence"
+    }
+  }
 }

@@ -1,201 +1,176 @@
 {
   "slug": "brampton-electrical-services-ltd",
   "trade": "Electricians",
-  "work_title": "Electrical work around the house",
-  "work_text": "From one dead socket to a full rewire.",
   "services": [
     [
       "Fuse boards",
       "Old boards swapped for modern ones.",
       "board",
+      []
+    ],
+    [
+      "Fault finding",
+      "When something keeps tripping and you can’t work out why.",
+      "test",
       [
-        "Labelled, so you know what's what"
+        "Tell us what was on at the time"
       ]
     ],
     [
       "Rewires",
       "New cables for tired old ones.",
-      "rewire",
+      "cable",
       [
         "Best done before you decorate"
-      ]
-    ],
-    [
-      "Lights",
-      "Ceiling lights, spotlights and outdoor lights.",
-      "lights",
-      [
-        "Indoors and out"
       ]
     ],
     [
       "Sockets and switches",
       "Moved, added or repaired.",
       "sockets",
-      [
-        "No more trailing extension leads"
-      ]
+      []
     ],
     [
-      "Fault finding",
-      "When something keeps tripping and you can't work out why.",
-      "fault",
-      [
-        "Tell us what was on at the time"
-      ]
+      "Lights",
+      "Ceiling lights, spotlights and outdoor lights.",
+      null,
+      []
     ]
   ],
-  "explain": {
-    "title": "Everything's gone off",
-    "text": "Try this before you ring. It's often one appliance.",
-    "items": [
-      [
-        "Look at the board",
-        "See which switch has dropped."
-      ],
-      [
-        "Unplug things on that circuit",
-        "Then switch it back on. If it holds, plug things in one at a time."
-      ],
-      [
-        "If it won't stay up, stop",
-        "Leave it off and ring. If anything smells of burning, turn the main switch off."
-      ]
-    ]
-  },
-  "advice": "Something odd? Ring and describe it.",
   "topics": [
-    "Fuse board",
-    "Rewire",
+    "Something keeps tripping",
     "Lights",
     "Sockets",
-    "Something keeps tripping",
+    "Fuse board",
+    "A rewire",
     "Something else"
   ],
-  "form_hint": "What's happening, or what do you want done?",
-  "ask_title": "Tell us what needs doing",
-  "ask_text": "A photo of the fuse board helps too.",
-  "design": "fuseboard",
-  "colours": {
-    "--red": "#c9501c",
-    "--brand": "#a83d10",
-    "--plaster": "#e6e6df"
-  },
+  "form_hint": "What’s going on?",
+  "ask_title": "Tell Jonathan what’s wrong",
+  "ask_text": "What was on when it happened?",
+  "design": "scene",
   "name": "Brampton Electrical Services",
   "legal_name": "Brampton Electrical Services Limited",
-  "first_name": "Brampton",
+  "first_name": "Jonathan",
   "phone": "01604881068",
   "phone_display": "01604 881068",
   "email": "info@bramptonelectricalservicesltd.co.uk",
   "base": "Brixworth, Northamptonshire",
-  "headline": "Brixworth electricians with 112 reviews.",
-  "intro": "Pick the job on the board, or press the big switch and it rings us.",
+  "headline": "Keeps tripping? Ring Jonathan.",
+  "intro": "An electrician in Brixworth. Tap what’s wrong.",
   "areas": [
     "Brixworth",
     "Northampton",
     "Northamptonshire"
   ],
   "area_note": "Based in Brixworth. Ring if you're further out.",
-  "links": {
-    "#about": "About us"
-  },
   "mobile": false,
   "company_number": "07364244",
   "photos": {
     "hero": {
-      "file": "u-3JdubjN5xTI.jpg",
-      "alt": "A white kitchen with a long island"
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A kitchen with copper pendant lights",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "board": {
       "file": "u-oj1zW_PNI4k.jpg",
-      "alt": "Breakers and wiring inside an open fuse board"
-    },
-    "rewire": {
-      "file": "u-U3GiK1u5j24.jpg",
-      "alt": "A gloved hand holding cables ready to connect"
-    },
-    "lights": {
-      "file": "u-lGEdX8UjA9k.jpg",
-      "alt": "A kitchen with copper pendant lights"
+      "alt": "Breakers and wiring inside an open fuse board",
+      "sizes": "100vw"
     },
     "sockets": {
-      "file": "u-_2AlIm-F6pw.jpg",
-      "alt": "An electrician wiring a socket on a wall"
+      "file": "u-39Npb2siceI.jpg",
+      "alt": "Electrician fitting a wall switch",
+      "sizes": "100vw"
     },
-    "fault": {
-      "file": "u-Rmu0QRyZFkY.jpg",
-      "alt": "Pliers on a folded towel"
+    "cable": {
+      "file": "u-U3GiK1u5j24.jpg",
+      "alt": "A gloved hand holding cables ready to connect",
+      "sizes": "100vw"
     },
-    "explain": {
+    "test": {
       "file": "u-PkHf7BUWbtk.jpg",
-      "alt": "Testing the wiring inside a fuse board"
+      "alt": "Testing the wiring inside a fuse board",
+      "sizes": "100vw"
     },
-    "street": {
-      "file": "u-v-wkJZ4Dbac.jpg",
-      "alt": "Brick terraced houses with a climber over the doors"
+    "outside": {
+      "file": "u-A0L8U-GTL-8.jpg",
+      "alt": "An electric car charging on a drive",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-K4kSMF4aljk.jpg",
+      "alt": "Honey-coloured stone houses along a village street",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-_2AlIm-F6pw.jpg",
+      "alt": "An electrician wiring a socket on a wall",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-hl28XNw7UEw.jpg",
+      "alt": "Red-brick houses with gutters and white windows",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     }
   },
-  "faqs": [
-    [
-      "Why does my fuse board keep tripping?",
-      "It's doing its job. One faulty appliance is a common cause, so try unplugging things first."
-    ],
-    [
-      "Do I need a rewire?",
-      "Not always. Old wiring can be tested first, so you know what you're dealing with."
-    ],
-    [
-      "Can you add sockets without wrecking the walls?",
-      "It depends on where the cables run. Ask, and we'll talk it through."
-    ],
-    [
-      "Is it worth ringing about one socket?",
-      "Yes, ask."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
-    "score": "4.96",
-    "count": 112,
-    "source": "Buy With Confidence",
-    "url": "https://www.buywithconfidence.gov.uk/profile/brampton-electrical-services-ltd/9426/",
-    "short": "Buy With Confidence",
-    "quotes": []
-  },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.96 out of 5",
-      "From 112 reviews"
-    ],
-    [
-      "Electricians",
-      "For homes"
-    ],
-    [
-      "Brixworth",
-      "Northamptonshire"
+    "score": "5.0",
+    "count": 32,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Brampton%20Electrical%20Services%20Ltd&query_place_id=ChIJSzSzkCAPd0gRYzN-JWa3R6I",
+    "short": "Google",
+    "quotes": [
+      [
+        "Used Jonathan for the first time and glad we did. Identified and fixed an intermittent fault. Great work, very neat and tidy, explained what he did and charged a fair price.",
+        "Mike F",
+        5
+      ],
+      [
+        "He took great care with the jobs he did, used dust sheets to protect our belongings, and tidied up after he had finished.",
+        "Susan M",
+        5
+      ],
+      [
+        "Have used Jonathan's company a few times now and he never disappoints.",
+        "Russ H",
+        5
+      ],
+      [
+        "Really quick response to my initial enquiry and then really flexible on getting the job done quickly!",
+        "Sarah S",
+        5
+      ],
+      [
+        "He was very thorough in both his explanation of the problem and advised the best course of action as for a good price.",
+        "James B",
+        5
+      ],
+      [
+        "He is very friendly, professional and left all areas clean and tidy.",
+        "Steph K",
+        5
+      ]
     ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Brixworth, near Northampton"
-  ],
+  },
   "about": {
     "title": "Based in Brixworth",
     "text": [
-      "Brampton Electrical Services is on Hawthorn Road in Brixworth, a few miles north of Northampton.",
-      "112 customers have left reviews with Trading Standards, and they've rated us 4.96 out of 5."
+      "We’re on Hawthorn Road in Brixworth, a few miles north of Northampton.",
+      "Trading Standards approves us through its Buy With Confidence scheme. The reviews there come from customers."
     ],
     "facts": [
-      "4.96 from 112 Trading Standards reviews",
-      "Based in Brixworth"
+      [
+        "Brixworth",
+        "And around Northampton"
+      ],
+      [
+        "112 reviews",
+        "With Trading Standards"
+      ],
+      [
+        "5.0 on Google",
+        "From 32 reviews"
+      ]
     ]
   },
   "claims": [
@@ -206,7 +181,101 @@
     {
       "text": "Active company 07364244",
       "source": "https://find-and-update.company-information.service.gov.uk/company/07364244"
+    },
+    {
+      "text": "Own site reads: New Website Coming Soon (seen 22 Dec 2026)",
+      "source": "https://www.bramptonelectricalservicesltd.co.uk/"
+    },
+    {
+      "text": "Google: 5 from 32 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Brampton%20Electrical%20Services%20Ltd&query_place_id=ChIJSzSzkCAPd0gRYzN-JWa3R6I"
     }
   ],
-  "built_at": "2026-12-22T03:03:41"
+  "built_at": "2026-12-22T19:24:31",
+  "summary": "Fuse boards, faults, rewires, lights and sockets around Brixworth and Northampton.",
+  "scene": {
+    "look": "light",
+    "accent": "#B06A2C",
+    "fonts": "schibsted",
+    "order": "pair",
+    "tool": {
+      "title": "What’s it doing?",
+      "kind": "pick",
+      "options": [
+        [
+          "Lights",
+          "hero",
+          "New, moved or flickering",
+          "Over the table, over the sink or outside by the door."
+        ],
+        [
+          "Keeps tripping",
+          "board",
+          "It’s doing its job",
+          "Unplug everything, switch it back on, then plug things in one at a time. The one that trips it is the clue."
+        ],
+        [
+          "No sockets",
+          "sockets",
+          "No more extension leads",
+          "Added or moved. Do it before you decorate if you can."
+        ],
+        [
+          "Old wiring",
+          "cable",
+          "Test it first",
+          "You may not need a rewire. A test tells you what you’ve got."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one socket to the whole house",
+      "lead": "If you can’t tell what’s wrong, say what was on when it happened."
+    },
+    "moment": [
+      "moment",
+      "4.96",
+      "The average from 112 customers who’ve left a review with Trading Standards."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "You don’t need the right words. Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "The kitchen sockets keep going off.",
+          "Is anything always on when it happens?"
+        ],
+        [
+          "The kettle and the dishwasher.",
+          "Leave the dishwasher unplugged and see if it holds. Then ring me back."
+        ]
+      ],
+      "more": [
+        [
+          "Is it worth ringing about one socket?",
+          "Yes. Ask."
+        ],
+        [
+          "Do I need a rewire?",
+          "Not always. Old wiring can be tested first, so you know what you’re dealing with."
+        ],
+        [
+          "Can you add sockets without wrecking the walls?",
+          "It depends where the cables run. We’ll talk it through."
+        ],
+        [
+          "Are you checked by anyone?",
+          "Yes. Trading Standards approves us through its Buy With Confidence scheme."
+        ]
+      ]
+    },
+    "rating": {
+      "score": "4.96",
+      "count": 112,
+      "source": "Buy With Confidence",
+      "url": "https://www.buywithconfidence.gov.uk/profile/brampton-electrical-services-ltd/9426/",
+      "short": "Buy With Confidence"
+    }
+  }
 }
