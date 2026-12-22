@@ -9,6 +9,7 @@ GitHub Pages repo for samsitepitch.co.uk. Every demo is a preview built for a UK
 4. `python3 tools/images.py <slug>` if the page has photos (WebP, sizes, deletes unused).
 5. `python3 tools/qa.py <slug> --shots <dir>` and look at the 390 and 1440 screenshots.
 6. Email: `SAM_MOBILE=... python3 tools/write_email.py <slug> --angle trust|searcher|own-words`, then `python3 tools/lint_email.py <drafts.json>`. Zero errors before O sees it.
+7. **Clear it to send:** `python3 tools/send_checks.py <drafts.json> <slug>` runs every website and email check, plus whether the badge covers a call link. Add its output as new rows in the n8n table `send_checks`. n8n emails a firm only if the live page and email are exactly the ones that passed, so run it again after changing the page, `assets/badge.js` or the wording.
 
 ## Rules
 - Never edit a generated page by hand: change `facts.json` or the design, then rebuild.

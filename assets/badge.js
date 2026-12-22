@@ -19,5 +19,27 @@
       show(); s.textContent = off() ? "Done. This browser won't be counted from now on." : 'Done. Visits are counted again.';
     };
     addEventListener('keydown', e => e.key === 'Escape' && !c.hidden && t(false));
+    // When the page opens, sit on the side that hides least. A phone number or call button counts far more than other words.
+    const hit = (x, y, w, h, r) => Math.max(0, Math.min(x + w, r.right) - Math.max(x, r.left)) * Math.max(0, Math.min(y + h, r.bottom) - Math.max(y, r.top));
+    const place = () => {
+      b.style.left = b.style.right = b.style.bottom = '';
+      if (scrollY > 40 || getComputedStyle(b).position !== 'fixed') return;
+      const { left, top, width: w, height: h } = b.getBoundingClientRect(), rects = [], width = document.documentElement.clientWidth;
+      for (const el of document.querySelectorAll('main :is(a,button,label,h1,h2,h3,p,li)')) {
+        const link = el.matches('a,button,label'), range = document.createRange();
+        range.selectNodeContents(el);
+        const weight = el.matches('a[href^="tel:"]') ? 1000 : link ? 10 : el.matches('h1,h2,h3') ? 5 : 1;
+        for (const r of link ? [el.getBoundingClientRect()] : range.getClientRects()) if (r.bottom > 0 && r.top < innerHeight) rects.push([r, weight]);
+      }
+      const cost = (x, y) => rects.reduce((sum, [r, weight]) => sum + hit(x, y, w, h, r) * weight, 0);
+      const spots = [0, 60, 120, 180].flatMap(up => [[left, up], [width - left - w, up]]);
+      const best = spots.reduce((a, s) => cost(s[0], top - s[1]) + s[1] < cost(a[0], top - a[1]) + a[1] ? s : a);
+      if (best[0] !== left) { b.style.left = 'auto'; b.style.right = left + 'px'; }
+      if (best[1]) b.style.bottom = innerHeight - top - h + best[1] + 'px';
+    };
+    place();
+    addEventListener('load', place);
+    addEventListener('resize', place);
+    document.fonts?.ready.then(place);
   }
 }
