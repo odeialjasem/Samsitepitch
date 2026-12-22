@@ -1,0 +1,274 @@
+{
+  "slug": "avon-door-and-lock-company-ltd",
+  "design": "jobsheet",
+  "colours": {
+    "--brand": "#23424f",
+    "--dark": "#152a33",
+    "--stamp": "#d2571b",
+    "--mist": "#edf2f3",
+    "--focus": "#d2571b",
+    "--ink": "#17242a"
+  },
+  "name": "Avon Door & Lock",
+  "legal_name": "Avon Door & Lock Company Limited",
+  "company_number": "05309263",
+  "first_name": "Avon",
+  "trade": "Garage doors",
+  "phone": "01761416544",
+  "phone_display": "01761 416544",
+  "mobile": false,
+  "email": "office@avondoorlock.co.uk",
+  "base": "Paulton, Somerset",
+  "topline": [
+    "Garage doors since 1982",
+    "Somerset, Bath and Bristol"
+  ],
+  "headline": "Garage door stuck, or just had its day?",
+  "intro": "We supply, fit, repair and automate garage doors across Somerset, Bath and Bristol. We've done it since 1982.",
+  "sheet_note": "Ring your nearest number",
+  "lines": [
+    [
+      "Paulton, head office",
+      "01761416544",
+      "01761 416544"
+    ],
+    [
+      "Bath",
+      "01225738866",
+      "01225 738866"
+    ],
+    [
+      "Bristol",
+      "01179000666",
+      "0117 900 0666"
+    ]
+  ],
+  "photos": {
+    "hero": {
+      "file": "u-0lilRm0AWKI.jpg",
+      "alt": "A bright yellow garage door and front door on a grey house"
+    },
+    "roller": {
+      "file": "u-aMp8VAoiU8Q.jpg",
+      "alt": "A dark grey roller door"
+    },
+    "upover": {
+      "file": "u-a0fFOvWPqQU.jpg",
+      "alt": "A white panelled garage door in a stone house"
+    },
+    "sectional": {
+      "file": "u-nTzln3Hf4Fw.jpg",
+      "alt": "A garage with a timber door in wide panels"
+    },
+    "side": {
+      "file": "u-efVBT6n2_yc.jpg",
+      "alt": "Red double doors in a brick building"
+    },
+    "auto": {
+      "file": "u-A0L8U-GTL-8.jpg",
+      "alt": "A car on a drive outside a house"
+    },
+    "repair": {
+      "file": "u-Rmu0QRyZFkY.jpg",
+      "alt": "Pliers on a folded towel"
+    },
+    "explain": {
+      "file": "u-kkF8FRnpDVA.jpg",
+      "alt": "A pink sectional garage door"
+    },
+    "street": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "A stone cottage with white windows"
+    }
+  },
+  "members": [
+    [
+      "Since 1982",
+      "Garage door specialists"
+    ],
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "Our own fitters",
+      "Directly employed"
+    ],
+    [
+      "Free quotes",
+      "No obligation"
+    ]
+  ],
+  "work_title": "Which sort of door?",
+  "work_text": "New doors, and repairs to the one you've got.",
+  "services": [
+    [
+      "Roller doors",
+      "Rolls up inside the top of the opening, so you keep the full drive-through height.",
+      "roller",
+      [
+        "Good for taller cars"
+      ]
+    ],
+    [
+      "Up and over doors",
+      "The classic. One panel that swings up under the roof.",
+      "upover",
+      [
+        "Springs and cables repaired too"
+      ]
+    ],
+    [
+      "Sectional doors",
+      "Horizontal panels that slide up and back into the garage.",
+      "sectional",
+      [
+        "You can park right up to it"
+      ]
+    ],
+    [
+      "Side-hinged doors",
+      "Opens like a pair of ordinary doors.",
+      "side",
+      [
+        "Handy if you use the garage as a workshop"
+      ]
+    ],
+    [
+      "Automatic openers",
+      "Added to a new door, or to many existing ones.",
+      "auto",
+      [
+        "No more getting out in the rain"
+      ]
+    ],
+    [
+      "Repairs, servicing and spares",
+      "For doors that stick, drop or won't shut.",
+      "repair",
+      [
+        "Parts for DIY too"
+      ]
+    ]
+  ],
+  "reviews": {
+    "score": "4.96",
+    "count": 169,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/avon-door-lock-company-ltd/6324/",
+    "short": "Buy With Confidence",
+    "quotes": [
+      [
+        "I am very pleased with the new doors; also impressed with how courteous and thoughtful the fitters were",
+        "Mrs Crofts, Radstock"
+      ],
+      [
+        "The new garage door you fitted is of excellent quality and the same applies to your fitters.",
+        "Dr Rose, Warminster"
+      ],
+      [
+        "It is a rare pleasure to encounter such a friendly & capable service.",
+        "R Burton, Bath"
+      ]
+    ]
+  },
+  "explain": {
+    "title": "Door won't move?",
+    "text": "Some of these are safe to check. One isn't.",
+    "items": [
+      [
+        "Is it locked?",
+        "It sounds daft, but the manual lock catches people out, especially on an automatic door."
+      ],
+      [
+        "Has it lost power?",
+        "Try the switch and the fuse. Most openers have a manual release for power cuts."
+      ],
+      [
+        "Leave the springs alone",
+        "They're under a lot of tension and can hurt you. If one's snapped, don't try to lift the door. Ring us."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Forty-odd years of garage doors",
+    "text": [
+      "Avon Door & Lock has worked from Somerset since 1982, and garage doors are what we know.",
+      "The people who fit your door work for us directly. We look after homes, businesses, the trade and people doing it themselves."
+    ],
+    "facts": [
+      "4.96 from 169 Trading Standards reviews",
+      "Trained, directly employed fitters",
+      "Homes, trade and commercial",
+      "Free, no-obligation quotes"
+    ]
+  },
+  "advice": "Not sure what you've got? Ring and describe it.",
+  "links": {
+    "#work": "Garage doors",
+    "#help": "Door stuck?"
+  },
+  "faqs": [
+    [
+      "Can you repair my old door?",
+      "Often, yes. We do repairs and maintenance, and we keep spares."
+    ],
+    [
+      "Can my door be made automatic?",
+      "Many can. Tell us the type and we'll say if an opener will work on it."
+    ],
+    [
+      "Which door gives the most height?",
+      "A roller door. It leaves the opening clear for taller cars."
+    ],
+    [
+      "Do you use subcontractors?",
+      "No, our installers are directly employed and trained."
+    ],
+    [
+      "Do you sell parts?",
+      "Yes, spares for people doing their own repairs."
+    ],
+    [
+      "Is the quote free?",
+      "Yes, with no obligation."
+    ]
+  ],
+  "ask_title": "Ask for a quote",
+  "ask_text": "The rough width and height of the opening helps.",
+  "areas": [
+    "Bath",
+    "Bristol",
+    "Radstock",
+    "Midsomer Norton",
+    "Frome",
+    "Wells",
+    "Trowbridge",
+    "Warminster"
+  ],
+  "area_note": "From our unit in Paulton, across Somerset, Bath and Bristol.",
+  "topics": [
+    "New garage door",
+    "Repair",
+    "Automatic opener",
+    "Servicing",
+    "Spares",
+    "Something else"
+  ],
+  "form_hint": "What's the door doing, or what would you like?",
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: locksmiths; rated 4.96 from 169 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/avon-door-lock-company-ltd/6324/"
+    },
+    {
+      "text": "Since 1982, directly employed trained installers, door types, repairs, automation, spares, areas, numbers, free quotes, testimonials",
+      "source": "http://www.avondoorlock.co.uk/"
+    },
+    {
+      "text": "Active company 05309263",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05309263"
+    }
+  ],
+  "built_at": "2026-12-22T01:21:10"
+}

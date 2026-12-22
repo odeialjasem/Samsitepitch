@@ -1,0 +1,298 @@
+{
+  "slug": "need-a-joiner-ltd",
+  "design": "plan",
+  "colours": {
+    "--brand": "#b5541c",
+    "--blue": "#5a3d28",
+    "--dark": "#3a2718",
+    "--trace": "#f5efe7",
+    "--ink": "#2b2019",
+    "--focus": "#2b2019"
+  },
+  "name": "Need a Joiner",
+  "legal_name": "Need a Joiner Limited",
+  "company_number": "SC347945",
+  "first_name": "Mark",
+  "trade": "Joiner",
+  "phone": "01698792291",
+  "phone_display": "01698 792291",
+  "mobile": false,
+  "email": "mark@needajoiner.com",
+  "base": "Stonehouse, South Lanarkshire",
+  "topline": [
+    "Trading Standards approved",
+    "South Lanarkshire and Glasgow"
+  ],
+  "headline": "Which room needs a joiner?",
+  "intro": "Mark Whip is a time-served joiner with over 25 years' experience. He'll bring in the other trades too, so you only ring one number.",
+  "rooms": [
+    [
+      "Kitchen",
+      "Designed, supplied, fitted",
+      "kitchen"
+    ],
+    [
+      "Bedroom",
+      "Fitted wardrobes and furniture",
+      "bedroom"
+    ],
+    [
+      "Bathroom",
+      "And mobility adaptations",
+      "adapt"
+    ],
+    [
+      "Hall and stairs",
+      "Stairs, banisters, doors",
+      "stairs"
+    ],
+    [
+      "Loft or garage",
+      "Converted",
+      "loft"
+    ],
+    [
+      "Outside",
+      "Decking, sheds, porches, cladding",
+      "outside"
+    ]
+  ],
+  "spots": [
+    "kitchen",
+    "bedroom",
+    "stairs",
+    "loft",
+    "outside",
+    "floors"
+  ],
+  "photos": {
+    "kitchen": {
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A kitchen with copper pendant lights"
+    },
+    "bedroom": {
+      "file": "u-LVMi1lJOp7s.jpg",
+      "alt": "A wall of pale fitted wardrobes"
+    },
+    "stairs": {
+      "file": "u-ukA7CLd-LqE.jpg",
+      "alt": "A carpeted staircase with cream spindles"
+    },
+    "loft": {
+      "file": "u-wEcXRsOd0HE.jpg",
+      "alt": "A bright attic room with a window in the gable"
+    },
+    "outside": {
+      "file": "u-WSjAqAe46hI.jpg",
+      "alt": "Oiled wooden decking along the side of a red house"
+    },
+    "floors": {
+      "file": "u-HVjcYmo40nQ.jpg",
+      "alt": "A new wooden floor in an empty white room"
+    },
+    "feature": {
+      "file": "u-Dk_o7KQyGkI.jpg",
+      "alt": "A bathroom with a freestanding bath and a glass shower"
+    },
+    "explain": {
+      "file": "u-v13x0qU4afA.jpg",
+      "alt": "A sunlit joiner's workshop with tools on the benches"
+    },
+    "street": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "A stone cottage with white windows"
+    }
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "Guild of Master Craftsmen",
+      "Member A119517"
+    ],
+    [
+      "Over 25 years",
+      "Time-served joiner"
+    ],
+    [
+      "Free estimates",
+      "All work insured"
+    ]
+  ],
+  "work_title": "From skirting boards to loft rooms",
+  "work_text": "If it's made of wood, or it's next to something that is, ask Mark.",
+  "services": [
+    [
+      "Kitchens",
+      "Designed, supplied and fitted.",
+      "kitchen",
+      [
+        "Tiling and flooring done as well"
+      ]
+    ],
+    [
+      "Bedrooms and fitted furniture",
+      "Wardrobes, storage and furniture made for the space.",
+      "bedroom",
+      [
+        "Themed children's bedrooms too"
+      ]
+    ],
+    [
+      "Stairs, doors and finishings",
+      "Hardwood and softwood stairs, banisters, skirting and coving.",
+      "stairs",
+      [
+        "Doors and windows supplied and hung"
+      ]
+    ],
+    [
+      "Loft and garage conversions",
+      "A new room from space you've already got.",
+      "loft",
+      [
+        "Every trade organised by Mark"
+      ]
+    ],
+    [
+      "Decking, sheds and porches",
+      "Outdoor buildings, canopies and uPVC cladding.",
+      "outside",
+      [
+        "Roofing work too"
+      ]
+    ],
+    [
+      "Floors and tiling",
+      "Laminate, real wood and Karndean, plus wall and floor tiles.",
+      "floors",
+      [
+        "Small repairs welcome"
+      ]
+    ]
+  ],
+  "feature": {
+    "id": "adapt",
+    "link": "Bathrooms",
+    "title": "Bathrooms, and making them easier to use",
+    "text": "Mark fits full bathrooms, and adapts them for people who find the bath or the step difficult.",
+    "points": [
+      "Full bathroom installations",
+      "Mobility adaptations",
+      "Wall and floor tiling"
+    ]
+  },
+  "reviews": {
+    "score": "4.94",
+    "count": 141,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/need-a-joiner-ltd/10402/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "explain": {
+    "title": "Getting a price that's right",
+    "text": "Estimates are free. These help Mark get yours close first time.",
+    "items": [
+      [
+        "Send the size of the room",
+        "Length, width and height, even roughly."
+      ],
+      [
+        "Say what's staying",
+        "Pipes, sockets and doorways make more difference than you'd think."
+      ],
+      [
+        "Tell him if it's insurance work",
+        "He takes that on too, so mention it when you ring."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Mark's a joiner who runs the whole job",
+    "text": [
+      "Need a Joiner is owned and managed by Mark Whip in Stonehouse. Most of the work comes from customers coming back, or telling a neighbour.",
+      "He works with other local trades, so a kitchen or a conversion can go from start to finish without you ringing round."
+    ],
+    "facts": [
+      "4.94 from 141 Trading Standards reviews",
+      "Over 25 years' experience",
+      "All work fully insured",
+      "Insurance work welcome"
+    ]
+  },
+  "advice": "Can't see it? Ring Mark. He's happy to talk it through.",
+  "faqs": [
+    [
+      "Do you charge for estimates?",
+      "No. Mark will come and see you, and there's no charge."
+    ],
+    [
+      "Do I need to find a plumber and electrician?",
+      "No. Mark brings in other local trades and runs the job."
+    ],
+    [
+      "Do you do small repairs?",
+      "Yes, repairs and maintenance as well as bigger jobs."
+    ],
+    [
+      "Which areas do you cover?",
+      "All of South Lanarkshire, Glasgow and the places around them."
+    ],
+    [
+      "Can you make furniture to fit?",
+      "Yes, purpose-built furniture for awkward spaces."
+    ],
+    [
+      "Do you take on insurance work?",
+      "Yes."
+    ]
+  ],
+  "ask_title": "Tell Mark about the job",
+  "ask_text": "A sentence or two is plenty.",
+  "areas": [
+    "Larkhall",
+    "Hamilton",
+    "Strathaven",
+    "Motherwell",
+    "Wishaw",
+    "East Kilbride",
+    "Glasgow"
+  ],
+  "area_note": "Based in Stonehouse, covering all of South Lanarkshire and Glasgow.",
+  "links": {
+    "#work": "Joinery"
+  },
+  "topics": [
+    "Kitchen",
+    "Bedroom or wardrobes",
+    "Bathroom",
+    "Stairs or doors",
+    "Loft or garage conversion",
+    "Decking or shed",
+    "Repairs",
+    "Something else"
+  ],
+  "form_hint": "What needs making, fitting or fixing?",
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: carpenter and joiner, windows, bathrooms, flooring, tiling, roofing; rated 4.94 from 141 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/need-a-joiner-ltd/10402/"
+    },
+    {
+      "text": "Mark Whip, time served, over 25 years, free estimates, insured, insurance work, other trades engaged, areas, Guild of Master Craftsmen A119517",
+      "source": "https://www.needajoiner.com/"
+    },
+    {
+      "text": "Services list",
+      "source": "https://www.needajoiner.com/services.php"
+    },
+    {
+      "text": "Active company SC347945",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/SC347945"
+    }
+  ],
+  "built_at": "2026-12-22T01:21:02"
+}

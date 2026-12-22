@@ -4,18 +4,20 @@
   python3 tools/photos.py pick <tag> [--avoid N]    # least-used photo with that tag
   python3 tools/photos.py search "<query>" [...]    # contact sheets in ~/.cache/unsplash, thumbnails only
   python3 tools/photos.py keep <id> <tag> "<alt>"   # add one searched photo to the library
+  python3 tools/photos.py owed                      # send Unsplash the download calls the hourly limit delayed
 
 Always search, look at the sheet, then keep: never add a photo nobody has looked at.
 
 The key comes from the environment only. Never commit it.
 """
 import env  # noqa: F401  (loads .env)
-import io, json, os, pathlib, re, sys, urllib.parse, urllib.request
+import io, json, os, pathlib, re, sys, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 LIB = pathlib.Path(__file__).resolve().parent.parent / "assets" / "photos"
 MANIFEST = LIB / "manifest.json"
 CACHE = pathlib.Path.home() / ".cache" / "unsplash"
+OWED = pathlib.Path.home() / ".cache" / "unsplash-owed.json"
 
 
 def load():
@@ -59,12 +61,28 @@ def search(query):
     return out
 
 
+def owe(url=None):
+    """Unsplash asks for this call on every photo used. Past the hourly limit, note it and send it later."""
+    todo = json.loads(OWED.read_text()) if OWED.exists() else []
+    todo += [url] if url else []
+    while todo:
+        try:
+            api(todo[0])
+        except urllib.error.HTTPError as ex:
+            if ex.code != 403:
+                raise
+            break
+        todo.pop(0)
+    OWED.write_text(json.dumps(todo))
+    return len(todo)
+
+
 def keep(uid, tag, alt):
     items = load()
     if any(p.get("unsplash_id") == uid for p in items):
         return
     r = json.loads((CACHE / f"{uid}.json").read_text())
-    api(r["links"]["download_location"])  # Unsplash asks for this call on every photo used
+    owe(r["links"]["download_location"])
     name = f"u-{uid}.jpg"
     urllib.request.urlretrieve(r["urls"]["raw"] + "&w=1600&q=72&fm=jpg", LIB / name)
     items.append({"file": name, "alt": alt, "tags": tag.split(","), "source": "Unsplash", "licence": "Unsplash License",
@@ -89,6 +107,8 @@ def main():
         with ThreadPoolExecutor(4) as pool:
             for out in pool.map(search, cmd[1:]):
                 print(out)
+    elif cmd[0] == "owed":
+        print(f"{owe()} download calls still to send")
     elif cmd[0] == "keep":
         keep(*cmd[1:4])
 

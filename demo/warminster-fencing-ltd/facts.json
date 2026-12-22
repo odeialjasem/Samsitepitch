@@ -1,0 +1,269 @@
+{
+  "slug": "warminster-fencing-ltd",
+  "design": "counter",
+  "colours": {
+    "--brand": "#5b3d1f",
+    "--dark": "#3b2713",
+    "--brass": "#f0c65a",
+    "--galv": "#f3efe6",
+    "--ink": "#2a2017",
+    "--focus": "#2a2017"
+  },
+  "name": "Warminster Fencing",
+  "legal_name": "Warminster Fencing Limited",
+  "company_number": "09474581",
+  "first_name": "us",
+  "trade": "Fencing",
+  "phone": "01985217775",
+  "phone_display": "01985 217775",
+  "mobile": false,
+  "email": "sales@warminsterfencing.co.uk",
+  "base": "Warminster",
+  "topline": [
+    "Trading Standards approved",
+    "Warminster, Wiltshire"
+  ],
+  "headline": "Fence down? We'll put up a better one.",
+  "intro": "Warminster Fencing supplies and fits fences and gates for homes and businesses, with over 15 years' experience.",
+  "board": {
+    "title": "Pick your fence",
+    "rows": [
+      [
+        "Close board",
+        "Strong and private"
+      ],
+      [
+        "Feather edge",
+        "Smooth, solid look"
+      ],
+      [
+        "Lap panels",
+        "Quick to replace"
+      ],
+      [
+        "Trellis",
+        "For climbers"
+      ],
+      [
+        "Rustic",
+        "For the country"
+      ],
+      [
+        "Palisade",
+        "For security"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-RXbHwJJR1Tk.jpg",
+      "alt": "Yellow flowers spilling over a wooden fence"
+    },
+    "close": {
+      "file": "u-zL1sJUhNeww.jpg",
+      "alt": "A close-boarded fence under a blue sky"
+    },
+    "panel": {
+      "file": "u-SgNvZ0NowoY.jpg",
+      "alt": "A tall timber fence, new and evenly spaced"
+    },
+    "gate": {
+      "file": "u-RBsD3Lm887g.jpg",
+      "alt": "Tall wooden gates across a paved drive"
+    },
+    "trellis": {
+      "file": "u-pRqefviqxHQ.jpg",
+      "alt": "Climbing plants covering a wooden fence"
+    },
+    "rustic": {
+      "file": "u-Fn0SU9QsLs0.jpg",
+      "alt": "A post-and-rail fence running along a green field"
+    },
+    "secure": {
+      "file": "u-8VEOVHzcSkY.jpg",
+      "alt": "A row of tall wooden pales against the sky"
+    },
+    "explain": {
+      "file": "u-K5j6ougg7Jg.jpg",
+      "alt": "A dark wooden gatepost in the sun"
+    },
+    "street": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "A stone cottage with white windows"
+    }
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "4.96",
+      "From 95 reviews"
+    ],
+    [
+      "Over 15 years",
+      "Of fencing"
+    ],
+    [
+      "Free quotes",
+      "No obligation"
+    ]
+  ],
+  "work_title": "Fences and gates",
+  "work_text": "One blown-down panel or the whole boundary.",
+  "services": [
+    [
+      "Close board and feather edge",
+      "Overlapping boards on rails. Solid, private and hard to climb.",
+      "close",
+      [
+        "Timber or concrete posts"
+      ]
+    ],
+    [
+      "Panels",
+      "Lap and other fence panels, new or replaced.",
+      "panel",
+      [
+        "Just the broken ones, if that's all you need"
+      ]
+    ],
+    [
+      "Gates",
+      "Made to match the fence.",
+      "gate",
+      [
+        "Side gates and garden gates"
+      ]
+    ],
+    [
+      "Trellis",
+      "On its own, or along the top of a fence.",
+      "trellis",
+      [
+        "More privacy, without losing the light"
+      ]
+    ],
+    [
+      "Rustic fencing",
+      "Simple timber that suits a field or a cottage.",
+      "rustic",
+      [
+        "Pressure-treated timber"
+      ]
+    ],
+    [
+      "Palisade and commercial",
+      "Security fencing for yards and business premises.",
+      "secure",
+      [
+        "Supplied and installed"
+      ]
+    ]
+  ],
+  "reviews": {
+    "score": "4.96",
+    "count": 95,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/warminster-fencing-ltd/11639/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "explain": {
+    "title": "Before we come and measure",
+    "text": "Three questions that save an argument later.",
+    "items": [
+      [
+        "Whose fence is it?",
+        "It isn't always the one on the left. Your title deeds may say, so check before you replace it."
+      ],
+      [
+        "How tall?",
+        "Up to 2 metres is usually fine in a back garden. Next to a road, it's usually 1 metre without planning permission."
+      ],
+      [
+        "Wood or concrete posts?",
+        "Concrete costs more, but doesn't rot. If your last fence snapped at the ground, that's worth knowing."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Local people who put up fences",
+    "text": [
+      "We supply and install a wide range of fencing for homes and businesses around Warminster.",
+      "We've over 15 years' experience, and we can put you in touch with local customers who'll tell you how we did."
+    ],
+    "facts": [
+      "4.96 from 95 Trading Standards reviews",
+      "Over 15 years' experience",
+      "Homes and businesses",
+      "Local recommendations available"
+    ]
+  },
+  "advice": "Not sure which one? Ring and ask.",
+  "links": {
+    "#work": "Fences and gates"
+  },
+  "faqs": [
+    [
+      "Can you replace one panel?",
+      "Yes. Send us the width and height if you can."
+    ],
+    [
+      "Will concrete posts last longer?",
+      "Yes, they don't rot. We fit concrete or timber."
+    ],
+    [
+      "Is the timber treated?",
+      "Yes, we use pressure-treated (tanalised) timber."
+    ],
+    [
+      "Do you fit gates?",
+      "Yes, gates to go with the fence."
+    ],
+    [
+      "Do you do business premises?",
+      "Yes, including palisade security fencing."
+    ],
+    [
+      "Is the quote free?",
+      "Yes, with no obligation."
+    ]
+  ],
+  "ask_title": "Get a price for your fence",
+  "ask_text": "Rough length and height, and what's there now.",
+  "areas": [
+    "Warminster"
+  ],
+  "area_note": "Based in Warminster. Ring if you're further out.",
+  "topics": [
+    "New fence",
+    "Storm damage",
+    "Replace some panels",
+    "Gate",
+    "Trellis",
+    "Commercial fencing",
+    "Something else"
+  ],
+  "form_hint": "What's there now?",
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: fencing; rated 4.96 from 95 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/warminster-fencing-ltd/11639/"
+    },
+    {
+      "text": "Fence types, over 15 years' experience, domestic and commercial, recommendations, no obligation quotes, tanalised timber, gates",
+      "source": "http://www.warminsterfencing.co.uk/about-us.html"
+    },
+    {
+      "text": "Fence heights",
+      "source": "https://www.planningportal.co.uk/permission/common-projects/fences-gates-and-garden-walls/planning-permission"
+    },
+    {
+      "text": "Active company 09474581",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/09474581"
+    }
+  ],
+  "built_at": "2026-12-22T01:24:12"
+}

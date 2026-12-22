@@ -19,7 +19,7 @@ def convert(src):
         w = min(w, im.width)
         dst = src.with_name(f"{src.stem}-{w}.webp")
         if not dst.exists():
-            im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(dst, "WEBP", quality=72, method=6)
+            im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(dst, "WEBP", quality=60 if w == WIDTHS[0] else 72, method=6)
         out[w] = dst.name
     return out, im.size
 

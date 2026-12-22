@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Michael Hall Carpentry | Carpenter in Denmead, Hampshire</title>
+<meta name="description" content="One carpenter for the whole list. New stairs, a kitchen, or six doors that stick. Michael Hall has over 30 years in carpentry, and does the electrics too.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
+:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
+h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;white-space:nowrap}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal,.ring{background:var(--brand);color:#fff}
+.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--ink);color:#fff}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r);white-space:nowrap}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
+.topline{background:var(--dark);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
+.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
+
+.members ul{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem}
+.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
+main>.members{padding:2rem 0}
+
+.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.explain img{height:20rem}
+.explain ol{margin-top:2.25rem}
+.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
+.explain li p{margin-top:.4rem}
+
+.jobs{display:grid;gap:3.25rem;margin-top:3rem}
+.jobs article{scroll-margin-top:6.5rem}
+.jobs img{height:16.5rem;border-radius:var(--r)}
+.jobs h3{margin-top:1.4rem;font-size:1.85rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
+
+.quotes{display:grid;gap:2.5rem;margin-top:3rem}
+blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
+.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
+figcaption{margin-top:1rem;opacity:.82}
+.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
+
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.facts{display:grid;gap:0;align-self:start}
+.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
+
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(2.2rem,6vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
+table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
+.towns img{height:18rem;border-radius:var(--r)}
+
+footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
+footer .wrap{display:grid;gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer a:hover{text-decoration-color:#fff}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+
+@media (min-width:900px){
+  main>section{padding:7.5rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.65rem}
+  .say p{font-size:1.35rem}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .explain img{height:100%;min-height:40rem;position:relative}
+  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
+  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
+}
+/* Concept: strip back a cable. Brown, blue and green-yellow run the width of the page; you build your list of jobs above them.
+   Colours: live #7a4526, neutral #1d5fa8, earth #4d9a3a on #f2d53c, chalk #f3f4f1, ink #171c22
+   Type: Sora 700 display, Public Sans body. Memorable element: the three cores, and the list that fills in the form. */
+:root{--brand:#1d5fa8;--live:#7a4526;--focus:#171c22;--ink:#171c22;--dark:#171c22;--line:#171c222b;--chalk:#f3f4f1;--r:.5rem;--d:Sora,sans-serif;--track:-.045em}
+body{font:400 1.125rem/1.6 "Public Sans",sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff}
+.cable{display:block;height:2.7rem;background:repeating-linear-gradient(115deg,#4d9a3a 0 2.2rem,#f2d53c 2.2rem 3.4rem) 0 100%/100% .7rem no-repeat,linear-gradient(var(--live) 0 .7rem,transparent .7rem 1rem,var(--brand) 1rem 1.7rem,transparent 1.7rem)}
+main>.hero{padding:2rem 0 0;background:var(--chalk)}
+.hero .wrap{display:grid;gap:2rem}
+h1{font-size:clamp(2.5rem,5.4vw,4.9rem);line-height:1}
+.hero .cover{display:block;height:15rem;margin-top:2.25rem;object-position:50% 25%}
+fieldset{border:0;margin:0;min-width:0;padding:1.4rem;background:#fff;border-radius:calc(var(--r)*2)}
+legend{float:left;width:100%;font:700 1.35rem/1.25 var(--d);letter-spacing:-.02em}
+fieldset div{clear:both;display:grid;padding-top:.75rem}
+fieldset label{display:flex;align-items:center;gap:.9rem;min-height:3.1rem;border-top:1px solid var(--line);font-weight:600;cursor:pointer}
+fieldset input{flex:none;width:1.5rem;height:1.5rem;accent-color:var(--brand);cursor:pointer}
+fieldset .btn{width:100%;margin-top:1rem}
+main>.members{border-bottom:1px solid var(--line)}
+.work{background:var(--chalk)}
+.reviews{background:var(--brand);color:#fff}
+.jobs img,.explain img{border-radius:calc(var(--r)*2)}
+.ask{background:var(--live);color:#fff}
+@media (min-width:900px){
+  main>.hero{padding-top:4.5rem}
+  .hero .wrap{grid-template-columns:7fr 5fr;gap:4.5rem;align-items:end}
+  .hero .say{padding-bottom:8.5rem}
+  .hero .cover{height:25rem;margin-top:-6rem}
+  fieldset{position:relative;padding:2rem;align-self:start;box-shadow:0 2rem 4rem -1.5rem #171c2280}
+  legend{font-size:1.7rem}
+  .jobs{grid-template-columns:repeat(3,1fr);gap:4rem 2.25rem}
+  .jobs:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}
+  .jobs:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,1fr)}
+  .jobs:has(>:nth-child(5):last-child) article{grid-column:span 2}
+  .jobs:has(>:nth-child(5):last-child) article:nth-child(-n+2){grid-column:span 3}
+}
+:root{--brand:#9c4a1a;--live:#23383b;--chalk:#eef0ec;--dark:#1b2b2d;--ink:#1b2426;--focus:#1b2426}
+</style>
+<!-- og:start -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Michael Hall Carpentry | Carpenter in Denmead, Hampshire">
+<meta property="og:description" content="One carpenter for the whole list. New stairs, a kitchen, or six doors that stick. Michael Hall has over 30 years in carpentry, and does the electrics too.">
+<meta property="og:url" content="https://samsitepitch.co.uk/demo/michael-hall-carpentry-services-ltd/">
+<meta property="og:image" content="https://samsitepitch.co.uk/demo/michael-hall-carpentry-services-ltd/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#1b2b2d">
+<!-- og:end -->
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="topline"><div class="wrap"><span>Trading Standards approved</span><span>Denmead and Waterlooville, Hampshire</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">Michael Hall Carpentry</a><nav class="links" aria-label="Main"><a href="#help">Before you ring</a><a href="#work">What Michael does</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:07770868532">07770 868532</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#help">Before you ring</a><a href="#work">What Michael does</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="say"><h1>One carpenter for the whole list.</h1><p>New stairs, a kitchen, or six doors that stick. Michael Hall has over 30 years in carpentry, and does the electrics too.</p>
+    <div class="go"><a class="ring" href="tel:07770868532">Call 07770 868532</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
+    <a class="rating" href="https://www.buywithconfidence.gov.uk/profile/michael-hall-carpentry-services-ltd/8443/" rel="nofollow">Rated 4.85 from 46 reviews on Buy With Confidence</a></div>
+  <fieldset class="list"><legend>What&#x27;s on your list?</legend><div><label><input type="checkbox" value="Doors hung or eased"><span>Doors hung or eased</span></label><label><input type="checkbox" value="New staircase or spindles"><span>New staircase or spindles</span></label><label><input type="checkbox" value="Kitchen fitted"><span>Kitchen fitted</span></label><label><input type="checkbox" value="New floors"><span>New floors</span></label><label><input type="checkbox" value="Skirting and architrave"><span>Skirting and architrave</span></label><label><input type="checkbox" value="Electrical work"><span>Electrical work</span></label><label><input type="checkbox" value="A whole room redone"><span>A whole room redone</span></label></div><a class="btn btn-signal" href="#quote">Ask for a quote</a></fieldset></div>
+  <img src="img/u-v13x0qU4afA-1600.webp" srcset="img/u-v13x0qU4afA-800.webp 800w, img/u-v13x0qU4afA-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="A sunlit joiner&#x27;s workshop with tools on the benches" fetchpriority="high" class="cover"></section>
+<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>Trading Standards</b><span>Approved trader</span></li><li><b>Checkatrade</b><span>Member</span></li><li><b>Over 30 years</b><span>In carpentry and construction</span></li><li><b>Free quotes</b><span>No obligation</span></li></ul></section>
+<section class="explain" id="help"><div class="wrap">
+  <div><img src="img/u-iUisLzp0F7M-1400.webp" srcset="img/u-iUisLzp0F7M-800.webp 800w, img/u-iUisLzp0F7M-1400.webp 1400w" sizes="(min-width:900px) 45vw, 100vw" width="1400" height="930" alt="Hand tools and drill bits on a wooden bench" loading="lazy"></div>
+  <div><h2>Make a list first</h2><p class="lead">Lots of small jobs in one visit usually works out better than ringing about each one.</p><ol><li><h3>Walk round the house</h3><p>Every door that sticks, every bit of loose skirting. Write it all down.</p></li><li><h3>Take a few photos</h3><p>Text them over. A picture of the stairs says more than a page of notes.</p></li><li><h3>Say what&#x27;s urgent</h3><p>The rest can be fitted in around it.</p></li></ol></div>
+</div></section>
+<section class="work" id="work"><div class="wrap">
+  <h2>What Michael does</h2><p class="lead">From one sticking door to a full refurbishment.</p>
+  <div class="jobs">
+    <article><img src="img/u-ukA7CLd-LqE-1600.webp" srcset="img/u-ukA7CLd-LqE-800.webp 800w, img/u-ukA7CLd-LqE-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A carpeted staircase with cream spindles" loading="lazy">
+      <div><h3>Staircases</h3><p>New stairs, or your old ones with new timber spindles or glass panels.</p><ul><li>A big change without a new staircase</li></ul></div></article>
+    <article><img src="img/u-3JdubjN5xTI-1600.webp" srcset="img/u-3JdubjN5xTI-800.webp 800w, img/u-3JdubjN5xTI-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A white kitchen with a long island" loading="lazy">
+      <div><h3>Kitchens</h3><p>Designed and fitted, start to finish.</p><ul><li>Electrics done by the same firm</li></ul></div></article>
+    <article><img src="img/u-K2qofQMdr6w-1600.webp" srcset="img/u-K2qofQMdr6w-800.webp 800w, img/u-K2qofQMdr6w-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="White panelled doors in a newly finished hall" loading="lazy">
+      <div><h3>Doors, skirting and architrave</h3><p>Hung, trimmed and finished properly.</p><ul><li>One door or the whole house</li></ul></div></article>
+    <article><img src="img/u-HVjcYmo40nQ-1600.webp" srcset="img/u-HVjcYmo40nQ-800.webp 800w, img/u-HVjcYmo40nQ-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A new wooden floor in an empty white room" loading="lazy">
+      <div><h3>Floors</h3><p>Laminate, wood, vinyl and carpet.</p><ul><li>Materials supplied if you&#x27;d like</li></ul></div></article>
+    <article><img src="img/u-_2AlIm-F6pw-1600.webp" srcset="img/u-_2AlIm-F6pw-800.webp 800w, img/u-_2AlIm-F6pw-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1068" alt="An electrician wiring a socket on a wall" loading="lazy">
+      <div><h3>Electrical work</h3><p>EAL-qualified electricians for most jobs around the home.</p><ul><li>Not car chargers or solar panels</li></ul></div></article>
+    <article><img src="img/u-_UZddLgqz5M-1600.webp" srcset="img/u-_UZddLgqz5M-800.webp 800w, img/u-_UZddLgqz5M-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A freshly finished room with a wooden floor" loading="lazy">
+      <div><h3>Whole rooms</h3><p>Plastering, decorating, plumbing and gas through trades Michael trusts.</p><ul><li>He runs the job, so you don&#x27;t have to</li></ul></div></article></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <div><h2>Over 30 years on the tools</h2><p>Michael Hall Carpentry is based in Denmead. We take on jobs of every size, from the smallest to a total refurbishment.</p><p>For the parts we don&#x27;t do ourselves, there&#x27;s a group of tried and trusted trades. Some of them have worked with us for over 15 years.</p></div><ul class="facts"><li>4.85 from 46 Trading Standards reviews</li><li>Over 30 years&#x27; experience</li><li>EAL-qualified electricians</li><li>Free, no-obligation quotes</li></ul>
+</div></section>
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask</h2><p class="lead">Got an odd one? Text Michael a photo.</p><a class="btn btn-line" href="tel:07770868532">Call 07770 868532</a></div>
+  <div class="faqs"><details open><summary>Is my job too small?</summary><p>No. We do the smallest jobs as well as full refurbishments.</p></details><details><summary>Can I keep my stairs and just change the banister?</summary><p>Yes. New timber spindles or glass panels can go on an existing staircase.</p></details><details><summary>Do you do electrics?</summary><p>Yes, most work around the home. We don&#x27;t fit car chargers or solar panels.</p></details><details><summary>Can you organise the other trades?</summary><p>Yes. Plastering, plumbing, gas, carpets and landscaping, through people we&#x27;ve used for years.</p></details><details><summary>Do I need to buy the materials?</summary><p>No, we can supply everything.</p></details><details><summary>Is the quote free?</summary><p>Yes, and there&#x27;s no obligation.</p></details></div>
+</div></section>
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Send Michael your list</h2><p class="lead">Tick the jobs at the top of the page, or write them here.</p>
+    <a class="big" href="tel:07770868532">07770 868532</a></div>
+  <form class="quote" data-to="mike@michaelhallcarpentry.co.uk" action="mailto:mike@michaelhallcarpentry.co.uk" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>Several small jobs</option><option>Staircase</option><option>Kitchen</option><option>Doors</option><option>Floors</option><option>Electrical work</option><option>Full refurbishment</option></select></label>
+  <label class="wide">What&#x27;s on the list?<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+</form>
+</div></section>
+<section class="towns" id="area"><div class="wrap">
+  <div><h2>Where we work</h2><p class="lead">Based in Denmead, near Waterlooville.</p><ul><li>Denmead</li><li>Waterlooville</li><li>Hampshire</li></ul></div>
+  <img src="img/u-B9nRzMIZ6OE-1600.webp" srcset="img/u-B9nRzMIZ6OE-800.webp 800w, img/u-B9nRzMIZ6OE-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="Brick houses with tiled roofs" loading="lazy">
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div><p class="logo">Michael Hall Carpentry</p><p>Denmead, Hampshire</p></div>
+  <nav aria-label="Footer"><a href="#help">Before you ring</a><a href="#work">What Michael does</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:07770868532">07770 868532</a><a href="mailto:mike@michaelhallcarpentry.co.uk">mike@michaelhallcarpentry.co.uk</a></div>
+  <p class="small">Michael Hall Carpentry Services Ltd, company 06681215.<br>Preview made by Sam Site Pitch. Not the official website of Michael Hall Carpentry Services Ltd. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:07770868532">Call Michael</a><a class="btn btn-line" href="sms:07770868532">Text a photo</a></nav>
+<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
+  <p>This is a preview Sam made for Michael Hall Carpentry. Like it? Get in touch.</p>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Michael%20Hall%20Carpentry">Email Sam</a><button type="button">Close</button></div>
+</div>
+<script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
+<script>
+const box=document.querySelector('.quote textarea'),go=document.querySelector('.list .btn'),on=()=>[...document.querySelectorAll('.list input:checked')].map(i=>i.value);
+document.querySelectorAll('.list input').forEach(i=>i.addEventListener('change',()=>{const n=on().length;go.textContent=n?`Ask about ${n===1?'this':'these '+n}`:'Ask for a quote'}));
+go.addEventListener('click',()=>{if(on().length)box.value='I\'d like: '+on().join(', ')});
+</script>
+<!-- views:start -->
+<script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
+<script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- views:end -->
+</body>
+</html>

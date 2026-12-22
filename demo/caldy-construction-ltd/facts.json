@@ -1,0 +1,302 @@
+{
+  "slug": "caldy-construction-ltd",
+  "design": "plan",
+  "name": "Caldy Construction",
+  "legal_name": "Caldy Construction Limited",
+  "company_number": "07187971",
+  "first_name": "Neil",
+  "trade": "Builders",
+  "phone": "01516259903",
+  "phone_display": "0151 625 9903",
+  "mobile": false,
+  "email": "info@caldyconstruction.co.uk",
+  "base": "West Kirby, Wirral",
+  "topline": [
+    "Family builders since 1973",
+    "West Kirby, Wirral, Merseyside and Chester"
+  ],
+  "headline": "Change a room, or build a new one.",
+  "intro": "Caldy Construction is a family building firm in West Kirby, set up by a chartered surveyor in 1973.",
+  "rooms": [
+    [
+      "Kitchen",
+      "Designed and fitted",
+      "kitchen"
+    ],
+    [
+      "Bathroom",
+      "Or a wet room",
+      "bathroom"
+    ],
+    [
+      "Extension",
+      "More room downstairs, or up",
+      "extension"
+    ],
+    [
+      "Loft or garage",
+      "Turned into a room",
+      "conversion"
+    ],
+    [
+      "Walls and roof",
+      "Brickwork, steel, plaster",
+      "fabric"
+    ],
+    [
+      "Getting about the house",
+      "Wet rooms and other adaptations",
+      "adapt"
+    ]
+  ],
+  "spots": [
+    "extension",
+    "kitchen",
+    "bathroom",
+    "conversion",
+    "fabric",
+    "trades"
+  ],
+  "areas": [
+    "West Kirby",
+    "Wirral",
+    "Merseyside",
+    "Chester"
+  ],
+  "area_note": "The office is in West Kirby. Ring if you're not sure we reach you.",
+  "hours": [
+    [
+      "Monday to Saturday",
+      "9am to 6pm"
+    ]
+  ],
+  "photos": {
+    "extension": {
+      "file": "u-NwW0XgGjDks.jpg",
+      "alt": "Wide glass doors opening onto a garden"
+    },
+    "kitchen": {
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A kitchen with copper pendant lights"
+    },
+    "bathroom": {
+      "file": "u-Dk_o7KQyGkI.jpg",
+      "alt": "A bathroom with a freestanding bath and a glass shower"
+    },
+    "loft": {
+      "file": "u-wEcXRsOd0HE.jpg",
+      "alt": "A bright loft room with a window in the gable"
+    },
+    "fabric": {
+      "file": "u-i6V6diaf71A.jpg",
+      "alt": "Hands laying a block onto fresh mortar"
+    },
+    "trades": {
+      "file": "u-Re1O5byZ8bY.jpg",
+      "alt": "Hands spreading plaster with a wide knife"
+    },
+    "feature": {
+      "file": "u-ckdoA-tv9uw.jpg",
+      "alt": "A bathroom with a walk-in shower and two basins"
+    },
+    "explain": {
+      "file": "u-iUisLzp0F7M.jpg",
+      "alt": "Hand tools and drill bits on a wooden bench"
+    },
+    "street": {
+      "file": "u-W9_OfuYmF4E.jpg",
+      "alt": "Brick houses with tiled roofs, chimneys and white windows"
+    }
+  },
+  "members": [
+    [
+      "Since 1973",
+      "Family run"
+    ],
+    [
+      "Wirral council",
+      "Approved contractor"
+    ],
+    [
+      "Which? Trusted Trader",
+      "Rated 5.0"
+    ],
+    [
+      "Trading Standards",
+      "Wirral award, 2009"
+    ]
+  ],
+  "work_title": "Every trade the job needs",
+  "work_text": "From first drawing to last coat of plaster, it's one firm to ring.",
+  "services": [
+    [
+      "Extensions and new builds",
+      "More space at the back, the side or on top, and whole new homes.",
+      "extension",
+      [
+        "Brickwork and structural steel included"
+      ]
+    ],
+    [
+      "Kitchens",
+      "Design, fitting and worktops, with the building work behind them.",
+      "kitchen",
+      [
+        "The building work can be done too"
+      ]
+    ],
+    [
+      "Bathrooms and wet rooms",
+      "Old suite out, new one in, tiled and finished.",
+      "bathroom",
+      [
+        "Accessible showers too"
+      ]
+    ],
+    [
+      "Loft and garage conversions",
+      "Turn the space you've already got into a proper room.",
+      "loft",
+      [
+        "Electrics and plastering included"
+      ]
+    ],
+    [
+      "Brickwork, steel and roofs",
+      "Alterations, repairs, structural work, roofing and guttering.",
+      "fabric",
+      [
+        "Small repairs as well as big jobs"
+      ]
+    ],
+    [
+      "Plastering, plumbing, electrics",
+      "Handled as part of the job, so you're not chasing three firms.",
+      "trades",
+      [
+        "Joinery too"
+      ]
+    ]
+  ],
+  "feature": {
+    "id": "adapt",
+    "link": "Adaptations",
+    "title": "Making a house easier to live in",
+    "text": "Caldy adapts homes for people who are finding the stairs, the bath or the doorways harder than they used to.",
+    "points": [
+      "Wet rooms and accessible showers",
+      "Extensions built around a disability",
+      "Approved contractor for Wirral council"
+    ],
+    "quote": [
+      "Caldy Construction worked on an extension and modifications to our house to accommodate disability. Their workmanship was excellent.",
+      "Customer, March 2020. Which? Trusted Traders"
+    ]
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 29,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/caldy-construction-ltd/",
+    "short": "Which?",
+    "quotes": [
+      [
+        "They arrived promptly every morning and left the place spotless every night.",
+        "Customer, September 2023. Which? Trusted Traders"
+      ],
+      [
+        "Very pleased with their excellent work, both friendly and professional, prompt, polite and kept us informed.",
+        "Evelyn, Merseyside, July 2020. Which? Trusted Traders"
+      ],
+      [
+        "Great workforce, clean considerate. Excellent service. Well done Neil",
+        "Norman, Merseyside, July 2020. Which? Trusted Traders"
+      ]
+    ]
+  },
+  "explain": {
+    "title": "Before you ring a builder",
+    "text": "You don't need drawings. These three things are plenty to start with.",
+    "items": [
+      [
+        "Measure the space, roughly",
+        "Paces will do. It helps us tell you early on what will and won't fit."
+      ],
+      [
+        "Write down what's wrong with it now",
+        "Too dark, too small, too many steps. That's more useful than a list of materials."
+      ],
+      [
+        "Check if you'll need permission",
+        "Plenty of smaller extensions don't need planning permission, but almost all need Building Regulations approval. The Planning Portal website explains both."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Building on the Wirral since 1973",
+    "text": [
+      "The firm was set up by a chartered surveyor and it's still family run.",
+      "We're an approved contractor for Wirral Borough Council, and Wirral Trading Standards gave us their trader of the year award in 2009."
+    ],
+    "facts": [
+      "Rated 5.0 from 29 reviews on Which?",
+      "Recommended by 100% of customers",
+      "Insured, with public liability cover",
+      "References available"
+    ]
+  },
+  "advice": "Yours not here? Ring the office.",
+  "faqs": [
+    [
+      "Do you take on small jobs?",
+      "Yes. Repairs and alterations as well as extensions and new builds."
+    ],
+    [
+      "Can you design the kitchen or bathroom too?",
+      "Yes, we do the design as well as the fitting."
+    ],
+    [
+      "Do I need to find my own plumber and electrician?",
+      "No. Plumbing, electrics, joinery and plastering can all be part of the job."
+    ],
+    [
+      "Can you put in a wet room?",
+      "Yes. We fit wet rooms and accessible showers, and we're an approved contractor for Wirral council."
+    ],
+    [
+      "Can I speak to past customers?",
+      "Yes, ask us for references. There are 29 reviews on Which? as well."
+    ],
+    [
+      "When can I ring?",
+      "Monday to Saturday, 9am to 6pm."
+    ]
+  ],
+  "ask_title": "Tell us what you'd change",
+  "ask_text": "A few lines is enough. Or ring the office.",
+  "topics": [
+    "Extension",
+    "Kitchen",
+    "Bathroom or wet room",
+    "Loft or garage conversion",
+    "Adapting a home",
+    "Repairs or alterations",
+    "Something else"
+  ],
+  "form_hint": "What would you like to change?",
+  "claims": [
+    {
+      "text": "Family run, established by a chartered surveyor in 1973; services; approved contractor of Wirral Borough Council; hours; rated 5.0 from 29, 100% recommend; review quotes; references (seen 22 Dec 2026)",
+      "source": "https://trustedtraders.which.co.uk/businesses/caldy-construction-ltd/"
+    },
+    {
+      "text": "Trader of the Year 2009, Wirral Trading Standards; Wirral, Merseyside and Chester; insurance and public liability; disability adaptations; company 07187971",
+      "source": "https://www.caldyconstruction.co.uk/"
+    },
+    {
+      "text": "Extensions: planning permission and building regulations",
+      "source": "https://www.planningportal.co.uk/permission/common-projects/extensions/"
+    }
+  ],
+  "built_at": "2026-12-22T01:21:16"
+}

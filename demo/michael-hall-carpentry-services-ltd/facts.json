@@ -1,0 +1,251 @@
+{
+  "slug": "michael-hall-carpentry-services-ltd",
+  "design": "cores",
+  "cable": false,
+  "colours": {
+    "--brand": "#9c4a1a",
+    "--live": "#23383b",
+    "--chalk": "#eef0ec",
+    "--dark": "#1b2b2d",
+    "--ink": "#1b2426",
+    "--focus": "#1b2426"
+  },
+  "name": "Michael Hall Carpentry",
+  "legal_name": "Michael Hall Carpentry Services Ltd",
+  "company_number": "06681215",
+  "first_name": "Michael",
+  "trade": "Carpenter",
+  "phone": "07770868532",
+  "phone_display": "07770 868532",
+  "mobile": true,
+  "email": "mike@michaelhallcarpentry.co.uk",
+  "base": "Denmead, Hampshire",
+  "topline": [
+    "Trading Standards approved",
+    "Denmead and Waterlooville, Hampshire"
+  ],
+  "headline": "One carpenter for the whole list.",
+  "intro": "New stairs, a kitchen, or six doors that stick. Michael Hall has over 30 years in carpentry, and does the electrics too.",
+  "pick_title": "What's on your list?",
+  "picks": [
+    "Doors hung or eased",
+    "New staircase or spindles",
+    "Kitchen fitted",
+    "New floors",
+    "Skirting and architrave",
+    "Electrical work",
+    "A whole room redone"
+  ],
+  "photos": {
+    "hero": {
+      "file": "u-v13x0qU4afA.jpg",
+      "alt": "A sunlit joiner's workshop with tools on the benches"
+    },
+    "stairs": {
+      "file": "u-ukA7CLd-LqE.jpg",
+      "alt": "A carpeted staircase with cream spindles"
+    },
+    "kitchen": {
+      "file": "u-3JdubjN5xTI.jpg",
+      "alt": "A white kitchen with a long island"
+    },
+    "doors": {
+      "file": "u-K2qofQMdr6w.jpg",
+      "alt": "White panelled doors in a newly finished hall"
+    },
+    "floor": {
+      "file": "u-HVjcYmo40nQ.jpg",
+      "alt": "A new wooden floor in an empty white room"
+    },
+    "electric": {
+      "file": "u-_2AlIm-F6pw.jpg",
+      "alt": "An electrician wiring a socket on a wall"
+    },
+    "room": {
+      "file": "u-_UZddLgqz5M.jpg",
+      "alt": "A freshly finished room with a wooden floor"
+    },
+    "explain": {
+      "file": "u-iUisLzp0F7M.jpg",
+      "alt": "Hand tools and drill bits on a wooden bench"
+    },
+    "street": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs"
+    }
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "Checkatrade",
+      "Member"
+    ],
+    [
+      "Over 30 years",
+      "In carpentry and construction"
+    ],
+    [
+      "Free quotes",
+      "No obligation"
+    ]
+  ],
+  "work_title": "What Michael does",
+  "work_text": "From one sticking door to a full refurbishment.",
+  "services": [
+    [
+      "Staircases",
+      "New stairs, or your old ones with new timber spindles or glass panels.",
+      "stairs",
+      [
+        "A big change without a new staircase"
+      ]
+    ],
+    [
+      "Kitchens",
+      "Designed and fitted, start to finish.",
+      "kitchen",
+      [
+        "Electrics done by the same firm"
+      ]
+    ],
+    [
+      "Doors, skirting and architrave",
+      "Hung, trimmed and finished properly.",
+      "doors",
+      [
+        "One door or the whole house"
+      ]
+    ],
+    [
+      "Floors",
+      "Laminate, wood, vinyl and carpet.",
+      "floor",
+      [
+        "Materials supplied if you'd like"
+      ]
+    ],
+    [
+      "Electrical work",
+      "EAL-qualified electricians for most jobs around the home.",
+      "electric",
+      [
+        "Not car chargers or solar panels"
+      ]
+    ],
+    [
+      "Whole rooms",
+      "Plastering, decorating, plumbing and gas through trades Michael trusts.",
+      "room",
+      [
+        "He runs the job, so you don't have to"
+      ]
+    ]
+  ],
+  "explain": {
+    "link": "Before you ring",
+    "title": "Make a list first",
+    "text": "Lots of small jobs in one visit usually works out better than ringing about each one.",
+    "items": [
+      [
+        "Walk round the house",
+        "Every door that sticks, every bit of loose skirting. Write it all down."
+      ],
+      [
+        "Take a few photos",
+        "Text them over. A picture of the stairs says more than a page of notes."
+      ],
+      [
+        "Say what's urgent",
+        "The rest can be fitted in around it."
+      ]
+    ]
+  },
+  "reviews": {
+    "score": "4.85",
+    "count": 46,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/michael-hall-carpentry-services-ltd/8443/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "about": {
+    "title": "Over 30 years on the tools",
+    "text": [
+      "Michael Hall Carpentry is based in Denmead. We take on jobs of every size, from the smallest to a total refurbishment.",
+      "For the parts we don't do ourselves, there's a group of tried and trusted trades. Some of them have worked with us for over 15 years."
+    ],
+    "facts": [
+      "4.85 from 46 Trading Standards reviews",
+      "Over 30 years' experience",
+      "EAL-qualified electricians",
+      "Free, no-obligation quotes"
+    ]
+  },
+  "advice": "Got an odd one? Text Michael a photo.",
+  "faqs": [
+    [
+      "Is my job too small?",
+      "No. We do the smallest jobs as well as full refurbishments."
+    ],
+    [
+      "Can I keep my stairs and just change the banister?",
+      "Yes. New timber spindles or glass panels can go on an existing staircase."
+    ],
+    [
+      "Do you do electrics?",
+      "Yes, most work around the home. We don't fit car chargers or solar panels."
+    ],
+    [
+      "Can you organise the other trades?",
+      "Yes. Plastering, plumbing, gas, carpets and landscaping, through people we've used for years."
+    ],
+    [
+      "Do I need to buy the materials?",
+      "No, we can supply everything."
+    ],
+    [
+      "Is the quote free?",
+      "Yes, and there's no obligation."
+    ]
+  ],
+  "ask_title": "Send Michael your list",
+  "ask_text": "Tick the jobs at the top of the page, or write them here.",
+  "areas": [
+    "Denmead",
+    "Waterlooville",
+    "Hampshire"
+  ],
+  "area_note": "Based in Denmead, near Waterlooville.",
+  "topics": [
+    "Several small jobs",
+    "Staircase",
+    "Kitchen",
+    "Doors",
+    "Floors",
+    "Electrical work",
+    "Full refurbishment"
+  ],
+  "form_hint": "What's on the list?",
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: carpenter, bathrooms, flooring, electricians, building; rated 4.85 from 46 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/michael-hall-carpentry-services-ltd/8443/"
+    },
+    {
+      "text": "EAL qualified electricians, not EV or solar; trusted sub-contractors, some over 15 years",
+      "source": "https://www.buywithconfidence.gov.uk/profile/michael-hall-carpentry-services-ltd/8443/"
+    },
+    {
+      "text": "Over 30 years, services, staircases with spindles or glass, free quotes, materials supplied, Checkatrade",
+      "source": "https://www.michaelhallcarpentry.co.uk/"
+    },
+    {
+      "text": "Active company 06681215",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/06681215"
+    }
+  ],
+  "built_at": "2026-12-22T01:21:05"
+}

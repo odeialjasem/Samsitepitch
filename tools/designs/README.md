@@ -14,6 +14,10 @@ Each design is `<name>.py` (with `META` and `render(facts)`) plus `<name>.css`. 
 | inverter | **Full.** An inverter reading 0.0 kW over a solar roof (solar and electrical) | midday yellow / casing white / LCD green | Chivo + Chivo Mono |
 | frontdoor | **Full.** A real front door you can try in five colours, and the accent follows (windows and doors) | stone / white / the door colour | Gabarito + Albert Sans |
 | hearth | **Full.** One blue flame in the dark, then a warm, light house (heating, gas fires, underfloor) | night / flame blue / apricot / linen | Bricolage Grotesque + Figtree |
+| swatch | **Full.** A living room whose wall changes colour when you tap a paint; the page follows (decorators) | the wall colour / dust-sheet white | Young Serif + Figtree |
+| plan | **Full.** A floor plan: tap the room you want to change (builders, joiners) | tracing blue / red pencil | see `plan.py` |
+| cores | **Full.** Tick the jobs you want and it writes the text message. `cable: false` hides the cable stripes for other trades (electricians, carpenters) | cable colours / chalk | see `cores.py` |
+| setts | **Full.** Tap a paving pattern and the blocks lay themselves (driveways) | moss / buff | see `setts.py` |
 
 **Variety rule:** `build.py` won't use a design that appears in the last N built demos, where N = min(3, number of designs - 1). Add designs to make the rule stricter. Before adding one, run it through `.claude/skills/demo-site/checklist.md` in the workspace.
 

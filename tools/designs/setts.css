@@ -1,7 +1,7 @@
 /* Concept: the drive is the page. Pick how the blocks are laid and the band under the photo re-lays itself.
    Colours: brindle #9a6b55, joint #5b4a42, moss #3f5a35, buff #f1ebe2, ink #211d1a
    Type: Rethink Sans 800 display, Figtree body. Memorable element: the paving band with three real bonds. */
-:root{--brand:#3f5a35;--focus:#211d1a;--ink:#211d1a;--dark:#27331f;--line:#211d1a2b;--buff:#f1ebe2;--r:.4rem;--dw:800;--d:"Rethink Sans",sans-serif;--track:-.045em;
+:root{--brand:#3f5a35;--focus:#211d1a;--ink:#211d1a;--dark:#27331f;--line:#211d1a2b;--buff:#f1ebe2;--r:.4rem;--dw:800;--d:"Rethink Sans",sans-serif;--track:-.02em;
 --herringbone:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%235b4a42'/%3E%3Crect x='61' y='-29' width='28' height='58' fill='%239a6b55'/%3E%3Crect x='91' y='1' width='28' height='58' fill='%237b5a50'/%3E%3Crect x='1' y='1' width='58' height='28' fill='%2387604f'/%3E%3Crect x='1' y='31' width='28' height='58' fill='%2393705f'/%3E%3Crect x='31' y='31' width='58' height='28' fill='%23a5775e'/%3E%3Crect x='31' y='61' width='28' height='58' fill='%239a6b55'/%3E%3Crect x='61' y='61' width='58' height='28' fill='%237b5a50'/%3E%3Crect x='61' y='91' width='28' height='58' fill='%2387604f'/%3E%3Crect x='-29' y='91' width='58' height='28' fill='%2393705f'/%3E%3Crect x='91' y='91' width='58' height='28' fill='%23a5775e'/%3E%3C/svg%3E");
 --stretcher:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Crect width='120' height='60' fill='%235b4a42'/%3E%3Crect x='1' y='1' width='58' height='28' fill='%239a6b55'/%3E%3Crect x='61' y='1' width='58' height='28' fill='%237b5a50'/%3E%3Crect x='-29' y='31' width='58' height='28' fill='%2387604f'/%3E%3Crect x='31' y='31' width='58' height='28' fill='%2393705f'/%3E%3Crect x='91' y='31' width='58' height='28' fill='%23a5775e'/%3E%3C/svg%3E");
 --basket:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%235b4a42'/%3E%3Crect x='1' y='1' width='58' height='28' fill='%239a6b55'/%3E%3Crect x='1' y='31' width='58' height='28' fill='%237b5a50'/%3E%3Crect x='61' y='1' width='28' height='58' fill='%2387604f'/%3E%3Crect x='91' y='1' width='28' height='58' fill='%2393705f'/%3E%3Crect x='61' y='61' width='58' height='28' fill='%23a5775e'/%3E%3Crect x='61' y='91' width='58' height='28' fill='%239a6b55'/%3E%3Crect x='1' y='61' width='28' height='58' fill='%237b5a50'/%3E%3Crect x='31' y='61' width='28' height='58' fill='%2387604f'/%3E%3C/svg%3E");--lay:var(--herringbone)}
@@ -11,7 +11,7 @@ body{font:400 1.125rem/1.6 Figtree,sans-serif;color:var(--ink);background:#fff}
 .bar{background:#fff}
 h1{font-size:clamp(2.6rem,6vw,5.6rem);line-height:.98}
 main>.hero{padding:0;background:var(--buff)}
-.hero .cover{display:block;height:17rem}
+.hero .cover{display:block;height:9.5rem}
 .say{padding:1.75rem 0 2.5rem}
 main>.laid{padding:3rem 0;background:var(--lay);background-size:120px}
 fieldset{border:0;margin:0;min-width:0;max-width:34rem;padding:1.5rem;background:#fff;border-radius:var(--r)}

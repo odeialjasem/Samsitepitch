@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Warminster Fencing | Fencing in Warminster</title>
+<meta name="description" content="Fence down? We&#x27;ll put up a better one. Warminster Fencing supplies and fits fences and gates for homes and businesses, with over 15 years&#x27; experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
+:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
+h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;white-space:nowrap}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal,.ring{background:var(--brand);color:#fff}
+.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--ink);color:#fff}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r);white-space:nowrap}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
+.topline{background:var(--dark);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
+.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
+
+.members ul{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem}
+.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
+main>.members{padding:2rem 0}
+
+.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.explain img{height:20rem}
+.explain ol{margin-top:2.25rem}
+.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
+.explain li p{margin-top:.4rem}
+
+.jobs{display:grid;gap:3.25rem;margin-top:3rem}
+.jobs article{scroll-margin-top:6.5rem}
+.jobs img{height:16.5rem;border-radius:var(--r)}
+.jobs h3{margin-top:1.4rem;font-size:1.85rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
+
+.quotes{display:grid;gap:2.5rem;margin-top:3rem}
+blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
+.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
+figcaption{margin-top:1rem;opacity:.82}
+.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
+
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.facts{display:grid;gap:0;align-self:start}
+.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
+
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(2.2rem,6vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
+table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
+.towns img{height:18rem;border-radius:var(--r)}
+
+footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
+footer .wrap{display:grid;gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer a:hover{text-decoration-color:#fff}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+
+@media (min-width:900px){
+  main>section{padding:7.5rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.65rem}
+  .say p{font-size:1.35rem}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .explain img{height:100%;min-height:40rem;position:relative}
+  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
+  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
+}
+/* Concept: walk up to the trade counter and read the board.
+   Colours: merchant #0e4b38, brass #c9a227, galvanised #e7eae8, ink #14201b
+   Type: Archivo expanded 800 display, IBM Plex Sans body. Memorable element: the board with dotted leaders. */
+:root{--brand:#0e4b38;--focus:#14201b;--ink:#14201b;--dark:#0b3a2c;--line:#14201b30;--brass:#e0b83a;--galv:#e7eae8;--r:0rem;--dw:800;--d:Archivo,sans-serif;--track:-.04em}
+body{font:400 1.125rem/1.6 "IBM Plex Sans",sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.logo,.big,.board,.members b,.towns ul{font-stretch:125%}
+h2{font-size:clamp(1.9rem,3.9vw,3.1rem);line-height:1.1}
+h3{font-size:1.4rem}
+.bar{background:#fff;box-shadow:0 1px 0 var(--line)}
+.logo{font-size:1.1rem}
+main>.hero{padding:0;background:var(--galv)}
+.hero .cover{height:8rem}
+.say{padding:1.75rem 0 2rem}
+h1{font-size:clamp(2.1rem,4.4vw,3.9rem);line-height:1.04}
+.board{padding:1.5rem 1.25rem;margin-bottom:2rem;background:var(--brand);color:#fff;border:.4rem solid var(--dark);outline:2px solid var(--brass);outline-offset:-.8rem}
+.board p{padding:.4rem .4rem .8rem;color:var(--brass);font:800 1.25rem/1.2 var(--d);font-stretch:125%}
+.board a{display:flex;align-items:baseline;gap:.5rem;min-height:2.9rem;padding:.5rem .4rem;text-decoration:none;font-weight:600}
+.board i{flex:1;min-width:1rem;border-bottom:3px dotted #ffffff73}
+.board b{font-weight:600;color:var(--brass);text-align:right}
+.board a:hover span{text-decoration:underline;text-underline-offset:5px}
+main>.members{background:var(--dark);color:#fff}
+.shop .wrap{display:grid;gap:2.5rem}
+.shop img{width:100%;height:20rem;object-fit:cover}
+.shop address{margin-top:1.5rem;font-size:1.2rem}
+.work{background:var(--galv)}
+.reviews{background:var(--brand);color:#fff}
+.explain{background:var(--galv)}
+.ask{background:var(--brass)}
+.ask .btn-signal{background:var(--brand)}
+@media (min-width:900px){
+  .logo{font-size:1.35rem}
+  main>.hero{position:relative}
+  .hero .cover{position:absolute;inset:0;height:100%}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.12fr 1fr;gap:0;align-items:stretch;padding:4.5rem 0}
+  .say{padding:3.25rem 3rem;background:#fff}
+  .board{align-self:center;padding:2.25rem 2rem;box-shadow:0 2rem 4rem -1rem #0009}
+  .board p{font-size:1.5rem}.board a{font-size:1.2rem;min-height:3.4rem;align-items:baseline}
+  .shop .wrap{grid-template-columns:5fr 7fr;gap:5rem;align-items:center}
+  .shop img{height:38rem}
+  .jobs{grid-template-columns:repeat(2,1fr);gap:2rem}
+  .jobs article{display:grid;grid-template-columns:2fr 3fr;background:#fff}
+  .jobs img{height:100%;min-height:17rem}
+  .jobs article>div{padding:1.75rem 2rem}
+  .jobs h3{margin:0;font-size:1.6rem}
+}
+:root{--brand:#5b3d1f;--dark:#3b2713;--brass:#f0c65a;--galv:#f3efe6;--ink:#2a2017;--focus:#2a2017}
+</style>
+<!-- og:start -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Warminster Fencing | Fencing in Warminster">
+<meta property="og:description" content="Fence down? We&#x27;ll put up a better one. Warminster Fencing supplies and fits fences and gates for homes and businesses, with over 15 years&#x27; experience.">
+<meta property="og:url" content="https://samsitepitch.co.uk/demo/warminster-fencing-ltd/">
+<meta property="og:image" content="https://samsitepitch.co.uk/demo/warminster-fencing-ltd/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#3b2713">
+<!-- og:end -->
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="topline"><div class="wrap"><span>Trading Standards approved</span><span>Warminster, Wiltshire</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">Warminster Fencing</a><nav class="links" aria-label="Main"><a href="#work">Fences and gates</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:01985217775">01985 217775</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#work">Fences and gates</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
+<main id="main">
+<section class="hero"><img src="img/u-RXbHwJJR1Tk-1600.webp" srcset="img/u-RXbHwJJR1Tk-800.webp 800w, img/u-RXbHwJJR1Tk-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="Yellow flowers spilling over a wooden fence" fetchpriority="high" class="cover">
+  <div class="wrap"><div class="say"><h1>Fence down? We&#x27;ll put up a better one.</h1><p>Warminster Fencing supplies and fits fences and gates for homes and businesses, with over 15 years&#x27; experience.</p>
+    <div class="go"><a class="ring" href="tel:01985217775">Call 01985 217775</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
+    <a class="rating" href="https://www.buywithconfidence.gov.uk/profile/warminster-fencing-ltd/11639/" rel="nofollow">Rated 4.96 from 95 reviews on Buy With Confidence</a></div><div class="board"><p>Pick your fence</p><ul><li><a href="#work"><span>Close board</span><i></i><b>Strong and private</b></a></li><li><a href="#work"><span>Feather edge</span><i></i><b>Smooth, solid look</b></a></li><li><a href="#work"><span>Lap panels</span><i></i><b>Quick to replace</b></a></li><li><a href="#work"><span>Trellis</span><i></i><b>For climbers</b></a></li><li><a href="#work"><span>Rustic</span><i></i><b>For the country</b></a></li><li><a href="#work"><span>Palisade</span><i></i><b>For security</b></a></li></ul></div></div></section>
+<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>Trading Standards</b><span>Approved trader</span></li><li><b>4.96</b><span>From 95 reviews</span></li><li><b>Over 15 years</b><span>Of fencing</span></li><li><b>Free quotes</b><span>No obligation</span></li></ul></section>
+
+<section class="work" id="work"><div class="wrap">
+  <h2>Fences and gates</h2><p class="lead">One blown-down panel or the whole boundary.</p>
+  <div class="jobs">
+    <article><img src="img/u-zL1sJUhNeww-1600.webp" srcset="img/u-zL1sJUhNeww-800.webp 800w, img/u-zL1sJUhNeww-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1200" alt="A close-boarded fence under a blue sky" loading="lazy">
+      <div><h3>Close board and feather edge</h3><p>Overlapping boards on rails. Solid, private and hard to climb.</p><ul><li>Timber or concrete posts</li></ul></div></article>
+    <article><img src="img/u-SgNvZ0NowoY-1600.webp" srcset="img/u-SgNvZ0NowoY-800.webp 800w, img/u-SgNvZ0NowoY-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1092" alt="A tall timber fence, new and evenly spaced" loading="lazy">
+      <div><h3>Panels</h3><p>Lap and other fence panels, new or replaced.</p><ul><li>Just the broken ones, if that&#x27;s all you need</li></ul></div></article>
+    <article><img src="img/u-RBsD3Lm887g-1600.webp" srcset="img/u-RBsD3Lm887g-800.webp 800w, img/u-RBsD3Lm887g-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1200" alt="Tall wooden gates across a paved drive" loading="lazy">
+      <div><h3>Gates</h3><p>Made to match the fence.</p><ul><li>Side gates and garden gates</li></ul></div></article>
+    <article><img src="img/u-pRqefviqxHQ-1600.webp" srcset="img/u-pRqefviqxHQ-800.webp 800w, img/u-pRqefviqxHQ-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1068" alt="Climbing plants covering a wooden fence" loading="lazy">
+      <div><h3>Trellis</h3><p>On its own, or along the top of a fence.</p><ul><li>More privacy, without losing the light</li></ul></div></article>
+    <article><img src="img/u-Fn0SU9QsLs0-1600.webp" srcset="img/u-Fn0SU9QsLs0-800.webp 800w, img/u-Fn0SU9QsLs0-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1068" alt="A post-and-rail fence running along a green field" loading="lazy">
+      <div><h3>Rustic fencing</h3><p>Simple timber that suits a field or a cottage.</p><ul><li>Pressure-treated timber</li></ul></div></article>
+    <article><img src="img/u-8VEOVHzcSkY-1600.webp" srcset="img/u-8VEOVHzcSkY-800.webp 800w, img/u-8VEOVHzcSkY-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="899" alt="A row of tall wooden pales against the sky" loading="lazy">
+      <div><h3>Palisade and commercial</h3><p>Security fencing for yards and business premises.</p><ul><li>Supplied and installed</li></ul></div></article></div>
+</div></section>
+
+<section class="explain" id="help"><div class="wrap">
+  <div><img src="img/u-K5j6ougg7Jg-1600.webp" srcset="img/u-K5j6ougg7Jg-800.webp 800w, img/u-K5j6ougg7Jg-1600.webp 1600w" sizes="(min-width:900px) 45vw, 100vw" width="1600" height="1067" alt="A dark wooden gatepost in the sun" loading="lazy"></div>
+  <div><h2>Before we come and measure</h2><p class="lead">Three questions that save an argument later.</p><ol><li><h3>Whose fence is it?</h3><p>It isn&#x27;t always the one on the left. Your title deeds may say, so check before you replace it.</p></li><li><h3>How tall?</h3><p>Up to 2 metres is usually fine in a back garden. Next to a road, it&#x27;s usually 1 metre without planning permission.</p></li><li><h3>Wood or concrete posts?</h3><p>Concrete costs more, but doesn&#x27;t rot. If your last fence snapped at the ground, that&#x27;s worth knowing.</p></li></ol></div>
+</div></section>
+<section class="about" id="about"><div class="wrap">
+  <div><h2>Local people who put up fences</h2><p>We supply and install a wide range of fencing for homes and businesses around Warminster.</p><p>We&#x27;ve over 15 years&#x27; experience, and we can put you in touch with local customers who&#x27;ll tell you how we did.</p></div><ul class="facts"><li>4.96 from 95 Trading Standards reviews</li><li>Over 15 years&#x27; experience</li><li>Homes and businesses</li><li>Local recommendations available</li></ul>
+</div></section>
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask</h2><p class="lead">Not sure which one? Ring and ask.</p><a class="btn btn-line" href="tel:01985217775">Call 01985 217775</a></div>
+  <div class="faqs"><details open><summary>Can you replace one panel?</summary><p>Yes. Send us the width and height if you can.</p></details><details><summary>Will concrete posts last longer?</summary><p>Yes, they don&#x27;t rot. We fit concrete or timber.</p></details><details><summary>Is the timber treated?</summary><p>Yes, we use pressure-treated (tanalised) timber.</p></details><details><summary>Do you fit gates?</summary><p>Yes, gates to go with the fence.</p></details><details><summary>Do you do business premises?</summary><p>Yes, including palisade security fencing.</p></details><details><summary>Is the quote free?</summary><p>Yes, with no obligation.</p></details></div>
+</div></section>
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Get a price for your fence</h2><p class="lead">Rough length and height, and what&#x27;s there now.</p>
+    <a class="big" href="tel:01985217775">01985 217775</a></div>
+  <form class="quote" data-to="sales@warminsterfencing.co.uk" action="mailto:sales@warminsterfencing.co.uk" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>New fence</option><option>Storm damage</option><option>Replace some panels</option><option>Gate</option><option>Trellis</option><option>Commercial fencing</option><option>Something else</option></select></label>
+  <label class="wide">What&#x27;s there now?<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+</form>
+</div></section>
+<section class="towns" id="area"><div class="wrap">
+  <div><h2>Where we work</h2><p class="lead">Based in Warminster. Ring if you&#x27;re further out.</p></div>
+  <img src="img/u-HnLAepQTDxg-1600.webp" srcset="img/u-HnLAepQTDxg-800.webp 800w, img/u-HnLAepQTDxg-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1255" alt="A stone cottage with white windows" loading="lazy">
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div><p class="logo">Warminster Fencing</p><p>Warminster</p></div>
+  <nav aria-label="Footer"><a href="#work">Fences and gates</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:01985217775">01985 217775</a><a href="mailto:sales@warminsterfencing.co.uk">sales@warminsterfencing.co.uk</a></div>
+  <p class="small">Warminster Fencing Limited, company 09474581.<br>Preview made by Sam Site Pitch. Not the official website of Warminster Fencing Limited. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01985217775">Call us</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
+<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
+  <p>This is a preview Sam made for Warminster Fencing. Like it? Get in touch.</p>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Warminster%20Fencing">Email Sam</a><button type="button">Close</button></div>
+</div>
+<script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
+<!-- views:start -->
+<script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
+<script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- views:end -->
+</body>
+</html>

@@ -1,0 +1,242 @@
+{
+  "slug": "errington-locksmiths-and-security-ltd",
+  "design": "livery",
+  "colours": {
+    "--dark": "#1d1f24",
+    "--brand": "#1d1f24",
+    "--signal": "#ff7657",
+    "--concrete": "#f1f1ef",
+    "--ink": "#1d1f24",
+    "--wall": "#ababab",
+    "--focus": "#1d1f24"
+  },
+  "name": "Errington Locksmiths",
+  "legal_name": "Errington Locksmiths and Security Limited",
+  "company_number": "10999495",
+  "first_name": "Errington",
+  "trade": "Locksmiths",
+  "phone": "01908632651",
+  "phone_display": "01908 632651",
+  "mobile": false,
+  "email": "info@erringtonlocksmiths.co.uk",
+  "base": "Milton Keynes",
+  "topline": [
+    "24-hour emergency locksmiths",
+    "Milton Keynes, Bletchley, Buckingham, Bedford"
+  ],
+  "headline": "Locked out in Milton Keynes?",
+  "intro": "Ring now, day or night. We're uniformed locksmiths, checked by the police and by Trading Standards.",
+  "sign": "24 hours",
+  "photos": {
+    "hero": {
+      "file": "u-5Dp7XJxILTk.jpg",
+      "alt": "A bunch of keys hanging from a door lock"
+    },
+    "out": {
+      "file": "u-pTYksYcN3oI.jpg",
+      "alt": "Two hands working on a door lock"
+    },
+    "upvc": {
+      "file": "u-LYdXESrw4dY.jpg",
+      "alt": "A glazed front door set into a brick wall"
+    },
+    "alarm": {
+      "file": "u-KNt4zd8HPb0.jpg",
+      "alt": "A white security camera on a rendered wall"
+    },
+    "access": {
+      "file": "u-jJYLXHPgwWs.jpg",
+      "alt": "Two security cameras on a metal wall"
+    },
+    "grille": {
+      "file": "u-M7dI2Fvgrl4.jpg",
+      "alt": "A padlock and chain across old double doors"
+    },
+    "keys": {
+      "file": "u-jJnZg7vBfMs.jpg",
+      "alt": "A set of house keys in an open hand"
+    },
+    "explain": {
+      "file": "u-Q4UcaP7tR4s.jpg",
+      "alt": "A green panelled front door with brass fittings"
+    },
+    "street": {
+      "file": "u-Hw67HuisCtU.jpg",
+      "alt": "A red-brick house with white windows"
+    }
+  },
+  "members": [
+    [
+      "24 hours",
+      "Emergency service"
+    ],
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "Over 20 years",
+      "Of experience"
+    ],
+    [
+      "ERA",
+      "Recognised installer"
+    ]
+  ],
+  "work_title": "Locks, alarms and getting you back in",
+  "work_text": "For homes and businesses.",
+  "services": [
+    [
+      "Lockouts",
+      "Lost keys, snapped keys or a door that's shut behind you.",
+      "out",
+      [
+        "Any time, day or night"
+      ]
+    ],
+    [
+      "uPVC and aluminium doors",
+      "Handles, locks and mechanisms that have stopped working.",
+      "upvc",
+      [
+        "Often a repair, not a new door"
+      ]
+    ],
+    [
+      "Lock upgrades",
+      "New locks fitted, up to the BS3621 standard insurers often ask for.",
+      "keys",
+      [
+        "Key cutting too"
+      ]
+    ],
+    [
+      "Alarms",
+      "Intruder alarms for homes and businesses.",
+      "alarm",
+      [
+        "Free site survey first"
+      ]
+    ],
+    [
+      "Access control",
+      "Digital locks and entry systems.",
+      "access",
+      [
+        "Shops, offices and shared doors"
+      ]
+    ],
+    [
+      "Grilles, bars and safes",
+      "Collapsible gates, window bars and secure storage.",
+      "grille",
+      [
+        "Supplied, fitted and repaired"
+      ]
+    ]
+  ],
+  "explain": {
+    "title": "While you're waiting for us",
+    "text": "Locked out? Try these first, because they cost nothing.",
+    "items": [
+      [
+        "Check the other ways in",
+        "The back door, the patio door, a neighbour with a spare."
+      ],
+      [
+        "Don't force a uPVC door",
+        "If the handle won't lift, pulling harder can break the mechanism. That turns a small job into a bigger one."
+      ],
+      [
+        "Have some ID handy",
+        "We'll want to know it's your house before we open it."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Local, uniformed and checked",
+    "text": [
+      "We've over 20 years' experience looking after homes and businesses in Milton Keynes, Bletchley, Bedford, Buckingham and Northampton.",
+      "Ring and tell us what's happened. We'll work out the problem over the phone and give you a quote before we set off."
+    ],
+    "facts": [
+      "4.93 from 35 Trading Standards reviews",
+      "Police and Trading Standards checked",
+      "Finalists, MK Business Achievement Awards",
+      "Free site surveys for new installations"
+    ]
+  },
+  "reviews": {
+    "score": "4.93",
+    "count": 35,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/errington-locksmiths-and-security-limited/12073/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "advice": "Quicker to ask? Ring any time.",
+  "links": {
+    "#work": "What we do",
+    "#help": "Locked out?"
+  },
+  "faqs": [
+    [
+      "Are you really open all night?",
+      "Yes. The emergency service runs 24 hours."
+    ],
+    [
+      "Will I get a price before you come?",
+      "Yes. We'll talk it through on the phone and give you a quote."
+    ],
+    [
+      "My uPVC door won't lock. Can it be fixed?",
+      "Usually it's the mechanism rather than the door. We repair uPVC and aluminium doors."
+    ],
+    [
+      "What's BS3621?",
+      "It's the British Standard for door locks that home insurers often ask for. We fit locks that meet it."
+    ],
+    [
+      "Do you do businesses?",
+      "Yes. Locks, alarms, access control, grilles and safes."
+    ],
+    [
+      "Which areas do you cover?",
+      "Milton Keynes, Bletchley, Buckingham, Bedford, Northampton and nearby."
+    ]
+  ],
+  "ask_title": "Not an emergency?",
+  "ask_text": "Tell us what you'd like looked at. If you're locked out, ring instead.",
+  "areas": [
+    "Milton Keynes",
+    "Bletchley",
+    "Buckingham",
+    "Bedford",
+    "Northampton"
+  ],
+  "area_note": "Based in Caldecotte, Milton Keynes.",
+  "topics": [
+    "Lock upgrade",
+    "uPVC or aluminium door",
+    "Alarm",
+    "Access control",
+    "Grilles, bars or safe",
+    "Something else"
+  ],
+  "form_hint": "What would you like done?",
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: locksmiths; rated 4.93 from 35 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/errington-locksmiths-and-security-limited/12073/"
+    },
+    {
+      "text": "24 hour service, over 20 years, uniformed, police and trading standards checked, award finalists, phone quotes, free site survey, ERA installer, services, areas",
+      "source": "http://www.erringtonlocksmiths.co.uk/"
+    },
+    {
+      "text": "Active company 10999495",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/10999495"
+    }
+  ],
+  "built_at": "2026-12-22T01:21:08"
+}

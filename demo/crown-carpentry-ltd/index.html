@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Crown Carpentry | Carpenter in Waltham Chase, Hampshire</title>
+<meta name="description" content="What needs a carpenter? Crown Carpentry works in Waltham Chase and the villages around it. Tick what you need and text it over.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
+:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
+h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;white-space:nowrap}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal,.ring{background:var(--brand);color:#fff}
+.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--ink);color:#fff}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r);white-space:nowrap}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
+.topline{background:var(--dark);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
+.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
+
+.members ul{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem}
+.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
+main>.members{padding:2rem 0}
+
+.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.explain img{height:20rem}
+.explain ol{margin-top:2.25rem}
+.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
+.explain li p{margin-top:.4rem}
+
+.jobs{display:grid;gap:3.25rem;margin-top:3rem}
+.jobs article{scroll-margin-top:6.5rem}
+.jobs img{height:16.5rem;border-radius:var(--r)}
+.jobs h3{margin-top:1.4rem;font-size:1.85rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
+
+.quotes{display:grid;gap:2.5rem;margin-top:3rem}
+blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
+.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
+figcaption{margin-top:1rem;opacity:.82}
+.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
+
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.facts{display:grid;gap:0;align-self:start}
+.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
+
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(2.2rem,6vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
+table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
+.towns img{height:18rem;border-radius:var(--r)}
+
+footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
+footer .wrap{display:grid;gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer a:hover{text-decoration-color:#fff}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+
+@media (min-width:900px){
+  main>section{padding:7.5rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.65rem}
+  .say p{font-size:1.35rem}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .explain img{height:100%;min-height:40rem;position:relative}
+  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
+  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
+}
+/* Concept: strip back a cable. Brown, blue and green-yellow run the width of the page; you build your list of jobs above them.
+   Colours: live #7a4526, neutral #1d5fa8, earth #4d9a3a on #f2d53c, chalk #f3f4f1, ink #171c22
+   Type: Sora 700 display, Public Sans body. Memorable element: the three cores, and the list that fills in the form. */
+:root{--brand:#1d5fa8;--live:#7a4526;--focus:#171c22;--ink:#171c22;--dark:#171c22;--line:#171c222b;--chalk:#f3f4f1;--r:.5rem;--d:Sora,sans-serif;--track:-.045em}
+body{font:400 1.125rem/1.6 "Public Sans",sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff}
+.cable{display:block;height:2.7rem;background:repeating-linear-gradient(115deg,#4d9a3a 0 2.2rem,#f2d53c 2.2rem 3.4rem) 0 100%/100% .7rem no-repeat,linear-gradient(var(--live) 0 .7rem,transparent .7rem 1rem,var(--brand) 1rem 1.7rem,transparent 1.7rem)}
+main>.hero{padding:2rem 0 0;background:var(--chalk)}
+.hero .wrap{display:grid;gap:2rem}
+h1{font-size:clamp(2.5rem,5.4vw,4.9rem);line-height:1}
+.hero .cover{display:block;height:15rem;margin-top:2.25rem;object-position:50% 25%}
+fieldset{border:0;margin:0;min-width:0;padding:1.4rem;background:#fff;border-radius:calc(var(--r)*2)}
+legend{float:left;width:100%;font:700 1.35rem/1.25 var(--d);letter-spacing:-.02em}
+fieldset div{clear:both;display:grid;padding-top:.75rem}
+fieldset label{display:flex;align-items:center;gap:.9rem;min-height:3.1rem;border-top:1px solid var(--line);font-weight:600;cursor:pointer}
+fieldset input{flex:none;width:1.5rem;height:1.5rem;accent-color:var(--brand);cursor:pointer}
+fieldset .btn{width:100%;margin-top:1rem}
+main>.members{border-bottom:1px solid var(--line)}
+.work{background:var(--chalk)}
+.reviews{background:var(--brand);color:#fff}
+.jobs img,.explain img{border-radius:calc(var(--r)*2)}
+.ask{background:var(--live);color:#fff}
+@media (min-width:900px){
+  main>.hero{padding-top:4.5rem}
+  .hero .wrap{grid-template-columns:7fr 5fr;gap:4.5rem;align-items:end}
+  .hero .say{padding-bottom:8.5rem}
+  .hero .cover{height:25rem;margin-top:-6rem}
+  fieldset{position:relative;padding:2rem;align-self:start;box-shadow:0 2rem 4rem -1.5rem #171c2280}
+  legend{font-size:1.7rem}
+  .jobs{grid-template-columns:repeat(3,1fr);gap:4rem 2.25rem}
+  .jobs:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}
+  .jobs:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,1fr)}
+  .jobs:has(>:nth-child(5):last-child) article{grid-column:span 2}
+  .jobs:has(>:nth-child(5):last-child) article:nth-child(-n+2){grid-column:span 3}
+}
+:root{--brand:#3a5a40;--live:#3b2a1e;--chalk:#f1f1ea;--dark:#241b14;--ink:#241b14;--focus:#241b14}
+</style>
+<!-- og:start -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Crown Carpentry | Carpenter in Waltham Chase, Hampshire">
+<meta property="og:description" content="What needs a carpenter? Crown Carpentry works in Waltham Chase and the villages around it. Tick what you need and text it over.">
+<meta property="og:url" content="https://samsitepitch.co.uk/demo/crown-carpentry-ltd/">
+<meta property="og:image" content="https://samsitepitch.co.uk/demo/crown-carpentry-ltd/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#241b14">
+<!-- og:end -->
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="topline"><div class="wrap"><span>Trading Standards approved</span><span>Waltham Chase, Hampshire</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">Crown Carpentry</a><nav class="links" aria-label="Main"><a href="#help">Before you ring</a><a href="#work">What Crown does</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:07769665619">07769 665619</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#help">Before you ring</a><a href="#work">What Crown does</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="say"><h1>What needs a carpenter?</h1><p>Crown Carpentry works in Waltham Chase and the villages around it. Tick what you need and text it over.</p>
+    <div class="go"><a class="ring" href="tel:07769665619">Call 07769 665619</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
+    <a class="rating" href="https://www.buywithconfidence.gov.uk/profile/crown-carpentry-ltd/8228/" rel="nofollow">Rated 4.94 from 24 reviews on Buy With Confidence</a></div>
+  <fieldset class="list"><legend>Tick the jobs</legend><div><label><input type="checkbox" value="A door that sticks"><span>A door that sticks</span></label><label><input type="checkbox" value="New doors"><span>New doors</span></label><label><input type="checkbox" value="Skirting"><span>Skirting</span></label><label><input type="checkbox" value="Shelves or cupboards"><span>Shelves or cupboards</span></label><label><input type="checkbox" value="Floors"><span>Floors</span></label><label><input type="checkbox" value="Stairs or banister"><span>Stairs or banister</span></label><label><input type="checkbox" value="Something outside"><span>Something outside</span></label></div><a class="btn btn-signal" href="#quote">Ask for a quote</a></fieldset></div>
+  <img src="img/u-NbdUuX9p2Kw-1600.webp" srcset="img/u-NbdUuX9p2Kw-800.webp 800w, img/u-NbdUuX9p2Kw-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="A wooden plane on a bench covered in shavings" fetchpriority="high" class="cover"></section>
+<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>Trading Standards</b><span>Approved trader</span></li><li><b>4.94 out of 5</b><span>From 24 reviews</span></li><li><b>Ring or text</b><span>07769 665619</span></li><li><b>Waltham Chase</b><span>And nearby villages</span></li></ul></section>
+<section class="explain" id="help"><div class="wrap">
+  <div><img src="img/u-iUisLzp0F7M-1400.webp" srcset="img/u-iUisLzp0F7M-800.webp 800w, img/u-iUisLzp0F7M-1400.webp 1400w" sizes="(min-width:900px) 45vw, 100vw" width="1400" height="930" alt="Hand tools and drill bits on a wooden bench" loading="lazy"></div>
+  <div><h2>Three quick things</h2><p class="lead">They&#x27;ll save a second visit.</p><ol><li><h3>Measure it</h3><p>Height, width and depth. Near enough is fine.</p></li><li><h3>Take a photo</h3><p>One close up, one from across the room.</p></li><li><h3>Write the whole list</h3><p>It&#x27;s easier to do five small jobs in one go.</p></li></ol></div>
+</div></section>
+<section class="work" id="work"><div class="wrap">
+  <h2>Wood, inside and out</h2><p class="lead">A few of the things people ring a carpenter for.</p>
+  <div class="jobs">
+    <article><img src="img/u-K2qofQMdr6w-1600.webp" srcset="img/u-K2qofQMdr6w-800.webp 800w, img/u-K2qofQMdr6w-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="White panelled doors in a newly finished hall" loading="lazy">
+      <div><h3>Doors</h3><p>New ones hung, old ones eased.</p><ul><li>Handles and hinges too</li></ul></div></article>
+    <article><img src="img/u-ukA7CLd-LqE-1600.webp" srcset="img/u-ukA7CLd-LqE-800.webp 800w, img/u-ukA7CLd-LqE-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A carpeted staircase with cream spindles" loading="lazy">
+      <div><h3>Stairs</h3><p>Creaks, loose spindles and new handrails.</p><ul><li>Take a photo of the whole staircase</li></ul></div></article>
+    <article><img src="img/u-HVjcYmo40nQ-1600.webp" srcset="img/u-HVjcYmo40nQ-800.webp 800w, img/u-HVjcYmo40nQ-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A new wooden floor in an empty white room" loading="lazy">
+      <div><h3>Floors and skirting</h3><p>New boards, neat edges.</p><ul><li>Good to do before you decorate</li></ul></div></article>
+    <article><img src="img/u-LVMi1lJOp7s-1600.webp" srcset="img/u-LVMi1lJOp7s-800.webp 800w, img/u-LVMi1lJOp7s-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A wall of pale fitted wardrobes" loading="lazy">
+      <div><h3>Shelves and cupboards</h3><p>Made to fit the wall you&#x27;ve got.</p><ul><li>Alcoves are ideal</li></ul></div></article>
+    <article><img src="img/u-JN8FtdhdSJ8-1600.webp" srcset="img/u-JN8FtdhdSJ8-800.webp 800w, img/u-JN8FtdhdSJ8-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1200" alt="Stone steps up to a wooden fence among trees" loading="lazy">
+      <div><h3>Outside</h3><p>Gates, sheds and decking.</p><ul><li>Ask what wood would last</li></ul></div></article></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <div><h2>A village carpenter</h2><p>Crown Carpentry is based in Waltham Chase and works there and in the villages nearby.</p><p>24 customers have left reviews with Trading Standards. They average 4.94 out of 5.</p></div><ul class="facts"><li>4.94 from 24 Trading Standards reviews</li><li>Based in Waltham Chase</li><li>Ring or text the same number</li></ul>
+</div></section>
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask</h2><p class="lead">Something odd? Text a photo.</p><a class="btn btn-line" href="tel:07769665619">Call 07769 665619</a></div>
+  <div class="faqs"><details open><summary>Is one door worth ringing about?</summary><p>Yes, ask. If there&#x27;s anything else on your list, send that too.</p></details><details><summary>Can I text a photo?</summary><p>Yes, to 07769 665619.</p></details><details><summary>Why&#x27;s my door sticking?</summary><p>Wood swells in damp weather. If it&#x27;s stuck all year, it probably needs easing or the hinges looked at.</p></details><details><summary>Can you build into an alcove?</summary><p>Yes, ask about shelves or a cupboard made to measure.</p></details><details><summary>Are you checked by anyone?</summary><p>Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers.</p></details></div>
+</div></section>
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Send your list</h2><p class="lead">Or tick the jobs at the top of the page and text it.</p>
+    <a class="big" href="tel:07769665619">07769 665619</a></div>
+  <form class="quote" data-to="benham.crown@gmail.com" action="mailto:benham.crown@gmail.com" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>Doors</option><option>Stairs</option><option>Floors or skirting</option><option>Shelves or cupboards</option><option>Outside</option><option>Several small jobs</option></select></label>
+  <label class="wide">What&#x27;s on the list?<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+</form>
+</div></section>
+<section class="towns" id="area"><div class="wrap">
+  <div><h2>Where we work</h2><p class="lead">Based in Waltham Chase, covering the surrounding areas.</p><ul><li>Waltham Chase</li><li>Hampshire</li></ul></div>
+  <img src="img/u-Vl0QaoLmHNE-1600.webp" srcset="img/u-Vl0QaoLmHNE-800.webp 800w, img/u-Vl0QaoLmHNE-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A brick cottage with white windows" loading="lazy">
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div><p class="logo">Crown Carpentry</p><p>Waltham Chase, Hampshire</p></div>
+  <nav aria-label="Footer"><a href="#help">Before you ring</a><a href="#work">What Crown does</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:07769665619">07769 665619</a><a href="mailto:benham.crown@gmail.com">benham.crown@gmail.com</a></div>
+  <p class="small">Crown Carpentry Limited, company 08653865.<br>Preview made by Sam Site Pitch. Not the official website of Crown Carpentry Limited. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:07769665619">Call Crown</a><a class="btn btn-line" href="sms:07769665619">Text a photo</a></nav>
+<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
+  <p>This is a preview Sam made for Crown Carpentry. Like it? Get in touch.</p>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Crown%20Carpentry">Email Sam</a><button type="button">Close</button></div>
+</div>
+<script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
+<script>
+const box=document.querySelector('.quote textarea'),go=document.querySelector('.list .btn'),on=()=>[...document.querySelectorAll('.list input:checked')].map(i=>i.value);
+document.querySelectorAll('.list input').forEach(i=>i.addEventListener('change',()=>{const n=on().length;go.textContent=n?`Ask about ${n===1?'this':'these '+n}`:'Ask for a quote'}));
+go.addEventListener('click',()=>{if(on().length)box.value='I\'d like: '+on().join(', ')});
+</script>
+<!-- views:start -->
+<script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
+<script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- views:end -->
+</body>
+</html>

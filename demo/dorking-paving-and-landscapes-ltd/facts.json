@@ -1,0 +1,281 @@
+{
+  "slug": "dorking-paving-and-landscapes-ltd",
+  "design": "counter",
+  "colours": {
+    "--brand": "#3c5238",
+    "--dark": "#2a3a27",
+    "--brass": "#e9c08a",
+    "--galv": "#f0ece4",
+    "--ink": "#22261f",
+    "--focus": "#22261f"
+  },
+  "name": "Dorking Paving and Landscapes",
+  "logo": "Dorking Paving",
+  "legal_name": "Dorking Paving and Landscapes Limited",
+  "company_number": "08344413",
+  "first_name": "Nick",
+  "trade": "Driveways, patios and landscaping",
+  "phone": "01737668429",
+  "phone_display": "01737 668429",
+  "mobile": false,
+  "email": "nick@dorkingpavingandlandscapes.co.uk",
+  "base": "Brockham, near Dorking",
+  "topline": [
+    "Trading Standards approved",
+    "Dorking and all of Surrey"
+  ],
+  "headline": "Drives, patios and gardens around Dorking.",
+  "intro": "Nick runs a small family firm that designs and builds outdoor spaces across Surrey. The work's guaranteed for 6 years.",
+  "board": {
+    "title": "What are you planning?",
+    "rows": [
+      [
+        "A new drive",
+        "Block or gravel"
+      ],
+      [
+        "A patio",
+        "Indian stone"
+      ],
+      [
+        "Decking",
+        "Built to fit"
+      ],
+      [
+        "A path",
+        "Any shape"
+      ],
+      [
+        "Fencing",
+        "New runs"
+      ],
+      [
+        "All of it",
+        "Design and build"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-IFKgs02kdQ0.jpg",
+      "alt": "A paved garden with raised beds and decking"
+    },
+    "drive": {
+      "file": "u-wII2zC7DZUY.jpg",
+      "alt": "Red block paving laid in a herringbone pattern"
+    },
+    "stone": {
+      "file": "u-95qt6si3oTc.jpg",
+      "alt": "A sandstone patio with wooden seats"
+    },
+    "deck": {
+      "file": "u-WSjAqAe46hI.jpg",
+      "alt": "Oiled wooden decking along the side of a red house"
+    },
+    "gravel": {
+      "file": "u-RBsD3Lm887g.jpg",
+      "alt": "Tall wooden gates across a paved drive"
+    },
+    "fence": {
+      "file": "u-zL1sJUhNeww.jpg",
+      "alt": "A close-boarded fence under a blue sky"
+    },
+    "design": {
+      "file": "u-K4AtyEl5imA.jpg",
+      "alt": "A garden path curving past flower beds and a lawn"
+    },
+    "explain": {
+      "file": "u-A3hLGUxSY3c.jpg",
+      "alt": "Grey block paving with moss in the joints"
+    },
+    "street": {
+      "file": "u-Vl0QaoLmHNE.jpg",
+      "alt": "A brick cottage with white windows"
+    }
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "Guild of Master Craftsmen",
+      "Registered member"
+    ],
+    [
+      "6 years",
+      "Workmanship guarantee"
+    ],
+    [
+      "Insured",
+      "Public liability"
+    ]
+  ],
+  "work_title": "What Nick builds",
+  "work_text": "One new path, or the whole garden from a drawing.",
+  "services": [
+    [
+      "Block paving drives",
+      "Laid by a team that does it every week.",
+      "drive",
+      [
+        "Homes and businesses"
+      ]
+    ],
+    [
+      "Patios in Indian stone",
+      "Natural stone, no two slabs quite alike.",
+      "stone",
+      [
+        "Other paving if you'd rather"
+      ]
+    ],
+    [
+      "Decking",
+      "For sloping gardens and damp corners.",
+      "deck",
+      [
+        "Steps and edges included in the plan"
+      ]
+    ],
+    [
+      "Gravel drives and paths",
+      "Softer to look at, and the rain goes straight through.",
+      "gravel",
+      [
+        "Edged so it stays put"
+      ]
+    ],
+    [
+      "Fencing",
+      "New fences to finish off the boundary.",
+      "fence",
+      [
+        "Priced with the garden or on its own"
+      ]
+    ],
+    [
+      "Design and build",
+      "Tell Nick what you want from the space. He'll help with the plan, then build it.",
+      "design",
+      [
+        "One team from start to finish"
+      ]
+    ]
+  ],
+  "reviews": {
+    "score": "4.94",
+    "count": 136,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/dorking-paving-and-landscapes-ltd/10653/",
+    "short": "Buy With Confidence",
+    "quotes": [
+      [
+        "We were impressed with Nick from day one. He took a consultative approach to sales and listened to what we were looking for whilst guiding us on the design of our driveway.",
+        "Customer, on Dorking Paving's website"
+      ],
+      [
+        "At the last minute we asked the team to re-landscape our back garden which added a week to the build but this was not an issue.",
+        "The same customer"
+      ]
+    ]
+  },
+  "explain": {
+    "title": "Planning a new drive?",
+    "text": "Have a think about these before Nick comes round.",
+    "items": [
+      [
+        "How many cars?",
+        "Measure the widest one with its doors open. It's the easiest thing to get wrong."
+      ],
+      [
+        "Where will the rain go?",
+        "If you're paving over a front garden, water needs to soak away or drain on your own land. Gravel makes that simple."
+      ],
+      [
+        "What do you want to keep?",
+        "A tree, a wall, a view from the kitchen. It's easier to design around it than to put it back."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Small, local and family run",
+    "text": [
+      "The business has over 16 years of experience in paving and landscaping behind it, and a lot of the work comes from people recommending us.",
+      "We're a small team. You'll deal with Nick, and we can give you references if you'd like to talk to past customers."
+    ],
+    "facts": [
+      "4.94 from 136 Trading Standards reviews",
+      "Workmanship guaranteed for 6 years",
+      "Full public liability insurance",
+      "References on request"
+    ]
+  },
+  "advice": "Not on the list? Ring Nick.",
+  "faqs": [
+    [
+      "Is the work guaranteed?",
+      "Yes, we guarantee our workmanship for 6 years."
+    ],
+    [
+      "Can you help me design it?",
+      "Yes. We do design and build, so you can start with a rough idea."
+    ],
+    [
+      "Do you work on business premises?",
+      "Yes, homes and commercial properties."
+    ],
+    [
+      "Which areas do you cover?",
+      "Dorking and the rest of Surrey."
+    ],
+    [
+      "Can I speak to a past customer?",
+      "Yes, ask us for references."
+    ],
+    [
+      "Are you insured?",
+      "Yes, we carry full public liability insurance."
+    ]
+  ],
+  "ask_title": "Tell Nick about the space",
+  "ask_text": "Rough size, what's there now, and what you'd like instead.",
+  "areas": [
+    "Dorking",
+    "Brockham",
+    "Surrey"
+  ],
+  "area_note": "Based in Brockham, just outside Dorking.",
+  "links": {
+    "#work": "What we build"
+  },
+  "topics": [
+    "New drive",
+    "Patio",
+    "Decking",
+    "Paths",
+    "Fencing",
+    "Whole garden",
+    "Something else"
+  ],
+  "form_hint": "What would you like out there?",
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: driveways, landscaping, fencing; rated 4.94 from 136 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/dorking-paving-and-landscapes-ltd/10653/"
+    },
+    {
+      "text": "Family run, over 16 years' experience, Guild of Master Craftsmen, 6 year workmanship guarantee, references, public liability insurance, domestic and commercial, testimonial",
+      "source": "https://www.dorkingpavingandlandscapes.co.uk/"
+    },
+    {
+      "text": "Patios, decking, block paving, gravel, Indian stone; design and build; all of Surrey",
+      "source": "https://www.dorkingpavingandlandscapes.co.uk/services.html"
+    },
+    {
+      "text": "Active company 08344413",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/08344413"
+    }
+  ],
+  "built_at": "2026-12-22T01:24:08"
+}
