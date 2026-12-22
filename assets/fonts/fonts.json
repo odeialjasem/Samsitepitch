@@ -222,5 +222,47 @@
    "",
    "literata-600.woff2"
   ]
+ ],
+ "family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600;700": [
+  [
+   "Bodoni Moda",
+   "600",
+   "",
+   "bodoni-moda-600.woff2"
+  ],
+  [
+   "Figtree",
+   "400 700",
+   "",
+   "figtree-400-700.woff2"
+  ]
+ ],
+ "family=Rokkitt:wght@700&family=Asap:wght@400;600;700": [
+  [
+   "Asap",
+   "400 700",
+   "100%",
+   "asap-400-700.woff2"
+  ],
+  [
+   "Rokkitt",
+   "700",
+   "",
+   "rokkitt-700.woff2"
+  ]
+ ],
+ "family=Epilogue:wght@800&family=Gantari:wght@400;600;700": [
+  [
+   "Epilogue",
+   "800",
+   "",
+   "epilogue-800.woff2"
+  ],
+  [
+   "Gantari",
+   "400 700",
+   "",
+   "gantari-400-700.woff2"
+  ]
  ]
 }

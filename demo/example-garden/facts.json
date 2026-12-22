@@ -1,0 +1,185 @@
+{
+  "slug": "example-garden",
+  "design": "seasons",
+  "example": "a landscaper",
+  "name": "Quillfern Gardens",
+  "legal_name": "Quillfern Gardens, a made-up firm",
+  "first_name": "us",
+  "trade": "Landscapers",
+  "phone": "01632960127",
+  "phone_display": "01632 960 127",
+  "mobile": false,
+  "email": "hello@example.com",
+  "base": "Anytown",
+  "areas": [
+    "Anytown"
+  ],
+  "reviews": null,
+  "claims": [
+    {
+      "text": "Front garden paving and planning permission",
+      "source": "https://www.planningportal.co.uk/permission/common-projects/paving-your-front-garden/"
+    }
+  ],
+  "topline": [
+    "An example. This firm is made up.",
+    "Gardens, patios and planting"
+  ],
+  "headline": "Worth looking at in January.",
+  "intro": "Anyone can make a garden look good in June. We plan yours so there's something to see from the kitchen window in the frost, too.",
+  "film": {
+    "title": "And the rest of the year",
+    "items": [
+      [
+        "spring",
+        "Spring",
+        "Blossom overhead first, then everything underneath wakes up at once."
+      ],
+      [
+        "summer",
+        "Summer",
+        "Lavender both sides, so you brush past it on the way to the shed."
+      ],
+      [
+        "autumn",
+        "Autumn",
+        "The colour goes to gold. Leave it. It'll carry you to Christmas."
+      ]
+    ]
+  },
+  "work_title": "Dug, laid, planted",
+  "work_text": "One job, or the whole garden.",
+  "services": [
+    [
+      "Patios and paths",
+      "The base matters more than the stone. Skimp on it and the slabs start rocking.",
+      "laying",
+      [
+        "Stone, porcelain and brick",
+        "Steps and low walls"
+      ]
+    ],
+    [
+      "Whole gardens",
+      "Start with where you'd sit, where the sun is, and what you'd rather not see.",
+      "terrace",
+      [
+        "Drawn before anything's dug",
+        "Built in stages if that suits"
+      ]
+    ],
+    [
+      "Planting",
+      "Fewer plants than you'd think, with room to grow. They always do.",
+      "border",
+      [
+        "Borders and hedges",
+        "Low-effort planting"
+      ]
+    ],
+    [
+      "Paving and drives",
+      "Blocks set by hand, with somewhere for the rain to go.",
+      "blocks",
+      [
+        "Block paving",
+        "Drainage"
+      ]
+    ]
+  ],
+  "scene": [
+    "lunch",
+    "Then somebody lays the table.",
+    "That's the point of all this. A garden you use beats one you only mow."
+  ],
+  "explain": {
+    "title": "Before you ring",
+    "text": "Ten minutes in the garden with a cup of tea will do it.",
+    "items": [
+      [
+        "Find the sun",
+        "Note where it is at breakfast, and again at teatime. That's where the seats go."
+      ],
+      [
+        "Find the wet bit",
+        "If there's a puddle an hour after rain, tell us. It changes the plan."
+      ],
+      [
+        "Take four photos",
+        "One from each corner, and one from the window you look out of most."
+      ]
+    ]
+  },
+  "advice": "Tap one to see the answer.",
+  "faqs": [
+    [
+      "When's the best time to start?",
+      "Hard landscaping can go on most of the year. Trees and hedges with bare roots go in between November and March."
+    ],
+    [
+      "Will I need permission for a front drive?",
+      "Not usually, if rain can drain through it or into a border. If it runs off to the road, you may. Your council can tell you."
+    ],
+    [
+      "I don't like gardening. Is that a problem?",
+      "No. Say so at the start and we'd plant for it: fewer borders, more shrubs, less lawn."
+    ],
+    [
+      "Is this a real firm?",
+      "No. Sam Site Pitch made this page to show what a website like this could look like."
+    ]
+  ],
+  "ask_title": "What do you see from the window?",
+  "ask_text": "On a real site, this is where people would ring you.",
+  "topics": [
+    "Whole garden",
+    "Patio or path",
+    "Planting",
+    "Driveway",
+    "Something else"
+  ],
+  "form_hint": "What's out there now?",
+  "photos": {
+    "hero": {
+      "file": "u-MsIU8vZ5jMw.jpg",
+      "alt": "A garden path in winter, with every plant white with frost"
+    },
+    "spring": {
+      "file": "u-Le38CDsGaY4.jpg",
+      "alt": "A path in spring, between blossom and new leaves"
+    },
+    "summer": {
+      "file": "u-F7aue2ipBPI.jpg",
+      "alt": "A path in summer, between two banks of lavender"
+    },
+    "autumn": {
+      "file": "u-3nf7LmCy1tI.jpg",
+      "alt": "A path in autumn, through golden grasses"
+    },
+    "laying": {
+      "file": "u-pDz-sTDOdp0.jpg",
+      "alt": "Someone laying a long paving stone"
+    },
+    "terrace": {
+      "file": "u-gmyQShe40CA.jpg",
+      "alt": "Stone steps between ferns and purple flowers"
+    },
+    "border": {
+      "file": "u-L3hyEbDk194.jpg",
+      "alt": "Stepping stones winding through a flower border"
+    },
+    "blocks": {
+      "file": "u-jtW4PNZLZmQ.jpg",
+      "alt": "A paver setting stone blocks with a hammer"
+    },
+    "lunch": {
+      "file": "u-z9MAxYlXv3s.jpg",
+      "alt": "A long table laid for lunch under a vine-covered frame"
+    },
+    "explain": {
+      "file": "u-K4AtyEl5imA.jpg",
+      "alt": "A garden path curving past flower beds and a lawn"
+    }
+  },
+  "built_at": "2026-12-22T08:36:19"
+}

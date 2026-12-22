@@ -128,7 +128,7 @@ def page(f, design, fonts, links, hero, sections):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>{'Example website for a builder, by Sam Site Pitch' if f.get('example') else e(f['name']) + ' | ' + e(f['trade']) + ' in ' + e(f['base'])}</title>
+<title>{'Example website for ' + f['example'] + ', by Sam Site Pitch' if f.get('example') else e(f['name']) + ' | ' + e(f['trade']) + ' in ' + e(f['base'])}</title>
 <meta name="description" content="{'A made-up firm, so you can click round a whole site. ' if f.get('example') else ''}{e(f['headline'])} {e(f['intro'])}">
 {fonts_head(fonts)}<style>
 {css(design)}{recolour(f)}</style>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Example website for a stove fitter, by Sam Site Pitch</title>
+<meta name="description" content="A made-up firm, so you can click round a whole site. Somebody&#x27;s got the stove on. Wood burners and multi-fuel stoves, fitted by us and swept by us.">
+<link rel="preload" href="../../assets/fonts/asap-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/rokkitt-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Asap";font-weight:400 700;font-display:swap;src:url(../../assets/fonts/asap-400-700.woff2) format("woff2")}
+@font-face{font-family:"Rokkitt";font-weight:700;font-display:swap;src:url(../../assets/fonts/rokkitt-700.woff2) format("woff2")}
+/* Shared by every demo. Designs set --ink, --brand, --line and --focus. */
+*{box-sizing:border-box;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:.5rem;z-index:100;background:#fff;color:#111;padding:.6rem 1rem;border-radius:.3rem;font-weight:600}
+.skip:focus{left:.5rem}
+h1,h2,h3,b,footer a{overflow-wrap:anywhere}
+img{display:block;max-width:100%;height:auto}
+
+/* Mobile call bar: always visible on phones, hidden from 768px */
+.callbar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line,#ddd)}
+.callbar .btn{min-width:0;padding:0 .5rem;font-size:1.05rem;line-height:1.2;text-align:center;white-space:normal}
+
+/* Preview badge: sits above the call bar, never covers it */
+.badge{position:fixed;left:.75rem;bottom:5.25rem;z-index:30;font:600 .8rem system-ui,sans-serif;border:2px solid #fff;border-radius:99px;padding:.6rem 1rem;background:var(--ink,#111);color:#fff;cursor:pointer;min-height:2.75rem}
+.card{position:fixed;left:.75rem;right:.75rem;bottom:8rem;z-index:31;max-width:22rem;padding:1.1rem;border-radius:.375rem;background:#fff;color:#111;box-shadow:0 8px 24px #0003}
+.card[hidden]{display:none}
+.card p{font-size:.95rem}
+.card .row{display:flex;gap:.5rem;margin-top:.9rem}
+.card a{background:var(--brand,#111);color:#fff;padding:.6rem .9rem;border-radius:.25rem;font-weight:600;text-decoration:none;font-size:.9rem}
+.card button{background:none;border:1px solid #cfd5dc;border-radius:.25rem;padding:.6rem .9rem;cursor:pointer;font:inherit;font-size:.9rem}
+
+@media (min-width:48em){
+  .callbar{display:none}
+  .badge{bottom:1rem}
+  .card{bottom:4rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Full sites: header, FAQs and quote form. Designs restyle with their own colours and type. */
+html{scroll-behavior:smooth;scroll-padding:5.5rem 0 9rem}
+.bar{position:sticky;top:0;z-index:15}
+.bar .wrap{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
+.logo{margin-right:auto;overflow-wrap:anywhere;text-decoration:none;font-weight:800}
+.links{display:none}
+.bar .bar-call{display:none}
+.links a,.menu nav a{text-decoration:none}
+.menu summary{display:flex;align-items:center;min-height:2.75rem;padding:0 1rem;list-style:none;cursor:pointer;font-weight:600;border:2px solid;border-radius:.4rem}
+.menu summary::-webkit-details-marker{display:none}
+.menu nav{position:absolute;inset:100% 0 auto;display:grid;padding:.5rem 1.25rem 1.25rem;max-height:calc(100vh - 9.5rem);overflow-y:auto;background:inherit;box-shadow:0 1rem 1.5rem #0002}
+.menu nav a{padding:.85rem 0;font-weight:600;font-size:1.15rem;border-bottom:1px solid #0002}
+.menu,.menu::details-content,.bar .wrap{background:inherit}
+.faqs details{border-bottom:1px solid var(--line,#ccc)}
+.faqs summary{display:flex;justify-content:space-between;gap:1rem;padding:1.25rem 0;list-style:none;cursor:pointer;font-weight:700;font-size:1.2rem;line-height:1.35}
+.faqs summary::-webkit-details-marker{display:none}
+.faqs summary::after{content:"+";font-weight:400;font-size:1.6rem;line-height:1}
+.faqs [open] summary::after{content:"\2212"}
+.faqs p{padding-bottom:1.5rem}
+.quote{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+.quote label{display:grid;grid-template-columns:minmax(0,1fr);gap:.35rem;font-weight:600;font-size:1rem}
+.quote input,.quote select,.quote textarea{width:100%;min-height:3.1rem;padding:.7rem .85rem;font:inherit;font-weight:400;color:inherit;background:#fff;border:1px solid #7d868c;border-radius:.3rem}
+.quote :is(input,select,textarea):focus-visible{outline:3px solid var(--focus,#111);outline-offset:1px}
+.quote button{border:0;font:inherit;font-weight:700;cursor:pointer}
+.quote p{font-size:.95rem}
+summary:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:3px}
+@media (min-width:48em){html{scroll-padding-bottom:5rem}}
+@media (min-width:40em){.quote{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
+@media (min-width:64em){
+  .links{display:flex;gap:1.75rem}
+  .links a{padding:.5rem 0;font-weight:600;white-space:nowrap}
+  .links a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+  .bar .bar-call{display:inline-flex}
+  .menu{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Very large text on a phone (200% and up): let everything shrink, wrap and stack */
+@media (max-width:17em){
+  *{min-width:0!important}
+  body{overflow-wrap:anywhere}
+  main :is(h1,h2,h3){font-size:1.6rem!important;hyphens:auto;letter-spacing:-.02em}
+  main :is(a,b,strong,small,span,label){white-space:normal!important}
+  main :is(p,div,dl,ul,li,a){flex-wrap:wrap!important}
+  .members ul,main .wrap{grid-template-columns:minmax(0,1fr)!important}
+  .badge{padding:.4rem .7rem;font-size:.45rem;min-height:1.4rem}
+  .bar .logo{font-size:.85rem;line-height:1.15}
+  .menu{flex:none}
+  .menu summary{padding:0 .5rem;overflow-wrap:normal}
+  .unit{width:calc(100% - 2.5rem)!important}
+}
+</style>
+<style>
+/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
+:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
+h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;text-align:center;line-height:1.25}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal,.ring{background:var(--brand);color:#fff}
+.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--ink);color:#fff}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r)}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
+.topline{background:var(--dark);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
+.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
+
+.members ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 1.5rem}
+.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
+main>.members{padding:2rem 0}
+
+.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem}
+.explain img{height:20rem}
+.explain ol{margin-top:2.25rem}
+.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
+.explain li p{margin-top:.4rem}
+
+.jobs{display:grid;gap:3.25rem;margin-top:3rem}
+.jobs article{scroll-margin-top:6.5rem}
+.jobs img{height:16.5rem;border-radius:var(--r)}
+.jobs h3{margin-top:1.4rem;font-size:1.85rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
+
+.quotes{display:grid;gap:2.5rem;margin-top:3rem}
+blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
+.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
+figcaption{margin-top:1rem;opacity:.82}
+.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
+
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.facts{display:grid;gap:0;align-self:start}
+.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
+
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.8rem,1rem + 4.5vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
+table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
+.towns img{height:18rem;border-radius:var(--r)}
+
+footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer .small a{font-size:inherit}
+footer a:hover{text-decoration-color:#fff}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+
+@media (min-width:56.25em){
+  main>section{padding:7.5rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.65rem}
+  .say p{font-size:1.35rem}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .explain img{height:100%;min-height:40rem;position:relative}
+  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
+  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
+}
+/* Concept: the reason people want a stove is the evening, so the page is one. It starts outside in the cold and ends by the fire.
+   Colours: frost #d5e3ee, night #18212d, ember #b83a0c, ash #f3f1ee
+   Type: Rokkitt 700 slab, Asap body. Memorable element: the clock. */
+:root{--brand:#b83a0c;--focus:#18212d;--ink:#18212d;--dark:#18212d;--line:#18212d2b;--ash:#f3f1ee;--r:.35rem;--dw:700;--d:"Rokkitt",Rockwell,serif;--track:-.03em}
+body{font:400 1.125rem/1.6 Asap,sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff}
+main>.hero{position:relative;padding:0;min-height:calc(100svh - 7rem);display:grid;background:#8fb4d8}
+.hero .cover{position:absolute;inset:0;height:100%;object-position:58% 100%}
+.hero .wrap{position:relative;padding:2.25rem 0 16rem}
+h1{font-size:clamp(3.2rem,8vw,7.6rem);line-height:.9;max-width:9ch}
+.hero .btn-line{background:#fff;box-shadow:none}
+.hero .btn-line:hover{background:var(--ink)}
+main>.clock{padding:0}
+.clock li{padding:3rem 0 3.5rem}
+.clock li:nth-child(1){background:#d5e3ee}
+.clock li:nth-child(2){background:#e9dfd3}
+.clock li:nth-child(3){background:#5a2412;color:#fff}
+.clock li:nth-child(4){background:#22160f;color:#fff}
+.clock time{display:block;font:700 clamp(5rem,17vw,15rem)/.8 var(--d);letter-spacing:-.035em}
+.clock img{width:100%;height:20rem;object-fit:cover;margin-top:-.35rem;border-radius:var(--r)}
+.clock h3{margin-top:1.5rem;font-size:clamp(2.1rem,3.6vw,3.2rem);line-height:1.05}
+.clock p{margin-top:.75rem;font-size:1.2rem}
+.jobs h3{font-size:2.1rem}
+.explain{background:var(--ash)}
+.ask{background:#22160f;color:#fff}
+.ask .quote{color:var(--ink)}
+@media (max-width:56.24em){.explain .wrap>div:first-child{order:1}}
+@media (max-height:34.99em){.clock img{height:11rem}.clock time{font-size:4.5rem}}
+@media (min-width:56.25em){
+  main>.hero{min-height:calc(100svh - 7.5rem)}
+  .hero .wrap{padding:5rem 0 20rem}
+  .hero .cover{object-position:50% 100%}
+  .clock li{padding:6.5rem 0}
+  .clock li .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 2rem;align-items:end}
+  .clock time{grid-column:1/-1;position:relative;z-index:1;margin-bottom:-2.2rem;pointer-events:none}
+  .clock img{grid-column:1/9;height:38rem;margin:0}
+  .clock .wrap>div{grid-column:9/13;padding-bottom:1rem}
+  .clock li:nth-child(even) time{text-align:right}
+  .clock li:nth-child(even) img{grid-column:5/13;grid-row:2}
+  .clock li:nth-child(even) .wrap>div{grid-column:1/5;grid-row:2}
+  .jobs{grid-template-columns:repeat(3,1fr);gap:4rem 2rem}
+  .jobs article:first-child{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr;gap:3rem;align-items:end}
+  .jobs img{height:20rem}
+  .jobs article:first-child img{height:34rem}
+}
+</style>
+<!-- og:start -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Example website for a stove fitter, by Sam Site Pitch">
+<meta property="og:description" content="A made-up firm, so you can click round a whole site. Somebody&#x27;s got the stove on. Wood burners and multi-fuel stoves, fitted by us and swept by us.">
+<meta property="og:url" content="https://samsitepitch.co.uk/demo/example-stoves/">
+<meta property="og:image" content="https://samsitepitch.co.uk/demo/example-stoves/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#18212d">
+<!-- og:end -->
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="topline" role="region" aria-label="At a glance"><div class="wrap"><span>An example. This firm is made up.</span><span>Stoves fitted, swept and serviced</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">Cinderhollow Stoves</a><nav class="links" aria-label="Main"><a href="#evening">A night in</a><a href="#help">Before you light it</a><a href="#work">What we do</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:01632960153">01632 960 153</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#evening">A night in</a><a href="#help">Before you light it</a><a href="#work">What we do</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
+<main id="main">
+<section class="hero"><img src="img/u-Lnyb3VNT8wU-1600.webp" srcset="img/u-Lnyb3VNT8wU-800.webp 800w, img/u-Lnyb3VNT8wU-1600.webp 1600w" sizes="100vw" width="1600" height="1065" alt="Smoke rising from a chimney on a snow-covered roof under a blue sky" fetchpriority="high" class="cover"><div class="wrap"><div class="say"><h1>Somebody&#x27;s got the stove on.</h1><p>Wood burners and multi-fuel stoves, fitted by us and swept by us.</p>
+    <div class="go"><a class="ring" href="tel:01632960153">Call 01632 960 153</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
+    </div></div></section>
+<section class="clock" id="evening" aria-label="One winter evening"><ol><li><div class="wrap"><time>3.40</time><img src="img/u-JnagYT1WBv0-1600.webp" srcset="img/u-JnagYT1WBv0-800.webp 800w, img/u-JnagYT1WBv0-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1067" alt="A yellow house in the snow with smoke from the chimney" loading="lazy"><div><h3>Frost on the car already.</h3><p>It&#x27;s dark in half an hour and the hall&#x27;s freezing. This is when people ring us.</p></div></div></li><li><div class="wrap"><time>4.15</time><img src="img/u-GSCoe7Uk8A8-1600.webp" srcset="img/u-GSCoe7Uk8A8-800.webp 800w, img/u-GSCoe7Uk8A8-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1114" alt="A stack of split logs" loading="lazy"><div><h3>Two armfuls of logs.</h3><p>Dry ones. Wet wood spits, smokes and blacks up the glass.</p></div></div></li><li><div class="wrap"><time>5.00</time><img src="img/u-hxz83k3Ofi0-1600.webp" srcset="img/u-hxz83k3Ofi0-800.webp 800w, img/u-hxz83k3Ofi0-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1067" alt="A lit wood stove seen through a dark doorway" loading="lazy"><div><h3>It catches.</h3><p>Give it ten minutes with the air open, then turn it down and leave it alone.</p></div></div></li><li><div class="wrap"><time>8.00</time><img src="img/u-1_hNDu0NuWk-1600.webp" srcset="img/u-1_hNDu0NuWk-800.webp 800w, img/u-1_hNDu0NuWk-1600.webp 1600w" sizes="(min-width:900px) 60vw, 100vw" width="1600" height="1073" alt="A curly-haired dog lying by an orange chair and a lit stove" loading="lazy"><div><h3>Good luck moving the dog.</h3><p>Telly on, big light off. Nobody&#x27;s going upstairs yet.</p></div></div></li></ol></section>
+<section class="explain" id="help"><div class="wrap">
+  <div><img src="img/u-vNecZJJQRLE-1600.webp" srcset="img/u-vNecZJJQRLE-800.webp 800w, img/u-vNecZJJQRLE-1600.webp 1600w" sizes="(min-width:900px) 45vw, 100vw" width="1600" height="1067" alt="A wood stove between two windows" loading="lazy"></div>
+  <div><h2>Before you light it</h2><p class="lead">True for any stove, whoever fitted it.</p><ol><li><h3>Check the wood</h3><p>Look for &quot;Ready to Burn&quot; on the bag. It means the wood is dry enough to burn cleanly.</p></li><li><h3>Test the alarm</h3><p>Any room with a stove needs a carbon monoxide alarm. Press the button.</p></li><li><h3>Look at the smoke</h3><p>On a freezing day you&#x27;ll see a white plume, like your own breath. Dark or smelly smoke means wet wood or too little air.</p></li></ol></div>
+</div></section>
+<section class="work" id="work"><div class="wrap">
+  <h2>Fitted once, looked after yearly</h2><p class="lead">From picking a stove to sweeping it ten winters later.</p>
+  <div class="jobs">
+    <article><img src="img/u-fRx9CBTvL-E-1600.webp" srcset="img/u-fRx9CBTvL-E-800.webp 800w, img/u-fRx9CBTvL-E-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A tall stove burning in the corner of a pink sitting room" loading="lazy">
+      <div><h3>A new stove</h3><p>We&#x27;d start with your room and your chimney, then talk about which stove. Too big is the usual mistake: you end up with the windows open.</p><ul><li>Wood burners and multi-fuel</li><li>Hearths and alcoves</li></ul></div></article>
+    <article><img src="img/u-kR6GiMUnhNE-1600.webp" srcset="img/u-kR6GiMUnhNE-800.webp 800w, img/u-kR6GiMUnhNE-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1340" alt="A steel flue with a black cowl on top" loading="lazy">
+      <div><h3>No chimney?</h3><p>A steel flue can go up through the house, or out through the wall.</p><ul><li>Twin-wall flues</li><li>New cowls</li></ul></div></article>
+    <article><img src="img/u-82iGblefU9w-1600.webp" srcset="img/u-82iGblefU9w-800.webp 800w, img/u-82iGblefU9w-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1200" alt="A brick chimney with five clay pots" loading="lazy">
+      <div><h3>Sweeping</h3><p>Once a year at least, before the cold comes. Sheets down, no soot on the carpet.</p><ul><li>Sweep and check</li><li>Bird guards</li></ul></div></article>
+    <article><img src="img/u-dZ00Z9Qy3X8-1600.webp" srcset="img/u-dZ00Z9Qy3X8-800.webp 800w, img/u-dZ00Z9Qy3X8-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1066" alt="A black wood stove in a bright sitting room" loading="lazy">
+      <div><h3>Repairs</h3><p>Cracked glass, tired rope, a door that won&#x27;t shut. Usually fixable in one visit.</p><ul><li>Glass and rope seals</li><li>Fire bricks</li></ul></div></article></div>
+</div></section>
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask</h2><p class="lead">Straight answers, before you ring.</p><a class="btn btn-line" href="tel:01632960153">Call 01632 960 153</a></div>
+  <div class="faqs"><details open><summary>Do I need permission for a stove?</summary><p>Usually not planning permission, but the work has to meet Building Regulations. Use a registered fitter who can sign it off, or tell building control first.</p></details><details><summary>Can I have one in a smoke control area?</summary><p>Yes, if it&#x27;s an approved stove or you burn approved fuel. Your council can tell you if you&#x27;re in one.</p></details><details><summary>How big should it be?</summary><p>Smaller than you&#x27;d think. It depends on the size of the room and how well it holds heat, so it&#x27;s worth someone measuring.</p></details><details><summary>Is this a real firm?</summary><p>No. Sam Site Pitch made this page to show what a website like this could look like.</p></details></div>
+</div></section>
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Cold in your front room?</h2><p class="lead">A real firm&#x27;s phone would ring here.</p>
+    <a class="big" href="tel:01632960153">01632 960 153</a></div>
+  <form class="quote" data-to="hello@example.com" action="mailto:hello@example.com" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode (optional)<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>A new stove</option><option>Sweeping</option><option>A repair</option><option>Something else</option></select></label>
+  <label class="wide">What&#x27;s in the fireplace now? (optional)<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send. Nothing is saved on this page.</p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div><p class="logo">Cinderhollow Stoves</p><p>Anytown</p></div>
+  <nav aria-label="Footer"><a href="#evening">A night in</a><a href="#help">Before you light it</a><a href="#work">What we do</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:01632960153">01632 960 153</a><a href="mailto:hello@example.com">hello@example.com</a></div>
+  <p class="small">Cinderhollow Stoves, a made-up firm.<br>An example made by Sam Site Pitch. Not the official website of a real firm. <a href="../../">See who Sam is</a>. <a href="../../#privacy">Privacy</a>. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01632960153">Call us</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
+<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
+  <p>This is an example. The firm is made up. Want one like it for yours?</p>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=A%20website%20for%20my%20business">Email Sam</a><button type="button">Close</button></div>
+</div>
+<script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
+<!-- views:start -->
+<script src="../../assets/views.js" data-code="samsitepitch" defer></script>
+<!-- views:end -->
+</body>
+</html>

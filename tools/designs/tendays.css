@@ -1,0 +1,46 @@
+/* Concept: people don't fear the new bathroom, they fear the fortnight. So the page is the fortnight, on a calendar.
+   Colours: mint #cfe5dc, navy #0e2238, cobalt #1d49c8, white
+   Type: Epilogue 800, Gantari body. Memorable element: the calendar, which is also the way round the page. */
+:root{--brand:#1d49c8;--focus:#0e2238;--ink:#0e2238;--dark:#0e2238;--line:#0e223829;--mint:#cfe5dc;--r:0rem;--dw:800;--d:"Epilogue",sans-serif;--track:-.055em}
+body{font:400 1.125rem/1.6 Gantari,sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff}
+main>.hero{padding:2rem 0 0;background:linear-gradient(#fff 70%,var(--mint) 0)}
+h1{font-size:clamp(2.9rem,6.6vw,6.4rem);line-height:.94}
+.hero .cover{height:19rem;margin-top:2rem}
+.cal{display:grid;grid-template-columns:repeat(5,1fr);margin-top:-1.5rem;position:relative;background:#fff;border:2px solid var(--ink)}
+.cal li{box-shadow:0 0 0 1px var(--ink);font:800 1.6rem/1 var(--d);min-width:0}
+.cal :is(a,b){display:flex;flex-direction:column;justify-content:space-between;min-height:4.75rem;padding:.6rem;text-decoration:none;font-weight:800}
+.cal b{justify-content:end;color:#5d6b79}
+.cal a{background:var(--brand);color:#fff}
+.cal a:hover{background:var(--ink)}
+.cal span,.n span{font:600 1rem/1 Gantari,sans-serif;letter-spacing:0}
+main>.days{background:var(--mint)}
+.days ol{display:grid;gap:4rem;margin-top:3rem}
+.days li{display:grid;scroll-margin-top:6rem}
+.days img{order:1;margin-top:1.5rem}
+.days .n{font:800 clamp(5.5rem,13vw,12rem)/.8 var(--d);letter-spacing:-.07em;display:flex;align-items:start;gap:.6rem;margin-bottom:1rem}
+.days img{width:100%;height:18rem;object-fit:cover}
+.days h3{font-size:clamp(1.9rem,3vw,2.7rem);line-height:1.05;letter-spacing:-.045em}
+.days div p{margin-top:.75rem}
+.days .w{padding-top:.75rem;border-top:2px solid var(--ink)}
+.questions{background:var(--mint)}
+.ask{background:var(--brand);color:#fff}
+.ask .quote{color:var(--ink)}
+.ask .quote .btn-signal{background:var(--ink)}
+@media (min-width:56.25em){
+  main>.hero{padding-top:2.25rem}
+  .hero .wrap:first-child{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .hero .cover{height:29rem;margin:0}
+  .cal{grid-template-columns:repeat(10,1fr);margin-top:2rem}
+  .cal :is(a,b){min-height:6.5rem;padding:.9rem}
+  .cal li{font-size:2.4rem}
+  .days ol{gap:7rem}
+  .days li{display:grid;grid-template-columns:3fr 6fr 4fr;gap:2.5rem;align-items:end}
+  .days .n{align-self:start;margin:0}
+  .days img{height:32rem;order:0;margin:0}
+  .days li:nth-child(even){grid-template-columns:3fr 4fr 6fr}
+  .days li:nth-child(even) img{order:1;height:26rem}
+  .jobs{grid-template-columns:1fr 1fr;gap:5rem 2.5rem}
+  .jobs img{height:26rem}
+  .jobs article:nth-child(even){margin-top:6rem}
+}

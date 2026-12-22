@@ -62,7 +62,8 @@
     "used_in": [
       "tone-heating-ltd",
       "trust-boiler-care-limited",
-      "c-and-j-plumbing-and-heating-limited"
+      "c-and-j-plumbing-and-heating-limited",
+      "example-bathroom"
     ]
   },
   {
@@ -259,7 +260,8 @@
       "spc-bathrooms-ltd",
       "ripley-plumbing-and-heating-ltd",
       "grays-plumbing-services-limited",
-      "st-johns-plumbing-heating-and-bathrooms-ltd"
+      "st-johns-plumbing-heating-and-bathrooms-ltd",
+      "example-bathroom"
     ]
   },
   {
@@ -865,7 +867,8 @@
       "andrew-park-and-sons-ltd",
       "hartshill-pvcu-ltd",
       "l-goodes-roofing-ltd",
-      "ashton-roofing-and-building-construction-ltd"
+      "ashton-roofing-and-building-construction-ltd",
+      "example-stoves"
     ]
   },
   {
@@ -1170,7 +1173,8 @@
     "credit": "Clay Banks",
     "used_in": [
       "stove-care-ltd",
-      "c-and-j-plumbing-and-heating-limited"
+      "c-and-j-plumbing-and-heating-limited",
+      "example-stoves"
     ]
   },
   {
@@ -1197,7 +1201,8 @@
     "credit": "Clay Banks",
     "used_in": [
       "stove-care-ltd",
-      "c-and-j-plumbing-and-heating-limited"
+      "c-and-j-plumbing-and-heating-limited",
+      "example-stoves"
     ]
   },
   {
@@ -1212,7 +1217,8 @@
     "unsplash_id": "hxz83k3Ofi0",
     "credit": "Clay Banks",
     "used_in": [
-      "stove-care-ltd"
+      "stove-care-ltd",
+      "example-stoves"
     ]
   },
   {
@@ -1612,7 +1618,8 @@
     "credit": "Rumman Amin",
     "used_in": [
       "dorking-paving-and-landscapes-ltd",
-      "ace-line-paving-ltd"
+      "ace-line-paving-ltd",
+      "example-garden"
     ]
   },
   {
@@ -2229,6 +2236,376 @@
       "brampton-electrical-services-ltd",
       "ace-line-paving-ltd",
       "example-extension"
+    ]
+  },
+  {
+    "file": "u-Lnyb3VNT8wU.jpg",
+    "alt": "Smoke rising from a chimney on a snow-covered roof under a blue sky",
+    "tags": [
+      "chimney"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "Lnyb3VNT8wU",
+    "credit": "Andres Siimon",
+    "used_in": [
+      "example-stoves"
+    ]
+  },
+  {
+    "file": "u-JnagYT1WBv0.jpg",
+    "alt": "A yellow house in the snow with smoke from the chimney",
+    "tags": [
+      "street"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "JnagYT1WBv0",
+    "credit": "Ahmet Y\u00fcksek \u272a",
+    "used_in": [
+      "example-stoves"
+    ]
+  },
+  {
+    "file": "u-GSCoe7Uk8A8.jpg",
+    "alt": "A stack of split logs",
+    "tags": [
+      "logs"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "GSCoe7Uk8A8",
+    "credit": "Sergio Lapunin",
+    "used_in": [
+      "example-stoves"
+    ]
+  },
+  {
+    "file": "u-1LtwLstsQXI.jpg",
+    "alt": "A wood stove burning in a brick alcove with logs beside it",
+    "tags": [
+      "stove"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "1LtwLstsQXI",
+    "credit": "Matt Seymour",
+    "used_in": []
+  },
+  {
+    "file": "u-1_hNDu0NuWk.jpg",
+    "alt": "A curly-haired dog lying by an orange chair and a lit stove",
+    "tags": [
+      "stove"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "1_hNDu0NuWk",
+    "credit": "Barney Goodman",
+    "used_in": [
+      "example-stoves"
+    ]
+  },
+  {
+    "file": "u-fRx9CBTvL-E.jpg",
+    "alt": "A tall stove burning in the corner of a pink sitting room",
+    "tags": [
+      "stove"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "fRx9CBTvL-E",
+    "credit": "Sven Brandsma",
+    "used_in": [
+      "example-stoves"
+    ]
+  },
+  {
+    "file": "u-kR6GiMUnhNE.jpg",
+    "alt": "A steel flue with a black cowl on top",
+    "tags": [
+      "chimney"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "kR6GiMUnhNE",
+    "credit": "Dan Stephens",
+    "used_in": [
+      "example-stoves"
+    ]
+  },
+  {
+    "file": "u-Le38CDsGaY4.jpg",
+    "alt": "A garden path between spring blossom and new leaves",
+    "tags": [
+      "garden"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "Le38CDsGaY4",
+    "credit": "Annie Spratt",
+    "used_in": [
+      "example-garden"
+    ]
+  },
+  {
+    "file": "u-F7aue2ipBPI.jpg",
+    "alt": "A garden path between two banks of lavender",
+    "tags": [
+      "garden"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "F7aue2ipBPI",
+    "credit": "Nick Fewings",
+    "used_in": [
+      "example-garden"
+    ]
+  },
+  {
+    "file": "u-3nf7LmCy1tI.jpg",
+    "alt": "A garden path through golden autumn grasses",
+    "tags": [
+      "garden"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "3nf7LmCy1tI",
+    "credit": "Steven Van Elk",
+    "used_in": [
+      "example-garden"
+    ]
+  },
+  {
+    "file": "u-bYRy1Jjuk_Y.jpg",
+    "alt": "A terraced garden with a pale path and low walls behind a house",
+    "tags": [
+      "garden"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "bYRy1Jjuk_Y",
+    "credit": "T",
+    "used_in": []
+  },
+  {
+    "file": "u-L3hyEbDk194.jpg",
+    "alt": "Stepping stones winding through a flower border",
+    "tags": [
+      "garden"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "L3hyEbDk194",
+    "credit": "Aniston Grace",
+    "used_in": [
+      "example-garden"
+    ]
+  },
+  {
+    "file": "u-pDz-sTDOdp0.jpg",
+    "alt": "Someone laying a long paving stone",
+    "tags": [
+      "paving"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "pDz-sTDOdp0",
+    "credit": "FRAEM GmbH",
+    "used_in": [
+      "example-garden"
+    ]
+  },
+  {
+    "file": "u-jtW4PNZLZmQ.jpg",
+    "alt": "A paver setting stone blocks with a hammer",
+    "tags": [
+      "paving"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "jtW4PNZLZmQ",
+    "credit": "Yasima Matsaeva",
+    "used_in": [
+      "example-garden"
+    ]
+  },
+  {
+    "file": "u-z9MAxYlXv3s.jpg",
+    "alt": "A long table laid for lunch under a vine-covered frame",
+    "tags": [
+      "garden"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "z9MAxYlXv3s",
+    "credit": "Steffen Lemmerzahl",
+    "used_in": [
+      "example-garden"
+    ]
+  },
+  {
+    "file": "u-gmyQShe40CA.jpg",
+    "alt": "Stone steps between ferns and purple flowers",
+    "tags": [
+      "garden"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "gmyQShe40CA",
+    "credit": "Declan Sun",
+    "used_in": [
+      "example-garden"
+    ]
+  },
+  {
+    "file": "u-fNy4-Qwvd5Q.jpg",
+    "alt": "An old bath under a window in a bare, crumbling room",
+    "tags": [
+      "bathroom"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "fNy4-Qwvd5Q",
+    "credit": "Nico Patz",
+    "used_in": [
+      "example-bathroom"
+    ]
+  },
+  {
+    "file": "u-NqSvtqi7WgM.jpg",
+    "alt": "Someone in a mask smoothing a wall",
+    "tags": [
+      "plaster"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "NqSvtqi7WgM",
+    "credit": "A65 Design",
+    "used_in": [
+      "example-bathroom"
+    ]
+  },
+  {
+    "file": "u-0D5KCGpz-_4.jpg",
+    "alt": "Large pale wall tiles",
+    "tags": [
+      "tiles"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "0D5KCGpz-_4",
+    "credit": "Bernard Hermant",
+    "used_in": []
+  },
+  {
+    "file": "u-RMnc22CwVVA.jpg",
+    "alt": "A white bathroom with a freestanding bath and two green windows",
+    "tags": [
+      "bathroom"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "RMnc22CwVVA",
+    "credit": "Zac Gudakov",
+    "used_in": [
+      "example-bathroom"
+    ]
+  },
+  {
+    "file": "u-ODU4mXpF-5I.jpg",
+    "alt": "A long grey bathroom with a white bath under the window",
+    "tags": [
+      "bathroom"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "ODU4mXpF-5I",
+    "credit": "Jessica Hearn",
+    "used_in": [
+      "example-bathroom"
+    ]
+  },
+  {
+    "file": "u-8RXUZg5h_QA.jpg",
+    "alt": "A walk-in shower tiled in pale stone",
+    "tags": [
+      "bathroom"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "8RXUZg5h_QA",
+    "credit": "Point3D Commercial Imaging Ltd.",
+    "used_in": [
+      "example-bathroom"
+    ]
+  },
+  {
+    "file": "u-eqI3Gfw08oY.jpg",
+    "alt": "A toothbrush pot, a towel and soap on a tray",
+    "tags": [
+      "bathroom"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "eqI3Gfw08oY",
+    "credit": "ASR Design Studio",
+    "used_in": [
+      "example-bathroom"
+    ]
+  },
+  {
+    "file": "u-2X9H1lD_k2Q.jpg",
+    "alt": "A bathroom with two oval mirrors, an oak unit and a bath",
+    "tags": [
+      "bathroom"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "2X9H1lD_k2Q",
+    "credit": "Point3D Commercial Imaging Ltd.",
+    "used_in": [
+      "example-bathroom"
+    ]
+  },
+  {
+    "file": "u-cQeZDBoQrgs.jpg",
+    "alt": "A sitting room lit by a fire and a lamp",
+    "tags": [
+      "stove"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "cQeZDBoQrgs",
+    "credit": "Vije Vijendranath",
+    "used_in": []
+  },
+  {
+    "file": "u-MsIU8vZ5jMw.jpg",
+    "alt": "A garden path between plants white with frost",
+    "tags": [
+      "garden"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "MsIU8vZ5jMw",
+    "credit": "Annie Spratt",
+    "used_in": [
+      "example-garden"
+    ]
+  },
+  {
+    "file": "u-K681pLrE1Is.jpg",
+    "alt": "A wall of small pale green tiles",
+    "tags": [
+      "tiles"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "K681pLrE1Is",
+    "credit": "Bozhin Karaivanov",
+    "used_in": [
+      "example-bathroom"
     ]
   }
 ]

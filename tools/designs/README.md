@@ -18,6 +18,9 @@ Each design is `<name>.py` (with `META` and `render(facts)`) plus `<name>.css`. 
 | plan | **Full.** A floor plan: tap the room you want to change (builders, joiners) | tracing blue / red pencil | see `plan.py` |
 | cores | **Full.** Tick the jobs you want and it writes the text message. `cable: false` hides the cable stripes for other trades (electricians, carpenters) | cable colours / chalk | see `cores.py` |
 | stages | **Full.** One job told in full-screen photos that stack as you scroll, then a price table (builders, extensions, lofts, kitchens). Live example: `example-extension` | plaster pink / petrol | Literata + Instrument Sans |
+| seasons | **Full.** Opens on frost, then a pinned photo fades from spring to autumn (gardeners, landscapers). Live example: `example-garden` | bottle green / lichen / foxglove | Bodoni Moda + Figtree |
+| evening | **Full.** A winter evening told by the clock, from frost to firelight (stoves, sweeps, heating). Live example: `example-stoves` | frost / night / ember | Rokkitt + Asap |
+| tendays | **Full.** The job on a tappable calendar, with what you'll be without each day (bathrooms, kitchens). Live example: `example-bathroom` | white / mint / navy / cobalt | Epilogue + Gantari |
 | setts | **Full.** Tap a paving pattern and the blocks lay themselves (driveways) | moss / buff | see `setts.py` |
 
 **Variety rule:** `build.py` won't use a design that appears in the last N built demos, where N = min(3, number of designs - 1). Add designs to make the rule stricter. Before adding one, run it through `.claude/skills/demo-site/checklist.md` in the workspace.

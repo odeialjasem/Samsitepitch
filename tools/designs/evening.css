@@ -1,0 +1,45 @@
+/* Concept: the reason people want a stove is the evening, so the page is one. It starts outside in the cold and ends by the fire.
+   Colours: frost #d5e3ee, night #18212d, ember #b83a0c, ash #f3f1ee
+   Type: Rokkitt 700 slab, Asap body. Memorable element: the clock. */
+:root{--brand:#b83a0c;--focus:#18212d;--ink:#18212d;--dark:#18212d;--line:#18212d2b;--ash:#f3f1ee;--r:.35rem;--dw:700;--d:"Rokkitt",Rockwell,serif;--track:-.03em}
+body{font:400 1.125rem/1.6 Asap,sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff}
+main>.hero{position:relative;padding:0;min-height:calc(100svh - 7rem);display:grid;background:#8fb4d8}
+.hero .cover{position:absolute;inset:0;height:100%;object-position:58% 100%}
+.hero .wrap{position:relative;padding:2.25rem 0 16rem}
+h1{font-size:clamp(3.2rem,8vw,7.6rem);line-height:.9;max-width:9ch}
+.hero .btn-line{background:#fff;box-shadow:none}
+.hero .btn-line:hover{background:var(--ink)}
+main>.clock{padding:0}
+.clock li{padding:3rem 0 3.5rem}
+.clock li:nth-child(1){background:#d5e3ee}
+.clock li:nth-child(2){background:#e9dfd3}
+.clock li:nth-child(3){background:#5a2412;color:#fff}
+.clock li:nth-child(4){background:#22160f;color:#fff}
+.clock time{display:block;font:700 clamp(5rem,17vw,15rem)/.8 var(--d);letter-spacing:-.035em}
+.clock img{width:100%;height:20rem;object-fit:cover;margin-top:-.35rem;border-radius:var(--r)}
+.clock h3{margin-top:1.5rem;font-size:clamp(2.1rem,3.6vw,3.2rem);line-height:1.05}
+.clock p{margin-top:.75rem;font-size:1.2rem}
+.jobs h3{font-size:2.1rem}
+.explain{background:var(--ash)}
+.ask{background:#22160f;color:#fff}
+.ask .quote{color:var(--ink)}
+@media (max-width:56.24em){.explain .wrap>div:first-child{order:1}}
+@media (max-height:34.99em){.clock img{height:11rem}.clock time{font-size:4.5rem}}
+@media (min-width:56.25em){
+  main>.hero{min-height:calc(100svh - 7.5rem)}
+  .hero .wrap{padding:5rem 0 20rem}
+  .hero .cover{object-position:50% 100%}
+  .clock li{padding:6.5rem 0}
+  .clock li .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 2rem;align-items:end}
+  .clock time{grid-column:1/-1;position:relative;z-index:1;margin-bottom:-2.2rem;pointer-events:none}
+  .clock img{grid-column:1/9;height:38rem;margin:0}
+  .clock .wrap>div{grid-column:9/13;padding-bottom:1rem}
+  .clock li:nth-child(even) time{text-align:right}
+  .clock li:nth-child(even) img{grid-column:5/13;grid-row:2}
+  .clock li:nth-child(even) .wrap>div{grid-column:1/5;grid-row:2}
+  .jobs{grid-template-columns:repeat(3,1fr);gap:4rem 2rem}
+  .jobs article:first-child{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr;gap:3rem;align-items:end}
+  .jobs img{height:20rem}
+  .jobs article:first-child img{height:34rem}
+}

@@ -19,7 +19,11 @@ def convert(src):
         w = min(w, im.width)
         dst = src.with_name(f"{src.stem}-{w}.webp")
         if not dst.exists():
-            im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(dst, "WEBP", quality=60 if w == WIDTHS[0] else 72, method=6)
+            small = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+            small.save(dst, "WEBP", quality=60 if w == WIDTHS[0] else 72, method=6)
+            for q in (45, 32, 24, 18):  # leaves and gravel are too heavy for a phone at full quality
+                if w == WIDTHS[0] and dst.stat().st_size > 66_000:
+                    small.save(dst, "WEBP", quality=q, method=6)
         out[w] = dst.name
     return out, im.size
 

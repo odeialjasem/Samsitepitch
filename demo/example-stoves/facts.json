@@ -1,0 +1,188 @@
+{
+  "slug": "example-stoves",
+  "design": "evening",
+  "example": "a stove fitter",
+  "name": "Cinderhollow Stoves",
+  "legal_name": "Cinderhollow Stoves, a made-up firm",
+  "first_name": "us",
+  "trade": "Stove fitters",
+  "phone": "01632960153",
+  "phone_display": "01632 960 153",
+  "mobile": false,
+  "email": "hello@example.com",
+  "base": "Anytown",
+  "areas": [
+    "Anytown"
+  ],
+  "reviews": null,
+  "claims": [
+    {
+      "text": "Stoves: Building Regulations, registered installers, carbon monoxide alarms, Ready to Burn, smoke control areas",
+      "source": "https://www.gov.uk/smoke-control-area-rules"
+    }
+  ],
+  "topline": [
+    "An example. This firm is made up.",
+    "Stoves fitted, swept and serviced"
+  ],
+  "headline": "Somebody's got the stove on.",
+  "intro": "Wood burners and multi-fuel stoves, fitted by us and swept by us.",
+  "clock": {
+    "title": "One winter evening",
+    "items": [
+      [
+        "cold",
+        "3.40",
+        "Frost on the car already.",
+        "It's dark in half an hour and the hall's freezing. This is when people ring us."
+      ],
+      [
+        "logs",
+        "4.15",
+        "Two armfuls of logs.",
+        "Dry ones. Wet wood spits, smokes and blacks up the glass."
+      ],
+      [
+        "lit",
+        "5.00",
+        "It catches.",
+        "Give it ten minutes with the air open, then turn it down and leave it alone."
+      ],
+      [
+        "dog",
+        "8.00",
+        "Good luck moving the dog.",
+        "Telly on, big light off. Nobody's going upstairs yet."
+      ]
+    ]
+  },
+  "work_title": "Fitted once, looked after yearly",
+  "work_text": "From picking a stove to sweeping it ten winters later.",
+  "services": [
+    [
+      "A new stove",
+      "We'd start with your room and your chimney, then talk about which stove. Too big is the usual mistake: you end up with the windows open.",
+      "room",
+      [
+        "Wood burners and multi-fuel",
+        "Hearths and alcoves"
+      ]
+    ],
+    [
+      "No chimney?",
+      "A steel flue can go up through the house, or out through the wall.",
+      "flue",
+      [
+        "Twin-wall flues",
+        "New cowls"
+      ]
+    ],
+    [
+      "Sweeping",
+      "Once a year at least, before the cold comes. Sheets down, no soot on the carpet.",
+      "pots",
+      [
+        "Sweep and check",
+        "Bird guards"
+      ]
+    ],
+    [
+      "Repairs",
+      "Cracked glass, tired rope, a door that won't shut. Usually fixable in one visit.",
+      "glow",
+      [
+        "Glass and rope seals",
+        "Fire bricks"
+      ]
+    ]
+  ],
+  "explain": {
+    "title": "Before you light it",
+    "text": "True for any stove, whoever fitted it.",
+    "items": [
+      [
+        "Check the wood",
+        "Look for \"Ready to Burn\" on the bag. It means the wood is dry enough to burn cleanly."
+      ],
+      [
+        "Test the alarm",
+        "Any room with a stove needs a carbon monoxide alarm. Press the button."
+      ],
+      [
+        "Look at the smoke",
+        "On a freezing day you'll see a white plume, like your own breath. Dark or smelly smoke means wet wood or too little air."
+      ]
+    ]
+  },
+  "advice": "Straight answers, before you ring.",
+  "faqs": [
+    [
+      "Do I need permission for a stove?",
+      "Usually not planning permission, but the work has to meet Building Regulations. Use a registered fitter who can sign it off, or tell building control first."
+    ],
+    [
+      "Can I have one in a smoke control area?",
+      "Yes, if it's an approved stove or you burn approved fuel. Your council can tell you if you're in one."
+    ],
+    [
+      "How big should it be?",
+      "Smaller than you'd think. It depends on the size of the room and how well it holds heat, so it's worth someone measuring."
+    ],
+    [
+      "Is this a real firm?",
+      "No. Sam Site Pitch made this page to show what a website like this could look like."
+    ]
+  ],
+  "ask_title": "Cold in your front room?",
+  "ask_text": "A real firm's phone would ring here.",
+  "topics": [
+    "A new stove",
+    "Sweeping",
+    "A repair",
+    "Something else"
+  ],
+  "form_hint": "What's in the fireplace now?",
+  "photos": {
+    "hero": {
+      "file": "u-Lnyb3VNT8wU.jpg",
+      "alt": "Smoke rising from a chimney on a snow-covered roof under a blue sky"
+    },
+    "cold": {
+      "file": "u-JnagYT1WBv0.jpg",
+      "alt": "A yellow house in the snow with smoke from the chimney"
+    },
+    "logs": {
+      "file": "u-GSCoe7Uk8A8.jpg",
+      "alt": "A stack of split logs"
+    },
+    "lit": {
+      "file": "u-hxz83k3Ofi0.jpg",
+      "alt": "A lit wood stove seen through a dark doorway"
+    },
+    "dog": {
+      "file": "u-1_hNDu0NuWk.jpg",
+      "alt": "A curly-haired dog lying by an orange chair and a lit stove"
+    },
+    "room": {
+      "file": "u-fRx9CBTvL-E.jpg",
+      "alt": "A tall stove burning in the corner of a pink sitting room"
+    },
+    "flue": {
+      "file": "u-kR6GiMUnhNE.jpg",
+      "alt": "A steel flue with a black cowl on top"
+    },
+    "pots": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots"
+    },
+    "glow": {
+      "file": "u-dZ00Z9Qy3X8.jpg",
+      "alt": "A black wood stove in a bright sitting room"
+    },
+    "explain": {
+      "file": "u-vNecZJJQRLE.jpg",
+      "alt": "A wood stove between two windows"
+    }
+  },
+  "built_at": "2026-12-22T08:29:00"
+}

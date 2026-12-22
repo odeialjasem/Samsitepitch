@@ -57,12 +57,19 @@ header a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
 .shot .phone{position:absolute;right:-.4rem;bottom:0;width:27%;border-radius:1.1rem;border-width:5px}
 .picker small{font-size:1rem}
 section{padding:clamp(4rem,8vw,7rem) 0}
+.whole{background:var(--mist)}
+.whole p{margin-top:1rem;font-size:1.2rem;color:var(--stone)}
+.whole ul{display:grid;gap:2.5rem;margin-top:2.5rem;padding:0;list-style:none}
+.whole a{display:block;text-decoration:none}
+.whole img{border:3px solid var(--ink);border-radius:.7rem}
+.whole b{display:block;margin-top:1rem;font-weight:800;font-size:1.5rem;line-height:1.2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.whole span{color:var(--stone)}
 .steps{display:grid;gap:2.5rem;margin-top:2.5rem;padding:0;list-style:none;counter-reset:s}
 .steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:1.25rem}
 .steps li::before{content:counter(s);display:block;font-weight:800;font-size:3.5rem;line-height:1;color:#c8401b;margin-bottom:.75rem}
 .steps p,.gets dd,.ask p,.privacy dd,.privacy .wrap>p{color:var(--stone)}
 .steps p{margin-top:.5rem}
-.gets{background:var(--mist)}
+.gets{border-top:2px solid var(--rule)}
 .gets .wrap{display:grid;gap:3rem;align-items:center}
 .gets dl{display:grid;gap:1.5rem;margin-top:2rem}
 dt{font-weight:600;font-size:1.25rem}
@@ -88,6 +95,7 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
 @media (hover:hover){.btn:hover{background:#fff;color:var(--ink)}.close .btn:hover{background:var(--tomato);border-color:var(--tomato);color:var(--ink)}}
 @media (min-width:900px){
 .hero{grid-template-columns:5fr 6fr;gap:4rem;align-items:center;padding-block:3.5rem 6rem}
+.whole ul{grid-template-columns:1fr 1fr;gap:3.5rem 2.5rem}
 .steps{grid-template-columns:repeat(3,1fr);gap:3rem}
 .gets .wrap{grid-template-columns:1fr 1fr;gap:5rem}
 .ask .wrap{grid-template-columns:1fr 2fr;gap:5rem}
@@ -117,12 +125,18 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
     <div class="shot paint"><img class="wide" src="/assets/examples/paint.webp" width="1600" height="1000" loading="lazy" alt="A website for a made-up decorator. A living room wall is painted sage green, with a row of colours to try."><img class="phone" src="/assets/examples/paint-phone.webp" width="624" height="1248" loading="lazy" alt="The same decorating site on a phone"></div>
     <div class="shot roof"><img class="wide" src="/assets/examples/roof.webp" width="1600" height="1000" alt="A website for a made-up roofline firm. The headline says Which bit is leaking? Tap it, beside a photo of a house with buttons on the gutter, window and door."><img class="phone" src="/assets/examples/roof-phone.webp" width="624" height="1248" alt="The same roofline site on a phone"></div>
     <div class="shot door"><img class="wide" src="/assets/examples/door.webp" width="1600" height="1000" loading="lazy" alt="A website for a made-up door firm. A blue front door, with five colours to try."><img class="phone" src="/assets/examples/door-phone.webp" width="624" height="1248" loading="lazy" alt="The same door site on a phone"></div>
-    <small>These three firms are made up. Real previews only go to the firm they're for. Want to click round a whole one? <a href="/demo/example-extension/">Here's a made-up builder's site</a>.</small>
+    <small>These three firms are made up. Real previews only go to the firm they're for. <a href="#whole">See four whole sites you can click round</a>.</small>
   </fieldset>
 </section>
 </div>
 
 <main id="main">
+<section class="whole" id="whole"><div class="wrap">
+  <h2>Four whole sites to click round</h2>
+  <p>The firms are made up. The sites are real, so tap one and have a go.</p>
+  <ul><li><a href="/demo/example-extension/"><img src="/assets/examples/whole-extension.webp" width="1000" height="625" loading="lazy" alt="A builder&#39;s site. The headline says From bare blocks to Sunday lunch, beside a red-brick house."><b>Builder</b><span>One extension, from bare blocks to Sunday lunch.</span></a></li><li><a href="/demo/example-stoves/"><img src="/assets/examples/whole-stoves.webp" width="1000" height="625" loading="lazy" alt="A stove fitter&#39;s site. The headline sits in a blue sky beside smoke from a snowy chimney."><b>Stove fitter</b><span>A winter evening, told by the clock.</span></a></li><li><a href="/demo/example-bathroom/"><img src="/assets/examples/whole-bathroom.webp" width="1000" height="625" loading="lazy" alt="A bathroom fitter&#39;s site. The headline says Ten days, then a bath, above a ten-day calendar."><b>Bathroom fitter</b><span>Ten working days on a calendar.</span></a></li><li><a href="/demo/example-garden/"><img src="/assets/examples/whole-garden.webp" width="1000" height="625" loading="lazy" alt="A landscaper&#39;s site. The headline says Worth looking at in January, over a frosty garden path."><b>Landscaper</b><span>A garden worth looking at in the frost.</span></a></li></ul>
+</div></section>
+
 <section><div class="wrap">
   <h2>How it works</h2>
   <ol class="steps">

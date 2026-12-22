@@ -1,0 +1,179 @@
+{
+  "slug": "example-bathroom",
+  "design": "tendays",
+  "example": "a bathroom fitter",
+  "name": "Tenpenny Bathrooms",
+  "legal_name": "Tenpenny Bathrooms, a made-up firm",
+  "first_name": "us",
+  "trade": "Bathroom fitters",
+  "phone": "01632960164",
+  "phone_display": "01632 960 164",
+  "mobile": false,
+  "email": "hello@example.com",
+  "base": "Anytown",
+  "areas": [
+    "Anytown"
+  ],
+  "reviews": null,
+  "claims": [],
+  "topline": [
+    "An example. This firm is made up.",
+    "Bathrooms, wet rooms and tiling"
+  ],
+  "headline": "Ten days, then a bath.",
+  "intro": "Here's how the fortnight goes, and when you'll need to borrow next door's shower.",
+  "days": {
+    "title": "The fortnight, honestly",
+    "text": "A typical bathroom takes about ten working days. Yours might be quicker or slower, so we'd write you your own.",
+    "total": 10,
+    "items": [
+      [
+        1,
+        "old",
+        "Out it all goes.",
+        "Bath, tiles, that carpet. It's loud and it's quick, and there's a skip outside by lunch.",
+        "a bath or shower until day ten. Ask next door nicely."
+      ],
+      [
+        3,
+        "pipes",
+        "Pipes and wires.",
+        "This all gets covered up, so take a photo. It helps if you ever want to drill a hole.",
+        "water for an hour or two."
+      ],
+      [
+        5,
+        "walls",
+        "Walls go flat.",
+        "Boards up, joints filled. No wet plaster behind the tiles, so there's no waiting weeks for it to dry.",
+        "a dust-free landing. Shut the bedroom doors."
+      ],
+      [
+        8,
+        "tiles",
+        "Tiles.",
+        "Slow and quiet. Changing your mind about the grout colour is fine until about ten o'clock.",
+        "the floor, overnight, while it sets."
+      ],
+      [
+        10,
+        "done",
+        "You go first.",
+        "Sealed yesterday, so it's dry. Everything's wiped down. We leave, you run a bath.",
+        "an excuse to use next door's."
+      ]
+    ]
+  },
+  "work_title": "What we fit",
+  "work_text": "Whole rooms, or just the bit that's annoying you.",
+  "services": [
+    [
+      "Whole bathrooms",
+      "One firm for the plumbing, tiling and electrics, so nobody blames the other lot.",
+      "whole",
+      [
+        "Planned with you first",
+        "Old suite taken away"
+      ]
+    ],
+    [
+      "Walk-in showers",
+      "No step to trip on, one sheet of glass, and a floor that drains.",
+      "shower",
+      [
+        "Level-access trays",
+        "Wet rooms"
+      ]
+    ],
+    [
+      "Small and awkward",
+      "Sloping ceiling, tiny window, door in the wrong place. We like those.",
+      "narrow",
+      [
+        "Wall-hung toilets and basins",
+        "Hidden storage"
+      ]
+    ],
+    [
+      "Just the finish",
+      "New taps, new screen, fresh seals. Sometimes that's all it needs.",
+      "tray",
+      [
+        "Taps and screens",
+        "Re-sealing and re-grouting"
+      ]
+    ]
+  ],
+  "advice": "The four that come up every time.",
+  "faqs": [
+    [
+      "We've only got one bathroom. What do we do?",
+      "Plan for it before we start. The toilet can often go back on each evening, but you'll need somewhere to shower for most of it."
+    ],
+    [
+      "Do we choose the suite or do you?",
+      "Either. If you're buying it, order early and check every box when it arrives, not on day eight."
+    ],
+    [
+      "What makes a job run over?",
+      "Mostly what's under the old floor. If we found rot or bad pipes we'd show you and give you a price before carrying on."
+    ],
+    [
+      "Is this a real firm?",
+      "No. Sam Site Pitch made this page to show what a website like this could look like."
+    ]
+  ],
+  "ask_title": "Which bit annoys you most?",
+  "ask_text": "This is where your customers would ring you.",
+  "topics": [
+    "Whole bathroom",
+    "Walk-in shower",
+    "Small bathroom",
+    "Taps, screen or seals",
+    "Something else"
+  ],
+  "form_hint": "What's it like now?",
+  "photos": {
+    "hero": {
+      "file": "u-RMnc22CwVVA.jpg",
+      "alt": "A white bathroom with a freestanding bath and two green windows"
+    },
+    "old": {
+      "file": "u-fNy4-Qwvd5Q.jpg",
+      "alt": "An old bath under a window in a bare, crumbling room"
+    },
+    "pipes": {
+      "file": "6868f8d5f9.jpg",
+      "alt": "Copper pipes in an opened wall"
+    },
+    "walls": {
+      "file": "u-NqSvtqi7WgM.jpg",
+      "alt": "Someone in a mask smoothing a wall"
+    },
+    "tiles": {
+      "file": "u-K681pLrE1Is.jpg",
+      "alt": "A wall of small pale green tiles"
+    },
+    "done": {
+      "file": "u-ODU4mXpF-5I.jpg",
+      "alt": "A long grey bathroom with a white bath under the window"
+    },
+    "whole": {
+      "file": "u-2X9H1lD_k2Q.jpg",
+      "alt": "A bathroom with two oval mirrors, an oak unit and a bath"
+    },
+    "shower": {
+      "file": "u-8RXUZg5h_QA.jpg",
+      "alt": "A walk-in shower tiled in pale stone"
+    },
+    "narrow": {
+      "file": "u-8WG4EXvdM4M.jpg",
+      "alt": "A small white bathroom with a glass shower"
+    },
+    "tray": {
+      "file": "u-eqI3Gfw08oY.jpg",
+      "alt": "A toothbrush pot, a towel and soap on a tray"
+    }
+  },
+  "built_at": "2026-12-22T08:29:04"
+}
