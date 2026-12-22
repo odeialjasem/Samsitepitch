@@ -77,6 +77,8 @@ details p{padding:0 0 1.5rem;max-width:42rem}
 .close p{margin-top:1rem;font-size:1.3rem;max-width:38rem}
 .close .btn{background:#fff;color:var(--ink);border-color:#fff}.close .btn-line{background:none;color:#fff}
 .close a:focus-visible{outline-color:#fff}
+.nocount{display:block;min-height:2.75rem;margin:.75rem 0 .25rem;padding:0 1rem;border:2px solid var(--ink);border-radius:.4rem;background:none;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.nocount:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
 .privacy h2{font-size:2.2rem}
 .privacy .wrap>p{margin-top:.75rem}
 .privacy dl{display:grid;gap:1.75rem 4rem;margin-top:2rem}
@@ -104,7 +106,7 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
   <a class="mail" href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a>
   <a class="tel" href="tel:+447539399418">Ring Sam</a>
 </div></header>
-<div class="hero wrap">
+<section class="hero wrap" aria-label="Introduction">
   <div>
     <h1><span>I build your website first.</span> <span>You decide after.</span></h1>
     <p>I'm Sam, and I make websites for UK trades and local firms. If you've had an email from me, the link in it is a preview I made for you.</p>
@@ -117,7 +119,7 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
     <div class="shot door"><img class="wide" src="/assets/examples/door.webp" width="1600" height="1000" loading="lazy" alt="A website for a made-up door firm. A blue front door, with five colours to try."><img class="phone" src="/assets/examples/door-phone.webp" width="624" height="1248" loading="lazy" alt="The same door site on a phone"></div>
     <small>These three firms are made up. Real previews only go to the firm they're for.</small>
   </fieldset>
-</div>
+</section>
 </div>
 
 <main id="main">
@@ -162,15 +164,17 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
 
 <section class="privacy" id="privacy"><div class="wrap">
   <h2>Privacy: what I hold and why</h2>
-  <p>This covers the details I use to contact businesses about a website. It's written plainly on purpose.</p>
+  <p>This covers the details I use to contact businesses about a website, and what happens when you visit this site. Sam Site Pitch is responsible for your details. Email <a href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a> or text 07539 399418 about any of it.</p>
   <dl>
-    <div><dt>What I hold</dt><dd>Your business name, company number, business email or phone number, business address, the town you work in, and public reviews or accreditations shown on your preview.</dd></div>
+    <div><dt>What I hold</dt><dd>Your business name, company number, business email or phone number, business address, the town you work in, the first name you trade under if it's public, and public reviews or accreditations shown on your preview. If you reply, I keep your messages too.</dd></div>
     <div><dt>Where it comes from</dt><dd>Public sources only: Companies House, your own website or listing, Google, and review sites such as Which? Trusted Traders and Buy With Confidence. Each email or letter says where I found you.</dd></div>
-    <div><dt>Why I use it</dt><dd>To show you a preview and ask whether you'd like a website. You'll get one email and at most one follow-up, or one letter in the post. The legal basis is legitimate interests under UK GDPR. I only contact limited companies and LLPs.</dd></div>
+    <div><dt>Why I use it</dt><dd>To show you a preview and ask whether you'd like a website. You'll get one email and at most one follow-up, or one letter in the post. The legal basis is legitimate interests under UK GDPR: finding customers for my web design work. I only contact limited companies and LLPs. No decision about you is made by a computer alone.</dd></div>
     <div><dt>How long I keep it</dt><dd>If you don't reply, I delete your details within 3 months. If you ask me to stop, I keep only your business name and contact details on a do-not-contact list, so you're never contacted again.</dd></div>
-    <div><dt>Who sees it</dt><dd>Me. I don't sell it or pass it on. It's stored with the companies that run my email, lead list, website and backups. Previews are hidden from search engines.</dd></div>
-    <div><dt>Preview visits</dt><dd>Preview pages count visits anonymously with GoatCounter: that a page was opened, or that a call or text button was tapped. There are no cookies and nothing that identifies you. It tells me whether a preview was looked at. Emails have no tracking at all.</dd></div>
-    <div><dt>Your rights</dt><dd>You can ask what I hold, ask me to correct or delete it, or object to being contacted, at any time. You can also complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</dd></div>
+    <div><dt>Who else handles it</dt><dd>I don't sell it. These companies store or process it for me: Namecheap and Google (email), n8n (lead list), GitHub (this website and backups) and Anthropic (the AI tool that helps me build and check previews). Some of them are outside the UK, mainly in the US. Ask me how your details are protected there and I'll tell you.</dd></div>
+    <div><dt>When you visit</dt><dd>GitHub hosts this site and logs visitors' IP addresses to keep it secure. Previews are hidden from search engines. Preview pages also count visits with GoatCounter: the page, the site you came from, your type of browser and device, screen width, language and country, and whether a call or text button was tapped. Your IP address is used to avoid counting you twice and isn't stored. There are no cookies. I use the totals to make the previews better. Emails have no tracking at all.
+      <button type="button" class="nocount" id="nocount">Don't count my visits</button> <span id="counted" role="status"></span></dd></div>
+    <div><dt>The quote forms on previews</dt><dd>They open your own email app, with a message addressed to the business. Nothing you type is saved here or sent to me.</dd></div>
+    <div><dt>Your rights</dt><dd><strong>You can object to being contacted at any time, and I'll stop.</strong> You can also ask for a copy of what I hold, or ask me to correct it, delete it or stop using it. If you're not happy, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</dd></div>
   </dl>
   <div class="remove" id="remove">
     <strong>Want your preview taken down?</strong>
@@ -179,6 +183,16 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
 </div></section>
 </main>
 
-<footer><div class="wrap">Sam Site Pitch · <a href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a> · <a href="tel:+447539399418">07539 399418</a></div></footer>
+<footer><div class="wrap">Sam Site Pitch · <a href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a> · <a href="tel:+447539399418">07539 399418</a> · <a href="#privacy">Privacy</a></div></footer>
+<script>
+// The visit counter on preview pages checks this setting. It stays in this browser and is never sent anywhere.
+{
+  const b = document.getElementById('nocount'), s = document.getElementById('counted');
+  const off = () => { try { return localStorage.skipgc === 't'; } catch { return true; } };
+  const show = () => b.textContent = off() ? 'Count my visits again' : "Don't count my visits";
+  b.onclick = () => { try { off() ? localStorage.removeItem('skipgc') : localStorage.skipgc = 't'; } catch {} show(); s.textContent = off() ? "Done. This browser won't be counted." : 'Done. Visits are counted again.'; };
+  show();
+}
+</script>
 </body>
 </html>

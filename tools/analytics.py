@@ -3,8 +3,10 @@
   python3 tools/analytics.py add <goatcounter-code>    # e.g. samsitepitch -> samsitepitch.goatcounter.com
   python3 tools/analytics.py remove
 
-GoatCounter sets no cookies and stores no personal data, so no cookie banner is needed. Each demo
-is counted under its own path (/demo/<slug>/), and taps as events named call/demo/<slug>/ and text/demo/<slug>/. Emails stay plain text with no tracking.
+assets/views.js does the counting with our own copy of GoatCounter's count.js. No cookies, so no banner, but UK law (PECR)
+still needs clear information and an easy way to say no: every demo links to the privacy notice, which has a "Don't count my
+visits" button, and browsers that send Global Privacy Control or Do Not Track are never counted. Each demo is counted under
+its own path, and taps as call/demo/<slug>/ and text/demo/<slug>/. Emails have no tracking.
 """
 import pathlib, re, sys
 
@@ -12,14 +14,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 MARK = re.compile(r"<!-- views:start -->.*?<!-- views:end -->\n", re.S)
 
 
-TAPS = ("<script>document.querySelectorAll('a[href^=\"tel:\"],a[href^=\"sms:\"]').forEach(a=>{"
-        "const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;"
-        "a.dataset.goatcounterTitle=k+' button tapped'})</script>\n")
-
-
-def snippet(code):
-    return (f'<!-- views:start -->\n{TAPS}<script data-goatcounter="https://{code}.goatcounter.com/count" '
-            f'async src="https://gc.zgo.at/count.js"></script>\n<!-- views:end -->\n')
+def snippet(code, base="../../"):
+    return f'<!-- views:start -->\n<script src="{base}assets/views.js" data-code="{code}" defer></script>\n<!-- views:end -->\n'
 
 
 def main(args):

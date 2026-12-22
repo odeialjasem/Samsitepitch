@@ -51,7 +51,7 @@ main>.members{padding:3.5rem 0 1.75rem;background:var(--ink);color:#fff}
 .members b{display:block;font-size:1.25rem;line-height:1.25}
 .members span{font:500 1rem/1.5 var(--m);color:var(--sun)}
 
-.fault .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.fault .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem}
 .pic img{width:100%;height:22rem;object-fit:cover}
 .fault ol{margin-top:2.5rem}
 .fault li{padding:1.5rem 0;border-top:2px solid var(--ink)}
@@ -93,7 +93,7 @@ main>.feature{padding:0;background:var(--sun)}
 .faqs{border-top:2px solid var(--ink)}
 
 .ask{background:var(--sun)}
-.big{display:inline-block;margin-top:1.5rem;font-weight:800;font-size:clamp(2.3rem,6vw,4.25rem);line-height:1.2;letter-spacing:-.04em;text-decoration:none;white-space:nowrap}
+.big{display:inline-block;margin-top:1.5rem;font-weight:800;font-size:clamp(1.8rem,1rem + 4.5vw,4.25rem);line-height:1.2;letter-spacing:-.04em;text-decoration:none;white-space:nowrap}
 .big:hover{text-decoration:underline;text-decoration-thickness:4px}
 address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
 .quote{padding:1.5rem;background:#fff;border-radius:.6rem}
@@ -102,11 +102,12 @@ address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
 .towns img{width:100%;height:18rem;object-fit:cover}
 
 footer{padding:4rem 0 10rem;background:var(--ink);color:#fff}
-footer .wrap{display:grid;gap:2.25rem}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:2.25rem}
 footer p,footer a{font-size:1.05rem}
 footer .logo{font-size:2rem;margin-bottom:.5rem}
 footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
 footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer .small a{font-size:inherit}
 footer a:hover{color:var(--sun)}
 footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#c5ccd0}
 footer :focus-visible,.times :focus-visible{outline-color:var(--sun)}

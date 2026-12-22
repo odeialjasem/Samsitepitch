@@ -50,7 +50,7 @@ def render(f):
 </head>
 <body id="top">
 {SKIP_LINK}
-<div class="topline"><div class="wrap">{"".join(f"<span>{e(t)}</span>" for t in f["topline"])}</div></div>
+<div class="topline" role="region" aria-label="At a glance"><div class="wrap">{"".join(f"<span>{e(t)}</span>" for t in f["topline"])}</div></div>
 {site_header(f, links)}
 <main id="main">
 <section class="hero">

@@ -53,7 +53,7 @@ def convert(f, page, domain, practice, code):
     page = re.sub(r"/\* Concept:.*?\*/\n", "", page, flags=re.S)
     page = page.replace("</head>", f'<link rel="canonical" href="{url}">\n' + schema(f, url) + "</head>", 1)
     if code:
-        page = page.replace("</body>", snippet(code) + "</body>", 1)
+        page = page.replace("</body>", snippet(code, "") + "</body>", 1)
     return page
 
 
@@ -87,6 +87,9 @@ def main():
         shutil.rmtree(out)
     out.mkdir(parents=True)
     (out / "index.html").write_text(page)
+    if a.goatcounter:  # views.js loads this one itself
+        (out / "assets").mkdir(parents=True, exist_ok=True)
+        shutil.copy(ROOT / "assets" / "count.js", out / "assets")
     for name in set(re.findall(r"assets/([\w/-]+\.\w+)", page)):  # fonts, site.js, and door or room photos
         (out / "assets" / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(ROOT / "assets" / name, out / "assets" / name)

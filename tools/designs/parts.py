@@ -19,7 +19,8 @@ def badge(f):
 
 
 def footer_note(f):
-    return f"Preview made by Sam Site Pitch. Not the official website of {e(f['legal_name'])}."
+    return (f"Preview made by Sam Site Pitch. Not the official website of {e(f['legal_name'])}. "
+            '<a href="../../#privacy">Privacy, and how to have this taken down</a>.')
 
 
 SKIP_LINK = '<a class="skip" href="#main">Skip to main content</a>'
@@ -54,11 +55,11 @@ def quote_form(f, topics, label="What's it about?", hint="What's going on?"):
     return f"""<form class="quote" data-to="{e(f['email'])}" action="mailto:{e(f['email'])}" method="post" enctype="text/plain">
   <label>Your name<input name="Name" autocomplete="name" required></label>
   <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
-  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>Postcode (optional)<input name="Postcode" autocomplete="postal-code"></label>
   <label>{e(label)}<select name="Job">{opts}</select></label>
-  <label class="wide">{e(hint)}<textarea name="Message" rows="4"></textarea></label>
+  <label class="wide">{e(hint)} (optional)<textarea name="Message" rows="4"></textarea></label>
   <button class="btn btn-signal wide" type="submit">Write my email</button>
-  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+  <p class="wide">This opens your email app with everything filled in. You press send. Nothing is saved on this page.</p>
 </form>"""
 
 

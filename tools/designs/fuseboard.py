@@ -19,7 +19,7 @@ def render(f):
     hero = f"""<section class="hero">{photo(f, "hero", "100vw", eager=True, cls="cover")}
   <div class="wrap">{full.say(f)}
   <div class="board">
-    <a class="main" href="tel:{tel}" aria-label="Call {first} on {shown}"><span class="lever"></span><span><small>Call {first}</small>{shown}</span></a>
+    <a class="main" href="tel:{tel}"><span class="lever"></span><span><small>Call {first}</small>{shown}</span></a>
     <ol aria-label="Services">{breakers}</ol>
   </div></div>
 </section>"""

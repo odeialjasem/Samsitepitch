@@ -135,7 +135,7 @@ def page(f, design, fonts, links, hero, sections):
 </head>
 <body id="top">
 {SKIP_LINK}
-<div class="topline"><div class="wrap">{top}</div></div>
+<div class="topline" role="region" aria-label="At a glance"><div class="wrap">{top}</div></div>
 {site_header(f, links, e(f["logo"]) if f.get("logo") else None)}
 <main id="main">
 {hero}

@@ -4,6 +4,7 @@ a{color:inherit}
 a:focus-visible,button:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:3px}
 .skip{position:absolute;left:-999px;top:.5rem;z-index:100;background:#fff;color:#111;padding:.6rem 1rem;border-radius:.3rem;font-weight:600}
 .skip:focus{left:.5rem}
+h1,h2,h3,b,footer a{overflow-wrap:anywhere}
 img{display:block;max-width:100%;height:auto}
 
 /* Mobile call bar: always visible on phones, hidden from 768px */
@@ -27,10 +28,10 @@ img{display:block;max-width:100%;height:auto}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 /* Full sites: header, FAQs and quote form. Designs restyle with their own colours and type. */
-html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+html{scroll-behavior:smooth;scroll-padding:5.5rem 0 9rem}
 .bar{position:sticky;top:0;z-index:15}
 .bar .wrap{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
-.logo{margin-right:auto;text-decoration:none;font-weight:800}
+.logo{margin-right:auto;overflow-wrap:anywhere;text-decoration:none;font-weight:800}
 .links{display:none}
 .bar .bar-call{display:none}
 .links a,.menu nav a{text-decoration:none}
@@ -45,13 +46,14 @@ html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
 .faqs summary::after{content:"+";font-weight:400;font-size:1.6rem;line-height:1}
 .faqs [open] summary::after{content:"\2212"}
 .faqs p{padding-bottom:1.5rem}
-.quote{display:grid;gap:1rem}
-.quote label{display:grid;gap:.35rem;font-weight:600;font-size:1rem}
+.quote{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+.quote label{display:grid;grid-template-columns:minmax(0,1fr);gap:.35rem;font-weight:600;font-size:1rem}
 .quote input,.quote select,.quote textarea{width:100%;min-height:3.1rem;padding:.7rem .85rem;font:inherit;font-weight:400;color:inherit;background:#fff;border:1px solid #7d868c;border-radius:.3rem}
 .quote :is(input,select,textarea):focus-visible{outline:3px solid var(--focus,#111);outline-offset:1px}
 .quote button{border:0;font:inherit;font-weight:700;cursor:pointer}
 .quote p{font-size:.95rem}
 summary:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:3px}
+@media (min-width:768px){html{scroll-padding-bottom:5rem}}
 @media (min-width:640px){.quote{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
 @media (min-width:1024px){
   .links{display:flex;gap:1.75rem}

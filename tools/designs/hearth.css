@@ -24,6 +24,9 @@ main>.members{padding:2.5rem 0;background:var(--apricot)}
   .hero .cover{inset:0;height:100%;object-position:50% 40%}
   .hero .wrap{width:min(1280px,100% - 2.5rem)}
   .say{padding:4rem 0;max-width:44rem}
+  .hero .wrap{isolation:isolate}
+  .hero .wrap::before{content:"";position:absolute;z-index:-1;inset:-20rem 0 -20rem -50vw;background:linear-gradient(90deg,#000c 60%,#0000)}
+  main>.hero{overflow:clip}
   .jobs{grid-template-columns:repeat(6,1fr);gap:4.5rem 2rem}
   .jobs article{grid-column:span 2}
   .jobs article:nth-child(-n+2){grid-column:span 3}
