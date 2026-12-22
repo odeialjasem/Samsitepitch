@@ -16,10 +16,10 @@ def render(f):
     hero = f"""<section class="hero">{full.say(f)}<div class="pane">{photo(f, "hero", "(min-width:900px) 52vw, 100vw", eager=True)}</div></section>
 <a class="tiles" href="tel:{f['phone']}" aria-label="Call {e(f['first_name'])} on {e(f['phone_display'])}"><span class="wrap" aria-hidden="true">{digits}</span></a>"""
     x = f["feature"]
-    q, who = x["quote"]
+    quote = "" if not x.get("quote") else f'<figure><blockquote>“{e(x["quote"][0], quote=False)}”</blockquote><figcaption>{e(x["quote"][1])}</figcaption></figure>'
     feature = f"""<section class="feature" id="bathrooms"><div class="wrap">
   <div><h2>{e(x['title'])}</h2><p class="lead">{e(x['text'])}</p><p>{e(x['note'])}</p>{full.ul(x["points"], "facts")}</div>
-  <div>{photo(f, "feature", "(min-width:900px) 45vw, 100vw")}<figure><blockquote>“{e(q, quote=False)}”</blockquote><figcaption>{e(who)}</figcaption></figure></div>
+  <div>{photo(f, "feature", "(min-width:900px) 45vw, 100vw")}{quote}</div>
 </div></section>"""
     links = [("#bathrooms", "Bathrooms"), ("#work", "Plumbing and heating"), ("#about", "About " + f["first_name"]), ("#reviews", "Reviews"), ("#questions", "Questions"),
              ("#quote", "Get a quote")]

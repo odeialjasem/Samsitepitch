@@ -32,6 +32,7 @@ main>.members{background:var(--dark);color:#fff}
   .jobs article:nth-child(1) img{height:33rem}
   .jobs article:nth-child(1) h3{font-size:2.6rem;margin:0}
   .jobs article:nth-child(2),.jobs article:nth-child(3){grid-column:span 3}
+  .jobs:has(>:nth-child(5):last-child) article:nth-child(n+4){grid-column:span 3}
   .jobs article:nth-child(2) img,.jobs article:nth-child(3) img{height:23rem}
   .explain .wrap{grid-template-columns:6fr 5fr}
   .explain .wrap>:first-child{order:2}

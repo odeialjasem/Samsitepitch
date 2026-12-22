@@ -234,5 +234,9 @@ const box=document.querySelector('.quote textarea'),go=document.querySelector('.
 document.querySelectorAll('.list input').forEach(i=>i.addEventListener('change',()=>{const n=on().length;go.textContent=n?`Ask about ${n===1?'this':'these '+n}`:'Ask for a quote'}));
 go.addEventListener('click',()=>{if(on().length)box.value='I\'d like: '+on().join(', ')});
 </script>
+<!-- views:start -->
+<script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
+<script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- views:end -->
 </body>
 </html>

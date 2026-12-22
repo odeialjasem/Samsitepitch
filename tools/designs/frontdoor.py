@@ -23,5 +23,5 @@ def render(f):
 </section>"""
     links = [("#work", "Doors and windows"), ("#reviews", "Reviews"), ("#about", "About Neil"), ("#questions", "Questions"), ("#quote", "Free quote")]
     return full.page(f, "frontdoor", "family=Gabarito:wght@700&family=Albert+Sans:wght@400;600;700", links, hero, [
-        full.members(f), full.reviews(f, f["reviews_title"]), full.work(f), full.explain(f), full.about(f), full.questions(f), full.ask(f),
+        full.members(f), full.reviews(f, f.get("reviews_title", "What customers say")), full.work(f), full.explain(f), full.about(f), full.questions(f), full.ask(f),
         full.towns(f, f["area_title"])])

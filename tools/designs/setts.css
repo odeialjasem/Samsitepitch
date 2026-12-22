@@ -1,0 +1,44 @@
+/* Concept: the drive is the page. Pick how the blocks are laid and the band under the photo re-lays itself.
+   Colours: brindle #9a6b55, joint #5b4a42, moss #3f5a35, buff #f1ebe2, ink #211d1a
+   Type: Rethink Sans 800 display, Figtree body. Memorable element: the paving band with three real bonds. */
+:root{--brand:#3f5a35;--focus:#211d1a;--ink:#211d1a;--dark:#27331f;--line:#211d1a2b;--buff:#f1ebe2;--r:.4rem;--dw:800;--d:"Rethink Sans",sans-serif;--track:-.045em;
+--herringbone:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%235b4a42'/%3E%3Crect x='61' y='-29' width='28' height='58' fill='%239a6b55'/%3E%3Crect x='91' y='1' width='28' height='58' fill='%237b5a50'/%3E%3Crect x='1' y='1' width='58' height='28' fill='%2387604f'/%3E%3Crect x='1' y='31' width='28' height='58' fill='%2393705f'/%3E%3Crect x='31' y='31' width='58' height='28' fill='%23a5775e'/%3E%3Crect x='31' y='61' width='28' height='58' fill='%239a6b55'/%3E%3Crect x='61' y='61' width='58' height='28' fill='%237b5a50'/%3E%3Crect x='61' y='91' width='28' height='58' fill='%2387604f'/%3E%3Crect x='-29' y='91' width='58' height='28' fill='%2393705f'/%3E%3Crect x='91' y='91' width='58' height='28' fill='%23a5775e'/%3E%3C/svg%3E");
+--stretcher:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Crect width='120' height='60' fill='%235b4a42'/%3E%3Crect x='1' y='1' width='58' height='28' fill='%239a6b55'/%3E%3Crect x='61' y='1' width='58' height='28' fill='%237b5a50'/%3E%3Crect x='-29' y='31' width='58' height='28' fill='%2387604f'/%3E%3Crect x='31' y='31' width='58' height='28' fill='%2393705f'/%3E%3Crect x='91' y='31' width='58' height='28' fill='%23a5775e'/%3E%3C/svg%3E");
+--basket:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%235b4a42'/%3E%3Crect x='1' y='1' width='58' height='28' fill='%239a6b55'/%3E%3Crect x='1' y='31' width='58' height='28' fill='%237b5a50'/%3E%3Crect x='61' y='1' width='28' height='58' fill='%2387604f'/%3E%3Crect x='91' y='1' width='28' height='58' fill='%2393705f'/%3E%3Crect x='61' y='61' width='58' height='28' fill='%23a5775e'/%3E%3Crect x='61' y='91' width='58' height='28' fill='%239a6b55'/%3E%3Crect x='1' y='61' width='28' height='58' fill='%237b5a50'/%3E%3Crect x='31' y='61' width='28' height='58' fill='%2387604f'/%3E%3C/svg%3E");--lay:var(--herringbone)}
+:root:has(#l-stretcher:checked){--lay:var(--stretcher)}
+:root:has(#l-basket:checked){--lay:var(--basket)}
+body{font:400 1.125rem/1.6 Figtree,sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff}
+h1{font-size:clamp(2.6rem,6vw,5.6rem);line-height:.98}
+main>.hero{padding:0;background:var(--buff)}
+.hero .cover{display:block;height:17rem}
+.say{padding:1.75rem 0 2.5rem}
+main>.laid{padding:3rem 0;background:var(--lay);background-size:120px}
+fieldset{border:0;margin:0;min-width:0;max-width:34rem;padding:1.5rem;background:#fff;border-radius:var(--r)}
+legend{float:left;width:100%;font:800 1.5rem/1.2 var(--d);letter-spacing:-.02em}
+fieldset div{clear:both;display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;padding-top:1rem}
+fieldset label{position:relative;display:grid;gap:.4rem;font-weight:600;font-size:1rem;line-height:1.25;cursor:pointer}
+fieldset i{display:block;height:4.5rem;border-radius:var(--r);background-size:80px}
+.herringbone i{background-image:var(--herringbone)}.stretcher i{background-image:var(--stretcher)}.basket i{background-image:var(--basket)}
+fieldset input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+fieldset input:checked+i{box-shadow:0 0 0 3px #fff,0 0 0 7px var(--brand)}
+fieldset input:focus-visible+i{outline:3px solid var(--ink);outline-offset:8px}
+fieldset p{margin-top:1rem;font-size:1.05rem}
+.work{background:#fff}
+.explain{background:var(--buff)}
+.explain img,.jobs img{border-radius:var(--r)}
+.reviews{background:var(--brand);color:#fff}
+.ask{background:var(--buff)}
+main>.members{border-bottom:1px solid var(--line)}
+@media (min-width:900px){
+  main>.hero{position:relative;min-height:min(44rem,calc(100vh - 11rem));display:flex;align-items:flex-end}
+  .hero .cover{position:absolute;inset:0;height:100%}
+  .hero .wrap{position:relative;width:min(1280px,100% - 2.5rem)}
+  .say{width:39rem;padding:3rem 3rem 3.25rem;background:#fff}
+  main>.laid{padding:4.5rem 0}
+  fieldset{max-width:46rem;padding:2.25rem}
+  legend{font-size:2rem}
+  fieldset i{height:7rem;background-size:120px}
+  .jobs{grid-template-columns:repeat(2,1fr);gap:4.5rem 2.5rem}
+  .jobs img{height:26rem}
+}

@@ -28,4 +28,8 @@ main>.members{border-bottom:1px solid var(--line)}
   fieldset{position:relative;padding:2rem;align-self:start;box-shadow:0 2rem 4rem -1.5rem #171c2280}
   legend{font-size:1.7rem}
   .jobs{grid-template-columns:repeat(3,1fr);gap:4rem 2.25rem}
+  .jobs:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}
+  .jobs:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,1fr)}
+  .jobs:has(>:nth-child(5):last-child) article{grid-column:span 2}
+  .jobs:has(>:nth-child(5):last-child) article:nth-child(-n+2){grid-column:span 3}
 }

@@ -1,0 +1,230 @@
+{
+  "slug": "a-m-decorating-ltd",
+  "design": "swatch",
+  "name": "A.M Decorating",
+  "legal_name": "A.M Decorating Ltd",
+  "company_number": "09576911",
+  "first_name": "Andrzej",
+  "trade": "Painters and decorators",
+  "phone": "07888824555",
+  "phone_display": "07888 824555",
+  "mobile": true,
+  "email": "amdecoratingltd@gmail.com",
+  "base": "Worsley, Manchester",
+  "topline": [
+    "Painting and decorating since 2008",
+    "Worsley, Manchester and the North West"
+  ],
+  "headline": "Good walls start with good prep.",
+  "intro": "Andrzej and his team fill, sand and mend first, then paint. Inside and out, across Manchester and the North West.",
+  "colour_note": "Can't decide? Andrzej can help you choose.",
+  "areas": [
+    "Manchester",
+    "Salford",
+    "Cheshire",
+    "Merseyside",
+    "Lancashire",
+    "Blackpool",
+    "The Fylde"
+  ],
+  "area_note": "Based in Worsley.",
+  "hours": [
+    [
+      "Monday to Saturday",
+      "8am to 4pm"
+    ]
+  ],
+  "photos": {
+    "inside": {
+      "file": "u-_UZddLgqz5M.jpg",
+      "alt": "A freshly finished room with a wooden floor"
+    },
+    "paper": {
+      "file": "u-SAuS0ms1E8M.jpg",
+      "alt": "Wallpaper with pale blue and yellow triangles"
+    },
+    "outside": {
+      "file": "u-fHYztTcPZvU.jpg",
+      "alt": "A brick house with pale blue windows and front door"
+    },
+    "windows": {
+      "file": "u-Xd3emCNvkSw.jpg",
+      "alt": "Two old wooden windows in a pink stone wall"
+    },
+    "spray": {
+      "file": "u-Cl-OpYWFFm0.jpg",
+      "alt": "A roller putting blue paint on a white wall"
+    },
+    "explain": {
+      "file": "u-rMVjOX8nm2U.jpg",
+      "alt": "A roller covering a bare wall"
+    },
+    "street": {
+      "file": "u-Vl0QaoLmHNE.jpg",
+      "alt": "A brick cottage with white windows and a white front door"
+    }
+  },
+  "members": [
+    [
+      "Which? Trusted Trader",
+      "Rated 5.0"
+    ],
+    [
+      "Since 2008",
+      "Painting and decorating"
+    ],
+    [
+      "100%",
+      "Of customers recommend them"
+    ],
+    [
+      "Homes and businesses",
+      "Inside and out"
+    ]
+  ],
+  "work_title": "What we paint, paper and put right",
+  "work_text": "One room, the whole house or the outside of it.",
+  "services": [
+    [
+      "Inside",
+      "Walls, ceilings, stairs, doors and skirting.",
+      "inside",
+      [
+        "Filled and sanded before any paint goes on"
+      ]
+    ],
+    [
+      "Wallpapering",
+      "Feature walls, whole rooms, and lining paper for tired plaster.",
+      "paper",
+      [
+        "Old paper stripped off too"
+      ]
+    ],
+    [
+      "Outside",
+      "Masonry, front doors, frames and fascias.",
+      "outside",
+      [
+        "Worked around the weather"
+      ]
+    ],
+    [
+      "Wooden windows",
+      "Stripped, repaired with resin and repainted, so you can keep the originals.",
+      "windows",
+      [
+        "Doors stripped as well"
+      ]
+    ],
+    [
+      "Spraying and special coatings",
+      "Paint spraying and anti-vandal coatings, for homes and businesses.",
+      "spray",
+      [
+        "Ask which would suit the job"
+      ]
+    ]
+  ],
+  "reviews": {
+    "score": "5.0",
+    "count": 23,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/a-m-decorating-ltd/",
+    "short": "Which?",
+    "quotes": [
+      [
+        "It took 3 of them a full day and part of the second just to prepare the surface. The finish is now perfect.",
+        "Peter, Greater Manchester, August 2020. Which? Trusted Traders"
+      ],
+      [
+        "Our house is old so there was a lot of repair work to do in terms of filling sanding and preparation. The standard of work was immaculate.",
+        "Customer in Greater Manchester, October 2026. Which? Trusted Traders"
+      ],
+      [
+        "Any mess was kept to a minimum and the site cleared when the job was finished.",
+        "Customer in Merseyside, December 2023. Which? Trusted Traders"
+      ]
+    ]
+  },
+  "explain": {
+    "title": "What happens before the paint",
+    "text": "It's the part you won't see, and it's why the finish lasts.",
+    "items": [
+      [
+        "Cover up",
+        "Floors and furniture are protected before anything else."
+      ],
+      [
+        "Mend",
+        "Cracks filled, rotten timber repaired with resin, flaky paint taken back."
+      ],
+      [
+        "Sand, then paint",
+        "Smooth first, colour after. The room's tidied at the end of each day."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Andrzej and the team",
+    "text": [
+      "A.M Decorating has been painting homes and businesses across the North West since 2008.",
+      "Andrzej comes out to look at the job himself, talks through colours if you'd like a hand, and sends you a written quote."
+    ],
+    "facts": [
+      "Rated 5.0 from 23 reviews on Which?",
+      "Recommended by 100% of customers",
+      "Decorating since 2008",
+      "Homes and businesses"
+    ]
+  },
+  "advice": "Something else? Ring Andrzej or text him a photo.",
+  "faqs": [
+    [
+      "Can you help me pick a colour?",
+      "Yes. Customers often ask Andrzej to talk through colour schemes with them."
+    ],
+    [
+      "Will you repair the walls first?",
+      "Yes. Filling, sanding and preparing the surface is part of the job."
+    ],
+    [
+      "Can you save old wooden windows?",
+      "Often, yes. We strip them, repair the timber with resin and repaint them."
+    ],
+    [
+      "Do you do the outside of houses?",
+      "Yes, exterior painting as well as interior. Bad weather can move the dates."
+    ],
+    [
+      "Can you hang wallpaper?",
+      "Yes, wallpaper and lining paper."
+    ],
+    [
+      "What hours do you work?",
+      "Monday to Saturday, 8am to 4pm."
+    ]
+  ],
+  "ask_title": "Tell Andrzej about the room",
+  "ask_text": "Text a photo of the walls, or fill this in.",
+  "topics": [
+    "One room",
+    "Several rooms",
+    "Hall, stairs and landing",
+    "Outside of the house",
+    "Wallpapering",
+    "Wooden windows or doors",
+    "Something else"
+  ],
+  "form_hint": "What needs painting?",
+  "claims": [
+    {
+      "text": "Services incl. door stripping, anti-vandal coatings, timber resin repairs, spraying; hours; rated 5.0 from 23, 100% recommend; review quotes; help with colours, quotes, floors protected, tidied daily (seen 22 Dec 2026)",
+      "source": "https://trustedtraders.which.co.uk/businesses/a-m-decorating-ltd/"
+    },
+    {
+      "text": "Since 2008; domestic and commercial; areas; company 09576911",
+      "source": "https://www.amdecorating.info/"
+    }
+  ]
+}

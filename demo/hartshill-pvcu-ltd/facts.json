@@ -1,0 +1,290 @@
+{
+  "slug": "hartshill-pvcu-ltd",
+  "design": "eaves",
+  "name": "A1 Hartshill PVCu",
+  "legal_name": "A1 Hartshill PVCU Ltd",
+  "company_number": "06395001",
+  "first_name": "Paul",
+  "trade": "Gutters, fascias, windows and doors",
+  "colours": {
+    "--brand": "#0f5c55",
+    "--dark": "#0b403c",
+    "--focus": "#0b403c"
+  },
+  "phone": "07939032845",
+  "phone_display": "07939 032845",
+  "mobile": true,
+  "email": "a1hartshillpvcultd@gmail.com",
+  "base": "Newcastle-under-Lyme",
+  "topline": [
+    "Which? Trusted Trader, rated 4.9",
+    "Newcastle-under-Lyme and Stoke-on-Trent"
+  ],
+  "headline": "Gutter, fascia or soffit? Tap it.",
+  "intro": "Paul and the team replace the lot, and fit windows, front doors and rubber roofs across Newcastle and Stoke.",
+  "links": {
+    "#work": "What we do"
+  },
+  "spots": [
+    "gutters",
+    "fascias",
+    "windows",
+    "doors",
+    "flat",
+    "lead"
+  ],
+  "taps": [
+    [
+      "gutters",
+      "Gutter",
+      27,
+      13
+    ],
+    [
+      "windows",
+      "Window",
+      18,
+      24
+    ],
+    [
+      "fascias",
+      "Fascia",
+      57,
+      47
+    ],
+    [
+      "doors",
+      "Front door",
+      31,
+      78
+    ],
+    [
+      "lead",
+      "Lead work",
+      72,
+      26
+    ]
+  ],
+  "areas": [
+    "Newcastle-under-Lyme",
+    "Clayton",
+    "Hartshill",
+    "Stoke-on-Trent"
+  ],
+  "area_note": "Based in Clayton, Newcastle-under-Lyme.",
+  "hours": [
+    [
+      "Monday to Friday",
+      "8am to 6pm"
+    ]
+  ],
+  "photos": {
+    "hero": {
+      "file": "u-hl28XNw7UEw.jpg",
+      "alt": "Red-brick houses with gutters and white windows"
+    },
+    "gutters": {
+      "file": "u-kBc9SXXjezA.jpg",
+      "alt": "A gutter running along the edge of a tiled roof"
+    },
+    "fascias": {
+      "file": "u-Mjiz3aXo_sQ.jpg",
+      "alt": "The edge of a roof with a dark gutter"
+    },
+    "windows": {
+      "file": "u-VdT0JXy630A.jpg",
+      "alt": "A cottage with a bow window on each side of the door"
+    },
+    "doors": {
+      "file": "u-Q4UcaP7tR4s.jpg",
+      "alt": "A green panelled front door with brass fittings"
+    },
+    "flat": {
+      "file": "u-nTzln3Hf4Fw.jpg",
+      "alt": "A flat-roofed garage with a timber door"
+    },
+    "lead": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots"
+    },
+    "explain": {
+      "file": "u-SIsnZPHUzbM.jpg",
+      "alt": "An old copper downpipe on a stone wall"
+    },
+    "street": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses"
+    }
+  },
+  "members": [
+    [
+      "Which? Trusted Trader",
+      "Rated 4.9"
+    ],
+    [
+      "100%",
+      "Of customers recommend them"
+    ],
+    [
+      "47 reviews",
+      "On Which?"
+    ],
+    [
+      "Clayton",
+      "Newcastle-under-Lyme"
+    ]
+  ],
+  "work_title": "What we replace and repair",
+  "work_text": "One length of gutter or the whole roofline.",
+  "services": [
+    [
+      "Gutters and downpipes",
+      "Replaced all round, or just where they're leaking.",
+      "gutters",
+      [
+        "Old gutters taken away"
+      ]
+    ],
+    [
+      "Fascias and soffits",
+      "New boards along the edge of the roof, front, back or both.",
+      "fascias",
+      [
+        "Usually done with the gutters"
+      ]
+    ],
+    [
+      "Windows",
+      "Double glazing, including bay windows.",
+      "windows",
+      [
+        "Supplied and fitted"
+      ]
+    ],
+    [
+      "Front doors",
+      "Composite front doors and porch doors.",
+      "doors",
+      [
+        "Supplied and fitted"
+      ]
+    ],
+    [
+      "Flat roofs",
+      "Rubber roofs for garages, bays and extensions.",
+      "flat",
+      [
+        "Leaks looked at first"
+      ]
+    ],
+    [
+      "Lead work and pointing",
+      "Lead, and pointing on tired brickwork.",
+      "lead",
+      [
+        "Ask while we're up there"
+      ]
+    ]
+  ],
+  "reviews": {
+    "score": "4.9",
+    "count": 47,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/hartshill-pvcu-ltd/",
+    "short": "Which?",
+    "quotes": [
+      [
+        "They started early every day (7am) and never stopped during the job.",
+        "Customer, September 2025. Which? Trusted Traders"
+      ],
+      [
+        "Paul came the day after our call to investigate the cause of the leak.",
+        "Customer, February 2026. Which? Trusted Traders"
+      ],
+      [
+        "They left no rubbish behind, tidying up each day.",
+        "Customer, January 2021. Which? Trusted Traders"
+      ]
+    ]
+  },
+  "explain": {
+    "title": "Which bit is it?",
+    "text": "You don't need to know the word. But if it helps, here they are.",
+    "items": [
+      [
+        "The gutter",
+        "The channel that catches the rain. If it's dripping at a join, it might only need that join."
+      ],
+      [
+        "The fascia",
+        "The long flat board the gutter's fixed to. Peeling paint or soft wood means it's worth a look."
+      ],
+      [
+        "The soffit",
+        "The board underneath, between the fascia and the wall."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Paul, Dan and the team",
+    "text": [
+      "A1 Hartshill PVCu is based in Clayton, Newcastle-under-Lyme. We fit gutters, fascias, windows and doors, and we do flat roofs as well.",
+      "We went through the Which? checks to become a Trusted Trader, and customers have left 47 reviews there."
+    ],
+    "facts": [
+      "Rated 4.9 from 47 reviews on Which?",
+      "Recommended by 100% of customers",
+      "Monday to Friday, 8am to 6pm",
+      "Second number: 07974 659840"
+    ]
+  },
+  "advice": "Not sure what it's called? Text Paul a photo.",
+  "faqs": [
+    [
+      "Can you fix a leak over a bay window?",
+      "Yes. We'll look at the roof of the bay, find the cause and tell you the cost before we start."
+    ],
+    [
+      "Do you just do the gutters if that's all I need?",
+      "Yes. Gutters on their own, or with new fascias and soffits."
+    ],
+    [
+      "What's a composite door?",
+      "A front door made from several materials pressed together. It looks like timber, but doesn't need painting."
+    ],
+    [
+      "Do you do garage roofs?",
+      "Yes, we fit rubber roofs on garages, bays and extensions."
+    ],
+    [
+      "Do you repoint brickwork?",
+      "Yes, customers have had pointing done at the same time as their fascias."
+    ],
+    [
+      "What days do you work?",
+      "Monday to Friday, 8am to 6pm."
+    ]
+  ],
+  "ask_title": "Show us the problem",
+  "ask_text": "A photo from the ground is fine. Text it, or fill this in.",
+  "topics": [
+    "Gutters",
+    "Fascias and soffits",
+    "Windows",
+    "Front door",
+    "Flat or garage roof",
+    "Leak",
+    "Something else"
+  ],
+  "form_hint": "What have you noticed?",
+  "claims": [
+    {
+      "text": "Services; hours; both numbers; address in Clayton; rated 4.9 from 47, 100% recommend; quotes; pointing, porch door, garage and bay roof jobs described in reviews (seen 22 Dec 2026)",
+      "source": "https://trustedtraders.which.co.uk/businesses/hartshill-pvcu-ltd/"
+    },
+    {
+      "text": "Active private limited company 06395001",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/06395001"
+    }
+  ]
+}

@@ -33,6 +33,10 @@ main>.members{padding:2.5rem 0;background:var(--dark);color:#fff}
   .post ul{font-size:3rem}
   main>.members{padding-top:6rem}
   .jobs{grid-template-columns:repeat(3,1fr);gap:4.5rem 2rem}
+  .jobs:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}
+  .jobs:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,1fr)}
+  .jobs:has(>:nth-child(5):last-child) article{grid-column:span 2}
+  .jobs:has(>:nth-child(5):last-child) article:nth-child(-n+2){grid-column:span 3}
   .jobs article{background:#fff;border-radius:var(--r);overflow:hidden}
   .jobs img{border-radius:0;height:18rem}
   .jobs article>div{padding:0 1.75rem 1.75rem}

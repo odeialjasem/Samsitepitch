@@ -1,0 +1,221 @@
+{
+  "slug": "grays-plumbing-services-limited",
+  "work_title": "What we do in a bathroom",
+  "work_text": "New suite, new tiles, or the shower that's never been right.",
+  "explain": {
+    "title": "Planning a new bathroom",
+    "text": "Sort these out first and the rest gets easier.",
+    "items": [
+      [
+        "Bath, shower or both?",
+        "Think about who'll use it in ten years, not just now."
+      ],
+      [
+        "Leave the pipes if you can",
+        "Keeping the toilet where it is can save a lot of work."
+      ],
+      [
+        "Plan for no bathroom",
+        "Ask how long you'll be without it, and what'll still work each night."
+      ]
+    ]
+  },
+  "advice": "Got a picture you've saved? Send it over.",
+  "topics": [
+    "New bathroom",
+    "Shower",
+    "Tiling",
+    "Leak or repair",
+    "Something else"
+  ],
+  "form_hint": "What's there now, and what would you like?",
+  "ask_title": "Tell us about your bathroom",
+  "ask_text": "A photo and a rough size is plenty.",
+  "design": "glaze",
+  "colours": {
+    "--brand": "#2d4a7a",
+    "--dark": "#1a2c4b",
+    "--joint": "#223a61",
+    "--grout": "#eff0f2",
+    "--focus": "#1a2c4b",
+    "--ink": "#1d232c"
+  },
+  "name": "Gray's Plumbing Services",
+  "legal_name": "Gray's Plumbing Services Limited",
+  "first_name": "Gray's",
+  "trade": "Plumbing and bathrooms",
+  "phone": "01698285421",
+  "phone_display": "01698 285421",
+  "email": "info@graysplumbingservices.co.uk",
+  "base": "Quarter, Hamilton",
+  "headline": "New bathroom, or just a drip?",
+  "intro": "Gray's does plumbing, bathrooms and tiling around Hamilton. Big job or small, start with a phone call.",
+  "services": [
+    [
+      "Bathrooms",
+      "The old suite out and a new one in.",
+      "suite",
+      [
+        "Plumbing and tiling by the same firm"
+      ]
+    ],
+    [
+      "Showers",
+      "New showers, or the old one put right.",
+      "shower",
+      [
+        "Walk-in or over the bath"
+      ]
+    ],
+    [
+      "Tiling",
+      "Walls and floors, in bathrooms and kitchens.",
+      "tiles",
+      [
+        "Splashbacks too"
+      ]
+    ],
+    [
+      "Plumbing repairs",
+      "Dripping taps, slow drains and leaks.",
+      "taps",
+      [
+        "Turn the stopcock off first if it's bad"
+      ]
+    ]
+  ],
+  "feature": {
+    "title": "Plumber and tiler in one call",
+    "text": "A bathroom needs both. Gray's does the pipes and the tiles, so you're not waiting for one to finish before the other can start.",
+    "note": "Send a photo of the room and we'll talk it through.",
+    "points": [
+      "Plumbing",
+      "Bathroom fitting",
+      "Wall and floor tiling"
+    ]
+  },
+  "links": {
+    "#work": "What we do"
+  },
+  "areas": [
+    "Quarter",
+    "Hamilton",
+    "South Lanarkshire"
+  ],
+  "area_note": "Based in Quarter, near Hamilton.",
+  "mobile": false,
+  "company_number": "SC267409",
+  "photos": {
+    "hero": {
+      "file": "u-d5yfKfMSk9o.jpg",
+      "alt": "Two basins with brushed taps and arched mirrors"
+    },
+    "feature": {
+      "file": "u-8WG4EXvdM4M.jpg",
+      "alt": "A small white bathroom with a glass shower"
+    },
+    "suite": {
+      "file": "u-Dk_o7KQyGkI.jpg",
+      "alt": "A bathroom with a freestanding bath and a glass shower"
+    },
+    "tiles": {
+      "file": "u-a5t48en12Ek.jpg",
+      "alt": "A dark tiled bathroom with a glass shower"
+    },
+    "shower": {
+      "file": "u-VCUbsNJdZpQ.jpg",
+      "alt": "A rainfall shower head on white marble tiles"
+    },
+    "taps": {
+      "file": "u-c314Gh8dXAo.jpg",
+      "alt": "A plumber fixing the waste pipe under a sink"
+    },
+    "explain": {
+      "file": "u-ckdoA-tv9uw.jpg",
+      "alt": "A bathroom with a walk-in shower and two basins"
+    },
+    "street": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "A stone cottage with white windows"
+    }
+  },
+  "faqs": [
+    [
+      "There's water coming through. What do I do?",
+      "Turn off the stopcock first. It's often under the kitchen sink. Then ring."
+    ],
+    [
+      "Can you make the bathroom easier to use?",
+      "Ask about a walk-in shower instead of a bath. It's a common change."
+    ],
+    [
+      "Do I have to buy the suite myself?",
+      "Ask us when you ring. If you've already got one in mind, send a picture."
+    ],
+    [
+      "Can the shower go where the bath is?",
+      "Often, yes. The waste pipe is what decides it."
+    ],
+    [
+      "How do I get a price?",
+      "Ring, or send a photo and the rough size. Then we'll come and see it."
+    ],
+    [
+      "Are you checked by anyone?",
+      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
+    ]
+  ],
+  "reviews": {
+    "score": "4.87",
+    "count": 35,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/grays-plumbing-services-ltd/10393/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "4.87 out of 5",
+      "From 35 reviews"
+    ],
+    [
+      "Plumbing and tiling",
+      "From one firm"
+    ],
+    [
+      "Quarter",
+      "Near Hamilton"
+    ]
+  ],
+  "topline": [
+    "Trading Standards approved",
+    "Hamilton, South Lanarkshire"
+  ],
+  "about": {
+    "title": "From Quarter, just outside Hamilton",
+    "text": [
+      "Gray's Plumbing Services is based on Limekilnburn Road in Quarter.",
+      "We do the plumbing, the bathroom and the tiles."
+    ],
+    "facts": [
+      "4.87 from 35 Trading Standards reviews",
+      "Plumbing, bathrooms and tiling",
+      "Based near Hamilton"
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: bathrooms, tiling, plumbing; rated 4.87 from 35 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/grays-plumbing-services-ltd/10393/"
+    },
+    {
+      "text": "Active company SC267409",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/SC267409"
+    }
+  ],
+  "built_at": "2026-12-22T01:07:24"
+}

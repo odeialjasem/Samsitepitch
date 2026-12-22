@@ -1,0 +1,243 @@
+{
+  "slug": "ripley-plumbing-and-heating-ltd",
+  "design": "jobsheet",
+  "colours": {
+    "--brand": "#0c5a58",
+    "--dark": "#07393a",
+    "--stamp": "#d0451b",
+    "--mist": "#ecf4f2",
+    "--focus": "#d0451b",
+    "--ink": "#12282a"
+  },
+  "name": "Ripley Plumbing & Heating",
+  "legal_name": "Ripley Plumbing & Heating Limited",
+  "first_name": "Ripley",
+  "trade": "Plumbing and heating",
+  "phone": "07868544408",
+  "phone_display": "07868 544408",
+  "mobile": true,
+  "email": "e-mail@ripleyph.co.uk",
+  "base": "Willingdon, Eastbourne",
+  "headline": "282 reviews. Now it's your boiler's turn.",
+  "intro": "Ripley's Gas Safe registered engineers fit, service and fix boilers and plumbing around Eastbourne.",
+  "links": {
+    "#help": "No heating?"
+  },
+  "sheet_note": "Two numbers, same firm",
+  "lines": [
+    [
+      "Ring or text",
+      "07868544408",
+      "07868 544408"
+    ],
+    [
+      "If that's busy",
+      "07980300349",
+      "07980 300349"
+    ]
+  ],
+  "work_title": "Boilers, bathrooms and the pipes between",
+  "work_text": "All from one Eastbourne firm.",
+  "services": [
+    [
+      "New boilers",
+      "We specialise in fitting them.",
+      "boiler",
+      [
+        "Tell us how many radiators you've got"
+      ]
+    ],
+    [
+      "Boiler servicing",
+      "A yearly check, before the cold weather finds the problem for you.",
+      "service",
+      [
+        "Good to book in the summer"
+      ]
+    ],
+    [
+      "Landlord certificates",
+      "The yearly gas safety check your tenants need.",
+      "lets",
+      [
+        "Service it on the same visit"
+      ]
+    ],
+    [
+      "Bathrooms",
+      "New bathrooms and showers.",
+      "bath",
+      [
+        "Plumbing done by the same firm"
+      ]
+    ],
+    [
+      "Plumbing",
+      "Leaks, taps, toilets and radiators.",
+      "plumb",
+      [
+        "Stopcock off first if it's bad"
+      ]
+    ]
+  ],
+  "explain": {
+    "title": "No heating?",
+    "text": "Try these first. You might not need us.",
+    "items": [
+      [
+        "Check the pressure",
+        "The dial on most boilers should sit between 1 and 2 bar when it's cold."
+      ],
+      [
+        "Check the timer and thermostat",
+        "Flat batteries in a thermostat catch a lot of people out."
+      ],
+      [
+        "Frozen outside pipe?",
+        "If it's been icy, the plastic pipe outside may have frozen. Warm water, not boiling, can thaw it."
+      ]
+    ]
+  },
+  "advice": "Something else? Ring or text.",
+  "topics": [
+    "New boiler",
+    "Boiler service",
+    "No heating or hot water",
+    "Landlord certificate",
+    "Bathroom",
+    "Leak",
+    "Something else"
+  ],
+  "form_hint": "What's it doing?",
+  "ask_title": "Book something in",
+  "ask_text": "If it's urgent, ring instead.",
+  "areas": [
+    "Eastbourne",
+    "Willingdon",
+    "East Sussex"
+  ],
+  "area_note": "Based in Willingdon.",
+  "company_number": "09192077",
+  "photos": {
+    "hero": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "A hand setting a heating control on the wall"
+    },
+    "boiler": {
+      "file": "u-TtN_obfWlGw.jpg",
+      "alt": "Brass fittings, valves and tools on a workbench"
+    },
+    "service": {
+      "file": "u-Rmu0QRyZFkY.jpg",
+      "alt": "Pliers on a folded towel"
+    },
+    "lets": {
+      "file": "u-_UZddLgqz5M.jpg",
+      "alt": "A freshly finished room with a wooden floor"
+    },
+    "bath": {
+      "file": "u-8WG4EXvdM4M.jpg",
+      "alt": "A small white bathroom with a glass shower"
+    },
+    "plumb": {
+      "file": "u-d5yfKfMSk9o.jpg",
+      "alt": "Two basins with brushed taps and arched mirrors"
+    },
+    "explain": {
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "A white column radiator under a window"
+    },
+    "street": {
+      "file": "u-Hw67HuisCtU.jpg",
+      "alt": "A red-brick house with white windows"
+    }
+  },
+  "faqs": [
+    [
+      "Are your engineers Gas Safe registered?",
+      "Yes. You can check any engineer on the Gas Safe Register website, and ask to see their card."
+    ],
+    [
+      "I smell gas. Who do I ring?",
+      "Ring the gas emergency line first, free, on 0800 111 999. Open the windows and don't use any switches."
+    ],
+    [
+      "I'm a landlord. Can you do the gas safety check?",
+      "Yes, we do landlords' gas safety certificates."
+    ],
+    [
+      "My boiler's lost pressure. Is that serious?",
+      "Often not. Many boilers can be topped up with the filling loop, and the manual shows how. If it keeps dropping, ring us."
+    ],
+    [
+      "Do you service boilers?",
+      "Yes, servicing as well as new boilers."
+    ],
+    [
+      "Are you checked by anyone?",
+      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
+    ]
+  ],
+  "reviews": {
+    "score": "4.97",
+    "count": 282,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/ripley-plumbing-heating-ltd/7647/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "4.97 out of 5",
+      "From 282 reviews"
+    ],
+    [
+      "Gas Safe",
+      "Registered engineers"
+    ],
+    [
+      "Boiler specialists",
+      "Installed and serviced"
+    ]
+  ],
+  "topline": [
+    "Trading Standards approved",
+    "Eastbourne, East Sussex"
+  ],
+  "about": {
+    "title": "Eastbourne's own",
+    "text": [
+      "Ripley Plumbing & Heating is based in Willingdon, Eastbourne.",
+      "282 customers have left reviews with Trading Standards, and they average 4.97 out of 5."
+    ],
+    "facts": [
+      "4.97 from 282 Trading Standards reviews",
+      "Gas Safe registered engineers",
+      "Boilers fitted and serviced",
+      "Landlord gas safety certificates"
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: bathrooms, gas, heating, plumbing; rated 4.97 from 282 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/ripley-plumbing-heating-ltd/7647/"
+    },
+    {
+      "text": "Based in Eastbourne; Gas Safe registered heating engineers; boiler installation, servicing, landlord gas safety certificates; both numbers",
+      "source": "https://www.ripleyph.co.uk/"
+    },
+    {
+      "text": "Gas emergency number",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
+    },
+    {
+      "text": "Active company 09192077",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/09192077"
+    }
+  ],
+  "built_at": "2026-12-22T01:07:21"
+}

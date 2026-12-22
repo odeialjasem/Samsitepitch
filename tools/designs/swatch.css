@@ -36,6 +36,6 @@ main>.members{border-bottom:1px solid var(--line)}
   .hero .say{position:absolute;left:var(--gut);top:50%;transform:translateY(-55%);width:36rem;padding:2.75rem 3rem;background:#fff}
   fieldset{position:absolute;right:var(--gut);bottom:2.5rem;padding:1.4rem 1.75rem 1.2rem;background:#fff}
   .jobs{grid-template-columns:repeat(3,1fr);gap:4.5rem 2rem}
-  .jobs article:nth-child(1),.jobs article:nth-child(5){grid-column:span 2}
+  .jobs article:nth-child(1){grid-column:span 2}
   .jobs img{height:25rem}
 }

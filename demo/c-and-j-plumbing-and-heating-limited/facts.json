@@ -16,33 +16,57 @@
     "Greater Manchester",
     "The North West"
   ],
-  "area_note": "The showroom is at 12 Marsden Street, Westhoughton, BL5 3AQ. Open 8am to 5pm on Monday, Tuesday, Thursday and Friday, and 9am to 1pm on Wednesday and Saturday.",
-  "headline": "Boilers, heating and gas fires in Westhoughton.",
-  "intro": "Worcester Bosch accredited and Gas Safe registered. A family business of around 30 years, with a showroom you can walk into.",
+  "area_note": "From Westhoughton, across Bolton and Greater Manchester.",
+  "headline": "Boilers, stoves and a showroom to see them in.",
+  "intro": "Worcester Bosch accredited and Gas Safe registered. Ring us, or come and see us on Marsden Street.",
   "services": [
     [
       "New boilers",
-      "Fitted by Worcester Bosch accredited installers."
+      "Fitted by Worcester Bosch accredited installers.",
+      "new",
+      [
+        "Talk it through at the showroom first"
+      ]
     ],
     [
       "Boiler repairs",
-      "Breakdowns and yearly services, by Gas Safe registered engineers."
+      "Breakdowns and yearly services.",
+      "fix",
+      [
+        "Gas Safe registered engineers"
+      ]
     ],
     [
       "Central heating",
-      "New radiators and full heating systems."
+      "New radiators and full heating systems.",
+      "heat",
+      [
+        "One room or the whole house"
+      ]
     ],
     [
       "Hot water cylinders",
-      "Unvented cylinders fitted and maintained."
+      "Unvented cylinders fitted and maintained.",
+      "water",
+      [
+        "Hot water at mains pressure"
+      ]
     ],
     [
       "Gas fires",
-      "Repaired and serviced."
+      "Repaired and serviced.",
+      "fire",
+      [
+        "Get it looked at before winter"
+      ]
     ],
     [
       "Stoves and surrounds",
-      "Multifuel stoves and fire surrounds, on show in Westhoughton."
+      "Multifuel stoves and fire surrounds.",
+      "stove",
+      [
+        "On show in Westhoughton"
+      ]
     ]
   ],
   "reviews": {
@@ -52,14 +76,15 @@
     "url": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-limited/",
     "quotes": [
       [
-        "They set about the job without fuss and worked professionally throughout the day.",
-        "Customer, on Which? Trusted Traders"
+        "They set about the job without fuss and worked professionally throughout the day. The lads also tidied up after completion.",
+        "Customer, June 2025. Which? Trusted Traders"
       ],
       [
-        "The excellent team worked perfectly together, and with great efficiency.",
-        "Customer, on Which? Trusted Traders"
+        "C & J literally saved us by fitting a new combi boiler and got our shower working for us before they left.",
+        "Customer, December 2023. Which? Trusted Traders"
       ]
-    ]
+    ],
+    "short": "Which?"
   },
   "claims": [
     {
@@ -77,10 +102,195 @@
     {
       "text": "Active private limited company 04737840",
       "source": "https://find-and-update.company-information.service.gov.uk/company/04737840"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
+    },
+    {
+      "text": "96% recommend; all engineers Gas Safe; domestic and commercial; review quotes",
+      "source": "https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-limited/"
     }
   ],
   "company_number": "04737840",
-  "shop": "12 Marsden Street, Westhoughton, Bolton, BL5 3AQ",
-  "proof": "Thinking about a new boiler or a stove? Call in on Marsden Street and talk it through face to face.",
-  "built_at": "2026-12-21T22:44:33"
+  "built_at": "2026-12-22T01:08:00",
+  "logo": "C&J Plumbing & Heating",
+  "topline": [
+    "Family business, around 30 years",
+    "Showroom in Westhoughton, near Bolton"
+  ],
+  "address": "12 Marsden Street, Westhoughton, Bolton, BL5 3AQ",
+  "hours": [
+    [
+      "Mon, Tue, Thu, Fri",
+      "8am to 5pm"
+    ],
+    [
+      "Wed and Sat",
+      "9am to 1pm"
+    ]
+  ],
+  "photos": {
+    "hero": {
+      "file": "u-TtN_obfWlGw.jpg",
+      "alt": "Brass fittings, valves and tools on a workbench"
+    },
+    "shop": {
+      "file": "u-dZ00Z9Qy3X8.jpg",
+      "alt": "A black wood stove in a bright sitting room"
+    },
+    "new": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "A hand setting a heating control on the wall"
+    },
+    "fix": {
+      "file": "u-U0jpGKtMtWE.jpg",
+      "alt": "Pipework, valves and a pump for a heating system"
+    },
+    "heat": {
+      "file": "197f54b800.jpg",
+      "alt": "A white radiator under a window"
+    },
+    "water": {
+      "file": "6868f8d5f9.jpg",
+      "alt": "Two copper pipes running up a wall"
+    },
+    "fire": {
+      "file": "u-QA7cVisCbs0.jpg",
+      "alt": "A tall stove burning beside large windows"
+    },
+    "stove": {
+      "file": "u-vNecZJJQRLE.jpg",
+      "alt": "A wood stove between two windows"
+    },
+    "explain": {
+      "file": "u-l4MSGX319CE.jpg",
+      "alt": "A tall dark radiator with copper edges"
+    },
+    "street": {
+      "file": "u-Hw67HuisCtU.jpg",
+      "alt": "A red-brick house with white windows"
+    }
+  },
+  "board": {
+    "title": "At the counter",
+    "rows": [
+      [
+        "New boilers",
+        "Worcester Bosch"
+      ],
+      [
+        "Boiler repairs",
+        "Gas Safe"
+      ],
+      [
+        "Radiators",
+        "Full systems"
+      ],
+      [
+        "Cylinders",
+        "Unvented"
+      ],
+      [
+        "Gas fires",
+        "Repaired"
+      ],
+      [
+        "Stoves",
+        "On show"
+      ]
+    ]
+  },
+  "shop_title": "Come and see a stove before you buy one",
+  "shop_text": "Multifuel stoves and fire surrounds are on show in Westhoughton. Have a look round and ask what would suit your room.",
+  "members": [
+    [
+      "Worcester Bosch",
+      "Accredited installer"
+    ],
+    [
+      "Gas Safe",
+      "Registered engineers"
+    ],
+    [
+      "Which? Trusted Trader",
+      "Rated 4.8"
+    ],
+    [
+      "Family business",
+      "Around 30 years"
+    ]
+  ],
+  "work_title": "What we do",
+  "work_text": "In homes and in business premises.",
+  "explain": {
+    "title": "Boiler not firing?",
+    "text": "Try these, then ring us.",
+    "items": [
+      [
+        "Is the pressure low?",
+        "Most boilers like the needle between 1 and 2 when they're cold. Below that, your manual will show you how to top it up."
+      ],
+      [
+        "Is the timer right?",
+        "A power cut or the clocks changing can knock it out. Turn the thermostat right up and see if it fires."
+      ],
+      [
+        "Is there a code on the screen?",
+        "Have it ready when you ring. It tells us what to bring."
+      ]
+    ]
+  },
+  "about": {
+    "title": "A family business with a front door",
+    "text": [
+      "C&J has been a family business for around 30 years, working in homes and business premises.",
+      "You can ring, email, or walk into the showroom on Marsden Street and talk to someone."
+    ],
+    "facts": [
+      "Rated 4.8 from 28 reviews on Which?",
+      "96% of customers recommend them",
+      "All engineers Gas Safe registered",
+      "Worcester Bosch accredited"
+    ]
+  },
+  "advice": "Easier to ask in person? Call in at the showroom.",
+  "faqs": [
+    [
+      "Can I just turn up at the showroom?",
+      "Yes. It's 12 Marsden Street, Westhoughton. Wednesdays and Saturdays are mornings only, 9am to 1pm."
+    ],
+    [
+      "Which boilers do you fit?",
+      "We're Worcester Bosch accredited. Ring or call in and we'll talk through what suits your house."
+    ],
+    [
+      "Are your engineers Gas Safe registered?",
+      "Yes, all of them."
+    ],
+    [
+      "Do you do stoves as well as gas fires?",
+      "Yes. Multifuel stoves and fire surrounds, and we repair and service gas fires."
+    ],
+    [
+      "Do you work for businesses too?",
+      "Yes, homes and commercial premises."
+    ],
+    [
+      "I can smell gas. What do I do?",
+      "Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It's free, day or night."
+    ]
+  ],
+  "ask_title": "Ask us for a quote",
+  "ask_text": "Tell us roughly what you want and we'll get back to you.",
+  "topics": [
+    "New boiler",
+    "Boiler repair or service",
+    "Radiators or heating",
+    "Stove or surround",
+    "Gas fire",
+    "Hot water cylinder",
+    "Something else"
+  ],
+  "form_hint": "What are you after?"
 }

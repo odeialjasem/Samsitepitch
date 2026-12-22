@@ -23,7 +23,7 @@ def render(f):
     <ol aria-label="Services">{breakers}</ol>
   </div></div>
 </section>"""
-    safety = f'<section class="safety"><p class="wrap">{e(f["safety"])}</p></section>'
+    safety = f'<section class="safety"><p class="wrap">{e(f["safety"])}</p></section>' if f.get("safety") else ""
     links = [("#work", "Services"), ("#help", "Fuse boards"), ("#reviews", "Reviews"), ("#about", "The shop"), ("#questions", "Questions"), ("#quote", "Get a quote")]
     return full.page(f, "fuseboard", "family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;600;700", links, hero, [
         full.members(f), full.explain(f), safety, full.work(f, n), full.reviews(f), full.about(f), full.questions(f), full.ask(f), full.towns(f)])

@@ -3,7 +3,7 @@
 Facts used: topline [2], address, hours (text or [[day, time]]), areas, area_note, photos {key: {file, alt}}, members [[a, b]],
 explain {title, text, items [[title, text]]}, work_title, work_text, services [[name, text, photo key, [points]]],
 reviews {score, count, url, quotes [[text, who]]}, about {title, text [], facts []}, advice, faqs [[q, a]], ask_title, ask_text,
-topics [], form_hint.
+topics [], form_hint, links {"#help": "Menu name"} to rename a menu item. With a rating but no quotes, the reviews section is left out.
 """
 from html import escape as e
 from pathlib import Path
@@ -64,7 +64,9 @@ def work(f, ids=None):
 
 
 def reviews(f, title="What customers say"):
-    r = f["reviews"]
+    r = f.get("reviews")
+    if not r or not r.get("quotes"):
+        return ""
     figs = "".join(f"<figure><blockquote>“{e(t, quote=False)}”</blockquote><figcaption>{e(w)}</figcaption></figure>" for t, w in r["quotes"])
     return f"""<section class="reviews" id="reviews"><div class="wrap"><h2>{e(title)}</h2>
   <div class="quotes">{figs}</div>
@@ -112,6 +114,8 @@ def towns(f, title="Where we work"):
 
 def page(f, design, fonts, links, hero, sections):
     """`fonts` is the Google Fonts family query. `sections` is a list of HTML strings in page order."""
+    names = f.get("links", {})
+    links = [(h, names.get(h, t)) for h, t in links if h != "#reviews" or (f.get("reviews") or {}).get("quotes")]
     shown = e(f["phone_display"])
     second = f'<a class="btn btn-line" href="sms:{f["phone"]}">Text a photo</a>' if f.get("mobile") else '<a class="btn btn-line" href="#quote">Get a quote</a>'
     top = "".join(f"<span>{e(t)}</span>" for t in f["topline"])

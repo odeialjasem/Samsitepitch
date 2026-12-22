@@ -1,0 +1,275 @@
+{
+  "slug": "ashton-roofing-and-building-construction-ltd",
+  "design": "eaves",
+  "colours": {
+    "--brand": "#1f5f8b",
+    "--dark": "#1d2b36",
+    "--sky": "#e6e4dd",
+    "--focus": "#1d2b36"
+  },
+  "name": "Ashton Roofing",
+  "legal_name": "Ashton Roofing & Building Construction Ltd",
+  "company_number": "09509623",
+  "first_name": "Ashton Roofing",
+  "trade": "Roofers",
+  "phone": "01613039100",
+  "phone_display": "0161 303 9100",
+  "mobile": false,
+  "email": "ashtonroofing123@gmail.com",
+  "base": "Dukinfield",
+  "topline": [
+    "Over 50 years on Tameside's roofs",
+    "Dukinfield and Greater Manchester"
+  ],
+  "headline": "Got a leak? Tap where it's coming from.",
+  "intro": "Ring and Patrick in the office will get someone out to look. Repairs, new roofs, chimneys and gutters across Tameside.",
+  "spots": [
+    "tiles",
+    "flat",
+    "chimney",
+    "gutter",
+    "fascia",
+    "lead"
+  ],
+  "taps": [
+    [
+      "chimney",
+      "Chimney",
+      50,
+      46
+    ],
+    [
+      "tiles",
+      "Tiles",
+      79,
+      68
+    ],
+    [
+      "lead",
+      "Lead",
+      53,
+      80
+    ],
+    [
+      "gutter",
+      "Gutter",
+      73,
+      85
+    ]
+  ],
+  "photos": {
+    "hero": {
+      "file": "u-iJjMzdVa5EE.jpg",
+      "alt": "A tiled roof with dormer windows and tall chimneys"
+    },
+    "tiles": {
+      "file": "u-sKiCvM6sPtU.jpg",
+      "alt": "Two roofers working on a slate roof"
+    },
+    "flat": {
+      "file": "u-nTzln3Hf4Fw.jpg",
+      "alt": "A flat-roofed garage with a timber door"
+    },
+    "chimney": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots"
+    },
+    "gutter": {
+      "file": "u-kBc9SXXjezA.jpg",
+      "alt": "A gutter along the edge of a tiled roof"
+    },
+    "fascia": {
+      "file": "u-Mjiz3aXo_sQ.jpg",
+      "alt": "The edge of a roof with a dark gutter"
+    },
+    "lead": {
+      "file": "u-t7XtmgozucU.jpg",
+      "alt": "Grey slates on a pitched roof"
+    },
+    "explain": {
+      "file": "u-SIsnZPHUzbM.jpg",
+      "alt": "An old copper downpipe on a stone wall"
+    },
+    "street": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses"
+    }
+  },
+  "members": [
+    [
+      "Over 50 years",
+      "On local roofs"
+    ],
+    [
+      "Which? Trusted Trader",
+      "Rated 4.9"
+    ],
+    [
+      "100%",
+      "Of customers recommend us"
+    ],
+    [
+      "Insurance work",
+      "Taken on"
+    ]
+  ],
+  "work_title": "Whatever's up there",
+  "work_text": "One slipped tile or a whole new roof.",
+  "services": [
+    [
+      "Repairs and new roofs",
+      "Tiles and slates replaced, or the whole roof stripped and redone.",
+      "tiles",
+      [
+        "We'll tell you if a repair will do"
+      ]
+    ],
+    [
+      "Flat roofs",
+      "Rubber roofs for garages, kitchens and extensions.",
+      "flat",
+      [
+        "Old felt taken off"
+      ]
+    ],
+    [
+      "Chimneys",
+      "Repointed, repaired or sorted out for damp.",
+      "chimney",
+      [
+        "Lead flashing as well"
+      ]
+    ],
+    [
+      "Gutters",
+      "Cleared, repaired or replaced.",
+      "gutter",
+      [
+        "Leaking joins fixed"
+      ]
+    ],
+    [
+      "Fascias and soffits",
+      "New boards along the edge of the roof.",
+      "fascia",
+      [
+        "Usually done with the gutters"
+      ]
+    ],
+    [
+      "Lead work",
+      "Around chimneys, valleys and walls.",
+      "lead",
+      [
+        "A common cause of leaks"
+      ]
+    ]
+  ],
+  "reviews": {
+    "score": "4.9",
+    "count": 43,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/ashton-roofing-building-construction/",
+    "short": "Which?",
+    "quotes": [
+      [
+        "He sent someone to survey the problem the very next day and a date was sorted for the work.",
+        "Customer, October 2025. Which? Trusted Traders"
+      ],
+      [
+        "Communication with Patrick in the office is first class, quite a rarity these days.",
+        "Customer, June 2026. Which? Trusted Traders"
+      ],
+      [
+        "All in a friendly though professional manner, took time to explain what they were doing & why.",
+        "Customer in Greater Manchester, October 2025. Which? Trusted Traders"
+      ]
+    ]
+  },
+  "explain": {
+    "title": "Water coming in?",
+    "text": "Do this while you're waiting for us.",
+    "items": [
+      [
+        "Move what matters",
+        "Then put a bucket under it."
+      ],
+      [
+        "Look in the loft, if it's safe",
+        "The leak's often higher up than the stain on the ceiling. A photo helps us find it."
+      ],
+      [
+        "Stay off the roof",
+        "Wet tiles are slippery. Leave that part to us."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Fifty years and still going up ladders",
+    "text": [
+      "Ashton Roofing has been repairing and replacing roofs around Tameside for more than 50 years.",
+      "We work directly for homeowners, and we do insurance work too."
+    ],
+    "facts": [
+      "Rated 4.9 from 43 reviews on Which?",
+      "Recommended by 100% of customers",
+      "Monday to Friday, 9am to 5pm",
+      "Repairs and full replacements"
+    ]
+  },
+  "advice": "Yours not here? Ring the office.",
+  "faqs": [
+    [
+      "Can you repair it, or do I need a new roof?",
+      "We'll look first. Lots of leaks come down to a few tiles, a gutter or some lead."
+    ],
+    [
+      "Do you do insurance work?",
+      "Yes."
+    ],
+    [
+      "Do you fix flat roofs?",
+      "Yes, including rubber (EPDM) roofs."
+    ],
+    [
+      "Can you help with a damp chimney breast?",
+      "Yes. It's often the pointing or the lead around the stack."
+    ],
+    [
+      "Which areas do you cover?",
+      "Tameside and the places around it."
+    ],
+    [
+      "When can I ring?",
+      "Monday to Friday, 9am to 5pm."
+    ]
+  ],
+  "ask_title": "Tell us about the roof",
+  "ask_text": "Where it's coming in, and how long it's been doing it.",
+  "areas": [
+    "Dukinfield",
+    "Ashton-under-Lyne",
+    "Tameside"
+  ],
+  "area_note": "Based in Dukinfield, working across Tameside and the surrounding areas.",
+  "topics": [
+    "Leak",
+    "New roof",
+    "Flat roof",
+    "Chimney",
+    "Gutters",
+    "Fascias and soffits",
+    "Something else"
+  ],
+  "form_hint": "What have you noticed?",
+  "claims": [
+    {
+      "text": "Over 50 years, Tameside, insurance work, services, hours, rated 4.9 from 43, 100% recommend, quotes (seen 22 Dec 2026)",
+      "source": "https://trustedtraders.which.co.uk/businesses/ashton-roofing-building-construction/"
+    },
+    {
+      "text": "Active company 09509623",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/09509623"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "slug": "spc-bathrooms-ltd",
+  "work_title": "What we do in a bathroom",
+  "work_text": "New suite, new tiles, or the shower that's never been right.",
+  "explain": {
+    "title": "Planning a new bathroom",
+    "text": "Sort these out first and the rest gets easier.",
+    "items": [
+      [
+        "Bath, shower or both?",
+        "Think about who'll use it in ten years, not just now."
+      ],
+      [
+        "Leave the pipes if you can",
+        "Keeping the toilet where it is can save a lot of work."
+      ],
+      [
+        "Plan for no bathroom",
+        "Ask how long you'll be without it, and what'll still work each night."
+      ]
+    ]
+  },
+  "advice": "Got a picture you've saved? Send it over.",
+  "topics": [
+    "New bathroom",
+    "Shower",
+    "Tiling",
+    "Leak or repair",
+    "Something else"
+  ],
+  "form_hint": "What's there now, and what would you like?",
+  "ask_title": "Tell us about your bathroom",
+  "ask_text": "A photo and a rough size is plenty.",
+  "design": "glaze",
+  "colours": {
+    "--brand": "#1f5a63",
+    "--dark": "#12363c",
+    "--joint": "#17464d",
+    "--grout": "#eef1ef",
+    "--focus": "#12363c",
+    "--ink": "#1c2526"
+  },
+  "name": "SPC Bathrooms",
+  "legal_name": "SPC Bathrooms Limited",
+  "first_name": "Steve",
+  "trade": "Bathroom fitters",
+  "phone": "02381784224",
+  "phone_display": "023 8178 4224",
+  "email": "steve.spcbathrooms@gmail.com",
+  "base": "Chandler's Ford",
+  "headline": "Bathrooms are all Steve does.",
+  "intro": "SPC fits bathrooms in Chandler's Ford and nearby. If yours has seen better days, give Steve a ring.",
+  "services": [
+    [
+      "Whole bathrooms",
+      "The old one out, the new one in.",
+      "suite",
+      [
+        "One person to talk to"
+      ]
+    ],
+    [
+      "Showers",
+      "Walk-in, over the bath or in the corner.",
+      "shower",
+      [
+        "Ask what'll fit"
+      ]
+    ],
+    [
+      "Tiling",
+      "Walls and floors, finished properly.",
+      "tiles",
+      [
+        "Splashback or floor to ceiling"
+      ]
+    ],
+    [
+      "Taps, basins and toilets",
+      "Smaller changes that still make a difference.",
+      "taps",
+      [
+        "No need to redo the lot"
+      ]
+    ]
+  ],
+  "feature": {
+    "title": "Swap the bath for a walk-in shower",
+    "text": "If you never use the bath, or it's getting harder to climb into, this is the change people talk about most.",
+    "note": "Send Steve a photo and he'll tell you if it'd work in your room.",
+    "points": [
+      "Lower step, or none",
+      "More room to move",
+      "Easier to clean"
+    ]
+  },
+  "areas": [
+    "Chandler's Ford",
+    "Eastleigh",
+    "Southampton"
+  ],
+  "area_note": "Based in Chandler's Ford.",
+  "links": {
+    "#work": "What we fit"
+  },
+  "mobile": false,
+  "company_number": "09380345",
+  "photos": {
+    "hero": {
+      "file": "u-Dk_o7KQyGkI.jpg",
+      "alt": "A bathroom with a freestanding bath and a glass shower"
+    },
+    "feature": {
+      "file": "u-ckdoA-tv9uw.jpg",
+      "alt": "A bathroom with a walk-in shower and two basins"
+    },
+    "suite": {
+      "file": "u-8WG4EXvdM4M.jpg",
+      "alt": "A small white bathroom with a glass shower"
+    },
+    "tiles": {
+      "file": "u-a5t48en12Ek.jpg",
+      "alt": "A dark tiled bathroom with a glass shower"
+    },
+    "shower": {
+      "file": "u-VCUbsNJdZpQ.jpg",
+      "alt": "A rainfall shower head on white marble tiles"
+    },
+    "taps": {
+      "file": "u-d5yfKfMSk9o.jpg",
+      "alt": "Two basins with brushed taps and arched mirrors"
+    },
+    "explain": {
+      "file": "u-x5poguT0ra0.jpg",
+      "alt": "A hand under a running copper tap"
+    },
+    "street": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs"
+    }
+  },
+  "faqs": [
+    [
+      "Can you make the bathroom easier to use?",
+      "Ask about a walk-in shower instead of a bath. It's a common change."
+    ],
+    [
+      "Do I have to buy the suite myself?",
+      "Ask us when you ring. If you've already got one in mind, send a picture."
+    ],
+    [
+      "Can the shower go where the bath is?",
+      "Often, yes. The waste pipe is what decides it."
+    ],
+    [
+      "How do I get a price?",
+      "Ring, or send a photo and the rough size. Then we'll come and see it."
+    ],
+    [
+      "Are you checked by anyone?",
+      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
+    ]
+  ],
+  "reviews": {
+    "score": "4.97",
+    "count": 37,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/spc-bathrooms-ltd/8600/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "4.97 out of 5",
+      "From 37 reviews"
+    ],
+    [
+      "Bathroom specialists",
+      "It's all we do"
+    ],
+    [
+      "Chandler's Ford",
+      "Near Eastleigh"
+    ]
+  ],
+  "topline": [
+    "Trading Standards approved",
+    "Chandler's Ford, Hampshire"
+  ],
+  "about": {
+    "title": "Steve, in Chandler's Ford",
+    "text": [
+      "SPC Bathrooms is based on Park Road in Chandler's Ford.",
+      "It's a bathroom firm, not a builder that does bathrooms on the side."
+    ],
+    "facts": [
+      "4.97 from 37 Trading Standards reviews",
+      "Bathrooms only",
+      "Based in Chandler's Ford"
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: bathrooms; rated 4.97 from 37 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/spc-bathrooms-ltd/8600/"
+    },
+    {
+      "text": "Active company 09380345",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/09380345"
+    }
+  ],
+  "built_at": "2026-12-22T01:07:26"
+}

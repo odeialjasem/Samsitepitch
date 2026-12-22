@@ -1,0 +1,254 @@
+{
+  "slug": "stove-care-ltd",
+  "design": "hearth",
+  "colours": {
+    "--brand": "#b3401a",
+    "--focus": "#b3401a",
+    "--dark": "#1a1310",
+    "--apricot": "#f3c892",
+    "--linen": "#f8f3ea",
+    "--ink": "#231a16"
+  },
+  "name": "Stove Care",
+  "legal_name": "Stove Care Limited",
+  "company_number": "09153458",
+  "first_name": "Stove Care",
+  "trade": "Chimney sweep and stove servicing",
+  "phone": "01209712583",
+  "phone_display": "01209 712583",
+  "mobile": false,
+  "email": "info@stove-care.co.uk",
+  "base": "Camborne, Cornwall",
+  "topline": [
+    "Trading Standards approved",
+    "Cornwall and the Isles of Scilly"
+  ],
+  "headline": "When was it last swept?",
+  "intro": "Stove Care sweeps chimneys and services wood and multi-fuel stoves across Cornwall and the Isles of Scilly.",
+  "photos": {
+    "hero": {
+      "file": "u-hxz83k3Ofi0.jpg",
+      "alt": "A lit wood stove seen through a dark doorway"
+    },
+    "sweep": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots"
+    },
+    "service": {
+      "file": "u-jgQLJhN4mRo.jpg",
+      "alt": "A black stove in a tall bay with two armchairs"
+    },
+    "repair": {
+      "file": "u-QA7cVisCbs0.jpg",
+      "alt": "A tall wood stove burning beside large windows"
+    },
+    "cctv": {
+      "file": "u-dZ00Z9Qy3X8.jpg",
+      "alt": "A black wood stove in a bright sitting room"
+    },
+    "lets": {
+      "file": "u-NqeB4q6KOFg.jpg",
+      "alt": "A white thatched cottage on a country lane"
+    },
+    "safety": {
+      "file": "u-vNecZJJQRLE.jpg",
+      "alt": "A wood stove between two windows"
+    },
+    "explain": {
+      "file": "u-fnCZ4ih65SY.jpg",
+      "alt": "A lit stove behind a yellow armchair and a guitar"
+    },
+    "street": {
+      "file": "u-Vl0QaoLmHNE.jpg",
+      "alt": "A brick cottage with white windows"
+    }
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "4.97",
+      "From 72 reviews"
+    ],
+    [
+      "BS6461 and BS7566",
+      "Sweeping standards"
+    ],
+    [
+      "Family run",
+      "In West Cornwall"
+    ]
+  ],
+  "work_title": "Everything between the hearth and the pot",
+  "work_text": "For homes, holiday lets, letting agents and hotels.",
+  "services": [
+    [
+      "Chimney sweeping",
+      "Including power brushing for stubborn flues.",
+      "sweep",
+      [
+        "Swept to British Standards"
+      ]
+    ],
+    [
+      "Stove servicing",
+      "A yearly once-over for the stove and the flue together.",
+      "service",
+      [
+        "Parts supplied and fitted"
+      ]
+    ],
+    [
+      "Repairs and spares",
+      "Rope, glass, bricks and doors put right.",
+      "repair",
+      [
+        "Most makes, including Clearview and Morsø"
+      ]
+    ],
+    [
+      "CCTV inspections",
+      "A camera up the flue, when you need to know what's going on.",
+      "cctv",
+      [
+        "Cowls fitted too"
+      ]
+    ],
+    [
+      "Holiday lets and rentals",
+      "Stove and flue maintenance for owners and agents.",
+      "lets",
+      [
+        "Booked in between guests"
+      ]
+    ],
+    [
+      "Checks before you buy",
+      "Have the stove looked at before you buy the house.",
+      "safety",
+      [
+        "For landlords as well"
+      ]
+    ]
+  ],
+  "explain": {
+    "title": "How often should it be swept?",
+    "text": "It depends what you burn. This is a rough guide.",
+    "items": [
+      [
+        "Smokeless fuel",
+        "At least once a year."
+      ],
+      [
+        "Wood",
+        "Every three months while you're using it."
+      ],
+      [
+        "House coal",
+        "Every three months while you're using it. If you've just moved in and don't know its history, start with a sweep."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Clean, careful and mad about stoves",
+    "text": [
+      "We're a family business in West Cornwall. We've installed plenty of stoves as well as looked after them, so we can usually work out what's wrong.",
+      "We'll take care of your home while we're in it, and we're happy to give advice."
+    ],
+    "facts": [
+      "4.97 from 72 Trading Standards reviews",
+      "Wood and multi-fuel stoves",
+      "Homes, lets and hotels",
+      "Cornwall and the Isles of Scilly"
+    ]
+  },
+  "reviews": {
+    "score": "4.97",
+    "count": 72,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/stove-care-ltd/24806/",
+    "short": "Buy With Confidence",
+    "quotes": [
+      [
+        "Your guys were careful and helpful, so thanks very much.",
+        "Hayley, on Stove Care's website"
+      ]
+    ]
+  },
+  "advice": "Something odd going on? Ring and describe it.",
+  "links": {
+    "#work": "What we do",
+    "#help": "How often?"
+  },
+  "faqs": [
+    [
+      "Why does it need sweeping?",
+      "Soot, nests and creosote build up and block the way out for fumes. Creosote can also catch fire."
+    ],
+    [
+      "Will it make a mess?",
+      "We work cleanly, and we'll look after the room while we're there."
+    ],
+    [
+      "Can you get parts for my stove?",
+      "Usually. We work with most of the well-known makes and have access to their technical details."
+    ],
+    [
+      "Do you fit new stoves?",
+      "Our sister company, Guy Barker Hall Chimney & Stove Services, does installations and liners."
+    ],
+    [
+      "Do you come to the Isles of Scilly?",
+      "Yes."
+    ],
+    [
+      "Do I need a carbon monoxide alarm?",
+      "Yes, have one in the same room as the stove. If it goes off, open the windows, get out and ring 0800 111 999."
+    ]
+  ],
+  "ask_title": "Book a sweep or a service",
+  "ask_text": "Tell us the make of the stove if you know it.",
+  "areas": [
+    "Camborne",
+    "Cornwall",
+    "Isles of Scilly"
+  ],
+  "area_note": "Based in Camborne.",
+  "topics": [
+    "Chimney sweep",
+    "Stove service",
+    "Repair or spares",
+    "CCTV inspection",
+    "Holiday let or rental",
+    "Something else"
+  ],
+  "form_hint": "What stove is it, and what's it doing?",
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: chimney cleaning and services; rated 4.97 from 72 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/stove-care-ltd/24806/"
+    },
+    {
+      "text": "Family run, West Cornwall, makes worked with, domestic, lettings and hotels",
+      "source": "https://stove-care.co.uk/about-stove-care.php"
+    },
+    {
+      "text": "Services, standards and sweeping frequencies",
+      "source": "https://stove-care.co.uk/sweeping-services-and-repairs.php"
+    },
+    {
+      "text": "Areas, sister company, testimonial",
+      "source": "https://stove-care.co.uk/"
+    },
+    {
+      "text": "Carbon monoxide: gas emergency number",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
+    },
+    {
+      "text": "Active company 09153458",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/09153458"
+    }
+  ]
+}

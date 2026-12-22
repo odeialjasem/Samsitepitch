@@ -1,0 +1,211 @@
+{
+  "slug": "brampton-electrical-services-ltd",
+  "trade": "Electricians",
+  "work_title": "Electrical work around the house",
+  "work_text": "From one dead socket to a full rewire.",
+  "services": [
+    [
+      "Fuse boards",
+      "Old boards swapped for modern ones.",
+      "board",
+      [
+        "Labelled, so you know what's what"
+      ]
+    ],
+    [
+      "Rewires",
+      "New cables for tired old ones.",
+      "rewire",
+      [
+        "Best done before you decorate"
+      ]
+    ],
+    [
+      "Lights",
+      "Ceiling lights, spotlights and outdoor lights.",
+      "lights",
+      [
+        "Indoors and out"
+      ]
+    ],
+    [
+      "Sockets and switches",
+      "Moved, added or repaired.",
+      "sockets",
+      [
+        "No more trailing extension leads"
+      ]
+    ],
+    [
+      "Fault finding",
+      "When something keeps tripping and you can't work out why.",
+      "fault",
+      [
+        "Tell us what was on at the time"
+      ]
+    ]
+  ],
+  "explain": {
+    "title": "Everything's gone off",
+    "text": "Try this before you ring. It's often one appliance.",
+    "items": [
+      [
+        "Look at the board",
+        "See which switch has dropped."
+      ],
+      [
+        "Unplug things on that circuit",
+        "Then switch it back on. If it holds, plug things in one at a time."
+      ],
+      [
+        "If it won't stay up, stop",
+        "Leave it off and ring. If anything smells of burning, turn the main switch off."
+      ]
+    ]
+  },
+  "advice": "Something odd? Ring and describe it.",
+  "topics": [
+    "Fuse board",
+    "Rewire",
+    "Lights",
+    "Sockets",
+    "Something keeps tripping",
+    "Something else"
+  ],
+  "form_hint": "What's happening, or what do you want done?",
+  "ask_title": "Tell us what needs doing",
+  "ask_text": "A photo of the fuse board helps too.",
+  "design": "fuseboard",
+  "colours": {
+    "--red": "#c9501c",
+    "--brand": "#a83d10",
+    "--plaster": "#e6e6df"
+  },
+  "name": "Brampton Electrical Services",
+  "legal_name": "Brampton Electrical Services Limited",
+  "first_name": "Brampton Electrical",
+  "phone": "01604881068",
+  "phone_display": "01604 881068",
+  "email": "info@bramptonelectricalservicesltd.co.uk",
+  "base": "Brixworth, Northamptonshire",
+  "headline": "Brixworth electricians with 112 reviews.",
+  "intro": "Pick the job on the board, or press the big switch and it rings us.",
+  "areas": [
+    "Brixworth",
+    "Northampton",
+    "Northamptonshire"
+  ],
+  "area_note": "Based in Brixworth. Ring if you're further out.",
+  "links": {
+    "#about": "About us"
+  },
+  "mobile": false,
+  "company_number": "07364244",
+  "photos": {
+    "hero": {
+      "file": "u-3JdubjN5xTI.jpg",
+      "alt": "A white kitchen with a long island"
+    },
+    "board": {
+      "file": "u-oj1zW_PNI4k.jpg",
+      "alt": "Breakers and wiring inside an open fuse board"
+    },
+    "rewire": {
+      "file": "u-U3GiK1u5j24.jpg",
+      "alt": "A gloved hand holding cables ready to connect"
+    },
+    "lights": {
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A kitchen with copper pendant lights"
+    },
+    "sockets": {
+      "file": "u-_2AlIm-F6pw.jpg",
+      "alt": "An electrician wiring a socket on a wall"
+    },
+    "fault": {
+      "file": "u-Rmu0QRyZFkY.jpg",
+      "alt": "Pliers on a folded towel"
+    },
+    "explain": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a fuse board"
+    },
+    "street": {
+      "file": "u-Hw67HuisCtU.jpg",
+      "alt": "A red-brick house with white windows"
+    }
+  },
+  "faqs": [
+    [
+      "Why does my fuse board keep tripping?",
+      "It's doing its job. One faulty appliance is a common cause, so try unplugging things first."
+    ],
+    [
+      "Do I need a rewire?",
+      "Not always. Old wiring can be tested first, so you know what you're dealing with."
+    ],
+    [
+      "Can you add sockets without wrecking the walls?",
+      "It depends on where the cables run. Ask, and we'll talk it through."
+    ],
+    [
+      "Is it worth ringing about one socket?",
+      "Yes, ask."
+    ],
+    [
+      "Are you checked by anyone?",
+      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
+    ]
+  ],
+  "reviews": {
+    "score": "4.96",
+    "count": 112,
+    "source": "Buy With Confidence",
+    "url": "https://www.buywithconfidence.gov.uk/profile/brampton-electrical-services-ltd/9426/",
+    "short": "Buy With Confidence",
+    "quotes": []
+  },
+  "members": [
+    [
+      "Trading Standards",
+      "Approved trader"
+    ],
+    [
+      "4.96 out of 5",
+      "From 112 reviews"
+    ],
+    [
+      "Electricians",
+      "For homes"
+    ],
+    [
+      "Brixworth",
+      "Northamptonshire"
+    ]
+  ],
+  "topline": [
+    "Trading Standards approved",
+    "Brixworth, near Northampton"
+  ],
+  "about": {
+    "title": "Based in Brixworth",
+    "text": [
+      "Brampton Electrical Services is on Hawthorn Road in Brixworth, a few miles north of Northampton.",
+      "112 customers have left reviews with Trading Standards, and they've rated us 4.96 out of 5."
+    ],
+    "facts": [
+      "4.96 from 112 Trading Standards reviews",
+      "Based in Brixworth"
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trading Standards approved (Buy With Confidence); listed trades: electricians; rated 4.96 from 112 reviews (seen 22 Dec 2026)",
+      "source": "https://www.buywithconfidence.gov.uk/profile/brampton-electrical-services-ltd/9426/"
+    },
+    {
+      "text": "Active company 07364244",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07364244"
+    }
+  ]
+}

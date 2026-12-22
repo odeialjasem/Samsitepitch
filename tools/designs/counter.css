@@ -9,7 +9,7 @@ h3{font-size:1.4rem}
 .bar{background:#fff;box-shadow:0 1px 0 var(--line)}
 .logo{font-size:1.1rem}
 main>.hero{padding:0;background:var(--galv)}
-.hero .cover{height:10rem}
+.hero .cover{height:8rem}
 .say{padding:1.75rem 0 2rem}
 h1{font-size:clamp(2.1rem,4.4vw,3.9rem);line-height:1.04}
 .board{padding:1.5rem 1.25rem;margin-bottom:2rem;background:var(--brand);color:#fff;border:.4rem solid var(--dark);outline:2px solid var(--brass);outline-offset:-.8rem}
@@ -33,7 +33,7 @@ main>.members{background:var(--dark);color:#fff}
   .hero .cover{position:absolute;inset:0;height:100%}
   .hero .wrap{position:relative;display:grid;grid-template-columns:1.12fr 1fr;gap:0;align-items:stretch;padding:4.5rem 0}
   .say{padding:3.25rem 3rem;background:#fff}
-  .board{margin:-1.5rem 0;padding:2.25rem 2rem;box-shadow:0 2rem 4rem -1rem #0009}
+  .board{align-self:center;padding:2.25rem 2rem;box-shadow:0 2rem 4rem -1rem #0009}
   .board p{font-size:1.5rem}.board a{font-size:1.2rem;min-height:3.4rem;align-items:baseline}
   .shop .wrap{grid-template-columns:5fr 7fr;gap:5rem;align-items:center}
   .shop img{height:38rem}

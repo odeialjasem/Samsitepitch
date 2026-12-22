@@ -4,63 +4,161 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>C&amp;J Plumbing &amp; Heating | Boilers, heating and gas fires in Westhoughton in Westhoughton</title>
-<meta name="description" content="Worcester Bosch accredited and Gas Safe registered. A family business of around 30 years, with a showroom you can walk into.">
+<title>C&amp;J Plumbing &amp; Heating | Heating engineers in Westhoughton, Bolton</title>
+<meta name="description" content="Boilers, stoves and a showroom to see them in. Worcester Bosch accredited and Gas Safe registered. Ring us, or come and see us on Marsden Street.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/base.css">
 <style>
-/* Concept: merchant counter. A trade-counter board: heavy expanded type, a green board with brass rules.
-   Colours: galvanised #e4e7e5, merchant #0e4b38, brass #c9a227, ink #161a18, steel #5b6661
-   Type: Archivo 125 wdth 800 display, IBM Plex Sans body. Scale 1.25 from 17px */
-:root{--brand:#0e4b38;--focus:#c9a227;--line:#c3c9c5;--merchant:#0e4b38;--brass:#c9a227;--ink:#161a18;--steel:#5b6661;--galv:#e4e7e5;--d:"Archivo",sans-serif}
-body{font:400 1.0625rem/1.6 "IBM Plex Sans",sans-serif;color:var(--ink);background:var(--galv)}
-h1,h2,h3{font-family:var(--d);font-weight:800;font-stretch:125%;line-height:1.05;text-wrap:balance}
-h2{font-size:1.9rem;margin-bottom:1.25rem}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-section{padding:4rem 0}
-.hero{padding:0}
-.hero .wrap{padding:2rem 0 3rem}
-.name{font-weight:600;color:var(--merchant);border-bottom:3px solid var(--ink);padding-bottom:.6rem;margin-bottom:2rem}
-.hero h1{font-size:clamp(2.2rem,7.5vw,4.6rem);max-width:15ch}
-.intro{margin-top:1.1rem;max-width:34rem;font-size:1.15rem}
-.rating{margin-top:.9rem;color:var(--steel)}
-.rating b{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.3rem;font-weight:600;text-decoration:none;white-space:nowrap}
-.btn:active{transform:translateY(1px)}
-.btn-go,.btn-signal{background:var(--merchant);color:#fff}
-.btn-go:hover,.btn-signal:hover{background:var(--ink)}
-.btn-line{border:2px solid var(--ink);color:var(--ink);background:transparent}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
-.board{background:var(--merchant);color:#fff}
-.board h2{color:var(--brass)}
-.board ul{list-style:none;padding:0;border-top:2px solid var(--brass)}
-.board li{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem;align-items:baseline;padding:1rem 0;border-bottom:1px solid rgba(201,162,39,.45)}
-.board h3{font-size:1.15rem}
-.board span{border-bottom:2px dotted rgba(255,255,255,.35);transform:translateY(-.3rem)}
-.board p{grid-column:1/-1;color:#d5e2dc}
-.proof{margin-top:1.75rem;max-width:36rem;color:#fff;border-left:4px solid var(--brass);padding-left:1rem}
-.reviews .quotes{display:grid;gap:2rem}
-.reviews blockquote{font-size:1.3rem;line-height:1.4;max-width:34rem}
-.reviews figcaption{margin-top:.4rem;color:var(--steel);font-size:.95rem}
-.reviews .more{display:inline-block;margin-top:2rem;font-weight:600;color:var(--merchant)}
-.area{background:#fff}
-.area p{max-width:36rem}
-.towns{margin-top:1rem;font-family:var(--d);font-weight:800;font-stretch:125%;font-size:clamp(1.3rem,4vw,2rem);line-height:1.3;color:var(--merchant)}
-footer{padding:2rem 0 7rem;font-size:.85rem;color:var(--steel);background:#fff}
-@media (min-width:768px){
-  .hero .wrap{padding:4rem 0 5rem}
-  .board ul{columns:2;column-gap:3rem}
-  .board li{break-inside:avoid}
-  .reviews .quotes{grid-template-columns:1fr 1fr}
-  footer{padding-bottom:3rem}
+/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
+:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
+h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;white-space:nowrap}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal,.ring{background:var(--brand);color:#fff}
+.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--ink);color:#fff}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r);white-space:nowrap}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
+.topline{background:var(--dark);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
+.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
+
+.members ul{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem}
+.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
+main>.members{padding:2rem 0}
+
+.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.explain img{height:20rem}
+.explain ol{margin-top:2.25rem}
+.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
+.explain li p{margin-top:.4rem}
+
+.jobs{display:grid;gap:3.25rem;margin-top:3rem}
+.jobs article{scroll-margin-top:6.5rem}
+.jobs img{height:16.5rem;border-radius:var(--r)}
+.jobs h3{margin-top:1.4rem;font-size:1.85rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
+
+.quotes{display:grid;gap:2.5rem;margin-top:3rem}
+blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
+.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
+figcaption{margin-top:1rem;opacity:.82}
+.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
+
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.facts{display:grid;gap:0;align-self:start}
+.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
+
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(2.2rem,6vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
+table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
+.towns img{height:18rem;border-radius:var(--r)}
+
+footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
+footer .wrap{display:grid;gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer a:hover{text-decoration-color:#fff}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+
+@media (min-width:900px){
+  main>section{padding:7.5rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.65rem}
+  .say p{font-size:1.35rem}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .explain img{height:100%;min-height:40rem;position:relative}
+  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
+  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
+}
+/* Concept: walk up to the trade counter and read the board.
+   Colours: merchant #0e4b38, brass #c9a227, galvanised #e7eae8, ink #14201b
+   Type: Archivo expanded 800 display, IBM Plex Sans body. Memorable element: the board with dotted leaders. */
+:root{--brand:#0e4b38;--focus:#14201b;--ink:#14201b;--dark:#0b3a2c;--line:#14201b30;--brass:#e0b83a;--galv:#e7eae8;--r:0rem;--dw:800;--d:Archivo,sans-serif;--track:-.04em}
+body{font:400 1.125rem/1.6 "IBM Plex Sans",sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.logo,.big,.board,.members b,.towns ul{font-stretch:125%}
+h2{font-size:clamp(1.9rem,3.9vw,3.1rem);line-height:1.1}
+h3{font-size:1.4rem}
+.bar{background:#fff;box-shadow:0 1px 0 var(--line)}
+.logo{font-size:1.1rem}
+main>.hero{padding:0;background:var(--galv)}
+.hero .cover{height:8rem}
+.say{padding:1.75rem 0 2rem}
+h1{font-size:clamp(2.1rem,4.4vw,3.9rem);line-height:1.04}
+.board{padding:1.5rem 1.25rem;margin-bottom:2rem;background:var(--brand);color:#fff;border:.4rem solid var(--dark);outline:2px solid var(--brass);outline-offset:-.8rem}
+.board p{padding:.4rem .4rem .8rem;color:var(--brass);font:800 1.25rem/1.2 var(--d);font-stretch:125%}
+.board a{display:flex;align-items:baseline;gap:.5rem;min-height:2.9rem;padding:.5rem .4rem;text-decoration:none;font-weight:600}
+.board i{flex:1;min-width:1rem;border-bottom:3px dotted #ffffff73}
+.board b{font-weight:600;color:var(--brass);text-align:right}
+.board a:hover span{text-decoration:underline;text-underline-offset:5px}
+main>.members{background:var(--dark);color:#fff}
+.shop .wrap{display:grid;gap:2.5rem}
+.shop img{width:100%;height:20rem;object-fit:cover}
+.shop address{margin-top:1.5rem;font-size:1.2rem}
+.work{background:var(--galv)}
+.reviews{background:var(--brand);color:#fff}
+.explain{background:var(--galv)}
+.ask{background:var(--brass)}
+.ask .btn-signal{background:var(--brand)}
+@media (min-width:900px){
+  .logo{font-size:1.35rem}
+  main>.hero{position:relative}
+  .hero .cover{position:absolute;inset:0;height:100%}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.12fr 1fr;gap:0;align-items:stretch;padding:4.5rem 0}
+  .say{padding:3.25rem 3rem;background:#fff}
+  .board{align-self:center;padding:2.25rem 2rem;box-shadow:0 2rem 4rem -1rem #0009}
+  .board p{font-size:1.5rem}.board a{font-size:1.2rem;min-height:3.4rem;align-items:baseline}
+  .shop .wrap{grid-template-columns:5fr 7fr;gap:5rem;align-items:center}
+  .shop img{height:38rem}
+  .jobs{grid-template-columns:repeat(2,1fr);gap:2rem}
+  .jobs article{display:grid;grid-template-columns:2fr 3fr;background:#fff}
+  .jobs img{height:100%;min-height:17rem}
+  .jobs article>div{padding:1.75rem 2rem}
+  .jobs h3{margin:0;font-size:1.6rem}
 }
 </style>
 <!-- og:start -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="C&amp;J Plumbing &amp; Heating | Boilers, heating and gas fires in Westhoughton in Westhoughton">
-<meta property="og:description" content="Worcester Bosch accredited and Gas Safe registered. A family business of around 30 years, with a showroom you can walk into.">
+<meta property="og:title" content="C&amp;J Plumbing &amp; Heating | Heating engineers in Westhoughton, Bolton">
+<meta property="og:description" content="Boilers, stoves and a showroom to see them in. Worcester Bosch accredited and Gas Safe registered. Ring us, or come and see us on Marsden Street.">
 <meta property="og:url" content="https://samsitepitch.co.uk/demo/c-and-j-plumbing-and-heating-limited/">
 <meta property="og:image" content="https://samsitepitch.co.uk/demo/c-and-j-plumbing-and-heating-limited/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -68,43 +166,85 @@ footer{padding:2rem 0 7rem;font-size:.85rem;color:var(--steel);background:#fff}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta name="theme-color" content="#e4e7e5">
+<meta name="theme-color" content="#0b3a2c">
 <!-- og:end -->
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to main content</a>
+<div class="topline"><div class="wrap"><span>Family business, around 30 years</span><span>Showroom in Westhoughton, near Bolton</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">C&amp;J Plumbing &amp; Heating</a><nav class="links" aria-label="Main"><a href="#work">What we do</a><a href="#shop">Showroom</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:01942811541">01942 811541</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#work">What we do</a><a href="#shop">Showroom</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
 <main id="main">
-<section class="hero"><div class="wrap">
-  <p class="name">C&amp;J Plumbing &amp; Heating</p>
-  <h1>Boilers, heating and gas fires in Westhoughton.</h1>
-  <p class="intro">Worcester Bosch accredited and Gas Safe registered. A family business of around 30 years, with a showroom you can walk into.</p>
-  <p class="rating"><b>4.8</b> from 28 reviews on Which? Trusted Traders</p>
-  <div class="actions"><a class="btn btn-go" href="tel:01942811541">Call C&amp;J · 01942 811541</a><a class="btn btn-line" href="#area">Areas covered</a></div>
+<section class="hero"><img src="img/u-TtN_obfWlGw-1400.webp" srcset="img/u-TtN_obfWlGw-800.webp 800w, img/u-TtN_obfWlGw-1400.webp 1400w" sizes="100vw" width="1400" height="930" alt="Brass fittings, valves and tools on a workbench" fetchpriority="high" class="cover">
+  <div class="wrap"><div class="say"><h1>Boilers, stoves and a showroom to see them in.</h1><p>Worcester Bosch accredited and Gas Safe registered. Ring us, or come and see us on Marsden Street.</p>
+    <div class="go"><a class="ring" href="tel:01942811541">Call 01942 811541</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
+    <a class="rating" href="https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-limited/" rel="nofollow">Rated 4.8 from 28 reviews on Which?</a></div><div class="board"><p>At the counter</p><ul><li><a href="#work"><span>New boilers</span><i></i><b>Worcester Bosch</b></a></li><li><a href="#work"><span>Boiler repairs</span><i></i><b>Gas Safe</b></a></li><li><a href="#work"><span>Radiators</span><i></i><b>Full systems</b></a></li><li><a href="#work"><span>Cylinders</span><i></i><b>Unvented</b></a></li><li><a href="#work"><span>Gas fires</span><i></i><b>Repaired</b></a></li><li><a href="#work"><span>Stoves</span><i></i><b>On show</b></a></li></ul></div></div></section>
+<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>Worcester Bosch</b><span>Accredited installer</span></li><li><b>Gas Safe</b><span>Registered engineers</span></li><li><b>Which? Trusted Trader</b><span>Rated 4.8</span></li><li><b>Family business</b><span>Around 30 years</span></li></ul></section>
+<section class="shop" id="shop"><div class="wrap">
+  <div><h2>Come and see a stove before you buy one</h2><p class="lead">Multifuel stoves and fire surrounds are on show in Westhoughton. Have a look round and ask what would suit your room.</p><address>12 Marsden Street, Westhoughton, Bolton, BL5 3AQ</address><table><tr><th scope="row">Mon, Tue, Thu, Fri</th><td>8am to 5pm</td></tr><tr><th scope="row">Wed and Sat</th><td>9am to 1pm</td></tr></table></div>
+  <img src="img/u-dZ00Z9Qy3X8-1600.webp" srcset="img/u-dZ00Z9Qy3X8-800.webp 800w, img/u-dZ00Z9Qy3X8-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1066" alt="A black wood stove in a bright sitting room" loading="lazy"></div></section>
+<section class="work" id="work"><div class="wrap">
+  <h2>What we do</h2><p class="lead">In homes and in business premises.</p>
+  <div class="jobs">
+    <article><img src="img/u-3_nf1qKJGf4-1400.webp" srcset="img/u-3_nf1qKJGf4-800.webp 800w, img/u-3_nf1qKJGf4-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="933" alt="A hand setting a heating control on the wall" loading="lazy">
+      <div><h3>New boilers</h3><p>Fitted by Worcester Bosch accredited installers.</p><ul><li>Talk it through at the showroom first</li></ul></div></article>
+    <article><img src="img/u-U0jpGKtMtWE-1400.webp" srcset="img/u-U0jpGKtMtWE-800.webp 800w, img/u-U0jpGKtMtWE-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="931" alt="Pipework, valves and a pump for a heating system" loading="lazy">
+      <div><h3>Boiler repairs</h3><p>Breakdowns and yearly services.</p><ul><li>Gas Safe registered engineers</li></ul></div></article>
+    <article><img src="img/197f54b800-1600.webp" srcset="img/197f54b800-800.webp 800w, img/197f54b800-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1065" alt="A white radiator under a window" loading="lazy">
+      <div><h3>Central heating</h3><p>New radiators and full heating systems.</p><ul><li>One room or the whole house</li></ul></div></article>
+    <article><img src="img/6868f8d5f9-1000.webp" srcset="img/6868f8d5f9-800.webp 800w, img/6868f8d5f9-1000.webp 1000w" sizes="(min-width:900px) 50vw, 100vw" width="1000" height="750" alt="Two copper pipes running up a wall" loading="lazy">
+      <div><h3>Hot water cylinders</h3><p>Unvented cylinders fitted and maintained.</p><ul><li>Hot water at mains pressure</li></ul></div></article>
+    <article><img src="img/u-QA7cVisCbs0-1600.webp" srcset="img/u-QA7cVisCbs0-800.webp 800w, img/u-QA7cVisCbs0-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A tall stove burning beside large windows" loading="lazy">
+      <div><h3>Gas fires</h3><p>Repaired and serviced.</p><ul><li>Get it looked at before winter</li></ul></div></article>
+    <article><img src="img/u-vNecZJJQRLE-1600.webp" srcset="img/u-vNecZJJQRLE-800.webp 800w, img/u-vNecZJJQRLE-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A wood stove between two windows" loading="lazy">
+      <div><h3>Stoves and surrounds</h3><p>Multifuel stoves and fire surrounds.</p><ul><li>On show in Westhoughton</li></ul></div></article></div>
 </div></section>
-<section class="board"><div class="wrap">
-  <h2>On the counter</h2>
-  <ul><li><h3>New boilers</h3><span aria-hidden="true"></span><p>Fitted by Worcester Bosch accredited installers.</p></li><li><h3>Boiler repairs</h3><span aria-hidden="true"></span><p>Breakdowns and yearly services, by Gas Safe registered engineers.</p></li><li><h3>Central heating</h3><span aria-hidden="true"></span><p>New radiators and full heating systems.</p></li><li><h3>Hot water cylinders</h3><span aria-hidden="true"></span><p>Unvented cylinders fitted and maintained.</p></li><li><h3>Gas fires</h3><span aria-hidden="true"></span><p>Repaired and serviced.</p></li><li><h3>Stoves and surrounds</h3><span aria-hidden="true"></span><p>Multifuel stoves and fire surrounds, on show in Westhoughton.</p></li></ul>
-  <p class="proof">Thinking about a new boiler or a stove? Call in on Marsden Street and talk it through face to face.</p>
+<section class="reviews" id="reviews"><div class="wrap"><h2>What customers say</h2>
+  <div class="quotes"><figure><blockquote>“They set about the job without fuss and worked professionally throughout the day. The lads also tidied up after completion.”</blockquote><figcaption>Customer, June 2025. Which? Trusted Traders</figcaption></figure><figure><blockquote>“C &amp; J literally saved us by fitting a new combi boiler and got our shower working for us before they left.”</blockquote><figcaption>Customer, December 2023. Which? Trusted Traders</figcaption></figure></div>
+  <a class="more" href="https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-limited/" rel="nofollow">See all 28 reviews on Which?</a>
 </div></section>
-
-<section class="reviews"><div class="wrap">
-  <h2>From the customers</h2><div class="quotes"><figure><blockquote>“They set about the job without fuss and worked professionally throughout the day.”</blockquote><figcaption>Customer, on Which? Trusted Traders</figcaption></figure><figure><blockquote>“The excellent team worked perfectly together, and with great efficiency.”</blockquote><figcaption>Customer, on Which? Trusted Traders</figcaption></figure></div>
-  <a class="more" href="https://trustedtraders.which.co.uk/businesses/c-j-plumbing-heating-limited/" rel="nofollow">All 28 reviews on Which? Trusted Traders</a>
+<section class="explain" id="help"><div class="wrap">
+  <div><img src="img/u-l4MSGX319CE-1400.webp" srcset="img/u-l4MSGX319CE-800.webp 800w, img/u-l4MSGX319CE-1400.webp 1400w" sizes="(min-width:900px) 45vw, 100vw" width="1400" height="933" alt="A tall dark radiator with copper edges" loading="lazy"></div>
+  <div><h2>Boiler not firing?</h2><p class="lead">Try these, then ring us.</p><ol><li><h3>Is the pressure low?</h3><p>Most boilers like the needle between 1 and 2 when they&#x27;re cold. Below that, your manual will show you how to top it up.</p></li><li><h3>Is the timer right?</h3><p>A power cut or the clocks changing can knock it out. Turn the thermostat right up and see if it fires.</p></li><li><h3>Is there a code on the screen?</h3><p>Have it ready when you ring. It tells us what to bring.</p></li></ol></div>
 </div></section>
-<section class="area" id="area"><div class="wrap">
-  <h2>Where C&amp;J works</h2>
-  <p>The showroom is at 12 Marsden Street, Westhoughton, BL5 3AQ. Open 8am to 5pm on Monday, Tuesday, Thursday and Friday, and 9am to 1pm on Wednesday and Saturday. Not on the list? Ring and ask.</p>
-  <p class="towns">Westhoughton · Bolton · Greater Manchester · The North West</p>
+<section class="about" id="about"><div class="wrap">
+  <div><h2>A family business with a front door</h2><p>C&amp;J has been a family business for around 30 years, working in homes and business premises.</p><p>You can ring, email, or walk into the showroom on Marsden Street and talk to someone.</p></div><ul class="facts"><li>Rated 4.8 from 28 reviews on Which?</li><li>96% of customers recommend them</li><li>All engineers Gas Safe registered</li><li>Worcester Bosch accredited</li></ul>
+</div></section>
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask</h2><p class="lead">Easier to ask in person? Call in at the showroom.</p><a class="btn btn-line" href="tel:01942811541">Call 01942 811541</a></div>
+  <div class="faqs"><details open><summary>Can I just turn up at the showroom?</summary><p>Yes. It&#x27;s 12 Marsden Street, Westhoughton. Wednesdays and Saturdays are mornings only, 9am to 1pm.</p></details><details><summary>Which boilers do you fit?</summary><p>We&#x27;re Worcester Bosch accredited. Ring or call in and we&#x27;ll talk through what suits your house.</p></details><details><summary>Are your engineers Gas Safe registered?</summary><p>Yes, all of them.</p></details><details><summary>Do you do stoves as well as gas fires?</summary><p>Yes. Multifuel stoves and fire surrounds, and we repair and service gas fires.</p></details><details><summary>Do you work for businesses too?</summary><p>Yes, homes and commercial premises.</p></details><details><summary>I can smell gas. What do I do?</summary><p>Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It&#x27;s free, day or night.</p></details></div>
+</div></section>
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Ask us for a quote</h2><p class="lead">Tell us roughly what you want and we&#x27;ll get back to you.</p>
+    <a class="big" href="tel:01942811541">01942 811541</a><address>12 Marsden Street, Westhoughton, Bolton, BL5 3AQ</address></div>
+  <form class="quote" data-to="cj.plumbing1211@gmail.com" action="mailto:cj.plumbing1211@gmail.com" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>New boiler</option><option>Boiler repair or service</option><option>Radiators or heating</option><option>Stove or surround</option><option>Gas fire</option><option>Hot water cylinder</option><option>Something else</option></select></label>
+  <label class="wide">What are you after?<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+</form>
+</div></section>
+<section class="towns" id="area"><div class="wrap">
+  <div><h2>Where we work</h2><p class="lead">From Westhoughton, across Bolton and Greater Manchester.</p><ul><li>Westhoughton</li><li>Bolton</li><li>Greater Manchester</li><li>The North West</li></ul></div>
+  <img src="img/u-Hw67HuisCtU-1600.webp" srcset="img/u-Hw67HuisCtU-800.webp 800w, img/u-Hw67HuisCtU-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A red-brick house with white windows" loading="lazy">
 </div></section>
 </main>
-<footer><div class="wrap">C. &amp; J. Plumbing &amp; Heating Limited · 01942 811541<br>Preview made by Sam Site Pitch. Not the official website of C. &amp; J. Plumbing &amp; Heating Limited.</div></footer>
-<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01942811541">Call C&amp;J</a><a class="btn btn-line" href="#area">Areas covered</a></nav>
+<footer><div class="wrap">
+  <div><p class="logo">C&amp;J Plumbing &amp; Heating</p><p>12 Marsden Street, Westhoughton, Bolton, BL5 3AQ</p></div>
+  <nav aria-label="Footer"><a href="#work">What we do</a><a href="#shop">Showroom</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:01942811541">01942 811541</a><a href="mailto:cj.plumbing1211@gmail.com">cj.plumbing1211@gmail.com</a></div>
+  <p class="small">C. &amp; J. Plumbing &amp; Heating Limited, company 04737840.<br>Preview made by Sam Site Pitch. Not the official website of C. &amp; J. Plumbing &amp; Heating Limited. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01942811541">Call C&amp;J</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
 <button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
 <div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
   <p>This is a preview Sam made for C&amp;J Plumbing &amp; Heating. Like it? Get in touch.</p>
   <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20C%26J%20Plumbing%20%26%20Heating">Email Sam</a><button type="button">Close</button></div>
 </div>
 <script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
 <!-- views:start -->
 <script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
 <script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

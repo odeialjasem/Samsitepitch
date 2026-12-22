@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A.M Decorating | Painters and decorators in Worsley, Manchester</title>
+<meta name="description" content="Good walls start with good prep. Andrzej and his team fill, sand and mend first, then paint. Inside and out, across Manchester and the North West.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
+:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
+h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;white-space:nowrap}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal,.ring{background:var(--brand);color:#fff}
+.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--ink);color:#fff}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r);white-space:nowrap}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
+.topline{background:var(--dark);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
+.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
+
+.members ul{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem}
+.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
+main>.members{padding:2rem 0}
+
+.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.explain img{height:20rem}
+.explain ol{margin-top:2.25rem}
+.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
+.explain li p{margin-top:.4rem}
+
+.jobs{display:grid;gap:3.25rem;margin-top:3rem}
+.jobs article{scroll-margin-top:6.5rem}
+.jobs img{height:16.5rem;border-radius:var(--r)}
+.jobs h3{margin-top:1.4rem;font-size:1.85rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
+
+.quotes{display:grid;gap:2.5rem;margin-top:3rem}
+blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
+.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
+figcaption{margin-top:1rem;opacity:.82}
+.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
+
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.facts{display:grid;gap:0;align-self:start}
+.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
+
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(2.2rem,6vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
+table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
+.towns img{height:18rem;border-radius:var(--r)}
+
+footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
+footer .wrap{display:grid;gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer a:hover{text-decoration-color:#fff}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+
+@media (min-width:900px){
+  main>section{padding:7.5rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.65rem}
+  .say p{font-size:1.35rem}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .explain img{height:100%;min-height:40rem;position:relative}
+  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
+  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
+}
+/* Concept: stand in the room and try the wall in another colour. The page's accent is whatever you pick.
+   Colours: sage #7b8b6f / ink blue #2f4560 / brick #a4553f / ochre #b98a35 / white #e9e6df, dust sheet #f5f3ee, ink #20231f
+   Type: Young Serif display, Figtree body. Memorable element: the wall. */
+:root{--wall:#55664a;--brand:var(--wall);--focus:#20231f;--ink:#20231f;--dark:#20231f;--line:#20231f2b;--sheet:#f5f3ee;--r:.3rem;--dw:400;--d:"Young Serif",serif;--track:-.025em}
+:root:has(#w-ink:checked){--wall:#2f4560}
+:root:has(#w-brick:checked){--wall:#96472f}
+:root:has(#w-ochre:checked){--wall:#81590f}
+:root:has(#w-white:checked){--wall:#4b4d48}
+body{font:400 1.125rem/1.6 Figtree,sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff}
+.topline,.reviews,.ring,.btn-signal,.ask{transition:background .3s}
+.topline{background:var(--wall)}
+h1{font-size:clamp(2.6rem,5.2vw,4.7rem);line-height:1.04}
+main>.hero{padding:0;display:grid}
+.room{position:relative;height:21rem;order:2}
+.room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+:root:has(#w-sage:checked) .room .sage,:root:has(#w-ink:checked) .room .ink,:root:has(#w-brick:checked) .room .brick,:root:has(#w-ochre:checked) .room .ochre,:root:has(#w-white:checked) .room .white{opacity:1}
+.say{padding:1.75rem 1.25rem}
+fieldset{order:3;border:0;min-width:0;margin:0;padding:1.4rem 1.25rem 2rem;background:var(--sheet)}
+legend{float:left;width:100%;font:400 1.4rem/1.2 var(--d)}
+fieldset div{clear:both;display:flex;flex-wrap:wrap;gap:.35rem;padding-top:.8rem}
+fieldset label{display:grid;justify-items:center;gap:.3rem;width:4.1rem;font-weight:600;font-size:1rem;cursor:pointer;white-space:nowrap}
+label.sage{--c:#8b9a7d}label.ink{--c:#3c5472}label.brick{--c:#b0634b}label.ochre{--c:#c89a45}label.white{--c:#f4f1ea}
+fieldset input{appearance:none;width:3.25rem;height:3.25rem;margin:.3rem;border-radius:50%;background:var(--c);border:1px solid #20231f40;cursor:pointer}
+fieldset input:checked{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink)}
+fieldset input:focus-visible{outline:3px solid var(--ink);outline-offset:8px}
+fieldset p{margin-top:.75rem;font-size:1rem;color:#4e524b}
+main>.members{border-bottom:1px solid var(--line)}
+.reviews{background:var(--wall);color:#fff}
+.explain{background:var(--sheet)}
+.ask{background:var(--sheet)}
+.ask .big{color:var(--wall)}
+@media (min-width:900px){
+  main>.hero{position:relative;grid-template-columns:minmax(0,1fr);padding:0}
+  .room{order:0;height:min(47rem,calc(100vh - 7.5rem));min-height:41rem}
+  .hero .say{position:absolute;left:var(--gut);top:50%;transform:translateY(-55%);width:36rem;padding:2.75rem 3rem;background:#fff}
+  fieldset{position:absolute;right:var(--gut);bottom:2.5rem;padding:1.4rem 1.75rem 1.2rem;background:#fff}
+  .jobs{grid-template-columns:repeat(3,1fr);gap:4.5rem 2rem}
+  .jobs article:nth-child(1){grid-column:span 2}
+  .jobs img{height:25rem}
+}
+</style>
+<!-- og:start -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="A.M Decorating | Painters and decorators in Worsley, Manchester">
+<meta property="og:description" content="Good walls start with good prep. Andrzej and his team fill, sand and mend first, then paint. Inside and out, across Manchester and the North West.">
+<meta property="og:url" content="https://samsitepitch.co.uk/demo/a-m-decorating-ltd/">
+<meta property="og:image" content="https://samsitepitch.co.uk/demo/a-m-decorating-ltd/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#55664a">
+<!-- og:end -->
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="topline"><div class="wrap"><span>Painting and decorating since 2008</span><span>Worsley, Manchester and the North West</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">A.M Decorating</a><nav class="links" aria-label="Main"><a href="#work">Inside and out</a><a href="#reviews">Reviews</a><a href="#help">How we work</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:07888824555">07888 824555</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#work">Inside and out</a><a href="#reviews">Reviews</a><a href="#help">How we work</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
+<main id="main">
+<section class="hero"><div class="room"><img class="sage" src="../../assets/rooms/sage.webp" srcset="../../assets/rooms/sage-800.webp 800w, ../../assets/rooms/sage.webp 1600w" sizes="100vw" width="1600" height="1067" fetchpriority="high" alt="A living room with the wall painted sage"><img class="ink" src="../../assets/rooms/ink.webp" srcset="../../assets/rooms/ink-800.webp 800w, ../../assets/rooms/ink.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" alt="A living room with the wall painted ink blue"><img class="brick" src="../../assets/rooms/brick.webp" srcset="../../assets/rooms/brick-800.webp 800w, ../../assets/rooms/brick.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" alt="A living room with the wall painted brick"><img class="ochre" src="../../assets/rooms/ochre.webp" srcset="../../assets/rooms/ochre-800.webp 800w, ../../assets/rooms/ochre.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" alt="A living room with the wall painted ochre"><img class="white" src="../../assets/rooms/white.webp" srcset="../../assets/rooms/white-800.webp 800w, ../../assets/rooms/white.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" alt="A living room with the wall painted white"></div><div class="say"><h1>Good walls start with good prep.</h1><p>Andrzej and his team fill, sand and mend first, then paint. Inside and out, across Manchester and the North West.</p>
+    <div class="go"><a class="ring" href="tel:07888824555">Call 07888 824555</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
+    <a class="rating" href="https://trustedtraders.which.co.uk/businesses/a-m-decorating-ltd/" rel="nofollow">Rated 5.0 from 23 reviews on Which?</a></div>
+  <fieldset><legend>Try a colour on the wall</legend><div><label class="sage"><input type="radio" name="wall" id="w-sage" checked><span>Sage</span></label><label class="ink"><input type="radio" name="wall" id="w-ink"><span>Ink blue</span></label><label class="brick"><input type="radio" name="wall" id="w-brick"><span>Brick</span></label><label class="ochre"><input type="radio" name="wall" id="w-ochre"><span>Ochre</span></label><label class="white"><input type="radio" name="wall" id="w-white"><span>White</span></label></div><p>Can&#x27;t decide? Andrzej can help you choose.</p></fieldset>
+</section>
+<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>Which? Trusted Trader</b><span>Rated 5.0</span></li><li><b>Since 2008</b><span>Painting and decorating</span></li><li><b>100%</b><span>Of customers recommend them</span></li><li><b>Homes and businesses</b><span>Inside and out</span></li></ul></section>
+<section class="work" id="work"><div class="wrap">
+  <h2>What we paint, paper and put right</h2><p class="lead">One room, the whole house or the outside of it.</p>
+  <div class="jobs">
+    <article><img src="img/u-_UZddLgqz5M-1600.webp" srcset="img/u-_UZddLgqz5M-800.webp 800w, img/u-_UZddLgqz5M-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A freshly finished room with a wooden floor" loading="lazy">
+      <div><h3>Inside</h3><p>Walls, ceilings, stairs, doors and skirting.</p><ul><li>Filled and sanded before any paint goes on</li></ul></div></article>
+    <article><img src="img/u-SAuS0ms1E8M-1600.webp" srcset="img/u-SAuS0ms1E8M-800.webp 800w, img/u-SAuS0ms1E8M-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="Wallpaper with pale blue and yellow triangles" loading="lazy">
+      <div><h3>Wallpapering</h3><p>Feature walls, whole rooms, and lining paper for tired plaster.</p><ul><li>Old paper stripped off too</li></ul></div></article>
+    <article><img src="img/u-fHYztTcPZvU-1600.webp" srcset="img/u-fHYztTcPZvU-800.webp 800w, img/u-fHYztTcPZvU-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1079" alt="A brick house with pale blue windows and front door" loading="lazy">
+      <div><h3>Outside</h3><p>Masonry, front doors, frames and fascias.</p><ul><li>Worked around the weather</li></ul></div></article>
+    <article><img src="img/u-Xd3emCNvkSw-1600.webp" srcset="img/u-Xd3emCNvkSw-800.webp 800w, img/u-Xd3emCNvkSw-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1061" alt="Two old wooden windows in a pink stone wall" loading="lazy">
+      <div><h3>Wooden windows</h3><p>Stripped, repaired with resin and repainted, so you can keep the originals.</p><ul><li>Doors stripped as well</li></ul></div></article>
+    <article><img src="img/u-Cl-OpYWFFm0-1600.webp" srcset="img/u-Cl-OpYWFFm0-800.webp 800w, img/u-Cl-OpYWFFm0-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1118" alt="A roller putting blue paint on a white wall" loading="lazy">
+      <div><h3>Spraying and special coatings</h3><p>Paint spraying and anti-vandal coatings, for homes and businesses.</p><ul><li>Ask which would suit the job</li></ul></div></article></div>
+</div></section>
+<section class="reviews" id="reviews"><div class="wrap"><h2>What customers say</h2>
+  <div class="quotes"><figure><blockquote>“It took 3 of them a full day and part of the second just to prepare the surface. The finish is now perfect.”</blockquote><figcaption>Peter, Greater Manchester, August 2020. Which? Trusted Traders</figcaption></figure><figure><blockquote>“Our house is old so there was a lot of repair work to do in terms of filling sanding and preparation. The standard of work was immaculate.”</blockquote><figcaption>Customer in Greater Manchester, October 2026. Which? Trusted Traders</figcaption></figure><figure><blockquote>“Any mess was kept to a minimum and the site cleared when the job was finished.”</blockquote><figcaption>Customer in Merseyside, December 2023. Which? Trusted Traders</figcaption></figure></div>
+  <a class="more" href="https://trustedtraders.which.co.uk/businesses/a-m-decorating-ltd/" rel="nofollow">See all 23 reviews on Which?</a>
+</div></section>
+<section class="explain" id="help"><div class="wrap">
+  <div><img src="img/u-rMVjOX8nm2U-1600.webp" srcset="img/u-rMVjOX8nm2U-800.webp 800w, img/u-rMVjOX8nm2U-1600.webp 1600w" sizes="(min-width:900px) 45vw, 100vw" width="1600" height="1200" alt="A roller covering a bare wall" loading="lazy"></div>
+  <div><h2>What happens before the paint</h2><p class="lead">It&#x27;s the part you won&#x27;t see, and it&#x27;s why the finish lasts.</p><ol><li><h3>Cover up</h3><p>Floors and furniture are protected before anything else.</p></li><li><h3>Mend</h3><p>Cracks filled, rotten timber repaired with resin, flaky paint taken back.</p></li><li><h3>Sand, then paint</h3><p>Smooth first, colour after. The room&#x27;s tidied at the end of each day.</p></li></ol></div>
+</div></section>
+<section class="about" id="about"><div class="wrap">
+  <div><h2>Andrzej and the team</h2><p>A.M Decorating has been painting homes and businesses across the North West since 2008.</p><p>Andrzej comes out to look at the job himself, talks through colours if you&#x27;d like a hand, and sends you a written quote.</p></div><ul class="facts"><li>Rated 5.0 from 23 reviews on Which?</li><li>Recommended by 100% of customers</li><li>Decorating since 2008</li><li>Homes and businesses</li></ul>
+</div></section>
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask</h2><p class="lead">Something else? Ring Andrzej or text him a photo.</p><a class="btn btn-line" href="tel:07888824555">Call 07888 824555</a></div>
+  <div class="faqs"><details open><summary>Can you help me pick a colour?</summary><p>Yes. Customers often ask Andrzej to talk through colour schemes with them.</p></details><details><summary>Will you repair the walls first?</summary><p>Yes. Filling, sanding and preparing the surface is part of the job.</p></details><details><summary>Can you save old wooden windows?</summary><p>Often, yes. We strip them, repair the timber with resin and repaint them.</p></details><details><summary>Do you do the outside of houses?</summary><p>Yes, exterior painting as well as interior. Bad weather can move the dates.</p></details><details><summary>Can you hang wallpaper?</summary><p>Yes, wallpaper and lining paper.</p></details><details><summary>What hours do you work?</summary><p>Monday to Saturday, 8am to 4pm.</p></details></div>
+</div></section>
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Tell Andrzej about the room</h2><p class="lead">Text a photo of the walls, or fill this in.</p>
+    <a class="big" href="tel:07888824555">07888 824555</a><table><tr><th scope="row">Monday to Saturday</th><td>8am to 4pm</td></tr></table></div>
+  <form class="quote" data-to="amdecoratingltd@gmail.com" action="mailto:amdecoratingltd@gmail.com" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>One room</option><option>Several rooms</option><option>Hall, stairs and landing</option><option>Outside of the house</option><option>Wallpapering</option><option>Wooden windows or doors</option><option>Something else</option></select></label>
+  <label class="wide">What needs painting?<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+</form>
+</div></section>
+<section class="towns" id="area"><div class="wrap">
+  <div><h2>Where we work</h2><p class="lead">Based in Worsley.</p><ul><li>Manchester</li><li>Salford</li><li>Cheshire</li><li>Merseyside</li><li>Lancashire</li><li>Blackpool</li><li>The Fylde</li></ul></div>
+  <img src="img/u-Vl0QaoLmHNE-1600.webp" srcset="img/u-Vl0QaoLmHNE-800.webp 800w, img/u-Vl0QaoLmHNE-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A brick cottage with white windows and a white front door" loading="lazy">
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div><p class="logo">A.M Decorating</p><p>Worsley, Manchester</p></div>
+  <nav aria-label="Footer"><a href="#work">Inside and out</a><a href="#reviews">Reviews</a><a href="#help">How we work</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:07888824555">07888 824555</a><a href="mailto:amdecoratingltd@gmail.com">amdecoratingltd@gmail.com</a></div>
+  <p class="small">A.M Decorating Ltd, company 09576911.<br>Preview made by Sam Site Pitch. Not the official website of A.M Decorating Ltd. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:07888824555">Call Andrzej</a><a class="btn btn-line" href="sms:07888824555">Text a photo</a></nav>
+<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
+  <p>This is a preview Sam made for A.M Decorating. Like it? Get in touch.</p>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20A.M%20Decorating">Email Sam</a><button type="button">Close</button></div>
+</div>
+<script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
+<!-- views:start -->
+<script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
+<script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- views:end -->
+</body>
+</html>
