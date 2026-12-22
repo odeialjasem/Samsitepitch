@@ -59,14 +59,15 @@ def axe(pg):
 PROBE = """(w) => {
   const out = [], vis = el => el && el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden';
   const r = el => el.getBoundingClientRect();
+  const swipes = el => { for (let p = el.parentElement; p; p = p.parentElement) if (/auto|scroll/.test(getComputedStyle(p).overflowX) && p.scrollWidth > p.clientWidth + 1) return true; return false; };
   if (document.documentElement.scrollWidth > w + 1) out.push(`sideways scroll (${document.documentElement.scrollWidth}px wide)`);
   const bar = document.querySelector('.callbar, #callbar'), badge = document.querySelector('.badge, #sp-pill');
-  if (vis(bar) && vis(badge)) { const a = r(bar), b = r(badge); if (b.bottom > a.top + 1) out.push('badge overlaps call bar'); }
+  if (vis(bar) && vis(badge)) { const a = r(bar), b = r(badge); if (b.bottom > a.top + 1 && b.right > a.left + 1 && b.left < a.right - 1) out.push('badge overlaps call bar'); }
   const taps = [...document.querySelectorAll('a.btn, button, .callbar a, #callbar a, header nav a, #sp-pill')].filter(vis);
   for (const el of taps) {
     const box = r(el), name = (el.textContent || el.getAttribute('aria-label') || '').trim().slice(0, 24);
     const min = w < 1024 ? 43.5 : 24; if (box.height < min && box.width > 0) out.push(`tap target ${Math.round(box.height)}px tall (min ${Math.ceil(min)}): "${name}"`);
-    if (box.width > 0 && !el.closest('header nav') && (box.right > w + 1 || box.left < -1)) out.push(`runs off the screen: "${name}"`);
+    if (box.width > 0 && !el.closest('header nav') && !swipes(el) && (box.right > w + 1 || box.left < -1)) out.push(`runs off the screen: "${name}"`);
     const lh = parseFloat(getComputedStyle(el).lineHeight) || 20;
     if (el.matches('a.btn, .callbar a, #callbar a') && box.height > lh * 2.2 + 24) out.push(`button text wraps: "${name}"`);
   }

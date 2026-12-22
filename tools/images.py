@@ -24,6 +24,8 @@ def convert(src):
             for q in (45, 32, 24, 18):  # leaves and gravel are too heavy for a phone at full quality
                 if w == WIDTHS[0] and dst.stat().st_size > 66_000:
                     small.save(dst, "WEBP", quality=q, method=6)
+            if w == WIDTHS[0] and dst.stat().st_size > 75_000:  # gravel and sand: fewer pixels, not more smearing
+                small.resize((560, round(560 * im.height / im.width)), Image.LANCZOS).save(dst, "WEBP", quality=30, method=6)
         out[w] = dst.name
     return out, im.size
 

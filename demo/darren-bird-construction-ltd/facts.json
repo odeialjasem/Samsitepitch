@@ -1,12 +1,6 @@
 {
   "slug": "darren-bird-construction-ltd",
-  "design": "setts",
-  "colours": {
-    "--brand": "#8a4b2a",
-    "--dark": "#3b2519",
-    "--buff": "#f2ece4",
-    "--focus": "#3b2519"
-  },
+  "design": "layers",
   "name": "Darren Bird Construction",
   "legal_name": "Darren Bird Construction Limited",
   "first_name": "Darren",
@@ -15,72 +9,29 @@
   "phone_display": "01424 717572",
   "email": "dbclimited@gmail.com",
   "base": "Hastings",
-  "headline": "Hastings drives, and the drains under them.",
-  "intro": "We're a small family business, laying drives and sorting drains since 2007.",
-  "pattern_note": "Just to get you thinking. Ask Darren what suits your ground.",
-  "work_title": "Above ground and below it",
-  "work_text": "Hastings has hills, so where the water goes matters.",
+  "headline": "A drive is only as good as what’s under it.",
+  "intro": "Driveways and drains in Hastings. We do both, so the water gets sorted too.",
   "services": [
     [
       "Driveways",
-      "Dug out, built up and finished.",
-      "drive",
-      [
-        "Pick a pattern above"
-      ]
-    ],
-    [
-      "Paths and patios",
-      "Paving for the front, side and back.",
-      "patio",
-      [
-        "Ask about steps for a sloping garden"
-      ]
+      "Laid from the ground up.",
+      "herring",
+      []
     ],
     [
       "Drains",
-      "Laid, repaired or moved.",
-      "drains",
-      [
-        "Best done before the drive goes down"
-      ]
-    ],
-    [
-      "Drainage for drives",
-      "A way for the rain to get off your drive that isn't your front door.",
-      "channel",
-      [
-        "Planned in from the start"
-      ]
+      "Sorted before the drive goes over them.",
+      "drain",
+      []
     ]
   ],
-  "explain": {
-    "title": "Sort the water first",
-    "text": "It's the bit people forget, and it's the bit that ruins drives.",
-    "items": [
-      [
-        "Watch it when it rains",
-        "See where the puddles sit. Take a photo."
-      ],
-      [
-        "Know the rule",
-        "If you pave more than five square metres of front garden, the rain has to soak away or drain on your own land. If not, you'll need planning permission."
-      ],
-      [
-        "Check the drains now",
-        "It's a lot cheaper to fix one before there's a new drive on top."
-      ]
-    ]
-  },
-  "advice": "Not sure? Ring Darren.",
   "topics": [
-    "New driveway",
-    "Path or patio",
-    "Blocked or broken drain",
-    "Drainage",
+    "A new drive",
+    "A drain",
+    "A drive and a drain",
     "Something else"
   ],
-  "form_hint": "What's there now?",
+  "form_hint": "What’s there now?",
   "ask_title": "Tell Darren about the job",
   "ask_text": "Rough size, and whether it's on a slope.",
   "areas": [
@@ -92,56 +43,61 @@
   "company_number": "06124083",
   "photos": {
     "hero": {
-      "file": "u-wII2zC7DZUY.jpg",
-      "alt": "Red block paving laid in a herringbone pattern"
+      "file": "u-3kDj0zpGpyg.jpg",
+      "alt": "A block-paved drive curving between tall hedges, with a round drain cover in it",
+      "sizes": "(min-width:1px) 100vw"
     },
-    "drive": {
-      "file": "u-RBsD3Lm887g.jpg",
-      "alt": "Tall wooden gates across a paved drive"
+    "rain": {
+      "file": "u-e1xCPzd7zEk.jpg",
+      "alt": "Puddles on block paving after rain",
+      "sizes": "100vw"
     },
-    "patio": {
-      "file": "u-95qt6si3oTc.jpg",
-      "alt": "A sandstone patio with wooden seats"
+    "herring": {
+      "file": "u-wWBoZdzvS8w.jpg",
+      "alt": "Red blocks in a herringbone pattern",
+      "sizes": "100vw"
     },
-    "drains": {
+    "basket": {
+      "file": "u-T7Q-mKmXToQ.jpg",
+      "alt": "Red blocks in a basketweave pattern",
+      "sizes": "100vw"
+    },
+    "stretch": {
+      "file": "u-lh22dQWlQBA.jpg",
+      "alt": "Grey blocks in a stretcher bond pattern",
+      "sizes": "100vw"
+    },
+    "sand": {
+      "file": "u-kqGwYBSvLpw.jpg",
+      "alt": "",
+      "sizes": "100vw"
+    },
+    "stone": {
+      "file": "u-s7uIDh2sBcg.jpg",
+      "alt": "",
+      "sizes": "100vw"
+    },
+    "drain": {
       "file": "u-7GNNwetwAm4.jpg",
-      "alt": "A round iron drain cover set in tarmac"
+      "alt": "",
+      "sizes": "100vw"
     },
-    "channel": {
-      "file": "u-4A3TyUSBCbM.jpg",
-      "alt": "Rainwater running into a drain"
+    "ground": {
+      "file": "u-CYguJctQy9U.jpg",
+      "alt": "",
+      "sizes": "100vw"
     },
-    "explain": {
-      "file": "u-A3hLGUxSY3c.jpg",
-      "alt": "Grey block paving with moss in the joints"
+    "house": {
+      "file": "u-I9C_ZBNeC8s.jpg",
+      "alt": "A red-brick house behind a hedge, with a grass verge, a kerb and the road in front",
+      "sizes": "(max-width:60rem) 165vw, 100vw"
     },
-    "street": {
-      "file": "u-crpGIXfVgd8.jpg",
-      "alt": "A street of painted houses in a seaside town"
+    "endp": {
+      "file": "u-VR2aRzUqpIc.jpg",
+      "alt": "A car parked on a block-paved drive in front of a house",
+      "sizes": "100vw"
     }
   },
-  "faqs": [
-    [
-      "Do I need planning permission for a drive?",
-      "Often not, if rain can soak away or drains on your own land. The Planning Portal explains it."
-    ],
-    [
-      "Can you lay a drive on a slope?",
-      "Ask Darren to come and look. The drainage is the important part."
-    ],
-    [
-      "Can you fix the drain and the drive together?",
-      "Yes, we do both. It's the best time to do it."
-    ],
-    [
-      "Do I need a dropped kerb?",
-      "Yes, if you'll be driving over the pavement. You apply to the council for that."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
     "score": "4.91",
     "count": 32,
@@ -150,39 +106,25 @@
     "short": "Buy With Confidence",
     "quotes": []
   },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.91 out of 5",
-      "From 32 reviews"
-    ],
-    [
-      "Since 2007",
-      "Family run"
-    ],
-    [
-      "Drives and drains",
-      "From one firm"
-    ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Hastings, East Sussex"
-  ],
   "about": {
-    "title": "A small family business",
+    "title": "Small, family run, and in Hastings",
     "text": [
-      "Darren Bird Construction is based in Hastings and has been trading since 2007.",
-      "The team had years of experience working for other firms before that."
+      "We’ve been laying drives and sorting drains since 2007.",
+      "Trading Standards approves us through its Buy With Confidence scheme. The reviews there come from customers."
     ],
     "facts": [
-      "4.91 from 32 Trading Standards reviews",
-      "Trading since 2007",
-      "Small and family run",
-      "Driveways and drains"
+      [
+        "Drives and drains",
+        "Both from one firm"
+      ],
+      [
+        "Since 2007",
+        "Small and family run"
+      ],
+      [
+        "Hastings",
+        "East Sussex"
+      ]
     ]
   },
   "claims": [
@@ -199,5 +141,6 @@
       "source": "https://find-and-update.company-information.service.gov.uk/company/06124083"
     }
   ],
-  "built_at": "2026-12-22T03:03:13"
+  "built_at": "2026-12-22T15:09:26",
+  "summary": "Driveways and drains in Hastings, from a small family business trading since 2007."
 }

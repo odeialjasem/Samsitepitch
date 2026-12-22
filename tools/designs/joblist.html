@@ -1,0 +1,45 @@
+<div class="hero">
+<header class="in"><b>{{name}}</b><nav aria-label="Main"><a href="#trades">The trades</a><a href="#list">Your list</a><a href="#ask">Questions</a></nav><a class="topcall" href="tel:{{phone}}">Call {{first}}</a></header>
+<h1 class="in">{{headline}}</h1>
+<div class="house"><div class="pic">
+<p>{{intro}}</p>
+{{photo:hero}}
+<div class="tags" role="tablist" aria-label="What’s wrong with your house?">
+<button class="tag g" role="tab" style="left:44%;top:25.4%" data-k="tiles"><i></i>Slipped slates</button>
+<button class="tag g" role="tab" style="left:32.6%;top:38.5%" data-k="stain"><i></i>Stain on the ceiling</button>
+<button class="tag g" role="tab" style="left:50.5%;top:42%" data-k="wall"><i></i>Cracked wall</button>
+<button class="tag g" role="tab" style="left:43.8%;top:57.5%" data-k="door"><i></i>Sticking door</button>
+</div></div>
+<div class="side"><section class="answer g" aria-live="polite"><h2>Stain on the ceiling needs</h2><ol><li><span>1</span>Roofer</li><li><span>2</span>Plasterer</li><li><span>3</span>Painter</li></ol><p>Fix the leak first. Then the ceiling. Then the paint.</p><button class="add" type="button">Add it to my list</button></section>
+{{rate}}</div>
+<div class="ring g"><a class="no" href="tel:{{phone}}">{{shown}}</a><a class="call" href="tel:{{phone}}">Call {{first}}</a></div>
+</div></div>
+
+<main id="main">
+<section class="trades" id="trades"><h2 class="in">From the roof down</h2><p class="lead in">Walk through your house from the top. Tick anything that sounds familiar, and the bar at the bottom keeps the list.</p>
+<div class="mos in">
+<figure class="wide"><div class="im">{{photo:roof}}</div><figcaption><b>Roofing</b><span>Leaks, slipped slates and tired roofs.</span><div class="do"><label class="tick"><input type="checkbox" value="some slipped slates">Slipped slates</label><label class="tick"><input type="checkbox" value="a loose gutter">Loose gutter</label></div></figcaption></figure>
+<figure class="s5"><div class="im">{{photo:plaster}}</div><figcaption><b>Plastering</b>Cracks and patches filled, old walls made smooth.<div class="do"><label class="tick"><input type="checkbox" value="a patch of plaster">Patch of plaster</label></div><details><summary>How soon can I paint it?</summary><p>When it’s pale all over. Days for a patch, weeks for a whole new wall. Thin the first coat of paint.</p></details></figcaption></figure>
+<figure class="s7"><div class="im">{{photo:tiles}}</div><figcaption><b>Tiling</b>Kitchens and bathrooms, walls and floors.<div class="do"><label class="tick"><input type="checkbox" value="a cracked tile">Cracked tile</label></div><details><summary>Can you match my old tiles?</summary><p>Sometimes. Keep a broken bit, because it makes them easier to find.</p></details></figcaption></figure>
+<figure class="s7"><div class="im">{{photo:block}}</div><figcaption><b>Building</b>Alterations, brickwork and repairs.<div class="do"><label class="tick"><input type="checkbox" value="a cracked wall">Cracked wall</label></div><details><summary>Is a crack always serious?</summary><p>No. Plaster cracks as it dries and as houses move. One that’s getting wider needs looking at.</p></details></figcaption></figure>
+<figure class="s5"><div class="im">{{photo:floor}}</div><figcaption><b>Carpentry</b>Doors, floors, skirting and the rest.<div class="do"><label class="tick"><input type="checkbox" value="a door that sticks">Door that sticks</label><label class="tick"><input type="checkbox" value="some skirting to fit">Skirting to fit</label></div></figcaption></figure>
+</div>
+<div class="last">{{photo:paint}}<p><b>Painting</b>The last job, and the one you’ll look at every day.<br><label class="tick"><input type="checkbox" value="a room to paint">Room to paint</label></p></div>
+</section>
+
+{{who}}{{reviews}}
+<section class="talk in" id="ask">{{photo:build}}<div class="l"><h2>How a call might go</h2><p>You don’t need the right words. Tap a question to carry on.</p></div>
+<div><div class="said2" aria-live="polite"><p class="me">There’s a stain on the bedroom ceiling and I don’t know who to ring.</p><p class="us g">Is it under the roof, or under a bathroom?</p><p class="me">The roof.</p><p class="us g">Then start up there. No point painting it twice.</p></div>
+<div class="more2">{{ask}}</div><noscript><style>.add,.more2{display:none}</style>{{plain}}</noscript></div></section>
+
+<section class="list in" id="list"><div class="top"><h2>Here’s your list</h2>
+<div class="picks">{{picks}}</div></div>
+<p class="said" aria-live="polite"></p>
+<p><span>Read it out when you ring.</span><a id="put" href="#form">Or put it in the form</a></p></section>
+
+<section class="end in" id="form">{{photo:street}}<div><h2>{{ask_title}}</h2><a class="no" href="tel:{{phone}}">{{shown}}</a></div>
+{{form}}</section>
+</main>
+{{footer}}
+<div class="dock g">{{badge}}<a class="mine" href="#list"><b>0</b><span></span></a><nav class="callbar" aria-label="Quick contact"><a class="no" href="tel:{{phone}}">{{shown}}</a></nav></div>
+{{card}}

@@ -264,5 +264,27 @@
    "",
    "gantari-400-700.woff2"
   ]
+ ],
+ "family=Public+Sans:wght@300;400;600;700&family=Schibsted+Grotesk:wght@600;700;800": [
+  [
+   "Public Sans",
+   "300 700",
+   "",
+   "public-sans-300-700.woff2"
+  ],
+  [
+   "Schibsted Grotesk",
+   "600 800",
+   "",
+   "schibsted-grotesk-600-800.woff2"
+  ]
+ ],
+ "family=Hanken+Grotesk:wght@300;400;600;700": [
+  [
+   "Hanken Grotesk",
+   "300 700",
+   "",
+   "hanken-grotesk-300-700.woff2"
+  ]
  ]
 }

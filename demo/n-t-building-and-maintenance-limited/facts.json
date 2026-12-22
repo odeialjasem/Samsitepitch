@@ -1,14 +1,6 @@
 {
   "slug": "n-t-building-and-maintenance-limited",
-  "design": "counter",
-  "colours": {
-    "--brand": "#2b4c7e",
-    "--dark": "#1b3152",
-    "--brass": "#f0b429",
-    "--galv": "#eceff2",
-    "--ink": "#18222f",
-    "--focus": "#18222f"
-  },
+  "design": "joblist",
   "name": "N T Building & Maintenance",
   "logo": "N T Building",
   "legal_name": "N T Building & Maintenance Limited",
@@ -19,38 +11,7 @@
   "email": "norman@ntbuilders.co.uk",
   "base": "Southampton",
   "headline": "Six trades. One phone call.",
-  "intro": "Building, carpentry, plastering, tiling, roofing and painting around Southampton. Ring Norman and tell him what's wrong.",
-  "board": {
-    "title": "Which trade do you need?",
-    "rows": [
-      [
-        "Builder",
-        "Walls and alterations"
-      ],
-      [
-        "Carpenter",
-        "Doors and floors"
-      ],
-      [
-        "Plasterer",
-        "Walls and ceilings"
-      ],
-      [
-        "Tiler",
-        "Kitchens, bathrooms"
-      ],
-      [
-        "Roofer",
-        "Repairs"
-      ],
-      [
-        "Painter",
-        "Inside and out"
-      ]
-    ]
-  },
-  "work_title": "All the trades a house needs",
-  "work_text": "Handy when one job turns out to be three.",
+  "intro": "Building, carpentry, plastering, tiling, roofing and painting around Southampton. Tick what needs doing, then ring Norman.",
   "services": [
     [
       "Building work",
@@ -70,7 +31,7 @@
     ],
     [
       "Plastering",
-      "New walls and ceilings, or old ones made smooth.",
+      "Cracks and patches filled, old walls made smooth.",
       "plaster",
       [
         "Good to do before you decorate"
@@ -86,7 +47,7 @@
     ],
     [
       "Roofing",
-      "Leaks, slipped tiles and tired roofs.",
+      "Leaks, slipped slates and tired roofs.",
       "roof",
       [
         "Then the ceiling underneath"
@@ -101,33 +62,14 @@
       ]
     ]
   ],
-  "explain": {
-    "title": "One leak, three trades",
-    "text": "Here's why it helps to have them all in one place.",
-    "items": [
-      [
-        "The roof lets water in",
-        "So you need a roofer."
-      ],
-      [
-        "The ceiling comes down",
-        "Now you need a plasterer."
-      ],
-      [
-        "The stain won't paint over",
-        "And a decorator. Or you could ring one number for the lot."
-      ]
-    ]
-  },
-  "advice": "Not sure which trade it is? Ring anyway.",
   "topics": [
-    "Building work",
+    "Several jobs",
+    "Building",
     "Carpentry",
     "Plastering",
     "Tiling",
     "Roofing",
-    "Painting",
-    "Several of these"
+    "Painting"
   ],
   "form_hint": "What needs doing?",
   "ask_title": "Tell Norman what needs doing",
@@ -137,71 +79,55 @@
     "Hampshire"
   ],
   "area_note": "Based in Southampton.",
-  "links": {
-    "#work": "The trades"
-  },
   "mobile": false,
   "company_number": "06234514",
   "photos": {
     "hero": {
-      "file": "u-v13x0qU4afA.jpg",
-      "alt": "A sunlit joiner's workshop with tools on the benches"
+      "file": "u-v-wkJZ4Dbac.jpg",
+      "alt": "Brick terraced houses with a climber over the doors",
+      "sizes": "(max-width:60rem) 240vw, 104vw"
     },
-    "build": {
-      "file": "u-i6V6diaf71A.jpg",
-      "alt": "Hands laying a block onto fresh mortar"
-    },
-    "wood": {
-      "file": "u-HVjcYmo40nQ.jpg",
-      "alt": "A new wooden floor in an empty white room"
+    "roof": {
+      "file": "u-OnwxQNEbPco.jpg",
+      "alt": "Two roofers passing tiles on a half-finished roof",
+      "sizes": "100vw"
     },
     "plaster": {
       "file": "u-Re1O5byZ8bY.jpg",
-      "alt": "Hands spreading plaster with a wide knife"
+      "alt": "Hands spreading plaster with a wide knife",
+      "sizes": "(min-width:60rem) 50vw, 100vw"
     },
     "tiles": {
-      "file": "u-a5t48en12Ek.jpg",
-      "alt": "A dark tiled bathroom with a glass shower"
+      "file": "u-Ks7telPjAGk.jpg",
+      "alt": "A tiled bathroom with a glass shower",
+      "sizes": "(min-width:60rem) 50vw, 100vw"
     },
-    "roof": {
-      "file": "u-sKiCvM6sPtU.jpg",
-      "alt": "Two roofers working on a slate roof"
+    "block": {
+      "file": "u-i6V6diaf71A.jpg",
+      "alt": "Hands laying a block onto fresh mortar",
+      "sizes": "(min-width:60rem) 50vw, 100vw"
+    },
+    "floor": {
+      "file": "u-HVjcYmo40nQ.jpg",
+      "alt": "A new wooden floor in an empty white room",
+      "sizes": "(min-width:60rem) 50vw, 100vw"
     },
     "paint": {
-      "file": "u-Cl-OpYWFFm0.jpg",
-      "alt": "A roller putting blue paint on a white wall"
+      "file": "u-rMVjOX8nm2U.jpg",
+      "alt": "A roller covering a bare wall",
+      "sizes": "100vw"
     },
-    "explain": {
-      "file": "u-SIsnZPHUzbM.jpg",
-      "alt": "An old copper downpipe on a stone wall"
+    "build": {
+      "file": "u-hQYGBi01P74.jpg",
+      "alt": "",
+      "sizes": "100vw"
     },
     "street": {
       "file": "u-bBdA8WKhPBY.jpg",
-      "alt": "A street of red-brick terraced houses"
+      "alt": "A street of red-brick terraced houses",
+      "sizes": "100vw"
     }
   },
-  "faqs": [
-    [
-      "Can you do several jobs at once?",
-      "Yes, that's the point of having six trades. Send us the whole list."
-    ],
-    [
-      "Do I need to know which trade to ask for?",
-      "No. Tell us what's wrong and we'll work it out."
-    ],
-    [
-      "Should I plaster before I paint?",
-      "If the walls are rough or cracked, yes. New plaster needs to dry before it's painted."
-    ],
-    [
-      "Can you match my old tiles?",
-      "Sometimes. Keep a broken piece, as it makes it easier to match."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
     "score": "4.70",
     "count": 38,
@@ -210,38 +136,25 @@
     "short": "Buy With Confidence",
     "quotes": []
   },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.70 out of 5",
-      "From 38 reviews"
-    ],
-    [
-      "Six trades",
-      "From one firm"
-    ],
-    [
-      "Southampton",
-      "Based in SO18"
-    ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Southampton, Hampshire"
-  ],
   "about": {
-    "title": "A Southampton firm",
+    "title": "One Southampton firm for the lot",
     "text": [
-      "N T Building & Maintenance is based at Cobden Crescent in Southampton.",
-      "We cover six trades, so a job that starts with the roof and ends with a paintbrush stays with the same people."
+      "A leak starts on the roof and finishes with a paintbrush. We cover every trade in between, so you don’t have to go and find three.",
+      "Trading Standards approves us through its Buy With Confidence scheme. The reviews there come from customers."
     ],
     "facts": [
-      "4.70 from 38 Trading Standards reviews",
-      "Building, carpentry and plastering",
-      "Tiling, roofing and painting"
+      [
+        "Outside",
+        "Roofing, building and painting"
+      ],
+      [
+        "Inside",
+        "Plastering, tiling and carpentry"
+      ],
+      [
+        "Southampton",
+        "And around Hampshire"
+      ]
     ]
   },
   "claims": [
@@ -254,5 +167,25 @@
       "source": "https://find-and-update.company-information.service.gov.uk/company/06234514"
     }
   ],
-  "built_at": "2026-12-22T02:50:18"
+  "built_at": "2026-12-22T15:12:37",
+  "intro_phone": "A builder, roofer, plasterer and more, around Southampton. Tick what needs doing, then ring Norman.",
+  "summary": "Building, carpentry, plastering, tiling, roofing and painting around Southampton.",
+  "call_questions": [
+    [
+      "Do I need three firms for three trades?",
+      "Not here. Ask for each job on its own line, so you can see what each one costs."
+    ],
+    [
+      "Is it too small a job?",
+      "Ask. Put it on the list with the others."
+    ],
+    [
+      "Should I plaster before I paint?",
+      "If the wall’s rough or cracked, yes. New plaster has to dry before the paint goes on."
+    ],
+    [
+      "Are you checked by anyone?",
+      "Yes. Trading Standards approves us through its Buy With Confidence scheme."
+    ]
+  ]
 }

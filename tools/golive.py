@@ -42,7 +42,8 @@ def convert(f, page, domain, practice, code):
     base = re.sub(r"/\* Preview badge.*?(?=@media \(min-width:48em\))", "", shared, flags=re.S)
     base = re.sub(r"\n  \.(?:badge|card)\{[^}]*\}", "", base)
     page = MARK.sub("", page)
-    page = swap(page, badge(f) + "\n", "", "preview badge")
+    for part in badge(f).split("\n", 1):  # the button and its card can sit in different places
+        page = swap(page, part, "", "preview badge")
     page = swap(page, shared, base, "copy of base.css").replace("../../assets/", "assets/")
     page = page.replace(f"https://samsitepitch.co.uk/demo/{f['slug']}/", url)
     if not practice:
