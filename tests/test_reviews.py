@@ -16,8 +16,8 @@ class Reviews(unittest.TestCase):
         self.assertEqual(from_facts({"reviews": None}), "")
 
     def test_count_is_never_rounded_up(self):
-        for count, words in ((251, "Over 250 "), (250, "Over 200 "), (32, "Over 30 "), (30, "Over 20 "), (12, "12 ")):
-            self.assertTrue(heading(count, "Which?").startswith(words), count)
+        for count, words in ((251, "Over 250+ "), (250, "Over 200+ "), (32, "Over 30+ "), (30, "Over 20+ "), (12, "12 ")):
+            self.assertTrue(heading(count, "Which?").replace("<b>", "").replace("</b>", "").startswith(words), count)
         self.assertEqual(heading(6, "Which?"), "What our customers say")
 
     def test_google_only_when_it_is_google(self):
@@ -32,7 +32,16 @@ class Reviews(unittest.TestCase):
 
     def test_quote_from_own_website_says_so(self):
         page = from_facts(facts([["Good job.", "Julie H, flat garage roof. From Thomas Roofing's website."]]))
-        self.assertIn("flat garage roof, from their website", page)
+        self.assertIn("Flat garage roof, from their website", page)
+
+    def test_overall_rating_is_the_sources_own(self):
+        f = facts([["Good job.", "Peter"]])
+        self.assertNotIn('class="rv-avg"', from_facts(f))
+        f["reviews"]["score"] = "4.9"
+        self.assertIn('style="width:98.0%"', from_facts(f))
+
+    def test_real_reviewers_never_get_a_stock_face(self):
+        self.assertNotIn("<img", from_facts(facts([["Good job.", "Peter"]])))
 
     def test_words_are_escaped(self):
         self.assertNotIn("<script>x", section([{"text": "<script>x</script>", "name": "A"}], "Which?", scripts=False))
