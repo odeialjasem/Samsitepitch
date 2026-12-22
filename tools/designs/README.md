@@ -22,6 +22,7 @@ Each design is `<name>.py` (with `META` and `render(facts)`) plus `<name>.css`. 
 | evening | **Full.** A winter evening told by the clock, from frost to firelight (stoves, sweeps, heating). Live example: `example-stoves` | frost / night / ember | Rokkitt + Asap |
 | tendays | **Full.** The job on a tappable calendar, with what you'll be without each day (bathrooms, kitchens). Live example: `example-bathroom` | white / mint / navy / cobalt | Epilogue + Gantari |
 | setts | **Full.** Tap a paving pattern and the blocks lay themselves (driveways) | moss / buff | see `setts.py` |
+| scene | **Full.** The first screen is one photo that changes as you tap; customer comments come straight after it; the number floats in a soft white glow (any single trade) | the photo's own colours / one accent / smoke glass | Hanken Grotesk, or Schibsted Grotesk + Public Sans |
 | layers | **Full.** Click the drain cover and go down through the drive; each layer has a question to ask any firm (driveways, drains, groundwork) | hedge green / block red / smoke glass | Schibsted Grotesk + Public Sans |
 | joblist | **Full.** Tap what's wrong with the house and it keeps the list and writes what to say (firms with several trades) | slate / brick / smoke glass | Hanken Grotesk |
 

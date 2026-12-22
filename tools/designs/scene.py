@@ -14,11 +14,11 @@ For any single trade. Extra facts: summary, about.facts as [[bold, text]] and sc
 import json
 from html import escape as e
 
-from designs import pages
+from designs import pages, reviews
 from designs.parts import photo
 
 META = {"palette": "the photo's own colours / one accent from it / smoke glass", "fonts": "Hanken Grotesk, or Schibsted Grotesk + Public Sans",
-        "sections": ["full-screen photo that changes as you tap", "the work in photos", "one big fact", "who they are", "reviews button", "how a call might go", "quote form"]}
+        "sections": ["full-screen photo that changes as you tap", "customer comments", "the work in photos", "one big fact", "who they are", "how a call might go", "quote form"]}
 FONTS = {"hanken": ("family=Hanken+Grotesk:wght@300;400;600;700", '"Hanken Grotesk"', '"Hanken Grotesk"'),
          "schibsted": ("family=Public+Sans:wght@300;400;600;700&family=Schibsted+Grotesk:wght@600;700;800", '"Schibsted Grotesk"', '"Public Sans"')}
 
@@ -53,6 +53,16 @@ def work(f, w, order):
     return f'<section class="work in {order}" id="work"><div class="lead"><h2>{e(w["title"])}</h2><p>{e(w["lead"])}</p></div><div class="mos">{"".join(out)}</div></section>'
 
 
+def said_by(f):
+    """Real comments, straight after the first screen. None published: the source's real score, and where to read more."""
+    r = f["reviews"]
+    if r.get("quotes"):
+        return reviews.from_facts(f, expand=False)
+    stars = f'<span class="rv-all" aria-hidden="true"><span>{reviews.STAR * 5}</span><span class="rv-on" style="width:{float(r["score"]) * 20:.1f}%">{reviews.STAR * 5}</span></span>'
+    return (f'<section class="none" id="reviews"><style>{reviews.CSS}</style><h2>What customers gave us</h2><b>{e(r["score"])}</b>{stars}'
+            f'<p>out of 5, from {r["count"]} reviews on {e(r["source"])}</p><a href="{e(r["url"])}" rel="nofollow">See them on {e(r["short"])}</a></section>')
+
+
 def render(f):
     s = f["scene"]
     query, head, body = FONTS[s["fonts"]]
@@ -63,7 +73,7 @@ def render(f):
     plain = "".join(f"<p><b>{e(a)}</b> {e(b)}</p>" for a, b in k["more"])
     return pages.page(f, "scene", query, {
         "look": s["look"], "ask_text": e(f["ask_text"]), "vars": f'--brand:{s["accent"]};--head:{head};--text:{body}', "shots": shots(f, s["tool"]), "tool": tool_html(f, s["tool"]),
-        "score": f'<a class="score" href="{e(r["url"])}" rel="nofollow"><b>{e(r["score"])}</b><span>from {r["count"]} reviews<br>on {e(r["short"])}</span></a>',
-        "work": work(f, s["work"], s["order"]), "moment": f'<section class="moment">{photo(f, m[0])}<p class="in"><b>{e(m[1])}</b><span>{e(m[2])}</span></p></section>',
+        "score": f'<a class="score" href="#reviews"><b>{e(r["score"])}</b><span>from {r["count"]} reviews on {e(r["short"])}<br><u>{"Read what customers say" if f["reviews"].get("quotes") else "See the reviews"}</u></span></a>',
+        "reviews": said_by(f), "work": work(f, s["work"], s["order"]), "moment": f'<section class="moment">{photo(f, m[0])}<p class="in"><b>{e(m[1])}</b><span>{e(m[2])}</span></p></section>',
         "talk": f'<section class="talk in" id="ask">{photo(f, k["photo"])}<div><h2>{e(k["title"])}</h2><p class="sub">{e(k["lead"])}</p></div><div><div class="chat" aria-live="polite">{said}</div><div class="more">{more}</div><noscript><style>.more{{display:none}}</style>{plain}</noscript></div></section>',
         "endphoto": photo(f, "end")})
