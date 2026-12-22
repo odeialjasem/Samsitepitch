@@ -13,7 +13,7 @@ API = os.environ.get("BLOG_API", "https://api.babylovegrowth.ai/api/integrations
 SITE = "https://samsitepitch.co.uk"
 AGENT = "samsitepitch-blog/1.0"
 GAP = float(os.environ.get("BLOG_GAP", "2.1"))  # seconds between calls: the limit is 30 a minute
-SLUG = re.compile(r"(?!index$)[a-z0-9][a-z0-9_-]{0,150}")
+SLUG = re.compile(r"(?!index$)[A-Za-z0-9][A-Za-z0-9_-]{0,240}")  # it becomes a file name, so nothing else is let in
 e = lambda s: html.escape(str(s or ""), quote=True)
 last = 0.0
 
@@ -201,7 +201,10 @@ def write(path, text):
 def sync(key):
     blog, state = ROOT / "blog", ROOT / "tools/blog-state.json"
     old = json.loads(state.read_text()) if state.exists() else {}
-    listed = [a for a in every_article(key) if SLUG.fullmatch(a.get("slug") or "")]
+    everything = every_article(key)
+    listed = [a for a in everything if SLUG.fullmatch(a.get("slug") or "")]
+    if len(listed) < len(everything):
+        print(f"{len(everything) - len(listed)} left out: their web address has characters we don't allow")
     if old and not listed:
         sys.exit("The list came back empty but we have articles. Nothing changed: check the API.")
     new, failed = {}, 0
@@ -211,8 +214,9 @@ def sync(key):
             new[slug] = old[slug]
             continue
         try:
-            write(f, article_page(api(f"/v1/articles/by-slug/{slug}", key)))
-            new[slug] = a["updated_at"]
+            full = api(f"/v1/articles/by-slug/{slug}", key)
+            write(f, article_page(full))
+            new[slug] = full["updated_at"]  # they can serve an old copy for 10 minutes, so this may be older than the list says
         except Exception as err:
             failed += 1
             print(f"{slug}: kept as it was ({type(err).__name__})")

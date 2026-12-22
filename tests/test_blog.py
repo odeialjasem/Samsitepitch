@@ -53,6 +53,17 @@ class Blog(unittest.TestCase):
         blog.sync("k")
         self.assertEqual([c for c in self.calls if "by-slug" in c], ["/v1/articles/by-slug/two"])
 
+    def test_a_stale_copy_is_fetched_again(self):
+        self.arts = [art("one")]
+        blog.sync("k")
+        stale, real = self.arts[0], blog.api
+        self.arts = [art("one", updated="2026-12-22T09:00:00.000Z", content_html="<h1>One</h1><p>New words</p>")]
+        with patch.object(blog, "api", lambda p, k: stale if "by-slug" in p else real(p, k)):
+            blog.sync("k")
+        self.assertNotIn("New words", self.read("blog/one.html"))
+        blog.sync("k")
+        self.assertIn("New words", self.read("blog/one.html"))
+
     def test_failures_keep_the_last_good_copy(self):
         self.arts = [art("one"), art("two")]
         blog.sync("k")
