@@ -128,8 +128,8 @@ def page(f, design, fonts, links, hero, sections):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>{e(f['name'])} | {e(f['trade'])} in {e(f['base'])}</title>
-<meta name="description" content="{e(f['headline'])} {e(f['intro'])}">
+<title>{'Example website for a builder, by Sam Site Pitch' if f.get('example') else e(f['name']) + ' | ' + e(f['trade']) + ' in ' + e(f['base'])}</title>
+<meta name="description" content="{'A made-up firm, so you can click round a whole site. ' if f.get('example') else ''}{e(f['headline'])} {e(f['intro'])}">
 {fonts_head(fonts)}<style>
 {css(design)}{recolour(f)}</style>
 </head>
@@ -145,7 +145,7 @@ def page(f, design, fonts, links, hero, sections):
   <div><p class="logo">{e(f['name'])}</p>{where}</div>
   <nav aria-label="Footer">{"".join(f'<a href="{h}">{e(t)}</a>' for h, t in links)}</nav>
   <div><a href="tel:{f['phone']}">{shown}</a>{mail}</div>
-  <p class="small">{e(f['legal_name'])}, company {e(f['company_number'])}.<br>{footer_note(f)} {STOCK_NOTE}</p>
+  <p class="small">{e(f['legal_name'])}{', company ' + e(f['company_number']) if f.get('company_number') else ''}.<br>{footer_note(f)} {STOCK_NOTE}</p>
 </div></footer>
 {callbar(f, second)}
 {badge(f)}

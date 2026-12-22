@@ -88,6 +88,19 @@ PROBE = """(w) => {
 }"""
 
 
+# Opens the phone menu: its links must sit on a solid background and all be reachable.
+MENU = """() => {
+  const d = document.querySelector('details.menu'), nav = d && d.querySelector('nav'), out = [];
+  if (!d || !d.getClientRects().length) return out;
+  d.open = true;
+  const bg = getComputedStyle(nav).backgroundColor, bar = document.querySelector('.callbar').getBoundingClientRect(), n = nav.getBoundingClientRect();
+  if (bg === 'transparent' || /, 0\\)$/.test(bg)) out.push('open menu is see-through');
+  if (bar.height && n.bottom > bar.top + 1) out.push('open menu runs behind the call bar');
+  d.open = false;
+  return out;
+}"""
+
+
 def run(slugs, shots=None):
     failed, weights, results = 0, {}, {}
     with sync_playwright() as p:
@@ -110,6 +123,8 @@ def run(slugs, shots=None):
                         errors.append("has ld+json schema on a preview")
                 pg.wait_for_timeout(600)
                 found = pg.evaluate(PROBE, w) + errors
+                if w < 1024:
+                    found += pg.evaluate(MENU)
                 if w == 390:
                     kb = sum(size(r) for r in loaded if not any(h in r.url for h in NOT_COUNTED)) / 1024
                     if kb > BUDGET_KB:

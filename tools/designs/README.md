@@ -17,6 +17,7 @@ Each design is `<name>.py` (with `META` and `render(facts)`) plus `<name>.css`. 
 | swatch | **Full.** A living room whose wall changes colour when you tap a paint; the page follows (decorators) | the wall colour / dust-sheet white | Young Serif + Figtree |
 | plan | **Full.** A floor plan: tap the room you want to change (builders, joiners) | tracing blue / red pencil | see `plan.py` |
 | cores | **Full.** Tick the jobs you want and it writes the text message. `cable: false` hides the cable stripes for other trades (electricians, carpenters) | cable colours / chalk | see `cores.py` |
+| stages | **Full.** One job told in full-screen photos that stack as you scroll, then a price table (builders, extensions, lofts, kitchens). Live example: `example-extension` | plaster pink / petrol | Literata + Instrument Sans |
 | setts | **Full.** Tap a paving pattern and the blocks lay themselves (driveways) | moss / buff | see `setts.py` |
 
 **Variety rule:** `build.py` won't use a design that appears in the last N built demos, where N = min(3, number of designs - 1). Add designs to make the rule stricter. Before adding one, run it through `.claude/skills/demo-site/checklist.md` in the workspace.

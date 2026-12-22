@@ -39,7 +39,7 @@ def schema(f, url):
 def convert(f, page, domain, practice, code):
     url = f"https://{domain}/"
     shared = (ROOT / "assets" / "base.css").read_text()
-    base = re.sub(r"/\* Preview badge.*?(?=@media \(min-width:768px\))", "", shared, flags=re.S)
+    base = re.sub(r"/\* Preview badge.*?(?=@media \(min-width:48em\))", "", shared, flags=re.S)
     base = re.sub(r"\n  \.(?:badge|card)\{[^}]*\}", "", base)
     page = MARK.sub("", page)
     page = swap(page, badge(f) + "\n", "", "preview badge")
@@ -72,6 +72,8 @@ def main():
     f = json.loads((demo / "facts.json").read_text())
     if not f.get("design"):
         sys.exit("this is an older hand-made demo. Rebuild it with a design first (see tools/designs/README.md).")
+    if f.get("example"):
+        sys.exit("this is a made-up firm, not a client.")
     problems = check(demo / "facts.json")[0]
     if not a.practice:
         problems += [f'facts.json needs "{k}"' for k in NEEDED if not f.get(k)]

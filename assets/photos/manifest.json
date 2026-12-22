@@ -826,7 +826,8 @@
       "thomas-roofing-ltd",
       "avon-door-and-lock-company-ltd",
       "hartshill-pvcu-ltd",
-      "ashton-roofing-and-building-construction-ltd"
+      "ashton-roofing-and-building-construction-ltd",
+      "example-extension"
     ]
   },
   {
@@ -843,7 +844,8 @@
       "thomas-roofing-ltd",
       "caldy-construction-ltd",
       "need-a-joiner-ltd",
-      "ace-plumbing-and-heating"
+      "ace-plumbing-and-heating",
+      "example-extension"
     ]
   },
   {
@@ -915,7 +917,8 @@
       "thomas-roofing-ltd",
       "andrew-park-and-sons-ltd",
       "l-goodes-roofing-ltd",
-      "ashton-roofing-and-building-construction-ltd"
+      "ashton-roofing-and-building-construction-ltd",
+      "example-extension"
     ]
   },
   {
@@ -1003,7 +1006,8 @@
       "icknield-home-improvements-ltd",
       "caldy-construction-ltd",
       "mark-robbins-improvements-ltd",
-      "doors-and-windows-limited"
+      "doors-and-windows-limited",
+      "example-extension"
     ]
   },
   {
@@ -1018,7 +1022,8 @@
     "credit": "David Walker | Walker Design Co.",
     "used_in": [
       "neil-billington-upvc-ltd",
-      "errington-locksmiths-and-security-ltd"
+      "errington-locksmiths-and-security-ltd",
+      "example-extension"
     ]
   },
   {
@@ -1037,7 +1042,8 @@
       "m-a-w-electrical-ltd",
       "need-a-joiner-ltd",
       "bolton-plumbing-and-heating-ltd",
-      "brampton-electrical-services-ltd"
+      "brampton-electrical-services-ltd",
+      "example-extension"
     ]
   },
   {
@@ -1410,7 +1416,8 @@
     "used_in": [
       "n-t-building-and-maintenance-limited",
       "caldy-construction-ltd",
-      "andrew-park-and-sons-ltd"
+      "andrew-park-and-sons-ltd",
+      "example-extension"
     ]
   },
   {
@@ -1427,7 +1434,8 @@
     "used_in": [
       "michael-hall-carpentry-services-ltd",
       "n-t-building-and-maintenance-limited",
-      "need-a-joiner-ltd"
+      "need-a-joiner-ltd",
+      "example-extension"
     ]
   },
   {
@@ -1460,7 +1468,8 @@
       "michael-hall-carpentry-services-ltd",
       "n-t-building-and-maintenance-limited",
       "need-a-joiner-ltd",
-      "crown-carpentry-ltd"
+      "crown-carpentry-ltd",
+      "example-extension"
     ]
   },
   {
@@ -1507,7 +1516,8 @@
     "used_in": [
       "n-t-building-and-maintenance-limited",
       "icknield-home-improvements-ltd",
-      "caldy-construction-ltd"
+      "caldy-construction-ltd",
+      "example-extension"
     ]
   },
   {
@@ -1963,7 +1973,9 @@
     "licence": "Unsplash License",
     "unsplash_id": "c318EdSUtK4",
     "credit": "Murat Demircan",
-    "used_in": []
+    "used_in": [
+      "example-extension"
+    ]
   },
   {
     "file": "u-efVBT6n2_yc.jpg",
@@ -2215,7 +2227,8 @@
     "used_in": [
       "hartshill-pvcu-ltd",
       "brampton-electrical-services-ltd",
-      "ace-line-paving-ltd"
+      "ace-line-paving-ltd",
+      "example-extension"
     ]
   }
 ]

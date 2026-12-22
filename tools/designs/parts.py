@@ -9,16 +9,19 @@ def callbar(f, second):
 
 
 def badge(f):
-    subject = quote("Website for " + f["name"])
+    subject = quote("A website for my business" if f.get("example") else "Website for " + f["name"])
+    words = "This is an example. The firm is made up. Want one like it for yours?" if f.get("example") else f"This is a preview Sam made for {e(f['name'])}. Like it? Get in touch."
     return f"""<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
 <div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
-  <p>This is a preview Sam made for {e(f['name'])}. Like it? Get in touch.</p>
+  <p>{words}</p>
   <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject={subject}">Email Sam</a><button type="button">Close</button></div>
 </div>
 <script src="../../assets/badge.js" defer></script>"""
 
 
 def footer_note(f):
+    if f.get("example"):
+        return 'An example made by Sam Site Pitch, for a firm that doesn\'t exist. Not the official website of anyone. <a href="../../">See who Sam is</a>. <a href="../../#privacy">Privacy</a>.'
     return (f"Preview made by Sam Site Pitch. Not the official website of {e(f['legal_name'])}. "
             '<a href="../../#privacy">Privacy, and how to have this taken down</a>.')
 

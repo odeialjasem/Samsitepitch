@@ -11,7 +11,7 @@ class GoLive(unittest.TestCase):
         done = set()
         for path in sorted(ROOT.glob("demo/*/facts.json")):
             f = json.loads(path.read_text())
-            if f["design"] in done:
+            if f["design"] in done or f.get("example"):
                 continue
             done.add(f["design"])
             with self.subTest(design=f["design"]):

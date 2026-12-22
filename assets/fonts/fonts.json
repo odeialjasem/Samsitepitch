@@ -208,5 +208,19 @@
    "",
    "hanken-grotesk-400-800.woff2"
   ]
+ ],
+ "family=Literata:wght@600&family=Instrument+Sans:wght@400;600;700": [
+  [
+   "Instrument Sans",
+   "400 700",
+   "100%",
+   "instrument-sans-400-700.woff2"
+  ],
+  [
+   "Literata",
+   "600",
+   "",
+   "literata-600.woff2"
+  ]
  ]
 }

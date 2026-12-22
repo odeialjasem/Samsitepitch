@@ -1,0 +1,244 @@
+{
+  "slug": "example-extension",
+  "design": "stages",
+  "name": "Marlow & Pike",
+  "legal_name": "Marlow & Pike, a made-up firm",
+  "first_name": "us",
+  "trade": "Builders",
+  "phone": "01632960186",
+  "phone_display": "01632 960 186",
+  "mobile": false,
+  "email": "hello@example.com",
+  "base": "Anytown",
+  "topline": [
+    "An example. This firm is made up.",
+    "Extensions, lofts and kitchens"
+  ],
+  "headline": "From bare blocks to Sunday lunch.",
+  "intro": "See what an extension is really like to live through, one stage at a time. Then ring us about yours.",
+  "story_title": "One extension, start to finish",
+  "stages": [
+    [
+      "blocks",
+      "First, a lot of mud.",
+      "The digger's gone and the walls are going up. Your garden's a mess for now.",
+      "58% 50%"
+    ],
+    [
+      "roof",
+      "Then it stops raining on it.",
+      "Roof on, windows in. From here the weather can't hold things up much.",
+      "52% 50%"
+    ],
+    [
+      "plaster",
+      "The dusty week.",
+      "Plaster goes on wet and dries slowly. Shut the doors and keep the good coats upstairs.",
+      "26% 50%"
+    ],
+    [
+      "floor",
+      "It's a room.",
+      "Floor down, walls ready to paint. This is when people start moving chairs about.",
+      "16% 50%"
+    ],
+    [
+      "kitchen",
+      "Your turn to cook.",
+      "Lights over the island, room for everyone, and nobody eating off their knees.",
+      "70% 50%"
+    ]
+  ],
+  "ledger": {
+    "title": "What the price should cover",
+    "text": "Ask any builder for these lines in writing. It makes two quotes easy to compare.",
+    "rows": [
+      [
+        "Digging and foundations",
+        "In the price",
+        "The ground can surprise you, so ask what happens if it does."
+      ],
+      [
+        "Walls, roof and windows",
+        "In the price",
+        "Ask which bricks and tiles, and who chooses them."
+      ],
+      [
+        "Electrics and plumbing",
+        "In the price",
+        "Count your sockets now. Nobody ever has too many."
+      ],
+      [
+        "Plaster and paint",
+        "Ask",
+        "Some firms stop at bare plaster."
+      ],
+      [
+        "Kitchen units",
+        "You choose",
+        "Often bought separately, so agree who orders and who fits."
+      ],
+      [
+        "Skip and clearing up",
+        "In the price",
+        "It should say so on the quote."
+      ]
+    ]
+  },
+  "work_title": "Bigger, brighter, or both",
+  "work_text": "The jobs people ring a builder like this about.",
+  "services": [
+    [
+      "Out the back",
+      "A kitchen you can all fit in, with glass doors so the garden does half the work.",
+      "garden",
+      [
+        "Kitchen and dining extensions",
+        "Knocking through"
+      ]
+    ],
+    [
+      "Up in the roof",
+      "The space is already there. It needs a floor, a stair and a window.",
+      "loft",
+      [
+        "Loft rooms",
+        "Roof windows"
+      ]
+    ],
+    [
+      "The kitchen itself",
+      "New layout, new worktops, and sockets where you actually stand.",
+      "units",
+      [
+        "Design and fitting",
+        "Plumbing and electrics"
+      ]
+    ],
+    [
+      "The garage",
+      "It's full of paint tins. It could be an office by spring.",
+      "garage",
+      [
+        "Garage conversions",
+        "Insulation and heating"
+      ]
+    ]
+  ],
+  "explain": {
+    "title": "Before you ring",
+    "text": "No drawings needed. These three things are enough for a first chat.",
+    "items": [
+      [
+        "Pace it out",
+        "Walk the length and width in the garden. Rough is fine."
+      ],
+      [
+        "Say what's wrong now",
+        "Too dark, too small, no room for the table. That helps more than a list of materials."
+      ],
+      [
+        "Check the rules",
+        "Many smaller extensions don't need planning permission, but almost all need Building Regulations approval. The Planning Portal explains both."
+      ]
+    ]
+  },
+  "advice": "Tap one to see the answer.",
+  "faqs": [
+    [
+      "Can we stay in the house while it's built?",
+      "Usually, yes. The hardest part is the week the old wall comes out, so plan a few takeaways."
+    ],
+    [
+      "Do I need planning permission?",
+      "Not always. Many single-storey extensions count as permitted development, but there are limits. Check the Planning Portal or ask your council."
+    ],
+    [
+      "Do I need an architect?",
+      "For a simple extension you may only need a drawing for Building Control. Bigger changes are worth an architect."
+    ],
+    [
+      "What do you need from me first?",
+      "A rough size and a photo of the back of the house."
+    ],
+    [
+      "Is this a real firm?",
+      "No. Sam Site Pitch made this page to show what a builder's website could look like."
+    ]
+  ],
+  "ask_title": "Got a wall you'd like gone?",
+  "ask_text": "On a real site, this is where people would ring you.",
+  "topics": [
+    "Extension",
+    "Loft room",
+    "Kitchen",
+    "Garage conversion",
+    "Something else"
+  ],
+  "form_hint": "What would you change?",
+  "areas": [
+    "Anytown",
+    "The next town",
+    "The one after that"
+  ],
+  "area_note": "A real firm's towns would go here.",
+  "photos": {
+    "hero": {
+      "file": "u-Hw67HuisCtU.jpg",
+      "alt": "A red-brick house with white windows"
+    },
+    "blocks": {
+      "file": "u-i6V6diaf71A.jpg",
+      "alt": "Hands laying a block onto fresh mortar"
+    },
+    "roof": {
+      "file": "u-sKiCvM6sPtU.jpg",
+      "alt": "Two roofers working on a tiled roof"
+    },
+    "plaster": {
+      "file": "u-Re1O5byZ8bY.jpg",
+      "alt": "Hands loading plaster onto a wide knife"
+    },
+    "floor": {
+      "file": "u-HVjcYmo40nQ.jpg",
+      "alt": "A new wooden floor in an empty white room"
+    },
+    "kitchen": {
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A white kitchen with copper lights over a long island"
+    },
+    "garden": {
+      "file": "u-NwW0XgGjDks.jpg",
+      "alt": "Wide glass doors opening onto a garden"
+    },
+    "loft": {
+      "file": "u-wEcXRsOd0HE.jpg",
+      "alt": "Someone sitting in the window of a bright loft room"
+    },
+    "units": {
+      "file": "u-c318EdSUtK4.jpg",
+      "alt": "Glass pendant lights over a kitchen island"
+    },
+    "garage": {
+      "file": "u-nTzln3Hf4Fw.jpg",
+      "alt": "A garage with a wide timber door"
+    },
+    "explain": {
+      "file": "u-v13x0qU4afA.jpg",
+      "alt": "A sunlit workshop with tools on the benches"
+    },
+    "street": {
+      "file": "u-v-wkJZ4Dbac.jpg",
+      "alt": "Brick terraced houses with a climber over the doors"
+    }
+  },
+  "reviews": null,
+  "claims": [
+    {
+      "text": "General advice on planning permission and building regulations for extensions",
+      "source": "https://www.planningportal.co.uk/permission/common-projects/extensions/"
+    }
+  ],
+  "built_at": "2026-12-22T08:02:37",
+  "example": true
+}

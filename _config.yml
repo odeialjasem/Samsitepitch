@@ -30,6 +30,7 @@ exclude:
   - "demo/doors-and-windows-limited/facts.json"
   - "demo/dorking-paving-and-landscapes-ltd/facts.json"
   - "demo/errington-locksmiths-and-security-ltd/facts.json"
+  - "demo/example-extension/facts.json"
   - "demo/genies-plumbing-and-heating-experts-limited/facts.json"
   - "demo/grays-plumbing-services-limited/facts.json"
   - "demo/hartshill-pvcu-ltd/facts.json"
