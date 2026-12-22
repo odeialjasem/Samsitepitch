@@ -125,8 +125,8 @@
       "alt": "The edge of a roof with a dark gutter"
     },
     "street": {
-      "file": "u-Hw67HuisCtU.jpg",
-      "alt": "A red-brick house with white windows"
+      "file": "u-tRsxrYxvrG0.jpg",
+      "alt": "A terrace of houses painted in different colours"
     }
   },
   "faqs": [
@@ -207,7 +207,7 @@
       "source": "https://find-and-update.company-information.service.gov.uk/company/01726521"
     }
   ],
-  "built_at": "2026-12-22T02:50:15",
+  "built_at": "2026-12-22T03:03:49",
   "door": "black",
   "colours": {
     "--stone": "#f3eddc"
