@@ -1,15 +1,6 @@
 {
   "slug": "crown-carpentry-ltd",
-  "design": "cores",
-  "cable": false,
-  "colours": {
-    "--brand": "#3a5a40",
-    "--live": "#3b2a1e",
-    "--chalk": "#f1f1ea",
-    "--dark": "#241b14",
-    "--ink": "#241b14",
-    "--focus": "#241b14"
-  },
+  "design": "scene",
   "name": "Crown Carpentry",
   "legal_name": "Crown Carpentry Limited",
   "first_name": "Crown",
@@ -19,195 +10,141 @@
   "mobile": true,
   "email": "benham.crown@gmail.com",
   "base": "Waltham Chase, Hampshire",
-  "headline": "What needs a carpenter?",
-  "intro": "Crown Carpentry works in Waltham Chase and the villages around it. Tick what you need and text it over.",
-  "pick_title": "Tick the jobs",
-  "picks": [
-    "A door that sticks",
-    "New doors",
-    "Skirting",
-    "Shelves or cupboards",
-    "Floors",
-    "Stairs or banister",
-    "Something outside"
-  ],
-  "work_title": "Wood, inside and out",
-  "work_text": "A few of the things people ring a carpenter for.",
+  "headline": "Wood moves. Crown puts it right.",
+  "intro": "A carpenter in Waltham Chase, Hampshire. Tap what’s bothering you.",
   "services": [
     [
-      "Doors",
-      "New ones hung, old ones eased.",
-      "doors",
+      "Gates and outside",
+      "A gate that drags has usually dropped on its hinges.",
+      "hero",
       [
-        "Handles and hinges too"
+        "Send a photo of the hinge side"
       ]
     ],
     [
       "Stairs",
-      "Creaks, loose spindles and new handrails.",
+      "A creak, a loose spindle or a rail that wobbles.",
       "stairs",
       [
-        "Take a photo of the whole staircase"
+        "Count the loose ones before you text"
       ]
     ],
     [
       "Floors and skirting",
-      "New boards, neat edges.",
+      "Best done before you decorate.",
       "floor",
       [
-        "Good to do before you decorate"
+        "Rough room size is enough to start"
       ]
     ],
     [
-      "Shelves and cupboards",
-      "Made to fit the wall you've got.",
-      "shelves",
+      "Doors",
+      "Sticking, scraping, or ready to be changed.",
+      "door",
       [
-        "Alcoves are ideal"
+        "Check if it’s the top, bottom or handle side"
       ]
     ],
     [
-      "Outside",
-      "Gates, sheds and decking.",
-      "outside",
+      "Cupboards and shelves",
+      "Ask about having one made to fit your wall.",
+      null,
       [
-        "Ask what wood would last"
+        "Old walls are rarely straight, so measure in three places"
       ]
     ]
   ],
-  "explain": {
-    "link": "Before you ring",
-    "title": "Three quick things",
-    "text": "They'll save a second visit.",
-    "items": [
-      [
-        "Measure it",
-        "Height, width and depth. Near enough is fine."
-      ],
-      [
-        "Take a photo",
-        "One close up, one from across the room."
-      ],
-      [
-        "Write the whole list",
-        "It's easier to do five small jobs in one go."
-      ]
-    ]
-  },
-  "advice": "Something odd? Text a photo.",
   "topics": [
-    "Doors",
+    "A door or gate",
     "Stairs",
-    "Floors or skirting",
-    "Shelves or cupboards",
-    "Outside",
-    "Several small jobs"
+    "Floor or skirting",
+    "Cupboards",
+    "Several jobs"
   ],
-  "form_hint": "What's on the list?",
-  "ask_title": "Send your list",
-  "ask_text": "Or tick the jobs at the top of the page and text it.",
+  "form_hint": "What’s sticking, creaking or loose?",
+  "ask_title": "Tell Crown what’s wrong",
+  "ask_text": "What it is, which room, and how long it’s been like it.",
   "areas": [
     "Waltham Chase",
     "Hampshire"
   ],
-  "area_note": "Based in Waltham Chase, covering the surrounding areas.",
+  "area_note": "Not sure if you’re close enough? Text your postcode.",
   "company_number": "08653865",
   "photos": {
     "hero": {
-      "file": "u-NbdUuX9p2Kw.jpg",
-      "alt": "A wooden plane on a bench covered in shavings"
-    },
-    "doors": {
-      "file": "u-K2qofQMdr6w.jpg",
-      "alt": "White panelled doors in a newly finished hall"
+      "file": "u-RBsD3Lm887g.jpg",
+      "alt": "Tall timber gates in front of a brick and tile house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "stairs": {
       "file": "u-ukA7CLd-LqE.jpg",
-      "alt": "A carpeted staircase with cream spindles"
+      "alt": "A carpeted staircase with a wooden rail",
+      "sizes": "100vw"
     },
     "floor": {
       "file": "u-HVjcYmo40nQ.jpg",
-      "alt": "A new wooden floor in an empty white room"
+      "alt": "A new wooden floor in an empty white room",
+      "sizes": "100vw"
     },
-    "shelves": {
-      "file": "u-LVMi1lJOp7s.jpg",
-      "alt": "A wall of pale fitted wardrobes"
+    "door": {
+      "file": "u-VdT0JXy630A.jpg",
+      "alt": "An old oak front door between two bow windows",
+      "sizes": "100vw"
     },
-    "outside": {
-      "file": "u-JN8FtdhdSJ8.jpg",
-      "alt": "Stone steps up to a wooden fence among trees"
-    },
-    "explain": {
-      "file": "u-iUisLzp0F7M.jpg",
-      "alt": "Hand tools and drill bits on a wooden bench"
-    },
-    "street": {
+    "moment": {
       "file": "u-Ohac9uCXB8g.jpg",
-      "alt": "Brick cottages with climbing plants"
+      "alt": "Brick cottages with climbing plants on a village lane",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-iUisLzp0F7M.jpg",
+      "alt": "Hand tools and drill bits on a wooden bench",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-4XV2hztTNxE.jpg",
+      "alt": "A village street with a timber-framed house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     }
   },
-  "faqs": [
-    [
-      "Is one door worth ringing about?",
-      "Yes, ask. If there's anything else on your list, send that too."
-    ],
-    [
-      "Can I text a photo?",
-      "Yes, to 07769 665619."
-    ],
-    [
-      "Why's my door sticking?",
-      "Wood swells in damp weather. If it's stuck all year, it probably needs easing or the hinges looked at."
-    ],
-    [
-      "Can you build into an alcove?",
-      "Yes, ask about shelves or a cupboard made to measure."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
-    "score": "4.94",
-    "count": 24,
-    "source": "Buy With Confidence",
-    "url": "https://www.buywithconfidence.gov.uk/profile/crown-carpentry-ltd/8228/",
-    "short": "Buy With Confidence",
-    "quotes": []
-  },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.94 out of 5",
-      "From 24 reviews"
-    ],
-    [
-      "Ring or text",
-      "07769 665619"
-    ],
-    [
-      "Waltham Chase",
-      "And nearby villages"
+    "score": "5.0",
+    "count": 3,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Crown%20Carpentry%20Ltd&query_place_id=ChIJb-Efo2JzdEgRYTVj5ZL1S7Q",
+    "short": "Google",
+    "quotes": [
+      [
+        "First class work from Chris. His attention to detail and workmanship were both perfect .",
+        "Thomas M",
+        5
+      ],
+      [
+        "Chris is an artisan. We are delighted with his work, his professionalism and more.",
+        "Gerard M",
+        5
+      ]
     ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Waltham Chase, Hampshire"
-  ],
+  },
   "about": {
-    "title": "A village carpenter",
+    "title": "A carpenter in Waltham Chase",
     "text": [
-      "Crown Carpentry is based in Waltham Chase and works there and in the villages nearby.",
-      "24 customers have left reviews with Trading Standards. They average 4.94 out of 5."
+      "Crown Carpentry is based in Waltham Chase. In his Google comments, customers call him Chris.",
+      "Trading Standards approves Crown through its Buy With Confidence scheme, where 24 reviews average 4.94 out of 5."
     ],
     "facts": [
-      "4.94 from 24 Trading Standards reviews",
-      "Based in Waltham Chase",
-      "Ring or text the same number"
+      [
+        "Carpentry",
+        "Listed with Trading Standards"
+      ],
+      [
+        "Waltham Chase",
+        "Text your postcode to check the distance"
+      ],
+      [
+        "Ring or text",
+        "The same number does both"
+      ]
     ]
   },
   "claims": [
@@ -218,7 +155,102 @@
     {
       "text": "Active company 08653865",
       "source": "https://find-and-update.company-information.service.gov.uk/company/08653865"
+    },
+    {
+      "text": "Google: 5 from 3 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Crown%20Carpentry%20Ltd&query_place_id=ChIJb-Efo2JzdEgRYTVj5ZL1S7Q"
     }
   ],
-  "built_at": "2026-12-22T03:03:29"
+  "summary": "A carpenter in Waltham Chase, Hampshire, approved by Trading Standards.",
+  "area_title": "Waltham Chase, Hampshire",
+  "scene": {
+    "look": "dark",
+    "accent": "#8A5A3C",
+    "fonts": "schibsted",
+    "order": "pair",
+    "tool": {
+      "title": "What’s bothering you?",
+      "kind": "pick",
+      "options": [
+        [
+          "A gate that drags",
+          "hero",
+          "It’s probably dropped",
+          "Lift the free end. If it moves, look at the hinges before anyone cuts the bottom off."
+        ],
+        [
+          "A door that sticks",
+          "door",
+          "Is it worse in the wet?",
+          "Wood swells in damp weather. If it sticks all year round, it may need easing or rehanging."
+        ],
+        [
+          "Stairs that creak",
+          "stairs",
+          "Find the exact step",
+          "Mark it with tape. Two pieces are rubbing, and it helps to know which."
+        ],
+        [
+          "Gaps in the floor",
+          "floor",
+          "Give it a season",
+          "Boards shrink when the heating’s on. If the gaps stay in summer, get them looked at."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Doors, stairs, floors and gates",
+      "lead": "The jobs people ask carpenters about most. Yours might be something else, so just ask."
+    },
+    "moment": [
+      "moment",
+      "4.94 out of 5",
+      "That’s the average from 24 reviews on Trading Standards’ Buy With Confidence site."
+    ],
+    "talk": {
+      "title": "How a text might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "The back door’s sticking again.",
+          "Top, bottom or the handle side?"
+        ],
+        [
+          "Handle side, near the top.",
+          "Send a photo with it shut. The gap round the edge tells you a lot."
+        ]
+      ],
+      "more": [
+        [
+          "Is one door worth asking about?",
+          "Yes, ask. If there’s anything else on your list, send that too."
+        ],
+        [
+          "What should I measure?",
+          "Height, width and depth. Near enough is fine for a first text."
+        ],
+        [
+          "Can a cupboard fit a wonky wall?",
+          "That’s the reason to have one made. Measure the gap at the top, middle and bottom."
+        ],
+        [
+          "Should I decorate first?",
+          "Wait. New skirting and doors are easier to fit before the painting’s done."
+        ],
+        [
+          "Is Crown checked by anyone?",
+          "Yes. Trading Standards approves the firm through its Buy With Confidence scheme."
+        ]
+      ]
+    },
+    "rating": {
+      "score": "4.94",
+      "count": 24,
+      "source": "Buy With Confidence",
+      "url": "https://www.buywithconfidence.gov.uk/profile/crown-carpentry-ltd/8228/",
+      "short": "Buy With Confidence"
+    }
+  },
+  "built_at": "2026-12-22T21:29:31"
 }

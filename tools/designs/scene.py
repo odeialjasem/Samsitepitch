@@ -73,7 +73,7 @@ def render(f):
     plain = "".join(f"<p><b>{e(a)}</b> {e(b)}</p>" for a, b in k["more"])
     return pages.page(f, "scene", query, {
         "look": s["look"], "ask_text": e(f["ask_text"]), "vars": f'--brand:{s["accent"]};--head:{head};--text:{body}', "shots": shots(f, s["tool"]), "tool": tool_html(f, s["tool"]),
-        "score": f'<a class="score" href="#reviews"><b>{e(r["score"])}</b><span>from {r["count"]} reviews on {e(r["short"])}<br><u>{"Read what customers say" if f["reviews"].get("quotes") else "See the reviews"}</u></span></a>',
+        "score": f'<a class="score" href="#reviews"><b>{e(r["score"])}</b><span>from {r["count"]} reviews on {e(r["short"])}<br><u>{("Read our Google comments" if s.get("rating") else "Read what customers say") if f["reviews"].get("quotes") else "See the reviews"}</u></span></a>',
         "reviews": said_by(f), "work": work(f, s["work"], s["order"]), "moment": f'<section class="moment">{photo(f, m[0])}<p class="in"><b>{e(m[1])}</b><span>{e(m[2])}</span></p></section>',
         "talk": f'<section class="talk in" id="ask">{photo(f, k["photo"])}<div><h2>{e(k["title"])}</h2><p class="sub">{e(k["lead"])}</p></div><div><div class="chat" aria-live="polite">{said}</div><div class="more">{more}</div><noscript><style>.more{{display:none}}</style>{plain}</noscript></div></section>',
         "endphoto": photo(f, "end")})

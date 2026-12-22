@@ -1,41 +1,17 @@
 {
   "slug": "mark-robbins-improvements-ltd",
   "trade": "Windows and doors",
-  "work_title": "Windows, doors and what goes round them",
-  "work_text": "One window that won't shut, or the whole house.",
-  "explain": {
-    "title": "Before you get a quote",
-    "text": "Three things worth doing with a cup of tea.",
-    "items": [
-      [
-        "Count them up",
-        "How many windows and doors, and roughly how big."
-      ],
-      [
-        "Stand by each one",
-        "Draughts, mist between the panes, handles that stick. Write down which."
-      ],
-      [
-        "Check the rules",
-        "In a conservation area or a listed building, ask the council before you change the windows."
-      ]
-    ]
-  },
-  "advice": "Not sure if it needs replacing? Ring and ask.",
   "topics": [
-    "New windows",
-    "New front door",
-    "Patio or bifold doors",
-    "Conservatory",
-    "Repair",
-    "Something else"
+    "A front door",
+    "Windows",
+    "A conservatory",
+    "French or back doors",
+    "More than one"
   ],
-  "form_hint": "How many, and what's wrong with them?",
-  "ask_title": "Ask for a quote",
-  "ask_text": "Rough numbers are fine. We can measure up later.",
-  "colour_note": "Just a taste. Ask which colours you can have.",
-  "reviews_title": "What people say",
-  "design": "frontdoor",
+  "form_hint": "What does it do, or not do?",
+  "ask_title": "Tell us about your door",
+  "ask_text": "Or your windows. Rough sizes are fine for a first chat.",
+  "design": "scene",
   "name": "Mark Robbins Improvements",
   "legal_name": "Mark Robbins Improvements Limited",
   "first_name": "Mark",
@@ -43,151 +19,157 @@
   "phone_display": "01458 445565",
   "email": "mark@markrobbinsltd.co.uk",
   "base": "Street, Somerset",
-  "headline": "Pick your front door before you ring.",
-  "intro": "Mark Robbins fits composite doors, windows and conservatories from a showroom on the High Street in Street.",
+  "headline": "Try the door before you buy it.",
+  "intro": "Front doors, windows and conservatories in Street, Somerset. Try yours now, then ours.",
   "services": [
     [
-      "Composite front doors",
-      "Solidor doors, in plenty of colours and styles.",
+      "Front doors",
+      "Solidor composite doors. They look like timber, and you don’t have to paint them.",
       "front",
       [
-        "Come and see them in the showroom"
+        "Book a time to see them at the showroom"
       ]
     ],
     [
       "Windows",
-      "New double glazing for one room or the whole house.",
+      "For one room or the whole house. One customer’s old cottage has walls that aren’t straight, and they said the new ones fit snugly.",
       "windows",
       [
-        "Measured before anything's made"
-      ]
-    ],
-    [
-      "Patio doors",
-      "More light in the kitchen, and a way out to the garden.",
-      "patio",
-      [
-        "Sliding or folding, ask which would suit"
+        "Ask which style suits the age of the house"
       ]
     ],
     [
       "Conservatories",
-      "A new one, or a better roof on the one you've got.",
+      "Somewhere to sit that isn’t the kitchen.",
       "conserv",
       [
-        "Ask what would make yours usable all year"
+        "Think about which way it faces before you ring"
       ]
+    ],
+    [
+      "French doors and back doors",
+      "One customer had two windows swapped for French doors, and said it changed the feel of the house.",
+      null,
+      []
     ]
   ],
-  "links": {
-    "#about": "About Mark"
-  },
   "areas": [
     "Street",
-    "Glastonbury",
     "Somerset"
   ],
-  "area_title": "In and around Street",
-  "area_note": "The showroom's at 157a High Street, BA16 0ND.",
+  "area_note": "The showroom’s at 157a High Street, Street, BA16 0ND, by appointment.",
   "mobile": false,
   "company_number": "07755401",
   "photos": {
-    "windows": {
+    "hero": {
+      "file": "u-0lilRm0AWKI.jpg",
+      "alt": "A yellow front door and garage door on a grey brick house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "lock": {
+      "file": "u-5Dp7XJxILTk.jpg",
+      "alt": "A bunch of keys hanging from a door lock",
+      "sizes": "100vw"
+    },
+    "draught": {
       "file": "u-VdT0JXy630A.jpg",
-      "alt": "A cottage with a bow window on each side of the door"
+      "alt": "An oak front door between two bow windows",
+      "sizes": "100vw"
+    },
+    "colour": {
+      "file": "u-Hw67HuisCtU.jpg",
+      "alt": "A red-brick house with white windows and a black front door",
+      "sizes": "100vw"
     },
     "front": {
-      "file": "u-LYdXESrw4dY.jpg",
-      "alt": "A glazed front door set into a brick wall"
+      "file": "u-Q4UcaP7tR4s.jpg",
+      "alt": "A green panelled front door with a brass knocker and letterbox",
+      "sizes": "100vw"
     },
-    "patio": {
-      "file": "u-NwW0XgGjDks.jpg",
-      "alt": "Wide glass doors opening onto a garden"
+    "windows": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "White windows in an old stone cottage, with roses outside",
+      "sizes": "100vw"
     },
     "conserv": {
       "file": "u-B1ivqMFqbtA.jpg",
-      "alt": "A conservatory on the back of a white house"
+      "alt": "A conservatory on the back of a white house",
+      "sizes": "100vw"
     },
-    "explain": {
-      "file": "u-Q4UcaP7tR4s.jpg",
-      "alt": "A green panelled front door with brass fittings"
+    "moment": {
+      "file": "u-4XV2hztTNxE.jpg",
+      "alt": "A village street on a grey day",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     },
-    "street": {
+    "talk": {
+      "file": "u-Ohac9uCXB8g.jpg",
+      "alt": "Brick cottages with climbing plants and white windows",
+      "sizes": "100vw"
+    },
+    "end": {
       "file": "u-K4kSMF4aljk.jpg",
-      "alt": "Honey-coloured stone houses along a village street"
+      "alt": "Honey-coloured stone houses along a village street",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
     }
   },
-  "faqs": [
-    [
-      "Can I see the doors before I choose?",
-      "Yes, there's a showroom at 157a High Street in Street."
-    ],
-    [
-      "Is the work guaranteed?",
-      "Yes, with an insurance-backed guarantee."
-    ],
-    [
-      "Why is there mist between the panes?",
-      "The seal's gone on that glass unit. Ask if the glass can be changed without a new frame."
-    ],
-    [
-      "Do I need planning permission?",
-      "Usually not for replacement windows and doors, unless the building's listed or in some conservation areas."
-    ],
-    [
-      "What's a composite door?",
-      "A front door made of several materials pressed together. It looks like timber, but doesn't need painting."
-    ],
-    [
-      "Do new windows need a certificate?",
-      "Yes. Replacement windows have to meet Building Regulations, so ask any installer what paperwork you'll get."
-    ],
-    [
-      "Are you checked by anyone?",
-      "Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers."
-    ]
-  ],
   "reviews": {
-    "score": "4.66",
-    "count": 119,
-    "source": "Buy With Confidence",
-    "url": "https://www.buywithconfidence.gov.uk/profile/mark-robbins-improvements-ltd/10327/",
-    "short": "Buy With Confidence",
-    "quotes": []
-  },
-  "members": [
-    [
-      "Trading Standards",
-      "Approved trader"
-    ],
-    [
-      "4.66 out of 5",
-      "From 119 reviews"
-    ],
-    [
-      "Solidor",
-      "Installer"
-    ],
-    [
-      "Showroom",
-      "High Street, Street"
+    "score": "4.9",
+    "count": 50,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Mark%20Robbins%20Improvements%20Ltd&query_place_id=ChIJqR4EWDoXckgRnNC4h_IXWOg",
+    "short": "Google",
+    "quotes": [
+      [
+        "We had our front door fitted by Mark and couldn’t be happier with the service. … The workmanship was excellent, and he left everything clean and tidy afterwards.",
+        "Lyndsey B",
+        5
+      ],
+      [
+        "Mark replaced three of the windows in my old cottage and did a very clean and professional job in both carrying out the replacements and also with the survey ensuring that the windows fit snugly where the straightness of the walls is challenging ! We chose the casement style and they are perfect for an older property.",
+        "M",
+        5
+      ],
+      [
+        "He is passionate about ensuring you are happy with your choices before you place your order. He has great ideas and doesn’t pressure you to make decisions.",
+        "Steven R",
+        5
+      ],
+      [
+        "Mark also replaced two of our windows with french doors and they have completely changed the feel of the house - A huge improvement. Every day the house was left very clean and tidy.",
+        "Olivia W",
+        5
+      ],
+      [
+        "Thank you Mark for a first rate job on my new windows. Not only is this style of window more in keeping with the age of the house, but from inside the house is much quieter.",
+        "Martin S",
+        5
+      ],
+      [
+        "Absolutely delighted with our new front door, so much so we're now having Mark back to replace our windows.",
+        "Sally P",
+        5
+      ]
     ]
-  ],
-  "topline": [
-    "Trading Standards approved",
-    "Street, Somerset"
-  ],
+  },
   "about": {
-    "title": "Come and try the handles",
+    "title": "See it before you choose it",
     "text": [
-      "You'll find the showroom at 157a High Street, Street. It's easier to choose a door when you can open and shut one.",
-      "Our guarantees are insurance backed, so you're covered even if something happened to us."
+      "A picture won’t tell you how heavy a door feels, or how the handle sits in your hand. That’s what the showroom’s for.",
+      "Our guarantees are insurance backed. That kind of guarantee is there in case the firm that did the work ever closes."
     ],
     "facts": [
-      "4.66 from 119 Trading Standards reviews",
-      "Showroom on the High Street",
-      "Insurance-backed guarantee",
-      "Solidor installer"
+      [
+        "Solidor",
+        "We install their composite doors"
+      ],
+      [
+        "Insurance backed",
+        "The guarantee on our work"
+      ],
+      [
+        "Approved",
+        "By Trading Standards, through Buy With Confidence"
+      ]
     ]
   },
   "claims": [
@@ -202,11 +184,109 @@
     {
       "text": "Active company 07755401",
       "source": "https://find-and-update.company-information.service.gov.uk/company/07755401"
+    },
+    {
+      "text": "Google: 4.9 from 50 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Mark%20Robbins%20Improvements%20Ltd&query_place_id=ChIJqR4EWDoXckgRnNC4h_IXWOg"
+    },
+    {
+      "text": "Showroom open by appointment only, evenings and weekends included",
+      "source": "https://markrobbinsltd.co.uk/contact.html"
     }
   ],
-  "built_at": "2026-12-22T03:03:07",
-  "door": "green",
-  "colours": {
-    "--stone": "#e8ede4"
+  "built_at": "2026-12-22T21:37:53",
+  "summary": "Front doors, windows and conservatories, with a showroom on the High Street in Street, Somerset.",
+  "scene": {
+    "look": "dark",
+    "accent": "#B8860B",
+    "fonts": "schibsted",
+    "order": "pair",
+    "tool": {
+      "title": "Go and open your front door. Does it…",
+      "kind": "pick",
+      "options": [
+        [
+          "Catch",
+          "hero",
+          "Look at the gap round it",
+          "If it’s wider at one end, the door may have dropped. Sometimes the hinges just need adjusting."
+        ],
+        [
+          "Lock stiffly",
+          "lock",
+          "Try the lock with it open",
+          "Easy now? The door and frame may not be lining up. If it’s still stiff, the lock may need looking at."
+        ],
+        [
+          "Let a draught in",
+          "draught",
+          "Shut it on a strip of paper",
+          "Pull gently. If the paper slides out, the seal isn’t gripping there. Try the top and the side."
+        ],
+        [
+          "Look tired",
+          "colour",
+          "Take a photo from the road",
+          "Get the whole house in. It’s easier to choose a colour next to your own brick."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What we fit",
+      "lead": "One customer liked their new front door so much, they had us back to replace the windows."
+    },
+    "moment": [
+      "moment",
+      "157a",
+      "High Street, Street. Ring to book a time, evenings and weekends too. Bring a photo of your house and try a few handles."
+    ],
+    "talk": {
+      "title": "Before you come in",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "I’ve seen a door I like, but only in a picture.",
+          "Book a visit and look at some real ones. What’s yours like now?"
+        ],
+        [
+          "Wooden, and it swells every winter.",
+          "Bring a photo, and a rough height and width. That’s plenty to start with."
+        ]
+      ],
+      "more": [
+        [
+          "What’s a composite door?",
+          "Several materials pressed together into one solid door. It can look like timber, without the painting."
+        ],
+        [
+          "Do new windows suit a cottage?",
+          "They can. One customer chose casement windows for theirs and told Google “they are perfect for an older property”."
+        ],
+        [
+          "Is the work guaranteed?",
+          "Yes, and the guarantee is insurance backed."
+        ],
+        [
+          "Could I need planning permission?",
+          "Not usually, if you’re swapping like for like. Ask the council first if the house is listed or in a conservation area."
+        ],
+        [
+          "What paperwork should I get?",
+          "New windows and doors have to meet Building Regulations. Whoever fits them, ask how you’ll get the certificate."
+        ],
+        [
+          "Has anyone checked you?",
+          "Yes. We’re approved by Trading Standards through Buy With Confidence."
+        ]
+      ]
+    },
+    "rating": {
+      "score": "4.66",
+      "count": 119,
+      "source": "Buy With Confidence",
+      "url": "https://www.buywithconfidence.gov.uk/profile/mark-robbins-improvements-ltd/10327/",
+      "short": "Buy With Confidence"
+    }
   }
 }

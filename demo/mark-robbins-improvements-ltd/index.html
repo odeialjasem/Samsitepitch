@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Mark Robbins Improvements | Windows and doors in Street, Somerset</title>
-<meta name="description" content="Pick your front door before you ring. Mark Robbins fits composite doors, windows and conservatories from a showroom on the High Street in Street.">
-<link rel="preload" href="../../assets/fonts/albert-sans-400-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../assets/fonts/gabarito-700.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Try the door before you buy it. Front doors, windows and conservatories, with a showroom on the High Street in Street, Somerset.">
+<link rel="preload" href="../../assets/fonts/public-sans-300-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/schibsted-grotesk-600-800.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Albert Sans";font-weight:400 700;font-display:swap;src:url(../../assets/fonts/albert-sans-400-700.woff2) format("woff2")}
-@font-face{font-family:"Gabarito";font-weight:700;font-display:swap;src:url(../../assets/fonts/gabarito-700.woff2) format("woff2")}
+@font-face{font-family:"Public Sans";font-weight:300 700;font-display:swap;src:url(../../assets/fonts/public-sans-300-700.woff2) format("woff2")}
+@font-face{font-family:"Schibsted Grotesk";font-weight:600 800;font-display:swap;src:url(../../assets/fonts/schibsted-grotesk-600-800.woff2) format("woff2")}
 /* Shared by every demo. Designs set --ink, --brand, --line and --focus. */
 *{box-sizing:border-box;margin:0}
 a{color:inherit}
@@ -98,160 +98,90 @@ summary:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset
 }
 </style>
 <style>
-/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
-:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
-h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
-h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
-h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
-.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
-main>section{padding:5rem 0}
-p{max-width:38rem;text-wrap:pretty}
-ul,ol{list-style:none;padding:0}
-.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;text-align:center;line-height:1.25}
-.btn:active,.ring:active{transform:translateY(1px)}
-.btn-signal,.ring{background:var(--brand);color:#fff}
-.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
-.btn-line{box-shadow:inset 0 0 0 2px currentColor}
-.btn-line:hover{background:var(--ink);color:#fff}
-.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r)}
-.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
-.go .btn{min-height:3.75rem}
-.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
-.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
-.topline{background:var(--dark);color:#fff;font-size:.95rem}
-.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
-.topline span+span{display:none}
-h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
-.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
-.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
+/* The photo is the page. Words sit straight on it, one pane of smoke glass answers you, and the number stays with you in a soft white glow. */
+:root{--dock:4.6rem;--dark:#26282B;--ink:#1D1E20;--quiet:#55575B;--stone:#ECEBE7;--gt:#F6F3F1;--gq:#D3CCC8;--r:14px;--gut:max(1.25rem,(100vw - 1320px)/2);
+--glass:linear-gradient(168deg,rgb(84 80 78/.86),rgb(54 51 50/.91) 45%,rgb(40 38 38/.95));--out:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding:1rem 0 calc(var(--dock) + 2.5rem)}
+body{font-size:1.125rem;line-height:1.6;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}.page{font-family:var(--text),sans-serif}
+a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}ul{list-style:none;padding:0}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-family:var(--head),sans-serif;font-weight:700;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}h2{font-size:clamp(2.2rem,4.8vw,4rem)}h3{font-size:clamp(1.6rem,2.3vw,2.2rem);line-height:1.12}p{text-wrap:pretty}
+.in{padding-inline:var(--gut)}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.g{position:relative;background:var(--glass);color:var(--gt);border-radius:var(--r)}.g :focus-visible,.g:focus-visible{outline-color:#fff}
+.g::before{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid rgb(255 250 246/.9);-webkit-mask:linear-gradient(#000,transparent 30%);mask:linear-gradient(#000,transparent 30%);pointer-events:none}
 
-.members ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 1.5rem}
-.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
-main>.members{padding:2rem 0}
+.hero{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:max(37rem,100svh);overflow:clip}
+.shots,.shots img{position:absolute;inset:0}.shots{z-index:-1}.shots img{opacity:0;transition:opacity .45s ease-out}.shots img.on{opacity:1}
+.shots::after{content:"";position:absolute;inset:0}.dark{color:#fff}.dark .shots::after{background:linear-gradient(90deg,rgb(20 20 22/.74),rgb(20 20 22/.34) 58%,rgb(20 20 22/.1)),linear-gradient(rgb(20 20 22/.45),transparent 24%)}
+.light .shots::after{background:linear-gradient(90deg,rgb(250 249 246/.93),rgb(250 249 246/.7) 46%,rgb(250 249 246/.04) 78%),linear-gradient(rgb(250 249 246/.8),transparent 22%)}
+.dark :focus-visible{outline-color:#fff}
+header{display:flex;align-items:center;gap:2rem;height:4.8rem}header b{font-family:var(--head),sans-serif;font-size:1.35rem;letter-spacing:-.03em;margin-right:auto}
+header nav{display:flex;gap:2rem}header nav a{text-decoration:none;font-weight:600;padding:.6rem 0}header nav a:hover{text-decoration:underline;text-underline-offset:6px}.topcall{display:none}
+.first{flex:1;display:grid;grid-template-columns:minmax(0,1fr) min(27rem,36vw);gap:3rem;align-items:end;padding-bottom:calc(var(--dock) + clamp(1rem,3svh,2.5rem))}
+h1{font-size:clamp(2.7rem,min(6.6vw,13svh),6.8rem);line-height:.96;max-width:10.5em}.words>p{margin-top:1.2rem;font-size:1.25rem;line-height:1.45;max-width:29rem}
+.score{display:inline-flex;align-items:center;gap:1rem;min-height:2.75rem;margin-top:1.3rem;text-decoration:none;line-height:1.25;font-weight:600}.score b{flex:none;white-space:nowrap;font-size:3.6rem;font-weight:300;letter-spacing:-.05em;line-height:1}.score u{text-decoration-thickness:2px;text-underline-offset:5px}.score:hover u{text-decoration-thickness:3px}
+.tool{padding:1.4rem 1.5rem 1.5rem}.tool h2{font-size:1.2rem;letter-spacing:-.01em;line-height:1.3;color:var(--gq);font-weight:600}
+.chips,.ticks{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.chips button,.tick{display:inline-flex;align-items:center;gap:.6rem;min-height:2.75rem;padding:.3rem 1rem;border-radius:99px;box-shadow:inset 0 0 0 1.5px rgb(246 243 241/.55);font-weight:600;font-size:1rem;line-height:1.2;transition:background .18s,color .18s,scale .15s var(--out)}
+.chips button[aria-pressed=false]:hover,.tick:not(:has(:checked)):hover{background:rgb(255 255 255/.12)}.chips button:active,.tick:active,.call:active,.topcall:active,.badge:active,.more button:active{scale:.97}
+.chips [aria-pressed=true],.tick:has(:checked){background:#fff;color:var(--ink);box-shadow:none}.chips [aria-pressed=true]::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--brand)}
+.ans{min-height:9.6rem;margin-top:1.2rem}.ans h3{font-family:var(--text),sans-serif;font-weight:300;letter-spacing:-.035em;font-size:2.1rem;line-height:1.08}.ans p{margin-top:.55rem;font-size:1.0625rem;line-height:1.5}.ans.new>*{animation:rise .3s var(--out) both}@keyframes rise{from{opacity:0;translate:0 8px}}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.3rem;margin-top:.6rem}.or{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600;text-underline-offset:5px}
+.call{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.5rem;border-radius:10px;background:#fff;color:var(--ink);font-weight:700;text-decoration:none;transition:scale .15s var(--out)}
+.tick{cursor:pointer}.tick input{appearance:none;color:inherit;background:none;width:1.15rem;height:1.15rem;border:2px solid currentColor;border-radius:4px;display:grid;place-items:center;margin:0;flex:none}.tick :checked{background:var(--brand);border-color:var(--brand)}.tick :checked::after{content:"";width:.3rem;height:.58rem;border:solid #fff;border-width:0 2px 2px 0;rotate:42deg;translate:0 -1px}
+.said{min-height:7.4rem;margin:1.1rem 0 .9rem;font-size:1.2rem;font-weight:400;line-height:1.4;letter-spacing:-.015em}
 
-.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem}
-.explain img{height:20rem}
-.explain ol{margin-top:2.25rem}
-.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
-.explain li p{margin-top:.4rem}
+.work{padding-block:7rem 6rem}.lead{display:grid;grid-template-columns:7fr 5fr;gap:1rem 4rem;align-items:end;margin-bottom:3.5rem}.lead p{font-size:1.25rem;line-height:1.5;color:var(--quiet)}
+.mos{display:grid;grid-template-columns:repeat(12,1fr);gap:4rem 1.5rem}.mos figure{grid-column:span 5}.im{height:27rem;border-radius:var(--r);overflow:hidden}
+.mos figcaption{padding-top:1.1rem;max-width:34rem}.mos p{margin-top:.35rem;color:var(--quiet)}.mos small{display:block;margin-top:.35rem;font-size:1rem;font-weight:600}
+.wide figure:nth-child(1){grid-column:1/-1}.wide figure:nth-child(1) .im{height:36rem}.wide figure:nth-child(4n+2),.wide figure:nth-child(4n+5){grid-column:span 7}.wide figure:nth-child(4n+3),.wide figure:nth-child(4n+4){margin-top:4rem}
+.pair figure:nth-child(4n+1),.pair figure:nth-child(4n+4){grid-column:span 7}.pair figure:nth-child(4n+2),.pair figure:nth-child(4n+3){margin-top:4rem}
+.mos .bare,.wide .bare:nth-child(n),.pair .bare:nth-child(n){grid-column:span 6;margin-top:0;border-top:1px solid rgb(0 0 0/.2)}
+.mos .solo:nth-child(n){grid-column:1/-1;margin-top:0}.solo:not(.bare){display:grid;grid-template-columns:7fr 5fr;gap:0 2.5rem;align-items:end}
 
-.jobs{display:grid;gap:3.25rem;margin-top:3rem}
-.jobs article{scroll-margin-top:6.5rem}
-.jobs img{height:16.5rem;border-radius:var(--r)}
-.jobs h3{margin-top:1.4rem;font-size:1.85rem}
-.jobs p{margin-top:.6rem}
-.jobs ul{margin-top:1rem}
-.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
+.moment{position:relative;isolation:isolate;height:min(46rem,86svh);color:#fff;display:flex;align-items:end}.moment img{position:absolute;inset:0;z-index:-2}.moment::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 20%,rgb(20 20 22/.78))}
+.moment p{padding-bottom:3.5rem;font-size:1.4rem;line-height:1.4}.moment b{display:block;font-size:clamp(4.4rem,15vw,14rem);font-weight:300;letter-spacing:-.06em;line-height:.88;margin-bottom:1.3rem}.moment span{display:block;max-width:34rem}
 
-.quotes{display:grid;gap:2.5rem;margin-top:3rem}
-blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
-.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
-figcaption{margin-top:1rem;opacity:.82}
-.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
+.who{display:grid;grid-template-columns:7fr 6fr;gap:2rem 4rem;padding-block:6.5rem;align-items:start}.who p{font-size:1.25rem;line-height:1.5;max-width:32rem}.who p+p{margin-top:1rem}.who .full{grid-column:1/-1}
+.who ul{display:grid;grid-template-columns:repeat(3,1fr);gap:0 3rem;border-top:1px solid rgb(0 0 0/.2)}.who li{padding:1.3rem 0;font-size:1.1rem;line-height:1.45}.who li b{display:block;font-size:1.7rem;font-weight:300;letter-spacing:-.03em;line-height:1.2;margin-bottom:.2rem}
 
-.about p{margin-top:1.25rem;font-size:1.2rem}
-.facts{display:grid;gap:0;align-self:start}
-.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
+.talk,.end{position:relative;isolation:isolate;display:grid;color:#fff;background:var(--dark);overflow:hidden}.talk>img,.end>img{position:absolute;inset:0;z-index:-2}.talk::after,.end::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgb(24 25 27/.9),rgb(24 25 27/.62))}.talk :focus-visible,.end :focus-visible{outline-color:#fff}
+.talk{grid-template-columns:5fr 7fr;gap:2.5rem 4rem;padding-block:7rem}.sub{margin-top:1.1rem;font-size:1.2rem;line-height:1.5;max-width:24rem;color:var(--gt)}
+.chat{display:grid;gap:.8rem}.chat p{max-width:min(29rem,88%);padding:.95rem 1.25rem;font-size:1.2rem;line-height:1.42;border-radius:18px 18px 18px 4px;justify-self:start}.chat .me{background:#fff;color:var(--ink);border-radius:18px 18px 4px 18px;justify-self:end;font-weight:500}.chat .new{animation:rise .3s var(--out) both}.chat .us.new{animation-delay:.32s}
+.more{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.6rem;margin-top:1.4rem}.more button{min-height:3rem;padding:.4rem 1.1rem;border-radius:99px;box-shadow:inset 0 0 0 1.5px rgb(255 255 255/.75);font-weight:600;text-align:left;transition:scale .15s var(--out)}.more button:hover{background:rgb(255 255 255/.14)}
+.end{grid-template-columns:7fr 5fr;gap:3rem 4rem;align-items:end;padding-block:9rem 5rem}.end::after{background:linear-gradient(80deg,rgb(24 25 27/.86),rgb(24 25 27/.4) 60%,rgb(24 25 27/.2))}.end h2{font-size:clamp(2.8rem,6.4vw,6.2rem);line-height:.96;max-width:9em}
+.end .no{display:inline-block;margin-top:1.4rem;font-size:clamp(2.4rem,5.2vw,4.6rem);font-weight:300;letter-spacing:-.045em;line-height:1.1;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}.end .no:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+form.quote{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;padding:1.6rem}.quote label{font-size:1.0625rem;font-weight:600}.quote :is(input,select,textarea){border:1px solid rgb(246 243 241/.62);border-radius:8px;background:rgb(255 255 255/.16);color:inherit}.quote option{color:var(--ink)}.quote textarea{min-height:0}
+.quote .btn{justify-self:start;min-height:3rem;padding:0 1.5rem;border-radius:10px;background:#fff;color:var(--ink);transition:scale .15s var(--out)}.quote .btn:active{scale:.97}.quote>p{color:var(--gq);line-height:1.45}
+footer{display:flex;flex-wrap:wrap;gap:.4rem 3rem;padding-block:2.2rem calc(var(--dock) + 2rem);background:var(--dark);color:var(--stone);font-size:1rem}footer b{margin-right:auto}footer>a{display:inline-flex;align-items:center;min-height:2.75rem}footer .small{flex-basis:100%;max-width:60rem;font-size:.95rem;line-height:1.55}footer .small :is(a,button){color:inherit}
 
-.questions .btn{margin-top:1.75rem}
-.faqs{border-top:2px solid}
-.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.8rem,1rem + 4.5vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none}
-.big:hover{text-decoration:underline;text-decoration-thickness:4px}
-address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
-.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
-table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
-th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
-th{font-weight:600}
-.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
-.towns img{height:18rem;border-radius:var(--r)}
+.dock{position:fixed!important;inset:auto 0 0;z-index:9;height:var(--dock);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-inline:var(--gut);color:var(--ink);pointer-events:none;animation:in .7s ease-out both}@keyframes in{from{opacity:0}}
+.dock::before{content:"";position:absolute;z-index:-1;inset:-3rem 0 0;background:linear-gradient(transparent,rgb(255 255 255/.34))}.dock>*{pointer-events:auto}.dock .callbar{transition:opacity .3s}.dock.off .callbar,.dock.under .badge{opacity:0;pointer-events:none}
+.dock .badge,.dock .no{border:0;border-radius:99px;background:rgb(255 255 255/.74);box-shadow:0 0 2rem .55rem rgb(255 255 255/.62);color:var(--ink)}.dock .badge{position:static;font-family:inherit;transition:scale .15s var(--out),opacity .3s}.dock .callbar{position:static;display:flex;padding:0;background:none;border:0}
+.dock .no{display:flex;align-items:center;min-height:2.9rem;font-size:1.8rem;font-weight:300;letter-spacing:-.03em;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.card{bottom:calc(var(--dock) + .75rem);--brand:var(--ink);color:var(--ink)}
 
-footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
-footer .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:2.25rem}
-footer p,footer a{font-size:1.05rem}
-footer .logo{font-size:2rem;margin-bottom:.5rem}
-footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
-footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
-footer .small a{font-size:inherit}
-footer a:hover{text-decoration-color:#fff}
-footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+.none{padding:5.5rem 1.25rem;text-align:center;background:#FAF8F5}.none b{display:block;margin:1rem 0 .3rem;font-size:clamp(5rem,11vw,9rem);font-weight:300;letter-spacing:-.06em;line-height:1}.none .rv-all svg{width:26px;height:26px}.none p{margin-top:.8rem;font-size:1.2rem}.none a{display:inline-flex;align-items:center;min-height:3rem;margin-top:.8rem;font-weight:700;text-underline-offset:5px}
 
-@media (min-width:56.25em){
-  main>section{padding:7.5rem 0}
-  .topline span+span{display:inline}
-  .bar .wrap{min-height:5.25rem}
-  .logo{font-size:1.65rem}
-  .say p{font-size:1.35rem}
-  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
-  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
-  .explain img{height:100%;min-height:40rem;position:relative}
-  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
-  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
-  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
-  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
-  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
-  .quote{padding:2.5rem}
-  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
-  .towns img{height:30rem}
-  footer{padding:6rem 0 5rem}
-  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
-  footer .small{grid-column:1/-1}
+@media (max-width:60rem){
+ header{height:4rem;gap:1rem}header nav{display:none}header b{font-size:1.2rem;line-height:1.1}.topcall{display:inline-flex;align-items:center;flex:none;min-height:2.75rem;padding:0 1.1rem;border-radius:10px;background:#fff;color:var(--ink);font-weight:700;text-decoration:none}.light .topcall{background:var(--ink);color:#fff}
+ .hero{min-height:0;background:#1B1B1D}.hero.light{background:#FAF9F6}.shots{bottom:auto;height:27rem}.first{grid-template-columns:minmax(0,1fr);gap:1.4rem;padding-top:min(24svh,12rem);padding-bottom:1.25rem}h1{font-size:clamp(2.5rem,12vw,5rem)}.words>p{margin-top:.8rem;font-size:1.125rem}.score{margin-top:.7rem}.score b{font-size:2.8rem}
+ .dark .shots::after{background:linear-gradient(rgb(27 27 29/.55),rgb(27 27 29/.05) 22%,rgb(27 27 29/.12) 38%,rgb(27 27 29/.8) 66%,#1B1B1D)}.light .shots::after{background:linear-gradient(rgb(250 249 246/.82),rgb(250 249 246/.05) 22%,rgb(250 249 246/.15) 36%,rgb(250 249 246/.9) 56%,#FAF9F6)}
+ .tool{padding:1.1rem 1.1rem 1.2rem}.tool:has(:checked) #send{position:sticky;z-index:2;bottom:calc(var(--dock) + .7rem);box-shadow:0 0 0 .5rem #37332F}.go .call{display:none}.ans{min-height:8.6rem;margin-top:1rem}.ans h3{font-size:1.75rem}
+ .work{padding-block:4.5rem}.lead{grid-template-columns:minmax(0,1fr);margin-bottom:2rem}.mos{gap:2.75rem 0}.mos figure:nth-child(n),.mos .bare:nth-child(n){grid-column:1/-1;margin-top:0}.solo:not(.bare){grid-template-columns:minmax(0,1fr)}.mos .im,.wide figure:nth-child(1) .im{height:17rem}.mos figure:nth-child(even) .im{margin-left:3rem}
+ .moment{height:32rem}.moment p{padding-bottom:2.2rem;font-size:1.2rem}.who{grid-template-columns:minmax(0,1fr);padding-block:4.5rem}.who ul{grid-template-columns:minmax(0,1fr)}.who li{padding:.9rem 0}.who li+li{border-top:1px solid rgb(0 0 0/.14)}
+ .talk{grid-template-columns:minmax(0,1fr);padding-block:4.5rem}.talk::after{background:rgb(24 25 27/.8)}.chat p{font-size:1.1rem}.more{justify-content:flex-start}.end{grid-template-columns:minmax(0,1fr);padding-block:12rem 2.5rem}.end::after{background:linear-gradient(rgb(24 25 27/.12),rgb(24 25 27/.86) 42%)}form.quote{padding:1.2rem}
+ .dock{padding-inline:1.2rem}.dock::before{inset:-2.4rem 0 0;background:linear-gradient(transparent,rgb(255 255 255/.9) 62%)}.dock .badge{font-size:.8rem;line-height:1.15;white-space:normal;width:6.6rem;padding:0;text-align:left}.dock .no{font-size:clamp(1.4rem,7vw,1.85rem)}
 }
-/* Concept: stand at your own front door and try it in another colour. The page's accent is whatever you pick.
-   Colours: stone #ece8e3, white, ink #1d2328, door red #8c1e24 / blue #264a78 / green #224e3c / grey #424950 / black #1e1f22
-   Type: Gabarito 700 display, Albert Sans body. Memorable element: the real door that changes colour. */
-:root{--door:#8c1e24;--brand:var(--door);--focus:#1d2328;--ink:#1d2328;--dark:#1d2328;--line:#1d232830;--stone:#ece8e3;--r:.75rem;--d:Gabarito,sans-serif;--track:-.03em}
-:root:has(#d-blue:checked){--door:#264a78}
-:root:has(#d-green:checked){--door:#224e3c}
-:root:has(#d-grey:checked){--door:#424950}
-:root:has(#d-black:checked){--door:#1e1f22}
-body{font:400 1.125rem/1.6 "Albert Sans",sans-serif;color:var(--ink);background:#fff}
-.topline{background:var(--door);transition:background .3s}
-.bar{background:var(--stone)}
-main>.hero{padding:1.5rem 0 0;background:var(--stone);display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem}
-.say{padding:0 var(--gut)}
-h1{font-size:clamp(2.9rem,6.6vw,6.2rem);line-height:.95}
-.ring,.btn-signal{transition:background .3s}
-.door{position:relative;height:30rem}
-.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:0;transition:opacity .35s}
-.door img:not(:first-child){display:none}
-.ready .door img{display:block}
-:root:has(#d-red:checked) .door .red,:root:has(#d-blue:checked) .door .blue,:root:has(#d-green:checked) .door .green,:root:has(#d-grey:checked) .door .grey,:root:has(#d-black:checked) .door .black{display:block;opacity:1}
-fieldset{border:0;min-width:0;padding:1.25rem 1.25rem 1.75rem;margin:0}
-legend{font:700 1.5rem/1.2 var(--d);float:left;width:100%}
-fieldset div{clear:both;display:flex;flex-wrap:wrap;gap:.6rem;padding-top:.9rem}
-fieldset label{display:grid;justify-items:center;gap:.35rem;width:3.7rem;cursor:pointer;font-weight:600;font-size:1rem}
-label.red{--c:#8c1e24}label.blue{--c:#264a78}label.green{--c:#224e3c}label.grey{--c:#424950}label.black{--c:#1e1f22}
-fieldset input{appearance:none;width:3.25rem;height:3.25rem;margin:.3rem;border-radius:.6rem;background:var(--c);cursor:pointer}
-fieldset input:checked{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink)}
-fieldset input:focus-visible{outline:3px solid var(--ink);outline-offset:8px}
-fieldset p{margin-top:.75rem;font-size:1rem;color:#4b545b}
-main>.members{border-bottom:1px solid var(--line)}
-.reviews{background:var(--door);color:#fff;transition:background .3s}
-.explain{background:var(--stone)}
-.ask{background:var(--stone)}
-.ask .big{color:var(--door)}
-.questions{border-top:1px solid var(--line)}
-@media (min-width:900px){
-  main>.hero{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:0 3rem;padding:0;grid-template-rows:1fr auto}
-  .say{padding:4rem 0 2rem var(--gut);align-self:center}
-  .door{grid-row:1/3;grid-column:2;height:min(54rem,calc(100vh - 7.5rem));min-height:40rem}
-  .door img{object-position:50% 20%}
-  fieldset{padding:0 0 3rem var(--gut)}
-  fieldset div{gap:1rem}
-  .jobs{gap:7rem}
-  .jobs article{display:grid;grid-template-columns:7fr 5fr;gap:5rem;align-items:center}
-  .jobs article:nth-child(even){grid-template-columns:5fr 7fr}
-  .jobs article:nth-child(even) img{order:2}
-  .jobs img{height:32rem}
-  .jobs h3{margin:0;font-size:2.75rem;line-height:1.05}
+@media (max-height:27rem) and (min-width:34rem) and (max-width:60rem){
+ .shots{height:100%}.light .shots::after{background:linear-gradient(90deg,rgb(250 249 246/.94),rgb(250 249 246/.86) 45%,rgb(250 249 246/.3))}.first{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:start;padding-top:.4rem}h1{font-size:2.1rem}.words>p{font-size:1rem;margin-top:.5rem}.score b{font-size:2.2rem}.tool{padding:.8rem .9rem}.chips,.ticks{margin-top:.5rem}
 }
-:root{--stone:#e8ede4}
+@media (max-width:17em){header{height:auto;flex-direction:column;align-items:flex-start;padding-block:.8rem}.topcall{display:none!important}.first{padding-top:1rem!important}h1,h2,h3,p,b{overflow-wrap:anywhere;hyphens:auto}.dock{height:auto!important}.dock .badge{display:none}h1,h2{font-size:1.6rem!important}.no{white-space:normal!important;font-size:1.3rem!important}.score{flex-wrap:wrap}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <!-- og:start -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mark Robbins Improvements | Windows and doors in Street, Somerset">
-<meta property="og:description" content="Pick your front door before you ring. Mark Robbins fits composite doors, windows and conservatories from a showroom on the High Street in Street.">
+<meta property="og:description" content="Try the door before you buy it. Front doors, windows and conservatories, with a showroom on the High Street in Street, Somerset.">
 <meta property="og:url" content="https://samsitepitch.co.uk/demo/mark-robbins-improvements-ltd/">
 <meta property="og:image" content="https://samsitepitch.co.uk/demo/mark-robbins-improvements-ltd/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -259,71 +189,101 @@ main>.members{border-bottom:1px solid var(--line)}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta name="theme-color" content="#224e3c">
+<meta name="theme-color" content="#ffffff">
 <!-- og:end -->
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to main content</a>
-<div class="topline" role="region" aria-label="At a glance"><div class="wrap"><span>Trading Standards approved</span><span>Street, Somerset</span></div></div>
-<header class="bar"><div class="wrap"><a class="logo" href="#top">Mark Robbins Improvements</a><nav class="links" aria-label="Main"><a href="#work">Doors and windows</a><a href="#about">About Mark</a><a href="#questions">Questions</a><a href="#quote">Free quote</a></nav><a class="btn btn-signal bar-call" href="tel:01458445565">01458 445565</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#work">Doors and windows</a><a href="#about">About Mark</a><a href="#questions">Questions</a><a href="#quote">Free quote</a></nav></details></div></header>
+<div class="page" style='--brand:#B8860B;--head:"Schibsted Grotesk";--text:"Public Sans"'>
+<div class="hero dark">
+<div class="shots"><img data-k="hero" src="img/u-0lilRm0AWKI-1600.webp" srcset="img/u-0lilRm0AWKI-800.webp 800w, img/u-0lilRm0AWKI-1600.webp 1600w" sizes="(max-width:60rem) 170vw, 100vw" width="1600" height="1067" alt="A yellow front door and garage door on a grey brick house" fetchpriority="high" class="on"><img data-k="lock" src="img/u-5Dp7XJxILTk-1600.webp" srcset="img/u-5Dp7XJxILTk-800.webp 800w, img/u-5Dp7XJxILTk-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="A bunch of keys hanging from a door lock" loading="lazy"><img data-k="draught" src="img/u-VdT0JXy630A-1600.webp" srcset="img/u-VdT0JXy630A-800.webp 800w, img/u-VdT0JXy630A-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="An oak front door between two bow windows" loading="lazy"><img data-k="colour" src="img/u-Hw67HuisCtU-1600.webp" srcset="img/u-Hw67HuisCtU-800.webp 800w, img/u-Hw67HuisCtU-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="A red-brick house with white windows and a black front door" loading="lazy"></div>
+<header class="in"><b>Mark Robbins Improvements</b><nav aria-label="Main"><a href="#reviews">Reviews</a><a href="#work">What we do</a><a href="#about">About</a><a href="#ask">Questions</a></nav><a class="topcall" href="tel:01458445565">Call Mark</a></header>
+<div class="first in"><div class="words"><h1>Try the door before you buy it.</h1><p>Front doors, windows and conservatories in Street, Somerset. Try yours now, then ours.</p><a class="score" href="#reviews"><b>4.66</b><span>from 119 reviews on Buy With Confidence<br><u>Read our Google comments</u></span></a></div>
+<section class="tool g" aria-label="Start here"><h2>Go and open your front door. Does it…</h2><div class="chips"><button type="button" data-k="hero" data-h="Look at the gap round it" data-p="If it’s wider at one end, the door may have dropped. Sometimes the hinges just need adjusting." aria-pressed="true">Catch</button><button type="button" data-k="lock" data-h="Try the lock with it open" data-p="Easy now? The door and frame may not be lining up. If it’s still stiff, the lock may need looking at." aria-pressed="false">Lock stiffly</button><button type="button" data-k="draught" data-h="Shut it on a strip of paper" data-p="Pull gently. If the paper slides out, the seal isn’t gripping there. Try the top and the side." aria-pressed="false">Let a draught in</button><button type="button" data-k="colour" data-h="Take a photo from the road" data-p="Get the whole house in. It’s easier to choose a colour next to your own brick." aria-pressed="false">Look tired</button></div><div class="ans" aria-live="polite"><h3>Look at the gap round it</h3><p>If it’s wider at one end, the door may have dropped. Sometimes the hinges just need adjusting.</p></div><p class="go"><a class="call" href="tel:01458445565">Call Mark</a></p></section></div>
+</div>
 <main id="main">
-<section class="hero"><div class="say"><h1>Pick your front door before you ring.</h1><p>Mark Robbins fits composite doors, windows and conservatories from a showroom on the High Street in Street.</p>
-    <div class="go"><a class="ring" href="tel:01458445565">Ring Mark, 01458 445565</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
-    <a class="rating" href="https://www.buywithconfidence.gov.uk/profile/mark-robbins-improvements-ltd/10327/" rel="nofollow">Rated 4.66 from 119 reviews on Buy With Confidence</a></div>
-  <div class="door"><img class="green" src="../../assets/doors/green.webp" srcset="../../assets/doors/green-560.webp 560w, ../../assets/doors/green.webp 860w" sizes="(min-width:900px) 45vw, 100vw" width="860" height="1068" fetchpriority="high" alt="A green front door with leaded glass and a wreath, in a red-brick wall"><img class="red" src="../../assets/doors/red.webp" srcset="../../assets/doors/red-560.webp 560w, ../../assets/doors/red.webp 860w" sizes="(min-width:900px) 45vw, 100vw" width="860" height="1068" loading="lazy" fetchpriority="low" alt="A red front door with leaded glass and a wreath, in a red-brick wall"><img class="blue" src="../../assets/doors/blue.webp" srcset="../../assets/doors/blue-560.webp 560w, ../../assets/doors/blue.webp 860w" sizes="(min-width:900px) 45vw, 100vw" width="860" height="1068" loading="lazy" fetchpriority="low" alt="A blue front door with leaded glass and a wreath, in a red-brick wall"><img class="grey" src="../../assets/doors/grey.webp" srcset="../../assets/doors/grey-560.webp 560w, ../../assets/doors/grey.webp 860w" sizes="(min-width:900px) 45vw, 100vw" width="860" height="1068" loading="lazy" fetchpriority="low" alt="A grey front door with leaded glass and a wreath, in a red-brick wall"><img class="black" src="../../assets/doors/black.webp" srcset="../../assets/doors/black-560.webp 560w, ../../assets/doors/black.webp 860w" sizes="(min-width:900px) 45vw, 100vw" width="860" height="1068" loading="lazy" fetchpriority="low" alt="A black front door with leaded glass and a wreath, in a red-brick wall"></div>
-  <fieldset><legend>Try a colour</legend><div><label class="green"><input type="radio" name="door" id="d-green" checked><span>Green</span></label><label class="red"><input type="radio" name="door" id="d-red"><span>Red</span></label><label class="blue"><input type="radio" name="door" id="d-blue"><span>Blue</span></label><label class="grey"><input type="radio" name="door" id="d-grey"><span>Grey</span></label><label class="black"><input type="radio" name="door" id="d-black"><span>Black</span></label></div><p>Just a taste. Ask which colours you can have.</p></fieldset>
-</section>
-<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>Trading Standards</b><span>Approved trader</span></li><li><b>4.66 out of 5</b><span>From 119 reviews</span></li><li><b>Solidor</b><span>Installer</span></li><li><b>Showroom</b><span>High Street, Street</span></li></ul></section>
-
-<section class="work" id="work"><div class="wrap">
-  <h2>Windows, doors and what goes round them</h2><p class="lead">One window that won&#x27;t shut, or the whole house.</p>
-  <div class="jobs">
-    <article><img src="img/u-LYdXESrw4dY-1600.webp" srcset="img/u-LYdXESrw4dY-800.webp 800w, img/u-LYdXESrw4dY-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1068" alt="A glazed front door set into a brick wall" loading="lazy">
-      <div><h3>Composite front doors</h3><p>Solidor doors, in plenty of colours and styles.</p><ul><li>Come and see them in the showroom</li></ul></div></article>
-    <article><img src="img/u-VdT0JXy630A-1600.webp" srcset="img/u-VdT0JXy630A-800.webp 800w, img/u-VdT0JXy630A-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="900" alt="A cottage with a bow window on each side of the door" loading="lazy">
-      <div><h3>Windows</h3><p>New double glazing for one room or the whole house.</p><ul><li>Measured before anything&#x27;s made</li></ul></div></article>
-    <article><img src="img/u-NwW0XgGjDks-1600.webp" srcset="img/u-NwW0XgGjDks-800.webp 800w, img/u-NwW0XgGjDks-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="Wide glass doors opening onto a garden" loading="lazy">
-      <div><h3>Patio doors</h3><p>More light in the kitchen, and a way out to the garden.</p><ul><li>Sliding or folding, ask which would suit</li></ul></div></article>
-    <article><img src="img/u-B1ivqMFqbtA-1600.webp" srcset="img/u-B1ivqMFqbtA-800.webp 800w, img/u-B1ivqMFqbtA-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1063" alt="A conservatory on the back of a white house" loading="lazy">
-      <div><h3>Conservatories</h3><p>A new one, or a better roof on the one you&#x27;ve got.</p><ul><li>Ask what would make yours usable all year</li></ul></div></article></div>
-</div></section>
-<section class="explain" id="help"><div class="wrap">
-  <div><img src="img/u-Q4UcaP7tR4s-1600.webp" srcset="img/u-Q4UcaP7tR4s-800.webp 800w, img/u-Q4UcaP7tR4s-1600.webp 1600w" sizes="(min-width:900px) 45vw, 100vw" width="1600" height="1067" alt="A green panelled front door with brass fittings" loading="lazy"></div>
-  <div><h2>Before you get a quote</h2><p class="lead">Three things worth doing with a cup of tea.</p><ol><li><h3>Count them up</h3><p>How many windows and doors, and roughly how big.</p></li><li><h3>Stand by each one</h3><p>Draughts, mist between the panes, handles that stick. Write down which.</p></li><li><h3>Check the rules</h3><p>In a conservation area or a listed building, ask the council before you change the windows.</p></li></ol></div>
-</div></section>
-<section class="about" id="about"><div class="wrap">
-  <div><h2>Come and try the handles</h2><p>You&#x27;ll find the showroom at 157a High Street, Street. It&#x27;s easier to choose a door when you can open and shut one.</p><p>Our guarantees are insurance backed, so you&#x27;re covered even if something happened to us.</p></div><ul class="facts"><li>4.66 from 119 Trading Standards reviews</li><li>Showroom on the High Street</li><li>Insurance-backed guarantee</li><li>Solidor installer</li></ul>
-</div></section>
-<section class="questions" id="questions"><div class="wrap">
-  <div><h2>Things people ask</h2><p class="lead">Not sure if it needs replacing? Ring and ask.</p><a class="btn btn-line" href="tel:01458445565">Call 01458 445565</a></div>
-  <div class="faqs"><details open><summary>Can I see the doors before I choose?</summary><p>Yes, there&#x27;s a showroom at 157a High Street in Street.</p></details><details><summary>Is the work guaranteed?</summary><p>Yes, with an insurance-backed guarantee.</p></details><details><summary>Why is there mist between the panes?</summary><p>The seal&#x27;s gone on that glass unit. Ask if the glass can be changed without a new frame.</p></details><details><summary>Do I need planning permission?</summary><p>Usually not for replacement windows and doors, unless the building&#x27;s listed or in some conservation areas.</p></details><details><summary>What&#x27;s a composite door?</summary><p>A front door made of several materials pressed together. It looks like timber, but doesn&#x27;t need painting.</p></details><details><summary>Do new windows need a certificate?</summary><p>Yes. Replacement windows have to meet Building Regulations, so ask any installer what paperwork you&#x27;ll get.</p></details><details><summary>Are you checked by anyone?</summary><p>Yes. Trading Standards approves us through its Buy With Confidence scheme, and the reviews there are from customers.</p></details></div>
-</div></section>
-<section class="ask" id="quote"><div class="wrap">
-  <div><h2>Ask for a quote</h2><p class="lead">Rough numbers are fine. We can measure up later.</p>
-    <a class="big" href="tel:01458445565">01458 445565</a></div>
-  <form class="quote" data-to="mark@markrobbinsltd.co.uk" action="mailto:mark@markrobbinsltd.co.uk" method="post" enctype="text/plain">
+<section class="rv" id="reviews" aria-labelledby="rv-h"><style>
+.rv{background:var(--rv-bg,#FAF8F5);color:var(--rv-on,#1C1917);padding-block:5rem;overflow:hidden}
+.rv *{box-sizing:border-box}
+.rv .rv-in h2{margin:0 auto 2rem;padding-inline:1.25rem;max-width:22em;text-align:center;color:inherit;font-weight:var(--rv-w,500);font-size:clamp(2rem,3.7vw,3.25rem);font-optical-sizing:auto;line-height:1.15;letter-spacing:var(--track,-.025em);text-wrap:balance}.rv .rv-in h2 b{font-weight:700}.rv .rv-in h2:has(+.rv-avg){margin-bottom:1rem}
+.rv-avg{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.3rem .5rem;margin:0 auto 1.5rem;padding-inline:1.25rem;text-align:center;max-width:none;font-size:1.0625rem;color:inherit}.rv-avg b{font-weight:700}
+.rv-all{position:relative;display:inline-flex}.rv-all span{display:flex;gap:2px}.rv-all svg{flex:none;width:18px;height:18px;fill:var(--rv-soft,#E7E0D8)}.rv-all .rv-on{position:absolute;inset:0 auto 0 0;overflow:hidden}.rv-all .rv-on svg{fill:#F59E0B}
+.rv-row{--gap:1.25rem;--n:1.25;--fade:8%;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - (var(--n) - 1)*var(--gap))/var(--n));gap:var(--gap);max-width:120rem;margin:0 auto;padding:2rem 0 3.5rem;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:-4px;-webkit-mask-image:linear-gradient(to right,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent);mask-image:linear-gradient(to right,transparent,#000 var(--fade),#000 calc(100% - var(--fade)),transparent)}.rv-row::-webkit-scrollbar{display:none}
+.rv-row>li{position:relative;display:grid;margin:0;scroll-snap-align:center}
+.rv-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem;min-width:0;padding:1.5rem;border:1px solid var(--rv-line,#EDE8E1);border-radius:var(--rv-r,16px);background:#FFF;box-shadow:0 10px 30px -5px rgb(28 25 23/.05);rotate:-1.5deg;transition:rotate .25s cubic-bezier(.22,1,.36,1),translate .25s cubic-bezier(.22,1,.36,1),scale .25s cubic-bezier(.22,1,.36,1)}.rv-row>li:nth-child(even)>.rv-card{rotate:1.5deg}
+.rv-row blockquote{margin:0;padding:0;border:0;color:#292524;font:inherit;font-size:1.0625rem;line-height:1.5;letter-spacing:0;text-wrap:pretty;overflow-wrap:anywhere}
+.rv-by{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:.75rem;align-items:center;color:#1C1917}
+.rv-av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;overflow:hidden;font-weight:600;font-size:.95rem;color:#57432F;box-shadow:0 0 0 1px #FFF,0 0 0 2px #E7DFD5}.rv-av img{width:36px;height:36px;object-fit:cover}.rv-av svg{width:24px;height:24px;fill:#8A7763}
+.rv-by b{display:block;font-weight:700;font-size:1rem;line-height:1.3;overflow-wrap:anywhere}.rv-tag{display:block;margin:0 0 .5rem;font-size:.875rem;line-height:1.35;color:#6B645C}
+.rv-st{display:flex;gap:1px;margin-top:2px}.rv-st svg{width:15px;height:15px;fill:#F59E0B}.rv-st .no{fill:#E7E0D8}
+.rv-q{align-self:end;font:700 2.5rem/.6 Georgia,serif;height:1rem;color:var(--rv-mark,#57534E)}
+.rv-go{position:relative;display:flex;align-items:center;gap:.25rem;width:max-content;margin:0 auto}.rv-go[hidden],.rv-go [hidden]{display:none!important}
+.rv-go button{width:2.75rem;height:2.75rem;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer;transition:background .15s cubic-bezier(.22,1,.36,1),scale .15s cubic-bezier(.22,1,.36,1)}.rv-go button:hover{background:var(--rv-soft,#F0EBE4)}.rv-go button:active{scale:.94}
+.rv-go .st::after{content:"";width:.6rem;height:.6rem;border:solid;border-width:2px 0 0 2px;rotate:-45deg;translate:2px 0;transition:translate .2s cubic-bezier(.22,1,.36,1)}.rv-go .st[data-d="1"]::after{rotate:135deg;translate:-2px 0}.rv-go .st:active::after{translate:-3px 0}.rv-go .st[data-d="1"]:active::after{translate:3px 0}
+.rv-bar{width:7.5rem;height:2.75rem;display:grid;align-items:center;cursor:pointer}.rv-bar span{height:4px;border-radius:4px;background:var(--rv-soft,#E7E0D8);overflow:hidden}.rv-bar i{display:block;height:100%;width:calc(100%/var(--c));border-radius:4px;background:currentColor;transform:translateX(calc(var(--at,0)*100%));transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.rv-go .ps{position:absolute;left:100%}.rv-go .ps i{width:9px;height:10px;border:solid;border-width:0 3px}.rv-go .ps[aria-pressed=true] i{width:0;height:0;border-width:5px 0 5px 9px;border-color:transparent transparent transparent currentColor;margin-left:2px}
+.rv-more{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;width:max-content;max-width:100%;min-height:2.75rem;margin:1.5rem auto 0;padding-inline:1rem;font-size:.9375rem;color:var(--rv-on,#57534E);text-align:center;text-decoration:none;transition:scale .15s cubic-bezier(.22,1,.36,1)}a.rv-more:hover>span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}a.rv-more:active{scale:.97}
+.rv :focus-visible{outline:3px solid currentColor;outline-offset:3px}.rv .rv-row:focus-visible{outline-offset:-4px;border-radius:16px}
+@media(min-width:44rem){.rv-row{--n:2.7}.rv-row[data-n="2"]{--n:2;--fade:0%;max-width:56rem;padding-inline:1.25rem}}
+@media(min-width:75rem){.rv-row{--n:4.7}.rv-row[data-n="3"]{--n:3;--fade:0%;max-width:78rem;padding-inline:1.25rem}.rv-row[data-n="4"]{--n:4;--fade:0%;max-width:94rem;padding-inline:1.25rem}}
+.rv-row[data-n="1"]{--n:1;--fade:0%;max-width:32rem;padding-inline:1.25rem}
+.rv-row.on{overflow:visible;overflow-x:clip;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.rv-row.on:active{cursor:grabbing}.rv-row.on>li{will-change:transform}
+.rv-row.on{position:relative;-webkit-mask-image:none;mask-image:none}.rv-row.on::before,.rv-row.on::after{content:"";position:absolute;z-index:2;inset-block:0;left:0;width:var(--fade);background:linear-gradient(90deg,var(--rv-bg,#FAF8F5),transparent);pointer-events:none}.rv-row.on::after{left:auto;right:0;transform:scaleX(-1)}
+.rv-tr{position:absolute;inset-block:7%;width:4.5rem;left:calc(100% - 6px);border-radius:0 40% 40% 0/0 50% 50% 0;background:linear-gradient(90deg,var(--rv-trail,#DED3C6),transparent);opacity:0;pointer-events:none;will-change:opacity}.rv-row.on[data-to="-1"] .rv-tr{left:auto;right:calc(100% - 6px);transform:scaleX(-1)}
+.rv-row.on>li:active>.rv-card{scale:.985}
+@media(hover:hover){.rv .rv-row>li:hover>.rv-card{rotate:0deg;translate:0 -4px;scale:1.01}.rv .rv-row.on>li:active>.rv-card{scale:.985}}
+@media(prefers-reduced-motion:reduce){.rv-card,.rv-go button,.rv-go .st::after,.rv-bar i,a.rv-more{transition:none}}
+</style><div class="rv-in"><h2 id="rv-h">Over <b>40+</b> reviews on <span class="rv-gg"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></span> from our customers</h2><p class="rv-avg"><span><b>4.9</b> out of 5</span><span class="rv-all" aria-hidden="true"><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="rv-on" style="width:98.0%"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span></p>
+<ul class="rv-row" data-n="6" tabindex="0" aria-label="Customer reviews"><li><div class="rv-card"><div><blockquote>We had our front door fitted by Mark and couldn’t be happier with the service. … The workmanship was excellent, and he left everything clean and tidy afterwards.</blockquote></div><div class="rv-by"><span class="rv-av" style="background:#F3E3CF" aria-hidden="true">L</span><span><b>Lyndsey B</b><span class="rv-st" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span><span class="rv-q" aria-hidden="true">”</span></div></div></li><li><div class="rv-card"><div><blockquote>Mark replaced three of the windows in my old cottage and did a very clean and professional job in both carrying out the replacements and also with the survey ensuring that the windows fit snugly where the straightness of the walls is challenging ! We chose the casement style and they are perfect for an older property.</blockquote></div><div class="rv-by"><span class="rv-av" style="background:#EADFD0" aria-hidden="true">M</span><span><b>M</b><span class="rv-st" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span><span class="rv-q" aria-hidden="true">”</span></div></div></li><li><div class="rv-card"><div><blockquote>He is passionate about ensuring you are happy with your choices before you place your order. He has great ideas and doesn’t pressure you to make decisions.</blockquote></div><div class="rv-by"><span class="rv-av" style="background:#F1DDD0" aria-hidden="true">S</span><span><b>Steven R</b><span class="rv-st" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span><span class="rv-q" aria-hidden="true">”</span></div></div></li><li><div class="rv-card"><div><blockquote>Mark also replaced two of our windows with french doors and they have completely changed the feel of the house - A huge improvement. Every day the house was left very clean and tidy.</blockquote></div><div class="rv-by"><span class="rv-av" style="background:#E6E1CF" aria-hidden="true">O</span><span><b>Olivia W</b><span class="rv-st" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span><span class="rv-q" aria-hidden="true">”</span></div></div></li><li><div class="rv-card"><div><blockquote>Thank you Mark for a first rate job on my new windows. Not only is this style of window more in keeping with the age of the house, but from inside the house is much quieter.</blockquote></div><div class="rv-by"><span class="rv-av" style="background:#F0E6DA" aria-hidden="true">M</span><span><b>Martin S</b><span class="rv-st" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span><span class="rv-q" aria-hidden="true">”</span></div></div></li><li><div class="rv-card"><div><blockquote>Absolutely delighted with our new front door, so much so we're now having Mark back to replace our windows.</blockquote></div><div class="rv-by"><span class="rv-av" style="background:#F3E3CF" aria-hidden="true">S</span><span><b>Sally P</b><span class="rv-st" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span><span class="rv-q" aria-hidden="true">”</span></div></div></li></ul>
+<div class="rv-go" hidden><button class="st" type="button" data-d="-1" aria-label="Previous review"></button><div class="rv-bar" style="--c:6" aria-hidden="true"><span><i></i></span></div><button class="st" type="button" data-d="1" aria-label="Next review"></button><button class="ps" type="button" aria-pressed="false" aria-label="Pause the reviews"><i></i></button></div>
+<a class="rv-more" href="https://www.google.com/maps/search/?api=1&amp;query=Mark%20Robbins%20Improvements%20Ltd&amp;query_place_id=ChIJqR4EWDoXckgRnNC4h_IXWOg" rel="nofollow"><svg viewBox="0 0 48 48" width="22" height="22" aria-hidden="true"><path fill="#4285F4" d="M45.1 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8a10.1 10.1 0 0 1-4.4 6.6v5.5h7.1c4.2-3.8 6.6-9.5 6.6-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.9-12.3-9H4.4v5.7A22 22 0 0 0 24 46z"/><path fill="#FBBC05" d="M11.7 28.2a13.2 13.2 0 0 1 0-8.4v-5.7H4.4a22 22 0 0 0 0 19.8z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3A22 22 0 0 0 4.4 14.1l7.3 5.7c1.8-5.2 6.6-9 12.3-9z"/></svg><span>Read more on <span class="rv-gg"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></span></span></a></div><script>
+document.querySelectorAll('.rv').forEach(sec=>{const row=sec.querySelector('.rv-row'),L=[...row.children],n=L.length,bar=sec.querySelector('.rv-go'),ps=bar.querySelector('.ps'),line=bar.querySelector('.rv-bar'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(n<2)return;
+const p=L.map(()=>0),g=L.map(()=>0),u=L.map(()=>0),v=L.map(()=>0),lag=L.map(()=>0),S=L.map(()=>0),half=n/2;
+const T=L.map(l=>{const t=document.createElement('span');t.className='rv-tr';l.prepend(t);return t}),was=L.map(()=>({}));
+let to=0,z=1,busy=false,timer=0,off=false,over=false,seen=false,drag=null,prev=0,w=1,shows=1,sh=0,th=0,R=1,auto=false,raf=0;
+const at=i=>((i-p[i]+sh+half)%n+n)%n-half;
+const draw=()=>{L.forEach((l,i)=>{const s=S[i]=at(i),a=s*th,x=R*Math.sin(a),y=R*(1-Math.cos(a)),k=Math.abs(v[i]),edge=Math.min(1,(half-Math.abs(s))*4);
+ l.style.transform=`translate(${(x+row.mid-i*w).toFixed(2)}px,${y.toFixed(2)}px) scale(${(1+k*.045).toFixed(4)},${(1-k*.018).toFixed(4)})`;
+ const o=edge.toFixed(2),t=(k*.5).toFixed(2),h=Math.abs(s)>shows/2+.1||edge<.5,b=was[i];if(b.o!==o)l.style.opacity=b.o=o;if(b.t!==t)T[i].style.opacity=b.t=t;if(b.h!==h)l.inert=b.h=h})};
+const fit=()=>{if(!row.clientWidth)return;row.classList.add('on');const c=getComputedStyle(row),cw=L[0].offsetWidth;w=cw+parseFloat(c.columnGap);shows=Math.min(n,Math.round(parseFloat(c.getPropertyValue('--n'))));auto=n>shows&&!calm;sh=n===shows&&n%2===0?.5:0;
+ th=(shows>3?3.2:shows>1?4:5)*Math.PI/180;R=w/th;row.mid=(row.clientWidth-parseFloat(c.paddingLeft)*2-cw)/2;row.style.paddingBottom=Math.ceil(R*(1-Math.cos(th*(shows-1)/2))+52)+'px';bar.hidden=false;ps.hidden=!auto;draw();wake()};
+const aim=(t,wave)=>{const d=Math.sign(t-to)||1;to=t;row.dataset.to=d;line.style.setProperty('--at',(to%n+n)%n);if(calm){p.fill(to);draw();row.animate([{opacity:.2},{opacity:1}],{duration:180,easing:'ease-out'});return}
+ L.forEach((l,i)=>{lag[i]=wave?Math.max(0,Math.min(shows,d*S[i]+(shows-1)/2))*38:0});z=wave?1:.8;busy=true;wake()};
+const go=d=>aim(to+d,true);
+const tick=now=>{raf=0;const dt=Math.max(4,Math.min(60,now-prev));prev=now;if(!seen)return;
+ if(drag||busy){let still=!drag;L.forEach((l,i)=>{const was=p[i];if(drag)p[i]=drag.p[i]-drag.d/w;else{if((lag[i]-=dt)<=0)g[i]=to;for(let h=dt/1000;h>0;h-=.004){const e=Math.min(h,.004);u[i]+=(-225*(p[i]-g[i])-30*z*u[i])*e;p[i]+=u[i]*e}if(g[i]!==to||Math.abs(p[i]-to)>.0008||Math.abs(u[i])>.01)still=false;else{p[i]=to;u[i]=0}}
+  const sp=Math.max(-1,Math.min(1,(p[i]-was)/dt*230));v[i]+=(sp-v[i])*.45;if(drag)u[i]=(p[i]-was)/dt*1000;if(Math.abs(v[i])>.01)still=false;else v[i]=0});if(drag&&Math.abs(v[0])>.03)row.dataset.to=v[0]>0?1:-1;busy=!still;draw()}
+ if(busy||drag)raf=requestAnimationFrame(tick);else rest()};
+const rest=()=>{clearTimeout(timer);if(auto&&seen)timer=setTimeout(()=>off||over||busy||drag?rest():go(1),5200)};
+const wake=()=>{clearTimeout(timer);if(seen&&!raf){prev=performance.now();raf=requestAnimationFrame(tick)}};
+row.onpointerdown=e=>{if(e.button)return;drag={x:e.clientX,d:0,p:[...p],t:[]};row.setPointerCapture(e.pointerId);wake()};
+row.onpointermove=e=>{if(!drag)return;drag.t.push([e.timeStamp,e.clientX]);if(drag.t.length>5)drag.t.shift();drag.d=e.clientX-drag.x};
+row.onpointerup=row.onpointercancel=e=>{if(!drag)return;const g=drag;drag=null;const m=-g.d/w;L.forEach((l,i)=>p[i]=g.p[i]+m);
+ if(Math.abs(g.d)<6){const i=L.indexOf(document.elementFromPoint(e.clientX,e.clientY)?.closest('.rv-row>li')),s=i<0?0:S[i],k=Math.round(Math.abs(s)+.05)*Math.sign(s);if(e.type==='pointerup'&&k){go(k);return}aim(to);return}
+ const a=g.t[0],b=g.t.at(-1),sp=a&&b&&b[0]>a[0]?(b[1]-a[1])/(b[0]-a[0]):0;let t=Math.round(to+m);if(t===to&&(Math.abs(sp)>.35||Math.abs(m)>.22))t+=Math.sign(m);aim(t)};
+row.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(d)}};
+row.onpointerenter=e=>{if(e.pointerType==='mouse')over=true};row.onpointerleave=()=>{over=false};row.onfocus=()=>{if(row.matches(':focus-visible'))over=true};row.onblur=()=>{over=false};
+line.onclick=e=>{const b=line.getBoundingClientRect(),k=Math.min(n-1,Math.floor((e.clientX-b.left)/b.width*n))-(to%n+n)%n;if(k)go(k>half?k-n:k<-half?k+n:k)};
+bar.querySelectorAll('.st').forEach(b=>b.onclick=()=>go(+b.dataset.d));ps.onclick=()=>{off=!off;ps.setAttribute('aria-pressed',off);ps.setAttribute('aria-label',off?'Play the reviews':'Pause the reviews')};
+new IntersectionObserver(([x])=>{seen=x.isIntersecting;seen?wake():clearTimeout(timer)}).observe(row);new ResizeObserver(fit).observe(sec);sec.reviews=()=>({pos:p[0],to,off,over,auto,busy,shows,s:S.map(x=>+x.toFixed(2))})});
+</script></section>
+<section class="work in pair" id="work"><div class="lead"><h2>What we fit</h2><p>One customer liked their new front door so much, they had us back to replace the windows.</p></div><div class="mos"><figure class=""><div class="im"><img src="img/u-Q4UcaP7tR4s-1600.webp" srcset="img/u-Q4UcaP7tR4s-800.webp 800w, img/u-Q4UcaP7tR4s-1600.webp 1600w" sizes="(min-width:60rem) 58vw, 100vw" width="1600" height="1067" alt="A green panelled front door with a brass knocker and letterbox" loading="lazy"></div><figcaption><h3>Front doors</h3><p>Solidor composite doors. They look like timber, and you don’t have to paint them.</p><small>Book a time to see them at the showroom</small></figcaption></figure><figure class=""><div class="im"><img src="img/u-HnLAepQTDxg-1600.webp" srcset="img/u-HnLAepQTDxg-800.webp 800w, img/u-HnLAepQTDxg-1600.webp 1600w" sizes="(min-width:60rem) 58vw, 100vw" width="1600" height="1255" alt="White windows in an old stone cottage, with roses outside" loading="lazy"></div><figcaption><h3>Windows</h3><p>For one room or the whole house. One customer’s old cottage has walls that aren’t straight, and they said the new ones fit snugly.</p><small>Ask which style suits the age of the house</small></figcaption></figure><figure class=" solo"><div class="im"><img src="img/u-B1ivqMFqbtA-1600.webp" srcset="img/u-B1ivqMFqbtA-800.webp 800w, img/u-B1ivqMFqbtA-1600.webp 1600w" sizes="(min-width:60rem) 58vw, 100vw" width="1600" height="1063" alt="A conservatory on the back of a white house" loading="lazy"></div><figcaption><h3>Conservatories</h3><p>Somewhere to sit that isn’t the kitchen.</p><small>Think about which way it faces before you ring</small></figcaption></figure><figure class="bare solo"><figcaption><h3>French doors and back doors</h3><p>One customer had two windows swapped for French doors, and said it changed the feel of the house.</p></figcaption></figure></div></section>
+<section class="moment"><img src="img/u-4XV2hztTNxE-1600.webp" srcset="img/u-4XV2hztTNxE-800.webp 800w, img/u-4XV2hztTNxE-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="A village street on a grey day" loading="lazy"><p class="in"><b>157a</b><span>High Street, Street. Ring to book a time, evenings and weekends too. Bring a photo of your house and try a few handles.</span></p></section>
+<section class="who in" id="about"><div><h2>See it before you choose it</h2></div><div><p>A picture won’t tell you how heavy a door feels, or how the handle sits in your hand. That’s what the showroom’s for.</p><p>Our guarantees are insurance backed. That kind of guarantee is there in case the firm that did the work ever closes.</p></div><div class="full"><ul><li><b>Solidor</b>We install their composite doors</li><li><b>Insurance backed</b>The guarantee on our work</li><li><b>Approved</b>By Trading Standards, through Buy With Confidence</li></ul></div></section>
+<section class="talk in" id="ask"><img src="img/u-Ohac9uCXB8g-1600.webp" srcset="img/u-Ohac9uCXB8g-800.webp 800w, img/u-Ohac9uCXB8g-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Brick cottages with climbing plants and white windows" loading="lazy"><div><h2>Before you come in</h2><p class="sub">Tap a question to carry on.</p></div><div><div class="chat" aria-live="polite"><p class="me">I’ve seen a door I like, but only in a picture.</p><p class="us g">Book a visit and look at some real ones. What’s yours like now?</p><p class="me">Wooden, and it swells every winter.</p><p class="us g">Bring a photo, and a rough height and width. That’s plenty to start with.</p></div><div class="more"><button type="button" data-a="Several materials pressed together into one solid door. It can look like timber, without the painting.">What’s a composite door?</button><button type="button" data-a="They can. One customer chose casement windows for theirs and told Google “they are perfect for an older property”.">Do new windows suit a cottage?</button><button type="button" data-a="Yes, and the guarantee is insurance backed.">Is the work guaranteed?</button><button type="button" data-a="Not usually, if you’re swapping like for like. Ask the council first if the house is listed or in a conservation area.">Could I need planning permission?</button><button type="button" data-a="New windows and doors have to meet Building Regulations. Whoever fits them, ask how you’ll get the certificate.">What paperwork should I get?</button><button type="button" data-a="Yes. We’re approved by Trading Standards through Buy With Confidence.">Has anyone checked you?</button></div><noscript><style>.more{display:none}</style><p><b>What’s a composite door?</b> Several materials pressed together into one solid door. It can look like timber, without the painting.</p><p><b>Do new windows suit a cottage?</b> They can. One customer chose casement windows for theirs and told Google “they are perfect for an older property”.</p><p><b>Is the work guaranteed?</b> Yes, and the guarantee is insurance backed.</p><p><b>Could I need planning permission?</b> Not usually, if you’re swapping like for like. Ask the council first if the house is listed or in a conservation area.</p><p><b>What paperwork should I get?</b> New windows and doors have to meet Building Regulations. Whoever fits them, ask how you’ll get the certificate.</p><p><b>Has anyone checked you?</b> Yes. We’re approved by Trading Standards through Buy With Confidence.</p></noscript></div></section>
+<section class="end in" id="form"><img src="img/u-K4kSMF4aljk-1600.webp" srcset="img/u-K4kSMF4aljk-800.webp 800w, img/u-K4kSMF4aljk-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Honey-coloured stone houses along a village street" loading="lazy"><div><h2>Tell us about your door</h2><p class="sub">Or your windows. Rough sizes are fine for a first chat.</p><a class="no" href="tel:01458445565">01458 445565</a></div>
+<form class="quote g" data-to="mark@markrobbinsltd.co.uk" action="mailto:mark@markrobbinsltd.co.uk" method="post" enctype="text/plain">
   <label>Your name<input name="Name" autocomplete="name" required></label>
   <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
   <label>Postcode (optional)<input name="Postcode" autocomplete="postal-code"></label>
-  <label>What do you need?<select name="Job"><option>New windows</option><option>New front door</option><option>Patio or bifold doors</option><option>Conservatory</option><option>Repair</option><option>Something else</option></select></label>
-  <label class="wide">How many, and what&#x27;s wrong with them? (optional)<textarea name="Message" rows="4"></textarea></label>
+  <label>What do you need?<select name="Job"><option>A front door</option><option>Windows</option><option>A conservatory</option><option>French or back doors</option><option>More than one</option></select></label>
+  <label class="wide">What does it do, or not do? (optional)<textarea name="Message" rows="4"></textarea></label>
   <button class="btn btn-signal wide" type="submit">Write my email</button>
   <p class="wide">This opens your email app with everything filled in. You press send. Nothing is saved on this page.</p>
-</form>
-</div></section>
-<section class="towns" id="area"><div class="wrap">
-  <div><h2>In and around Street</h2><p class="lead">The showroom&#x27;s at 157a High Street, BA16 0ND.</p><ul><li>Street</li><li>Glastonbury</li><li>Somerset</li></ul></div>
-  <img src="img/u-K4kSMF4aljk-1600.webp" srcset="img/u-K4kSMF4aljk-800.webp 800w, img/u-K4kSMF4aljk-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="Honey-coloured stone houses along a village street" loading="lazy">
-</div></section>
+</form></section>
 </main>
-<footer><div class="wrap">
-  <div><p class="logo">Mark Robbins Improvements</p><p>Street, Somerset</p></div>
-  <nav aria-label="Footer"><a href="#work">Doors and windows</a><a href="#about">About Mark</a><a href="#questions">Questions</a><a href="#quote">Free quote</a></nav>
-  <div><a href="tel:01458445565">01458 445565</a><a href="mailto:mark@markrobbinsltd.co.uk">mark@markrobbinsltd.co.uk</a></div>
-  <p class="small">Mark Robbins Improvements Limited, company 07755401.<br>Preview made by Sam Site Pitch. Not the official website of Mark Robbins Improvements Limited. <a href="../../#privacy">Privacy, and how to have this taken down</a>. <button type="button" class="open-visits" aria-controls="pv">Cookies and visits</button>. Photos are stock pictures for this preview. Your own jobs would go here.</p>
-</div></footer>
-<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01458445565">Call Mark</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
-<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<footer class="in"><b>Mark Robbins Improvements</b><span>Street, Somerset</span><a href="tel:01458445565">01458 445565</a><a href="mailto:mark@markrobbinsltd.co.uk">mark@markrobbinsltd.co.uk</a><p class="small">Mark Robbins Improvements Limited, company 07755401. Preview made by Sam Site Pitch. Not the official website of Mark Robbins Improvements Limited. <a href="../../#privacy">Privacy, and how to have this taken down</a>. <button type="button" class="open-visits" aria-controls="pv">Cookies and visits</button>. Photos are stock pictures for this preview. Your own jobs would go here.</p></footer>
+<div class="dock"><button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button><nav class="callbar" aria-label="Quick contact"><a class="no" href="tel:01458445565">01458 445565</a></nav></div>
 <div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
   <p>This is a preview Sam made for Mark Robbins Improvements. Like it? Get in touch.</p>
   <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Mark%20Robbins%20Improvements">Email Sam</a><button type="button" class="shut">Close</button></div>
@@ -331,7 +291,26 @@ main>.members{border-bottom:1px solid var(--line)}
   <button type="button" class="nocount">Don't count me</button><p role="status"></p></div>
 </div>
 <script src="../../assets/badge.js" defer></script>
+</div>
 <script src="../../assets/site.js" defer></script>
+<script>
+{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],A=$('.ans');
+$$('.chips button').forEach(b=>b.onclick=()=>{
+  $$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const pic=$(`.shots [data-k="${b.dataset.k}"]`),show=()=>b.getAttribute('aria-pressed')==='true'&&$$('.shots img').forEach(x=>x.classList.toggle('on',x===pic));
+  pic.loading='eager';pic.decode().then(show,show);
+  A.classList.remove('new');A.firstChild.textContent=b.dataset.h;A.lastChild.textContent=b.dataset.p;requestAnimationFrame(()=>requestAnimationFrame(()=>A.classList.add('new')));
+  // On a phone the answer can land behind the bottom bar
+  const t=$('.tool');if(t.getBoundingClientRect().bottom>$('.dock').getBoundingClientRect().top)t.scrollIntoView({block:'end'})});
+const T=$$('.tick input'),S=$('.said'),G=$('#send'),hint=S&&S.textContent;
+T.forEach(t=>t.onchange=()=>{const on=T.filter(x=>x.checked).map(x=>x.value),m='Hi, I’ve got a list: '+(on.length>1?on.slice(0,-1).join(', ')+' and '+on.at(-1):on[0])+'. Can you help?';
+  S.textContent=on.length?'“'+m+'”':hint;if(G)G.href=on.length?G.href.split(/[?&]/)[0]+'?&body='+encodeURIComponent(m):G.href.split('?')[0];if(G)G.lastChild.textContent=on.length?`, ${on.length} job${on.length>1?'s':''}`:''});
+$$('.more button').forEach(b=>b.onclick=()=>{for(const[c,x]of[['me new',b.textContent],['us g new',b.dataset.a]]){const p=document.createElement('p');p.className=c;p.textContent=x;$('.chat').append(p)}
+  b.remove();const n=$('.more button')||$('.chat').lastChild;n.tabIndex=n.matches('p')?-1:0;n.focus({preventScroll:true})})
+// The big number at the end takes over from the small one
+new IntersectionObserver(([x])=>$('.dock').classList.toggle('off',x.isIntersecting)).observe($('.end .no'));
+new IntersectionObserver(([x])=>$('.dock').classList.toggle('under',x.isIntersecting),{rootMargin:'-85% 0px 0px'}).observe($('.end .no'))}
+</script>
 <!-- views:start -->
 <script src="../../assets/views.js" data-code="samsitepitch" defer></script>
 <!-- views:end -->
