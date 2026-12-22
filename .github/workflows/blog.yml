@@ -1,0 +1,34 @@
+name: blog
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: blog
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow
+      - name: Fetch new articles
+        run: python3 tools/blog.py
+        env:
+          BABYLOVEGROWTH_API_KEY: ${{ secrets.BABYLOVEGROWTH_API_KEY }}
+      - name: Publish if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A blog sitemap.xml tools/blog-state.json
+          git diff --cached --quiet && exit 0
+          git config user.name "blog-sync"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Blog: new or updated articles"
+          git pull -q --rebase && git push -q
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
