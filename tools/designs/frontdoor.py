@@ -17,7 +17,7 @@ def render(f):
     picks = "".join(f'<label class="{c}"><input type="radio" name="door" id="d-{c}"{" checked" if not i else ""}><span>{n}</span></label>'
                     for i, (c, n) in enumerate(order))
     doors = "".join(f'<img class="{c}" src="../../assets/doors/{c}.webp" srcset="../../assets/doors/{c}-560.webp 560w, ../../assets/doors/{c}.webp 860w" '
-                    f'sizes="(min-width:900px) 45vw, 100vw" width="860" height="1068" {"fetchpriority=" + chr(34) + "high" + chr(34) if not i else "loading=" + chr(34) + "lazy" + chr(34)} '
+                    f'sizes="(min-width:900px) 45vw, 100vw" width="860" height="1068" {"fetchpriority=" + chr(34) + "high" + chr(34) if not i else "loading=" + chr(34) + "lazy" + chr(34) + " fetchpriority=" + chr(34) + "low" + chr(34)} '
                     f'alt="A {n.lower()} front door with leaded glass and a wreath, in a red-brick wall">' for i, (c, n) in enumerate(order))
     hero = f"""<section class="hero">{full.say(f, "Ring " + f["first_name"] + ", " + f["phone_display"])}
   <div class="door">{doors}</div>

@@ -15,7 +15,7 @@ def render(f):
     picks = "".join(f'<label class="{c}"><input type="radio" name="wall" id="w-{c}"{" checked" if not i else ""}><span>{n}</span></label>'
                     for i, (c, n) in enumerate(COLOURS))
     walls = "".join(f'<img class="{c}" src="../../assets/rooms/{c}.webp" srcset="../../assets/rooms/{c}-800.webp 800w, ../../assets/rooms/{c}.webp 1600w" '
-                    f'sizes="100vw" width="1600" height="1067" {"fetchpriority=" + chr(34) + "high" + chr(34) if not i else "loading=" + chr(34) + "lazy" + chr(34)} '
+                    f'sizes="100vw" width="1600" height="1067" {"fetchpriority=" + chr(34) + "high" + chr(34) if not i else "loading=" + chr(34) + "lazy" + chr(34) + " fetchpriority=" + chr(34) + "low" + chr(34)} '
                     f'alt="A living room with the wall painted {n.lower()}">' for i, (c, n) in enumerate(COLOURS))
     hero = f"""<section class="hero"><div class="room">{walls}</div>{full.say(f)}
   <fieldset><legend>Try a colour on the wall</legend><div>{picks}</div><p>{e(f['colour_note'])}</p></fieldset>
