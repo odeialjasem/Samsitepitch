@@ -4,89 +4,159 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sam Site Pitch | Websites for UK tradespeople</title>
-<meta name="description" content="Sam builds simple, fast websites for UK trades and local businesses. If you've been sent a preview, this is who made it.">
+<meta name="description" content="Sam builds websites for UK trades and local firms, and shows you yours before you decide. If you've been sent a preview, this is who made it.">
 <link rel="canonical" href="https://samsitepitch.co.uk/">
 <meta property="og:title" content="Sam Site Pitch">
 <meta property="og:description" content="Simple, fast websites for UK trades and local businesses.">
 <meta property="og:url" content="https://samsitepitch.co.uk/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://samsitepitch.co.uk/assets/examples/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181d'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23e4572e' text-anchor='middle'%3ESP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* Job: a wary tradesperson who got an email checks who Sam is, and either replies or asks to be removed.
-   Colours: paper #fff, ink #16181d, stone #5d6270, rule #e4e6ea, tomato #e4572e, mist #f5f6f8
-   Type: Hanken Grotesk 800/600/400. Scale 1.25 from 17px */
-:root{--ink:#16181d;--stone:#5d6270;--rule:#e4e6ea;--tomato:#e4572e;--mist:#f5f6f8}
+/* Job: a wary tradesperson who got an email checks who Sam is, sees the work, and replies or asks to be removed.
+   Colours: tomato #ee6a48 (opening screen), ink #16181d, stone #535866, mist #f3f4f6, rule #d9dce2, paper #fff
+   Type: Hanken Grotesk 800/600/400 on an 18px base. The one memorable thing: pick a trade, see its site. */
+:root{--ink:#16181d;--stone:#535866;--rule:#d9dce2;--tomato:#ee6a48;--mist:#f3f4f6}
 *{box-sizing:border-box;margin:0}
-body{font:400 1.0625rem/1.65 "Hanken Grotesk",sans-serif;color:var(--ink);background:#fff}
+html{scroll-behavior:smooth}
+body{font:400 1.125rem/1.6 "Hanken Grotesk",sans-serif;color:var(--ink);background:#fff}
 a{color:inherit;text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
-h1,h2{font-weight:800;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
-.wrap{width:min(960px,100% - 2.5rem);margin-inline:auto}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem}
-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.25rem}
-.logo{font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;min-height:44px}
-.logo span{width:.8rem;height:.8rem;background:var(--tomato);border-radius:2px}
-header a:not(.logo){font-weight:600;min-height:44px;display:inline-flex;align-items:center}
-.hero{padding:4.5rem 0 4rem}
-.hero h1{font-size:clamp(2.5rem,6.5vw,4.25rem);max-width:15ch}
-.hero p{margin-top:1.25rem;max-width:36rem;font-size:1.2rem;color:var(--stone)}
-.btn{display:inline-flex;align-items:center;min-height:3rem;padding:0 1.4rem;border-radius:.3rem;font-weight:600;text-decoration:none;margin-top:2rem}
-.btn{background:var(--ink);color:#fff}
-.btn:hover{background:var(--tomato)}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}.actions .btn{margin-top:0}
-.btn-line{background:#fff;color:var(--ink);border:2px solid var(--ink)}.btn-line:hover{background:var(--mist)}
-section{padding:3.5rem 0;border-top:1px solid var(--rule)}
-h2{font-size:2rem;margin-bottom:1rem}
-.cols{display:grid;gap:2rem}
-.cols h3{font-size:1.15rem;margin-bottom:.35rem}
-.cols p,section>.wrap>p{color:var(--stone);max-width:40rem}
-.privacy{background:var(--mist)}
-.privacy dl{display:grid;gap:1.25rem;margin-top:1.5rem;max-width:44rem}
-.privacy dt{font-weight:600}
-.privacy dd{color:var(--stone)}
-.remove{margin-top:2rem;padding:1.25rem;border-left:4px solid var(--tomato);background:#fff;max-width:44rem}
-.example .wrap{display:grid;gap:2rem;align-items:center}
-.example p+p{margin-top:1rem}
-.example figure{justify-self:center;width:min(260px,70vw)}
-.example img{width:100%;height:auto;border:6px solid var(--ink);border-radius:1.4rem}
-.example figcaption{margin-top:.6rem;font-size:.85rem;color:var(--stone);text-align:center}
-footer{padding:2rem 0 3rem;font-size:.9rem;color:var(--stone)}
-@media (min-width:768px){.cols{grid-template-columns:repeat(3,1fr)}.example .wrap{grid-template-columns:1fr auto}}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2{font-weight:800;line-height:1.02;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.6vw,3.5rem)}
+h3{font-size:1.4rem;line-height:1.2}
+img{display:block;width:100%;height:auto}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:2}
+.top{background:var(--tomato)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1rem}
+.logo{font-weight:800;font-size:1.3rem;text-decoration:none}
+header a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.hero{display:grid;gap:3rem;padding-block:2.5rem 4rem}
+.hero h1{font-size:clamp(2.8rem,5.6vw,4.9rem)}.hero h1 span{display:block;text-wrap:balance}
+.hero p{margin-top:1.5rem;max-width:34rem;font-size:1.3rem;line-height:1.5}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-flex;align-items:center;min-height:3.5rem;padding:0 1.6rem;border:2px solid var(--ink);border-radius:.4rem;font-weight:600;text-decoration:none;background:var(--ink);color:#fff}
+.btn-line{background:none;color:var(--ink)}
+.btn:active{transform:translateY(1px)}
+.picker{border:0;padding:0;min-width:0}
+.picker legend{font-weight:800;font-size:1.3rem;margin-bottom:.75rem}
+.picker input{position:absolute;opacity:0}
+.picker label{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.1rem;margin:0 .25rem .9rem 0;border:2px solid var(--ink);border-radius:2rem;font-weight:600;cursor:pointer}
+.picker input:checked+label{background:var(--ink);color:#fff}
+.picker input:focus-visible+label{outline:3px solid #fff;outline-offset:2px}
+.shot{display:none;position:relative;padding:0 0 2.5rem}
+#t-roof:checked~.roof,#t-paint:checked~.paint,#t-door:checked~.door{display:block}
+.shot img{border:3px solid var(--ink)}
+.shot .wide{border-radius:.7rem}
+.shot .phone{position:absolute;right:-.4rem;bottom:0;width:27%;border-radius:1.1rem;border-width:5px}
+.picker small{font-size:1rem}
+section{padding:clamp(4rem,8vw,7rem) 0}
+.steps{display:grid;gap:2.5rem;margin-top:2.5rem;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:1.25rem}
+.steps li::before{content:counter(s);display:block;font-weight:800;font-size:3.5rem;line-height:1;color:#c8401b;margin-bottom:.75rem}
+.steps p,.gets dd,.ask p,.privacy dd,.privacy .wrap>p{color:var(--stone)}
+.steps p{margin-top:.5rem}
+.gets{background:var(--mist)}
+.gets .wrap{display:grid;gap:3rem;align-items:center}
+.gets dl{display:grid;gap:1.5rem;margin-top:2rem}
+dt{font-weight:600;font-size:1.25rem}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.phones img{border:5px solid var(--ink);border-radius:1.3rem}
+.phones img:nth-child(2){transform:translateY(2rem)}
+.ask .wrap{display:grid;gap:2.5rem}
+details{border-bottom:2px solid var(--rule)}
+summary{padding:1.25rem 0;font-weight:600;font-size:1.25rem;cursor:pointer}
+details p{padding:0 0 1.5rem;max-width:42rem}
+.close{background:var(--ink);color:#fff}
+.close p{margin-top:1rem;font-size:1.3rem;max-width:38rem}
+.close .btn{background:#fff;color:var(--ink);border-color:#fff}.close .btn-line{background:none;color:#fff}
+.close a:focus-visible{outline-color:#fff}
+.privacy h2{font-size:2.2rem}
+.privacy .wrap>p{margin-top:.75rem}
+.privacy dl{display:grid;gap:1.75rem 4rem;margin-top:2rem}
+.privacy dt{font-size:1.125rem}
+.remove{margin-top:2.5rem;padding:1.5rem;background:var(--mist);max-width:46rem}
+footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
+@media (hover:hover){.btn:hover{background:#fff;color:var(--ink)}.close .btn:hover{background:var(--tomato);border-color:var(--tomato);color:var(--ink)}}
+@media (min-width:900px){
+.hero{grid-template-columns:5fr 6fr;gap:4rem;align-items:center;padding-block:3.5rem 6rem}
+.steps{grid-template-columns:repeat(3,1fr);gap:3rem}
+.gets .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+.ask .wrap{grid-template-columns:1fr 2fr;gap:5rem}
+.privacy dl{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){header .mail{display:none}}
+@media (min-width:481px){header .tel{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
+<div class="top">
 <header><div class="wrap">
-  <a class="logo" href="/"><span aria-hidden="true"></span>Sam Site Pitch</a>
-  <a href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a>
+  <a class="logo" href="/">Sam Site Pitch</a>
+  <a class="mail" href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a>
+  <a class="tel" href="tel:+447539399418">Ring Sam</a>
 </div></header>
+<div class="hero wrap">
+  <div>
+    <h1><span>I build your website first.</span> <span>You decide after.</span></h1>
+    <p>I'm Sam, and I make websites for UK trades and local firms. If you've had an email from me, the link in it is a preview I made for you.</p>
+    <div class="actions"><a class="btn" href="tel:+447539399418">Ring or text 07539 399418</a><a class="btn btn-line" href="mailto:Sam@samsitepitch.co.uk?subject=About%20my%20preview">Email Sam</a></div>
+  </div>
+  <fieldset class="picker"><legend>Pick a trade</legend>
+    <input type="radio" name="trade" id="t-roof" checked><label for="t-roof">Rooflines</label><input type="radio" name="trade" id="t-paint"><label for="t-paint">Decorator</label><input type="radio" name="trade" id="t-door"><label for="t-door">Front doors</label>
+    <div class="shot paint"><img class="wide" src="/assets/examples/paint.webp" width="1600" height="1000" loading="lazy" alt="A website for a made-up decorator. A living room wall is painted sage green, with a row of colours to try."><img class="phone" src="/assets/examples/paint-phone.webp" width="624" height="1248" loading="lazy" alt="The same decorating site on a phone"></div>
+    <div class="shot roof"><img class="wide" src="/assets/examples/roof.webp" width="1600" height="1000" alt="A website for a made-up roofline firm. The headline says Which bit is leaking? Tap it, beside a photo of a house with buttons on the gutter, window and door."><img class="phone" src="/assets/examples/roof-phone.webp" width="624" height="1248" alt="The same roofline site on a phone"></div>
+    <div class="shot door"><img class="wide" src="/assets/examples/door.webp" width="1600" height="1000" loading="lazy" alt="A website for a made-up door firm. A blue front door, with five colours to try."><img class="phone" src="/assets/examples/door-phone.webp" width="624" height="1248" loading="lazy" alt="The same door site on a phone"></div>
+    <small>These three firms are made up. Real previews only go to the firm they're for.</small>
+  </fieldset>
+</div>
+</div>
 
 <main id="main">
-<div class="hero"><div class="wrap">
-  <h1>Websites for local trades and small businesses.</h1>
-  <p>I'm Sam. I build simple, fast one-page websites that help people in your area find you and ring you. If I've emailed you a preview, this is me.</p>
-  <div class="actions"><a class="btn" href="mailto:Sam@samsitepitch.co.uk?subject=About%20my%20preview">Email Sam</a><a class="btn btn-line" href="tel:+447539399418">Ring or text 07539 399418</a></div>
-</div></div>
-
 <section><div class="wrap">
   <h2>How it works</h2>
-  <div class="cols">
-    <div><h3>I make a preview first</h3><p>Using what's already public about your business, I build a preview of what your site could look like. You see it before you decide anything.</p></div>
-    <div><h3>You tell me what to change</h3><p>Your photos, your wording, your areas. Nothing goes live as your website unless you want it to.</p></div>
-    <div><h3>Or you say no thanks</h3><p>That's fine. Reply and I'll take the preview down and won't contact you again.</p></div>
+  <ol class="steps">
+    <li><h3>I make you a preview</h3><p>I use what's already public about your firm, like your reviews and the work you do. You see it before you decide anything.</p></li>
+    <li><h3>You tell me what to change</h3><p>Your own photos, your wording, your towns. Nothing becomes your website until you say so.</p></li>
+    <li><h3>You say yes, or no thanks</h3><p>If it's no, I take the preview down and leave you alone. There's no invoice and no contract.</p></li>
+  </ol>
+</div></section>
+
+<section class="gets"><div class="wrap">
+  <div>
+    <h2>Made to get you rung</h2>
+    <dl>
+      <div><dt>Your number, always on screen</dt><dd>On a phone, the call button stays at the bottom however far they scroll.</dd></div>
+      <div><dt>The jobs you want more of</dt><dd>Each one gets its own photo and a plain explanation.</dd></div>
+      <div><dt>The questions people ask you anyway</dt><dd>Answered on the page, so the call starts further along.</dd></div>
+      <div><dt>A look that's yours</dt><dd>A roofer's site shouldn't look like a decorator's.</dd></div>
+    </dl>
+  </div>
+  <div class="phones"><img src="/assets/examples/roof-phone.webp" width="624" height="1248" loading="lazy" alt=""><img src="/assets/examples/paint-phone.webp" width="624" height="1248" loading="lazy" alt=""><img src="/assets/examples/door-phone.webp" width="624" height="1248" loading="lazy" alt=""></div>
+</div></section>
+
+<section class="ask"><div class="wrap">
+  <h2>Fair questions</h2>
+  <div>
+    <details open><summary>What's the catch?</summary><p>There isn't one in looking. The preview costs you nothing and you haven't signed up to anything. If you like it, I'll tell you the price in writing before anything goes ahead.</p></details>
+    <details><summary>Is the preview already my website?</summary><p>No. It's a preview on my web address, hidden from search engines, and it says so on the page. It only becomes yours if you say yes.</p></details>
+    <details><summary>How did you find me?</summary><p>On a public listing or your own website. My email says which one. I only write to limited companies and LLPs, and I check Companies House first.</p></details>
+    <details><summary>Something on the preview is wrong</summary><p>Sorry about that. Tell me and I'll fix it, whether or not you want the site.</p></details>
+    <details><summary>I'd like it taken down</summary><p>Reply to my email, or ring or text 07539 399418. I'll take it down and won't contact you again.</p></details>
   </div>
 </div></section>
 
-<section class="example"><div class="wrap">
-  <div>
-    <h2>What a preview looks like</h2>
-    <p>One page, built for phones, because that's where people look when the boiler stops. The phone number is up top, there's a call button that stays on screen, and the towns you cover are easy to find.</p>
-    <p>Each preview gets its own look. Real previews are only sent to the business they're for, so this one is for a made-up firm.</p>
-  </div>
-  <figure><img src="/assets/preview-example.webp" width="390" height="780" loading="lazy" alt="Phone screenshot of an example preview for a made-up firm, Brookfold Heating: a headline about boiler repairs, Call and Text a photo buttons, and a job sheet with the phone number."><figcaption>Example for a made-up business</figcaption></figure>
+<section class="close"><div class="wrap">
+  <h2>Got a preview from me?</h2>
+  <p>Tell me what you think of it, good or bad. You'll be talking to Sam, who made it.</p>
+  <div class="actions"><a class="btn" href="tel:+447539399418">Ring or text 07539 399418</a><a class="btn btn-line" href="mailto:Sam@samsitepitch.co.uk?subject=About%20my%20preview">Email Sam</a></div>
 </div></section>
 
 <section class="privacy" id="privacy"><div class="wrap">
@@ -94,16 +164,16 @@ footer{padding:2rem 0 3rem;font-size:.9rem;color:var(--stone)}
   <p>This covers the details I use to contact businesses about a website. It's written plainly on purpose.</p>
   <dl>
     <div><dt>What I hold</dt><dd>Your business name, company number, business email or phone number, business address, the town you work in, and public reviews or accreditations shown on your preview.</dd></div>
-    <div><dt>Where it comes from</dt><dd>Public sources only: Companies House, your own website or listing, Google, and review sites such as Which? Trusted Traders. Each email or letter says where I found you.</dd></div>
+    <div><dt>Where it comes from</dt><dd>Public sources only: Companies House, your own website or listing, Google, and review sites such as Which? Trusted Traders and Buy With Confidence. Each email or letter says where I found you.</dd></div>
     <div><dt>Why I use it</dt><dd>To show you a preview and ask whether you'd like a website. You'll get one email and at most one follow-up, or one letter in the post. The legal basis is legitimate interests under UK GDPR. I only contact limited companies and LLPs.</dd></div>
     <div><dt>How long I keep it</dt><dd>If you don't reply, I delete your details within 3 months. If you ask me to stop, I keep only your business name and contact details on a do-not-contact list, so you're never contacted again.</dd></div>
-    <div><dt>Who sees it</dt><dd>No one else. I don't sell or share it. Previews are hidden from search engines.</dd></div>
+    <div><dt>Who sees it</dt><dd>Me. I don't sell it or pass it on. It's stored with the companies that run my email, lead list, website and backups. Previews are hidden from search engines.</dd></div>
     <div><dt>Preview visits</dt><dd>Preview pages count visits anonymously with GoatCounter: that a page was opened, or that a call or text button was tapped. There are no cookies and nothing that identifies you. It tells me whether a preview was looked at. Emails have no tracking at all.</dd></div>
     <div><dt>Your rights</dt><dd>You can ask what I hold, ask me to correct or delete it, or object to being contacted, at any time. You can also complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</dd></div>
   </dl>
   <div class="remove" id="remove">
     <strong>Want your preview taken down?</strong>
-    <p>Email <a href="mailto:Sam@samsitepitch.co.uk?subject=Please%20remove%20my%20preview">Sam@samsitepitch.co.uk</a> with the subject "Please remove my preview", or text STOP to <a href="sms:+447539399418">07539 399418</a>. I'll remove it and add you to the do-not-contact list.</p>
+    <p>Email <a href="mailto:Sam@samsitepitch.co.uk?subject=Please%20remove%20my%20preview">Sam@samsitepitch.co.uk</a> with the subject "Please remove my preview", or text your firm's name to <a href="sms:+447539399418">07539 399418</a> and say you'd like it gone. I'll remove it and add you to the do-not-contact list.</p>
   </div>
 </div></section>
 </main>

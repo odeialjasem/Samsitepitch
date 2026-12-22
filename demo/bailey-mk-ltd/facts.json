@@ -111,8 +111,8 @@
   "company_number": "08363262",
   "photos": {
     "tiles": {
-      "file": "u-sKiCvM6sPtU.jpg",
-      "alt": "Two roofers working on a slate roof"
+      "file": "u-k_VtoXP61wk.jpg",
+      "alt": "A long tiled roof with chimneys against a blue sky"
     },
     "slate": {
       "file": "u-t7XtmgozucU.jpg",
@@ -135,8 +135,8 @@
       "alt": "An old copper downpipe on a stone wall"
     },
     "hero": {
-      "file": "u-k_VtoXP61wk.jpg",
-      "alt": "A long tiled roof with chimneys against a blue sky"
+      "file": "u-sKiCvM6sPtU.jpg",
+      "alt": "Two roofers working on a slate roof"
     },
     "street": {
       "file": "u-B9nRzMIZ6OE.jpg",
@@ -217,5 +217,5 @@
       "source": "https://find-and-update.company-information.service.gov.uk/company/08363262"
     }
   ],
-  "built_at": "2026-12-22T01:24:18"
+  "built_at": "2026-12-22T01:37:49"
 }
