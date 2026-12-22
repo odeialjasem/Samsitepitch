@@ -1,46 +1,89 @@
 {
   "slug": "devine-plumbing-and-heating-services-ltd",
-  "design": null,
+  "design": "counter",
   "name": "Devine Plumbing and Heating Services",
   "legal_name": "Devine Plumbing and Heating Services Limited",
-  "first_name": null,
-  "trade": null,
+  "first_name": "Ian",
+  "trade": "Plumbing and heating",
   "phone": "07738719004",
   "phone_display": "07738 719004",
   "mobile": true,
   "email": "devineplumbingservices@yahoo.co.uk",
-  "base": null,
-  "areas": [],
-  "area_note": "Service area Serving Sale and beyond Sale, Chorlton, Didsbury, Withington, Fallowfield and across Cheshire and Greater Manchester. Devine Plumbing and Heating Services Ltd 22 Lynn Avenue, Sale, M33 7BW 07738 719 004 devineplumbingservices@yahoo.co.uk Mon-Fri: 8am-6pm",
-  "headline": "Plumbing and heating in Sale",
-  "intro": null,
+  "base": "Sale",
+  "areas": [
+    "Sale",
+    "Chorlton",
+    "Didsbury",
+    "Withington",
+    "Fallowfield"
+  ],
+  "area_note": "Based in Sale, and working across Cheshire and Greater Manchester.",
+  "headline": "Ring Ian about the boiler.",
+  "intro": "Plumbing and heating in Sale and South Manchester. Customers say he's friendly, on time and full of useful advice.",
   "services": [
     [
       "Boiler servicing and repair",
-      "Annual servicing and breakdown repairs, with useful advice on keeping your boiler going."
+      "Yearly services and breakdowns, with advice on keeping it going.",
+      "fix",
+      [
+        "Text a photo of the display"
+      ]
     ],
     [
-      "Boiler installation",
-      "New boilers fitted and set up properly for your home."
+      "New boilers",
+      "Fitted and set up for your home.",
+      "new",
+      [
+        "Boiler and controls"
+      ]
     ],
     [
       "Central heating",
-      "Installation, servicing and power flushing so every radiator heats up."
+      "Installed, serviced and power flushed.",
+      "heat",
+      [
+        "One cold room or the whole house"
+      ]
     ],
     [
       "Gas fires and cookers",
-      "Gas cooker installation and gas fire repairs and servicing."
+      "Cookers fitted. Fires repaired and serviced.",
+      "gas",
+      [
+        "Tell him the make when you ring"
+      ]
     ],
     [
       "Gas safety checks",
-      "Gas safety testing and inspection for homeowners and landlords."
+      "Testing and inspection of gas appliances.",
+      "check",
+      [
+        "Homeowners and landlords"
+      ]
     ],
     [
-      "Unvented cylinders and underfloor heating",
-      "Installation and maintenance of unvented hot water cylinders and underfloor heating."
+      "Hot water and warm floors",
+      "Unvented cylinders and underfloor heating.",
+      "water",
+      [
+        "Fitted and maintained"
+      ]
     ]
   ],
-  "reviews": null,
+  "reviews": {
+    "url": "https://trustedtraders.which.co.uk/businesses/devine-plumbing-and-heating-services-ltd/",
+    "short": "Which?",
+    "quotes": [
+      [
+        "Ian was absolutely brilliant. Great guy, great service and a good price.",
+        "Customer in Greater Manchester. Which? Trusted Traders"
+      ],
+      [
+        "He arrived on time, did a good job, gave me useful advice and was helpful and pleasant throughout.",
+        "Customer in Greater Manchester. Which? Trusted Traders"
+      ]
+    ]
+  },
   "claims": [
     {
       "text": "Which? Trusted Trader",
@@ -51,18 +94,198 @@
       "source": "https://trustedtraders.which.co.uk/businesses/devine-plumbing-and-heating-services-ltd/"
     },
     {
-      "text": "Honest, fair prices",
+      "text": "Local to Sale",
       "source": "https://trustedtraders.which.co.uk/businesses/devine-plumbing-and-heating-services-ltd/"
     },
     {
-      "text": "Local to Sale",
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
+    },
+    {
+      "text": "More than 60 reviews, quotes, services, hours and areas",
       "source": "https://trustedtraders.which.co.uk/businesses/devine-plumbing-and-heating-services-ltd/"
     }
   ],
-  "_note": "Extracted from the old hand-built page. Fill in the nulls and add a source to every claim before building.",
   "outreach": {
     "route": "route2",
     "note": "Yahoo address: O decided 21 Dec to skip email and contact by WhatsApp once the business SIM is active."
   },
-  "company_number": "08945663"
+  "company_number": "08945663",
+  "logo": "Devine Plumbing & Heating",
+  "colours": {
+    "--brand": "#2c3440",
+    "--dark": "#1c222b",
+    "--brass": "#9fd3e6",
+    "--galv": "#eaeef1",
+    "--ink": "#1c222b",
+    "--focus": "#1c222b"
+  },
+  "topline": [
+    "Which? Trusted Trader",
+    "Sale, Chorlton, Didsbury and beyond"
+  ],
+  "hours": [
+    [
+      "Monday to Friday",
+      "8am to 6pm"
+    ]
+  ],
+  "photos": {
+    "hero": {
+      "file": "u-iUisLzp0F7M.jpg",
+      "alt": "Hand tools and drill bits on a wooden bench"
+    },
+    "fix": {
+      "file": "u-kB67fMuSiIs.jpg",
+      "alt": "An engineer in a hi-vis jacket checking a heating cabinet"
+    },
+    "new": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "A hand setting a heating control on the wall"
+    },
+    "heat": {
+      "file": "u-uWEiopM2nKs.jpg",
+      "alt": "A white radiator beside a blue armchair"
+    },
+    "gas": {
+      "file": "u-QdECiEXGCBU.jpg",
+      "alt": "A blue gas flame on a hob"
+    },
+    "check": {
+      "file": "f3b1df8e8b.jpg",
+      "alt": "A gas meter on a white wall"
+    },
+    "water": {
+      "file": "u-VCUbsNJdZpQ.jpg",
+      "alt": "A rainfall shower on a marble wall"
+    },
+    "explain": {
+      "file": "u-60krlMMeWxU.jpg",
+      "alt": "A rack of pliers and cutters"
+    },
+    "street": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses"
+    }
+  },
+  "board": {
+    "title": "What are you ringing about?",
+    "rows": [
+      [
+        "Boiler broken",
+        "Repairs"
+      ],
+      [
+        "Boiler due",
+        "Servicing"
+      ],
+      [
+        "Boiler past it",
+        "A new one"
+      ],
+      [
+        "Cold radiators",
+        "Power flush"
+      ],
+      [
+        "Gas cooker",
+        "Fitted"
+      ],
+      [
+        "Renting it out",
+        "Gas checks"
+      ]
+    ]
+  },
+  "members": [
+    [
+      "Which?",
+      "Trusted Trader"
+    ],
+    [
+      "Over 60",
+      "Which? reviews"
+    ],
+    [
+      "Ian Devine",
+      "Runs the business"
+    ],
+    [
+      "Sale",
+      "Based"
+    ]
+  ],
+  "work_title": "What Ian does",
+  "work_text": "Boilers mostly, and everything they're connected to.",
+  "explain": {
+    "title": "Before you ring Ian",
+    "text": "It might be a two-minute fix.",
+    "items": [
+      [
+        "Is the pressure low?",
+        "Most boilers like the needle between 1 and 2 when they're cold. Below that, your manual will show you how to top it up."
+      ],
+      [
+        "Is the timer right?",
+        "A power cut or the clocks changing can knock it out. Turn the thermostat right up and see if it fires."
+      ],
+      [
+        "Is there a code on the screen?",
+        "Write it down or take a photo. It gives him a head start."
+      ]
+    ]
+  },
+  "about": {
+    "title": "You deal with Ian",
+    "text": [
+      "Ian Devine runs the business from Sale and looks after homes across South Manchester and Cheshire.",
+      "Customers mention him by name. Friendly, helpful and on time is how they put it."
+    ],
+    "facts": [
+      "Which? Trusted Trader",
+      "More than 60 customer reviews",
+      "Based in Sale",
+      "Monday to Friday, 8am to 6pm"
+    ]
+  },
+  "advice": "Not here? Ring Ian and ask him.",
+  "faqs": [
+    [
+      "Do you come out to Chorlton and Didsbury?",
+      "Yes, and Withington, Fallowfield and across Cheshire."
+    ],
+    [
+      "When are you open?",
+      "Monday to Friday, 8am to 6pm."
+    ],
+    [
+      "Why are my radiators cold at the bottom?",
+      "It's usually sludge that's settled inside. A power flush clears it out, and Ian does those."
+    ],
+    [
+      "Can you fit a gas cooker?",
+      "Yes, and he repairs and services gas fires too."
+    ],
+    [
+      "What's an unvented cylinder?",
+      "It stores hot water at mains pressure, so there's no tank in the loft. Ian fits and maintains them."
+    ],
+    [
+      "I can smell gas. What do I do?",
+      "Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It's free, day or night."
+    ]
+  ],
+  "ask_title": "Tell Ian what's up",
+  "ask_text": "A photo of the boiler helps. You can text it.",
+  "topics": [
+    "Boiler not working",
+    "Boiler service",
+    "New boiler",
+    "Cold radiators",
+    "Gas cooker or fire",
+    "Gas safety check",
+    "Something else"
+  ],
+  "form_hint": "What's happening?",
+  "built_at": "2026-12-22T00:25:37"
 }
