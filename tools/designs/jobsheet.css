@@ -1,50 +1,38 @@
-/* Concept: job sheet. The hero panel reads like a tradesperson's ruled job sheet: the facts a customer needs, filled in.
-   Colours: paper #fff, carbon #1d3c8f, rule #c9d3ea, stamp #b3261e, ink #14182b, mist #f3f5fb
-   Type: Familjen Grotesk 700 display, Source Sans 3 body. Scale 1.25 from 17px */
-:root{--brand:#1d3c8f;--focus:#b3261e;--line:#c9d3ea;--carbon:#1d3c8f;--rule:#c9d3ea;--stamp:#b3261e;--ink:#14182b;--mist:#f3f5fb;--d:"Familjen Grotesk",sans-serif}
-body{font:400 1.0625rem/1.6 "Source Sans 3",sans-serif;color:var(--ink);background:#fff}
-h1,h2,h3{font-family:var(--d);font-weight:700;line-height:1.1;text-wrap:balance;letter-spacing:-.015em}
-h2{font-size:2.2rem;margin-bottom:1rem}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-section{padding:4rem 0}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.1rem;border-bottom:2px solid var(--carbon)}
-.top b{font-family:var(--d);font-size:1.25rem;color:var(--carbon)}
-.top a{font-weight:600;text-decoration:none}
-.hero{padding:0}
-.hero .wrap{display:grid;gap:2rem;padding:2rem 0 3rem}
-.hero h1{font-size:clamp(2.6rem,7vw,4.4rem);color:var(--carbon)}
-.hero p{margin-top:1rem;max-width:32rem;font-size:1.15rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.4rem;border-radius:.25rem;font-weight:600;text-decoration:none;white-space:nowrap}
-.btn:active{transform:translateY(1px)}
-.btn-signal{background:var(--carbon);color:#fff}
-.btn-signal:hover{background:var(--ink)}
-.btn-dark{border:2px solid var(--carbon);color:var(--carbon);background:#fff}
-.hero .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
-.sheet{border:2px solid var(--carbon);background:#fff;box-shadow:.5rem .5rem 0 var(--mist)}
-.sheet h2{font-size:1rem;letter-spacing:.06em;text-transform:uppercase;margin:0;padding:.7rem 1rem;background:var(--carbon);color:#fff}
-.sheet dl{margin:0}
-.sheet div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.8rem 1rem;border-bottom:1px solid var(--rule)}
-.sheet div:last-child{border-bottom:0}
-.sheet dt{color:#4b5578;font-size:.9rem}
-.sheet dd{font-weight:600}
-.sheet dd a{color:var(--stamp)}
-.services{background:var(--mist)}
-.services ol{list-style:none;padding:0;margin-top:1.5rem;display:grid;gap:0 3rem}
-.services li{padding:1rem 0;border-top:1px solid var(--rule)}
-.services h3{font-size:1.3rem}
-.services p{color:#4b5578}
-.reviews blockquote{font-family:var(--d);font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.2;color:var(--carbon);max-width:40rem}
-.reviews figure{margin-top:2rem}
-.reviews figcaption{margin-top:.4rem;color:#4b5578;font-size:.95rem}
-.reviews .more{display:inline-block;margin-top:2rem;font-weight:600;color:var(--stamp)}
-.area{border-top:2px solid var(--carbon)}
-.area p{max-width:36rem}
-.area ul{list-style:none;padding:0;margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}
-.area li{border:1px solid var(--rule);padding:.35rem .8rem;border-radius:99px;font-weight:600}
-footer{padding:2rem 0 7rem;font-size:.85rem;color:#4b5578}
-@media (min-width:768px){
-  .hero .wrap{grid-template-columns:1.2fr 1fr;align-items:center;padding:5rem 0}
-  .services ol{grid-template-columns:1fr 1fr}
-  footer{padding-bottom:3rem}
+/* Concept: water under the sink at night, and a job sheet with the two numbers you need already filled in.
+   Colours: carbon #1b3a94, night #0d1b45, paper #fff, mist #eef2fb, stamp #c02a22, ink #121728
+   Type: Familjen Grotesk 700 display, Source Sans 3 body. Memorable element: the job sheet over the photo. */
+:root{--brand:#1b3a94;--focus:#c02a22;--ink:#121728;--dark:#0d1b45;--line:#1b3a9440;--mist:#eef2fb;--stamp:#c02a22;--r:.15rem;--d:"Familjen Grotesk",sans-serif;--track:-.04em}
+body{font:400 1.1875rem/1.6 "Source Sans 3",sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff;box-shadow:0 1px 0 var(--line)}
+h1,h2{color:var(--brand)}
+main>.hero{padding:0;position:relative;background:var(--mist)}
+.hero .cover{height:9rem;object-position:40% 50%}
+.say{padding:1.75rem 1.25rem 0}
+h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:.98}
+.hero .ring{background:var(--stamp)}
+.ticket{margin:2rem 1.25rem;background:#fff;border:2px solid var(--brand);box-shadow:0 1.5rem 3rem -1.25rem #0d1b4580}
+.ticket p{max-width:none;padding:.6rem 1.1rem;background:var(--brand);color:#fff;font-weight:700}
+.ticket a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 1.5rem;padding:1rem 1.1rem;text-decoration:none;border-top:1px solid var(--line)}
+.ticket a:hover{background:var(--mist)}
+.ticket b{font:700 1.9rem/1.2 var(--d);letter-spacing:-.02em;color:var(--stamp);white-space:nowrap}
+main>.members{background:var(--dark);color:#fff}
+.reviews{background:var(--brand);color:#fff}
+.reviews h2,.ask h2{color:inherit}
+.questions{background:var(--mist)}
+.ask{background:var(--dark);color:#fff}
+.explain li{border-top:2px solid var(--brand)}
+@media (min-width:900px){
+  main>.hero{display:grid;grid-template-columns:52vw 1fr;min-height:min(50rem,calc(100vh - 7.5rem))}
+  .hero .cover{position:absolute;inset:0 auto 0 0;width:52vw;height:100%}
+  .say{grid-column:2;padding:3rem var(--gut) 17rem 4rem;align-self:center}
+  .hero .go{display:none}
+  h1{font-size:clamp(3rem,4.7vw,4.7rem)}
+  .ticket{position:absolute;right:var(--gut);bottom:2.5rem;width:44rem;margin:0}
+  .ticket a{padding:1rem 1.75rem}.ticket p{padding:.6rem 1.75rem}
+  .ticket b{font-size:2.5rem}
+  .jobs{grid-template-columns:repeat(12,1fr);gap:4.5rem 2rem}
+  .jobs article{grid-column:span 4}
+  .jobs article:nth-child(1),.jobs article:nth-child(4){grid-column:span 8}
+  .jobs article:nth-child(n+5){grid-column:span 6}
+  .jobs img{height:22rem}
 }
-.top a{white-space:nowrap}

@@ -4,7 +4,7 @@
   "name": "Bolton Plumbing and Heating",
   "legal_name": "Bolton Plumbing and Heating Limited",
   "first_name": "the team",
-  "trade": "",
+  "trade": "Plumbers and heating engineers",
   "phone": "01204427185",
   "phone_display": "01204 427185",
   "mobile": false,
@@ -13,38 +13,80 @@
   "areas": [
     "Bromley Cross",
     "Bolton",
-    "Surrounding area"
+    "Greater Manchester"
   ],
-  "area_note": "Based at 482 Darwen Road, Bromley Cross, BL7 9DX, and working across Bolton.",
+  "area_note": "Based in Bromley Cross and working across Bolton and nearby. If your town isn't here, ring and ask.",
   "headline": "Burst pipe tonight? Ring the evening line.",
-  "intro": "Neighbours, not a faceless firm. A Gas Safe registered team on Darwen Road, with one number for the day and another for 5pm to 8am.",
+  "intro": "We're neighbours, not a faceless firm. Gas Safe registered plumbers and heating engineers on Darwen Road.",
   "services": [
     [
       "Leaks and burst pipes",
-      "Emergency plumbing, day or evening."
+      "Emergency plumbing at any hour. We find where it's coming from and explain your options before we start.",
+      "leak",
+      [
+        "Frozen pipes and sudden drops in pressure too"
+      ]
     ],
     [
       "Boilers",
-      "New boilers, breakdowns and yearly services by Gas Safe registered engineers."
+      "New boilers, breakdowns and yearly services.",
+      "boiler",
+      [
+        "Every engineer is Gas Safe registered"
+      ]
     ],
     [
-      "Radiators and hot water",
-      "Heating systems, radiators and hot water tanks fitted and repaired."
+      "Heating and radiators",
+      "Cold radiators, noisy pipes, or a whole new system.",
+      "rads",
+      [
+        "Banging and gurgling looked into"
+      ]
     ],
     [
       "Bathrooms",
-      "Full bathrooms fitted."
+      "We do the plumbing and the tiling, so it's one team from start to finish.",
+      "bath",
+      [
+        "En suites as well"
+      ]
     ],
     [
-      "Blocked drains",
-      "Sinks, toilets and drains cleared."
+      "Drains",
+      "Sinks, toilets and drains unblocked.",
+      "drains",
+      [
+        "Kitchens and bathrooms"
+      ]
     ],
     [
-      "Gas work",
-      "Carried out by Gas Safe registered engineers."
+      "Kitchens and gas",
+      "Dishwashers plumbed in, sinks fixed, gas fires serviced and gas safety checks done.",
+      "kitchen",
+      [
+        "Certificates for landlords"
+      ]
     ]
   ],
-  "reviews": null,
+  "reviews": {
+    "url": "https://www.boltonplumbingandheating.co.uk/",
+    "count": 0,
+    "short": "their website",
+    "quotes": [
+      [
+        "Our boiler stopped working over the Christmas period and after speaking to several companies charging extortionate prices Danny came out and fixed the issue within ten minutes at minimal cost.",
+        "Bryony Dutton, on Bolton Plumbing and Heating's website"
+      ],
+      [
+        "Called Bolton plumbing and heating out in the earlier hours of the morning due to a water leak in my kitchen, the engineer quickly fixed the problem and got my water back on.",
+        "Charlotte Davies, on their website"
+      ],
+      [
+        "I have never met a tidier builder; he hoovered and wiped things down after every day.",
+        "Leona Inman, on their website"
+      ]
+    ]
+  },
   "claims": [
     {
       "text": "Gas Safe registered; services; Darwen Road address",
@@ -61,6 +103,14 @@
     {
       "text": "Active private limited company 11387615",
       "source": "https://find-and-update.company-information.service.gov.uk/company/11387615"
+    },
+    {
+      "text": "City & Guilds qualified, LPG certified; 365 days a year including bank holidays; clear cost breakdown before work; plumbing to tiling; Victorian homes and new builds; customer reviews by Bryony Dutton, Charlotte Davies, Leona Inman",
+      "source": "https://www.boltonplumbingandheating.co.uk/"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
     }
   ],
   "company_number": "11387615",
@@ -76,9 +126,141 @@
       "01204 427185"
     ]
   ],
-  "after_hours": [
-    "Call after 5pm",
-    "07770919745"
+  "built_at": "2026-12-22T00:16:43",
+  "topline": [
+    "Day and night, bank holidays too",
+    "482 Darwen Road, Bromley Cross"
   ],
-  "built_at": "2026-12-21T22:44:29"
+  "sheet_note": "Which number to ring",
+  "address": "482 Darwen Road, Bromley Cross, Bolton, BL7 9DX",
+  "photos": {
+    "hero": {
+      "file": "e199b228d6.jpg",
+      "alt": "A plumber working on the pipes under a sink"
+    },
+    "leak": {
+      "file": "u-x5poguT0ra0.jpg",
+      "alt": "Water running from a copper tap"
+    },
+    "boiler": {
+      "file": "u-SYdhFwICWJU.jpg",
+      "alt": "A gas meter and pipework on a white wall"
+    },
+    "rads": {
+      "file": "197f54b800.jpg",
+      "alt": "A white radiator under a window"
+    },
+    "bath": {
+      "file": "u-ckdoA-tv9uw.jpg",
+      "alt": "A new bathroom with a walk-in shower"
+    },
+    "drains": {
+      "file": "u-Rmu0QRyZFkY.jpg",
+      "alt": "Pliers and a shower head on a towel"
+    },
+    "kitchen": {
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A bright kitchen with a large sink"
+    },
+    "explain": {
+      "file": "48801b2b83.jpg",
+      "alt": "A plumber working on pipes behind a bathroom wall"
+    },
+    "street": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses"
+    }
+  },
+  "members": [
+    [
+      "Gas Safe",
+      "Registered team"
+    ],
+    [
+      "City & Guilds",
+      "Qualified"
+    ],
+    [
+      "LPG",
+      "Certified"
+    ],
+    [
+      "Day and night",
+      "365 days a year"
+    ]
+  ],
+  "work_title": "From a drip to a whole new bathroom",
+  "work_text": "Old Victorian terraces, new builds and everything in between.",
+  "explain": {
+    "title": "Water coming through? Do this first",
+    "text": "It takes a minute, and it can save a ceiling.",
+    "items": [
+      [
+        "Turn the water off",
+        "Find the stopcock and turn it clockwise. It's often under the kitchen sink."
+      ],
+      [
+        "Run the cold taps",
+        "That empties the pipes, so there's less left to leak."
+      ],
+      [
+        "Keep away from the electrics",
+        "If water's near lights or sockets, turn the power off at the fuse board, if you can get to it safely. Then ring us."
+      ]
+    ]
+  },
+  "about": {
+    "title": "We know what's behind Bolton's walls",
+    "text": [
+      "We're a local team on Darwen Road, and we've worked in enough Bolton houses to know the quirks of an old terrace and the headaches of a new build.",
+      "You get a clear breakdown of the cost before any work starts."
+    ],
+    "facts": [
+      "Gas Safe registered",
+      "Costs explained before we start",
+      "Homes and businesses",
+      "Nights, weekends and bank holidays"
+    ]
+  },
+  "advice": "If it's urgent, don't read. Ring.",
+  "faqs": [
+    [
+      "Which number do I ring?",
+      "01204 427185 from 8am to 5pm. After that it's 07770 919745, right through until 8 the next morning."
+    ],
+    [
+      "Do you come out on bank holidays?",
+      "Yes. We're available every day of the year."
+    ],
+    [
+      "Will I know the cost first?",
+      "Yes. We'll give you a clear breakdown before we start."
+    ],
+    [
+      "My pipes have frozen. What now?",
+      "Turn the water off at the stopcock in case one's split, then ring us. Don't use a naked flame to thaw them."
+    ],
+    [
+      "Do you do the tiling as well as the plumbing?",
+      "Yes. We can take a bathroom from the plumbing right through to the tiles."
+    ],
+    [
+      "I can smell gas.",
+      "Smell gas? Ring the National Gas Emergency Service on 0800 111 999 first. It's free, day or night."
+    ]
+  ],
+  "ask_title": "Not urgent? Drop us a line",
+  "ask_text": "If water's coming through, ring instead.",
+  "hours": "Office 8am to 5pm. Evening line 5pm to 8am.",
+  "topics": [
+    "Leak or burst pipe",
+    "Boiler not working",
+    "New boiler",
+    "Radiators or heating",
+    "Bathroom",
+    "Blocked drain",
+    "Gas safety check",
+    "Something else"
+  ],
+  "form_hint": "What's happened?"
 }

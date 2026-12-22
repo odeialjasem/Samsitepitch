@@ -4,68 +4,154 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Bolton Plumbing and Heating | Burst pipe tonight? Ring the evening line in Bromley Cross</title>
-<meta name="description" content="Neighbours, not a faceless firm. A Gas Safe registered team on Darwen Road, with one number for the day and another for 5pm to 8am.">
+<title>Bolton Plumbing and Heating | Plumbers and heating engineers in Bromley Cross, Bolton</title>
+<meta name="description" content="Burst pipe tonight? Ring the evening line. We&#x27;re neighbours, not a faceless firm. Gas Safe registered plumbers and heating engineers on Darwen Road.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/base.css">
 <style>
-/* Concept: job sheet. The hero panel reads like a tradesperson's ruled job sheet: the facts a customer needs, filled in.
-   Colours: paper #fff, carbon #1d3c8f, rule #c9d3ea, stamp #b3261e, ink #14182b, mist #f3f5fb
-   Type: Familjen Grotesk 700 display, Source Sans 3 body. Scale 1.25 from 17px */
-:root{--brand:#1d3c8f;--focus:#b3261e;--line:#c9d3ea;--carbon:#1d3c8f;--rule:#c9d3ea;--stamp:#b3261e;--ink:#14182b;--mist:#f3f5fb;--d:"Familjen Grotesk",sans-serif}
-body{font:400 1.0625rem/1.6 "Source Sans 3",sans-serif;color:var(--ink);background:#fff}
-h1,h2,h3{font-family:var(--d);font-weight:700;line-height:1.1;text-wrap:balance;letter-spacing:-.015em}
-h2{font-size:2.2rem;margin-bottom:1rem}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-section{padding:4rem 0}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:1.1rem;border-bottom:2px solid var(--carbon)}
-.top b{font-family:var(--d);font-size:1.25rem;color:var(--carbon)}
-.top a{font-weight:600;text-decoration:none}
-.hero{padding:0}
-.hero .wrap{display:grid;gap:2rem;padding:2rem 0 3rem}
-.hero h1{font-size:clamp(2.6rem,7vw,4.4rem);color:var(--carbon)}
-.hero p{margin-top:1rem;max-width:32rem;font-size:1.15rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.4rem;border-radius:.25rem;font-weight:600;text-decoration:none;white-space:nowrap}
-.btn:active{transform:translateY(1px)}
-.btn-signal{background:var(--carbon);color:#fff}
-.btn-signal:hover{background:var(--ink)}
-.btn-dark{border:2px solid var(--carbon);color:var(--carbon);background:#fff}
-.hero .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
-.sheet{border:2px solid var(--carbon);background:#fff;box-shadow:.5rem .5rem 0 var(--mist)}
-.sheet h2{font-size:1rem;letter-spacing:.06em;text-transform:uppercase;margin:0;padding:.7rem 1rem;background:var(--carbon);color:#fff}
-.sheet dl{margin:0}
-.sheet div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.8rem 1rem;border-bottom:1px solid var(--rule)}
-.sheet div:last-child{border-bottom:0}
-.sheet dt{color:#4b5578;font-size:.9rem}
-.sheet dd{font-weight:600}
-.sheet dd a{color:var(--stamp)}
-.services{background:var(--mist)}
-.services ol{list-style:none;padding:0;margin-top:1.5rem;display:grid;gap:0 3rem}
-.services li{padding:1rem 0;border-top:1px solid var(--rule)}
-.services h3{font-size:1.3rem}
-.services p{color:#4b5578}
-.reviews blockquote{font-family:var(--d);font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.2;color:var(--carbon);max-width:40rem}
-.reviews figure{margin-top:2rem}
-.reviews figcaption{margin-top:.4rem;color:#4b5578;font-size:.95rem}
-.reviews .more{display:inline-block;margin-top:2rem;font-weight:600;color:var(--stamp)}
-.area{border-top:2px solid var(--carbon)}
-.area p{max-width:36rem}
-.area ul{list-style:none;padding:0;margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem}
-.area li{border:1px solid var(--rule);padding:.35rem .8rem;border-radius:99px;font-weight:600}
-footer{padding:2rem 0 7rem;font-size:.85rem;color:#4b5578}
-@media (min-width:768px){
-  .hero .wrap{grid-template-columns:1.2fr 1fr;align-items:center;padding:5rem 0}
-  .services ol{grid-template-columns:1fr 1fr}
-  footer{padding-bottom:3rem}
+/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
+:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
+h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;white-space:nowrap}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal,.ring{background:var(--brand);color:#fff}
+.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--ink);color:#fff}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r);white-space:nowrap}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
+.topline{background:var(--dark);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
+.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
+
+.members ul{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem}
+.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
+main>.members{padding:2rem 0}
+
+.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.explain img{height:20rem}
+.explain ol{margin-top:2.25rem}
+.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
+.explain li p{margin-top:.4rem}
+
+.jobs{display:grid;gap:3.25rem;margin-top:3rem}
+.jobs article{scroll-margin-top:6.5rem}
+.jobs img{height:16.5rem;border-radius:var(--r)}
+.jobs h3{margin-top:1.4rem;font-size:1.85rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
+
+.quotes{display:grid;gap:2.5rem;margin-top:3rem}
+blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
+.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
+figcaption{margin-top:1rem;opacity:.82}
+.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
+
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.facts{display:grid;gap:0;align-self:start}
+.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
+
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(2.2rem,6vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
+table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
+.towns img{height:18rem;border-radius:var(--r)}
+
+footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
+footer .wrap{display:grid;gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer a:hover{text-decoration-color:#fff}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+
+@media (min-width:900px){
+  main>section{padding:7.5rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.65rem}
+  .say p{font-size:1.35rem}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .explain img{height:100%;min-height:40rem;position:relative}
+  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
+  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
 }
-.top a{white-space:nowrap}
+/* Concept: water under the sink at night, and a job sheet with the two numbers you need already filled in.
+   Colours: carbon #1b3a94, night #0d1b45, paper #fff, mist #eef2fb, stamp #c02a22, ink #121728
+   Type: Familjen Grotesk 700 display, Source Sans 3 body. Memorable element: the job sheet over the photo. */
+:root{--brand:#1b3a94;--focus:#c02a22;--ink:#121728;--dark:#0d1b45;--line:#1b3a9440;--mist:#eef2fb;--stamp:#c02a22;--r:.15rem;--d:"Familjen Grotesk",sans-serif;--track:-.04em}
+body{font:400 1.1875rem/1.6 "Source Sans 3",sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff;box-shadow:0 1px 0 var(--line)}
+h1,h2{color:var(--brand)}
+main>.hero{padding:0;position:relative;background:var(--mist)}
+.hero .cover{height:9rem;object-position:40% 50%}
+.say{padding:1.75rem 1.25rem 0}
+h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:.98}
+.hero .ring{background:var(--stamp)}
+.ticket{margin:2rem 1.25rem;background:#fff;border:2px solid var(--brand);box-shadow:0 1.5rem 3rem -1.25rem #0d1b4580}
+.ticket p{max-width:none;padding:.6rem 1.1rem;background:var(--brand);color:#fff;font-weight:700}
+.ticket a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 1.5rem;padding:1rem 1.1rem;text-decoration:none;border-top:1px solid var(--line)}
+.ticket a:hover{background:var(--mist)}
+.ticket b{font:700 1.9rem/1.2 var(--d);letter-spacing:-.02em;color:var(--stamp);white-space:nowrap}
+main>.members{background:var(--dark);color:#fff}
+.reviews{background:var(--brand);color:#fff}
+.reviews h2,.ask h2{color:inherit}
+.questions{background:var(--mist)}
+.ask{background:var(--dark);color:#fff}
+.explain li{border-top:2px solid var(--brand)}
+@media (min-width:900px){
+  main>.hero{display:grid;grid-template-columns:52vw 1fr;min-height:min(50rem,calc(100vh - 7.5rem))}
+  .hero .cover{position:absolute;inset:0 auto 0 0;width:52vw;height:100%}
+  .say{grid-column:2;padding:3rem var(--gut) 17rem 4rem;align-self:center}
+  .hero .go{display:none}
+  h1{font-size:clamp(3rem,4.7vw,4.7rem)}
+  .ticket{position:absolute;right:var(--gut);bottom:2.5rem;width:44rem;margin:0}
+  .ticket a{padding:1rem 1.75rem}.ticket p{padding:.6rem 1.75rem}
+  .ticket b{font-size:2.5rem}
+  .jobs{grid-template-columns:repeat(12,1fr);gap:4.5rem 2rem}
+  .jobs article{grid-column:span 4}
+  .jobs article:nth-child(1),.jobs article:nth-child(4){grid-column:span 8}
+  .jobs article:nth-child(n+5){grid-column:span 6}
+  .jobs img{height:22rem}
+}
 </style>
 <!-- og:start -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Bolton Plumbing and Heating | Burst pipe tonight? Ring the evening line in Bromley Cross">
-<meta property="og:description" content="Neighbours, not a faceless firm. A Gas Safe registered team on Darwen Road, with one number for the day and another for 5pm to 8am.">
+<meta property="og:title" content="Bolton Plumbing and Heating | Plumbers and heating engineers in Bromley Cross, Bolton">
+<meta property="og:description" content="Burst pipe tonight? Ring the evening line. We&#x27;re neighbours, not a faceless firm. Gas Safe registered plumbers and heating engineers on Darwen Road.">
 <meta property="og:url" content="https://samsitepitch.co.uk/demo/bolton-plumbing-and-heating-ltd/">
 <meta property="og:image" content="https://samsitepitch.co.uk/demo/bolton-plumbing-and-heating-ltd/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -73,40 +159,83 @@ footer{padding:2rem 0 7rem;font-size:.85rem;color:#4b5578}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#0d1b45">
 <!-- og:end -->
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to main content</a>
-<header class="top"><div class="wrap"><b>Bolton Plumbing and Heating</b><a href="tel:01204427185">01204 427185</a></div></header>
+<div class="topline"><div class="wrap"><span>Day and night, bank holidays too</span><span>482 Darwen Road, Bromley Cross</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">Bolton Plumbing and Heating</a><nav class="links" aria-label="Main"><a href="#work">What we do</a><a href="#help">Burst pipe?</a><a href="#reviews">Reviews</a><a href="#about">About us</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:01204427185">01204 427185</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#work">What we do</a><a href="#help">Burst pipe?</a><a href="#reviews">Reviews</a><a href="#about">About us</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
 <main id="main">
-<section class="hero"><div class="wrap">
-  <div>
-    <h1>Burst pipe tonight? Ring the evening line.</h1>
-    <p>Neighbours, not a faceless firm. A Gas Safe registered team on Darwen Road, with one number for the day and another for 5pm to 8am.</p>
-    <div class="actions"><a class="btn btn-signal" href="tel:01204427185">Call the team</a><a class="btn btn-dark" href="tel:07770919745">Call after 5pm</a></div>
-  </div>
-  <div class="sheet"><h2>Bolton Plumbing and Heating</h2><dl><div><dt>5pm to 8am</dt><dd><a href="tel:07770919745">07770 919745</a></dd></div><div><dt>8am to 5pm</dt><dd><a href="tel:01204427185">01204 427185</a></dd></div><div><dt>Areas</dt><dd>Bromley Cross, Bolton, Surrounding area</dd></div></dl></div>
+<section class="hero"><img src="img/e199b228d6-1600.webp" srcset="img/e199b228d6-800.webp 800w, img/e199b228d6-1600.webp 1600w" sizes="(min-width:900px) 55vw, 100vw" width="1600" height="1200" alt="A plumber working on the pipes under a sink" fetchpriority="high" class="cover">
+  <div class="say"><h1>Burst pipe tonight? Ring the evening line.</h1><p>We&#x27;re neighbours, not a faceless firm. Gas Safe registered plumbers and heating engineers on Darwen Road.</p>
+    <div class="go"><a class="ring" href="tel:07770919745">Call 07770 919745</a><a class="btn btn-line" href="#quote">Get a quote</a></div></div>
+  <div class="ticket"><p>Which number to ring</p><a href="tel:07770919745"><span>5pm to 8am</span><b>07770 919745</b></a><a href="tel:01204427185"><span>8am to 5pm</span><b>01204 427185</b></a></div>
+</section>
+<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>Gas Safe</b><span>Registered team</span></li><li><b>City &amp; Guilds</b><span>Qualified</span></li><li><b>LPG</b><span>Certified</span></li><li><b>Day and night</b><span>365 days a year</span></li></ul></section>
+<section class="explain" id="help"><div class="wrap">
+  <div><img src="img/48801b2b83-1600.webp" srcset="img/48801b2b83-800.webp 800w, img/48801b2b83-1600.webp 1600w" sizes="(min-width:900px) 45vw, 100vw" width="1600" height="1067" alt="A plumber working on pipes behind a bathroom wall" loading="lazy"></div>
+  <div><h2>Water coming through? Do this first</h2><p class="lead">It takes a minute, and it can save a ceiling.</p><ol><li><h3>Turn the water off</h3><p>Find the stopcock and turn it clockwise. It&#x27;s often under the kitchen sink.</p></li><li><h3>Run the cold taps</h3><p>That empties the pipes, so there&#x27;s less left to leak.</p></li><li><h3>Keep away from the electrics</h3><p>If water&#x27;s near lights or sockets, turn the power off at the fuse board, if you can get to it safely. Then ring us.</p></li></ol></div>
 </div></section>
-<section class="services"><div class="wrap">
-  <h2>Jobs the team takes on</h2>
-  <ol><li><div><h3>Leaks and burst pipes</h3><p>Emergency plumbing, day or evening.</p></div></li><li><div><h3>Boilers</h3><p>New boilers, breakdowns and yearly services by Gas Safe registered engineers.</p></div></li><li><div><h3>Radiators and hot water</h3><p>Heating systems, radiators and hot water tanks fitted and repaired.</p></div></li><li><div><h3>Bathrooms</h3><p>Full bathrooms fitted.</p></div></li><li><div><h3>Blocked drains</h3><p>Sinks, toilets and drains cleared.</p></div></li><li><div><h3>Gas work</h3><p>Carried out by Gas Safe registered engineers.</p></div></li></ol>
+<section class="work" id="work"><div class="wrap">
+  <h2>From a drip to a whole new bathroom</h2><p class="lead">Old Victorian terraces, new builds and everything in between.</p>
+  <div class="jobs">
+    <article><img src="img/u-x5poguT0ra0-1400.webp" srcset="img/u-x5poguT0ra0-800.webp 800w, img/u-x5poguT0ra0-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="933" alt="Water running from a copper tap" loading="lazy">
+      <div><h3>Leaks and burst pipes</h3><p>Emergency plumbing at any hour. We find where it&#x27;s coming from and explain your options before we start.</p><ul><li>Frozen pipes and sudden drops in pressure too</li></ul></div></article>
+    <article><img src="img/u-SYdhFwICWJU-1400.webp" srcset="img/u-SYdhFwICWJU-800.webp 800w, img/u-SYdhFwICWJU-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="933" alt="A gas meter and pipework on a white wall" loading="lazy">
+      <div><h3>Boilers</h3><p>New boilers, breakdowns and yearly services.</p><ul><li>Every engineer is Gas Safe registered</li></ul></div></article>
+    <article><img src="img/197f54b800-1600.webp" srcset="img/197f54b800-800.webp 800w, img/197f54b800-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1065" alt="A white radiator under a window" loading="lazy">
+      <div><h3>Heating and radiators</h3><p>Cold radiators, noisy pipes, or a whole new system.</p><ul><li>Banging and gurgling looked into</li></ul></div></article>
+    <article><img src="img/u-ckdoA-tv9uw-1400.webp" srcset="img/u-ckdoA-tv9uw-800.webp 800w, img/u-ckdoA-tv9uw-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="933" alt="A new bathroom with a walk-in shower" loading="lazy">
+      <div><h3>Bathrooms</h3><p>We do the plumbing and the tiling, so it&#x27;s one team from start to finish.</p><ul><li>En suites as well</li></ul></div></article>
+    <article><img src="img/u-Rmu0QRyZFkY-1400.webp" srcset="img/u-Rmu0QRyZFkY-800.webp 800w, img/u-Rmu0QRyZFkY-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="802" alt="Pliers and a shower head on a towel" loading="lazy">
+      <div><h3>Drains</h3><p>Sinks, toilets and drains unblocked.</p><ul><li>Kitchens and bathrooms</li></ul></div></article>
+    <article><img src="img/u-lGEdX8UjA9k-1600.webp" srcset="img/u-lGEdX8UjA9k-800.webp 800w, img/u-lGEdX8UjA9k-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A bright kitchen with a large sink" loading="lazy">
+      <div><h3>Kitchens and gas</h3><p>Dishwashers plumbed in, sinks fixed, gas fires serviced and gas safety checks done.</p><ul><li>Certificates for landlords</li></ul></div></article></div>
 </div></section>
-
-<section class="area" id="area"><div class="wrap">
-  <h2>Areas covered</h2>
-  <p>Based at 482 Darwen Road, Bromley Cross, BL7 9DX, and working across Bolton. If your town isn't listed, ring and ask.</p>
-  <ul><li>Bromley Cross</li><li>Bolton</li><li>Surrounding area</li></ul>
+<section class="reviews" id="reviews"><div class="wrap"><h2>What customers say</h2>
+  <div class="quotes"><figure><blockquote>“Our boiler stopped working over the Christmas period and after speaking to several companies charging extortionate prices Danny came out and fixed the issue within ten minutes at minimal cost.”</blockquote><figcaption>Bryony Dutton, on Bolton Plumbing and Heating&#x27;s website</figcaption></figure><figure><blockquote>“Called Bolton plumbing and heating out in the earlier hours of the morning due to a water leak in my kitchen, the engineer quickly fixed the problem and got my water back on.”</blockquote><figcaption>Charlotte Davies, on their website</figcaption></figure><figure><blockquote>“I have never met a tidier builder; he hoovered and wiped things down after every day.”</blockquote><figcaption>Leona Inman, on their website</figcaption></figure></div>
+  <a class="more" href="https://www.boltonplumbingandheating.co.uk/" rel="nofollow">Read more on their website</a>
+</div></section>
+<section class="about" id="about"><div class="wrap">
+  <div><h2>We know what&#x27;s behind Bolton&#x27;s walls</h2><p>We&#x27;re a local team on Darwen Road, and we&#x27;ve worked in enough Bolton houses to know the quirks of an old terrace and the headaches of a new build.</p><p>You get a clear breakdown of the cost before any work starts.</p></div><ul class="facts"><li>Gas Safe registered</li><li>Costs explained before we start</li><li>Homes and businesses</li><li>Nights, weekends and bank holidays</li></ul>
+</div></section>
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask</h2><p class="lead">If it&#x27;s urgent, don&#x27;t read. Ring.</p><a class="btn btn-line" href="tel:01204427185">Call 01204 427185</a></div>
+  <div class="faqs"><details open><summary>Which number do I ring?</summary><p>01204 427185 from 8am to 5pm. After that it&#x27;s 07770 919745, right through until 8 the next morning.</p></details><details><summary>Do you come out on bank holidays?</summary><p>Yes. We&#x27;re available every day of the year.</p></details><details><summary>Will I know the cost first?</summary><p>Yes. We&#x27;ll give you a clear breakdown before we start.</p></details><details><summary>My pipes have frozen. What now?</summary><p>Turn the water off at the stopcock in case one&#x27;s split, then ring us. Don&#x27;t use a naked flame to thaw them.</p></details><details><summary>Do you do the tiling as well as the plumbing?</summary><p>Yes. We can take a bathroom from the plumbing right through to the tiles.</p></details><details><summary>I can smell gas.</summary><p>Smell gas? Ring the National Gas Emergency Service on 0800 111 999 first. It&#x27;s free, day or night.</p></details></div>
+</div></section>
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Not urgent? Drop us a line</h2><p class="lead">If water&#x27;s coming through, ring instead.</p>
+    <a class="big" href="tel:01204427185">01204 427185</a><address>482 Darwen Road, Bromley Cross, Bolton, BL7 9DX</address><p>Office 8am to 5pm. Evening line 5pm to 8am.</p></div>
+  <form class="quote" data-to="info@boltonplumbingandheating.co.uk" action="mailto:info@boltonplumbingandheating.co.uk" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>Leak or burst pipe</option><option>Boiler not working</option><option>New boiler</option><option>Radiators or heating</option><option>Bathroom</option><option>Blocked drain</option><option>Gas safety check</option><option>Something else</option></select></label>
+  <label class="wide">What&#x27;s happened?<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+</form>
+</div></section>
+<section class="towns" id="area"><div class="wrap">
+  <div><h2>Where we work</h2><p class="lead">Based in Bromley Cross and working across Bolton and nearby. If your town isn&#x27;t here, ring and ask.</p><ul><li>Bromley Cross</li><li>Bolton</li><li>Greater Manchester</li></ul></div>
+  <img src="img/u-bBdA8WKhPBY-1600.webp" srcset="img/u-bBdA8WKhPBY-800.webp 800w, img/u-bBdA8WKhPBY-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1071" alt="A street of red-brick terraced houses" loading="lazy">
 </div></section>
 </main>
-<footer><div class="wrap">Bolton Plumbing and Heating Limited · 01204 427185<br>Preview made by Sam Site Pitch. Not the official website of Bolton Plumbing and Heating Limited.</div></footer>
-<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01204427185">Call the team</a><a class="btn btn-dark" href="tel:07770919745">Call after 5pm</a></nav>
+<footer><div class="wrap">
+  <div><p class="logo">Bolton Plumbing and Heating</p><p>482 Darwen Road, Bromley Cross, Bolton, BL7 9DX</p></div>
+  <nav aria-label="Footer"><a href="#work">What we do</a><a href="#help">Burst pipe?</a><a href="#reviews">Reviews</a><a href="#about">About us</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:01204427185">01204 427185</a><a href="mailto:info@boltonplumbingandheating.co.uk">info@boltonplumbingandheating.co.uk</a></div>
+  <p class="small">Bolton Plumbing and Heating Limited, company 11387615.<br>Preview made by Sam Site Pitch. Not the official website of Bolton Plumbing and Heating Limited. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01204427185">Call the team</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
 <button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
 <div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
   <p>This is a preview Sam made for Bolton Plumbing and Heating. Like it? Get in touch.</p>
   <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Bolton%20Plumbing%20and%20Heating">Email Sam</a><button type="button">Close</button></div>
 </div>
 <script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
 <!-- views:start -->
 <script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
 <script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

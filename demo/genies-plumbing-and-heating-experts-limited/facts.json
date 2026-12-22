@@ -24,27 +24,51 @@
   "services": [
     [
       "Boilers",
-      "New boilers, breakdowns and yearly services."
+      "New boilers, breakdowns and yearly services.",
+      "boiler",
+      [
+        "Ask for a reminder when next year's service is due"
+      ]
     ],
     [
       "Heating and radiators",
-      "Repairs, upgrades and power flushing."
+      "Repairs, upgrades, power flushing and underfloor heating.",
+      "rads",
+      [
+        "Radiators moved as well as replaced"
+      ]
     ],
     [
       "Landlord gas certificates",
-      "Gas safety checks and certificates for landlords and homeowners."
+      "Gas safety checks for landlords and homeowners.",
+      "cert",
+      [
+        "Certificate when it's done"
+      ]
     ],
     [
-      "Blocked drains and toilets",
-      "Blockages, dripping taps and everyday plumbing."
+      "Drains, toilets and taps",
+      "Blockages, drips and everyday plumbing.",
+      "drains",
+      [
+        "Nothing's too small"
+      ]
     ],
     [
       "Gas cookers",
-      "Fitted by a Gas Safe registered engineer."
+      "Fitted by a Gas Safe registered engineer.",
+      "cooker",
+      [
+        "Gas safety testing as well"
+      ]
     ],
     [
-      "Bathrooms and wet rooms",
-      "Fitted, along with unvented cylinders and water softeners."
+      "Bathrooms and hot water",
+      "Bathrooms, wet rooms, unvented cylinders and water softeners.",
+      "bath",
+      [
+        "Old tanks taken out and taken away"
+      ]
     ]
   ],
   "reviews": {
@@ -52,14 +76,21 @@
     "url": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/",
     "quotes": [
       [
-        "He was polite and helpful and said he could come that day",
-        "Customer in Greater Manchester, on Which? Trusted Traders"
+        "He was polite and helpful and said he could come that day; he came when he said he would, diagnosed the problem, explained what was wrong.",
+        "Customer in Greater Manchester, December 2023. Which? Trusted Traders"
+      ],
+      [
+        "Trader kindly returned the following day as a fault was identified with the sink unit. No additional charge was made for the extra trip.",
+        "Which? Trusted Traders customer, December 2023"
       ],
       [
         "Timely and high quality job - definitely recommend!",
-        "Customer, on Which? Trusted Traders"
+        "Which? Trusted Traders customer, December 2023"
       ]
-    ]
+    ],
+    "score": "4.9",
+    "count": 6,
+    "short": "Which?"
   },
   "claims": [
     {
@@ -73,8 +104,150 @@
     {
       "text": "Active private limited company 14269204",
       "source": "https://find-and-update.company-information.service.gov.uk/company/14269204"
+    },
+    {
+      "text": "Open 24 hours every day; WRAS approved; 100% recommended; underfloor heating, water softeners; 4.9 from 6 reviews; full review texts (radiators moved, megaflow in garage, returned next day free)",
+      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
     }
   ],
   "company_number": "14269204",
-  "built_at": "2026-12-21T22:44:37"
+  "built_at": "2026-12-22T00:16:40",
+  "topline": [
+    "Open 24 hours, every day",
+    "Plumbing and heating from Heald Green"
+  ],
+  "photos": {
+    "hero": {
+      "file": "u-b6fns2kOFsk.jpg",
+      "alt": "A white van driving fast along a country road"
+    },
+    "boiler": {
+      "file": "u-7cNw5DZAVkc.jpg",
+      "alt": "Heating pipework, valves and a gas meter"
+    },
+    "rads": {
+      "file": "u-l4VElKnNckI.jpg",
+      "alt": "A white radiator in a living room"
+    },
+    "cert": {
+      "file": "f3b1df8e8b.jpg",
+      "alt": "A gas meter on a white wall"
+    },
+    "drains": {
+      "file": "6fa5dc58e2.jpg",
+      "alt": "A plumber fixing the waste pipe under a sink"
+    },
+    "cooker": {
+      "file": "u-QdECiEXGCBU.jpg",
+      "alt": "A blue gas flame on a hob"
+    },
+    "bath": {
+      "file": "u-d5yfKfMSk9o.jpg",
+      "alt": "A bright bathroom with two basins"
+    },
+    "explain": {
+      "file": "u-l4MSGX319CE.jpg",
+      "alt": "A tall dark radiator with copper edges"
+    },
+    "street": {
+      "file": "u-wRzjSUICo6E.jpg",
+      "alt": "A yellow van parked on a cobbled street"
+    }
+  },
+  "members": [
+    [
+      "Gas Safe",
+      "Registered"
+    ],
+    [
+      "WRAS",
+      "Approved"
+    ],
+    [
+      "Which? Trusted Trader",
+      "Recommended by 100%"
+    ],
+    [
+      "24 hours",
+      "Every day of the week"
+    ]
+  ],
+  "work_title": "What Jay can sort out",
+  "work_text": "All plumbing jobs, however big or small.",
+  "explain": {
+    "title": "While you're waiting for Jay",
+    "text": "A few things that help, whatever time it is.",
+    "items": [
+      [
+        "Water where it shouldn't be?",
+        "Turn it off at the stopcock. It's often under the kitchen sink. Turn it clockwise."
+      ],
+      [
+        "Boiler flashing or gurgling?",
+        "Leave it off and take a photo of the lights or the code. One customer's flashing blue light turned out to be a blocked heat exchanger."
+      ],
+      [
+        "Smell gas?",
+        "Don't ring Jay first. Ring the National Gas Emergency Service on 0800 111 999. It's free, day or night."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Small jobs, big jobs, 3am jobs",
+    "text": [
+      "Genie's is a plumbing and heating firm in Heald Green. Jay and his team look after boilers and central heating, but they'll come out for a dripping tap too.",
+      "You'll get a no-obligation quote before any work starts."
+    ],
+    "facts": [
+      "Gas Safe registered",
+      "WRAS approved",
+      "No-obligation quotes",
+      "Open 24 hours, seven days a week"
+    ]
+  },
+  "advice": "It's never too late in the day to ring.",
+  "faqs": [
+    [
+      "Are you really open all night?",
+      "Yes. The line's open 24 hours, every day of the week."
+    ],
+    [
+      "Can you come today?",
+      "Ring and ask. If Jay can get to you the same day, he will."
+    ],
+    [
+      "Do I have to go ahead once I've had a quote?",
+      "No. There's no obligation. Get the quote, then decide."
+    ],
+    [
+      "Can you move a radiator?",
+      "Yes. They've moved radiators, swapped old tanks and even put a new cylinder in a garage."
+    ],
+    [
+      "Do you do landlord certificates?",
+      "Yes. Gas safety checks and certificates for rented homes."
+    ],
+    [
+      "Will you come out for a small job?",
+      "Yes. Blocked toilets and dripping taps are all part of it."
+    ]
+  ],
+  "ask_title": "What's gone wrong?",
+  "ask_text": "If it can't wait, ring. If it can, write it down here.",
+  "hours": "Open 24 hours, seven days a week.",
+  "topics": [
+    "No heating or hot water",
+    "Leak",
+    "Blocked drain or toilet",
+    "Boiler service",
+    "New boiler",
+    "Gas certificate",
+    "Bathroom",
+    "Something else"
+  ],
+  "form_hint": "What's happened?"
 }

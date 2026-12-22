@@ -17,34 +17,57 @@
     "Bramhall",
     "Wythenshawe"
   ],
-  "area_note": "Based in Cheadle and covering South Manchester.",
-  "headline": "Boiler repairs, servicing and new boilers.",
-  "intro": "Heating engineer for over 25 years, working across Cheadle and South Manchester.",
-  "proof": "Every job starts with a free itemised quote, so you see the price line by line before any work begins.",
+  "area_note": "Based in Cheadle and covering South Manchester. Not on the list? Ring and ask.",
+  "headline": "Cold house? Ring Adrian.",
+  "intro": "Boiler repairs, servicing and new boilers in Cheadle and South Manchester, from a heating engineer with over 25 years behind him.",
   "services": [
     [
       "Boiler repair",
-      "Breakdowns found and fixed."
+      "No heating, no hot water, or a code you don't recognise.",
+      "repair",
+      [
+        "Text a photo of the display before he sets off"
+      ]
     ],
     [
       "Boiler servicing",
-      "A yearly service helps keep it safe and running through winter."
+      "A yearly service helps keep it safe and running through winter.",
+      "service",
+      [
+        "Best booked before it gets cold"
+      ]
     ],
     [
       "New boilers",
-      "Supplied and fitted, with an itemised quote first."
+      "Supplied and fitted.",
+      "new",
+      [
+        "An itemised quote first"
+      ]
     ],
     [
-      "Radiators and central heating",
-      "Cold radiators, new rads and heating work around the home."
+      "Radiators and heating",
+      "Cold radiators, new ones, and heating work around the home.",
+      "rads",
+      [
+        "One radiator or the whole house"
+      ]
     ],
     [
       "Power flushing",
-      "Clears sludge so radiators heat up properly again."
+      "Clears out the sludge so your radiators heat up properly again.",
+      "flush",
+      [
+        "Worth asking about if they're cold at the bottom"
+      ]
     ],
     [
       "Unvented cylinders",
-      "Installation and maintenance."
+      "Hot water cylinders fitted and looked after.",
+      "cyl",
+      [
+        "Installation and maintenance"
+      ]
     ]
   ],
   "reviews": {
@@ -54,14 +77,15 @@
     "url": "https://trustedtraders.which.co.uk/",
     "quotes": [
       [
-        "He was quick, reliable and extremely knowledgeable.",
-        "Customer in Greater Manchester"
+        "He fixed it straight away and had a very happy customer!",
+        "Customer in Cheshire East, on Which? Trusted Traders"
       ],
       [
-        "He fixed it straight away and had a very happy customer!",
-        "Customer in Cheshire East"
+        "He was quick, reliable and extremely knowledgeable.",
+        "Customer in Greater Manchester, on Which? Trusted Traders"
       ]
-    ]
+    ],
+    "short": "Which?"
   },
   "claims": [
     {
@@ -75,14 +99,170 @@
     {
       "text": "Free itemised quotes",
       "source": "Which? Trusted Traders profile"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
     }
   ],
-  "built_at": "2026-12-21T16:14:22",
+  "built_at": "2026-12-22T00:15:54",
   "pitch": {
     "angle": "trust",
     "subject": "Your website, already built",
     "drafted_at": "2026-12-21",
     "lint": "pass"
   },
-  "company_number": "08334026"
+  "company_number": "08334026",
+  "topline": [
+    "Free itemised quotes",
+    "Boilers and heating in Cheadle and South Manchester"
+  ],
+  "sign": "Boiler playing up?",
+  "photos": {
+    "hero": {
+      "file": "u-2VCtLsPEaWI.jpg",
+      "alt": "A cat asleep on top of a warm radiator"
+    },
+    "repair": {
+      "file": "u-U0jpGKtMtWE.jpg",
+      "alt": "Pipework, valves and a pump in a boiler room"
+    },
+    "service": {
+      "file": "u-kB67fMuSiIs.jpg",
+      "alt": "An engineer checking a heating cabinet"
+    },
+    "new": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "A hand setting a heating control on the wall"
+    },
+    "rads": {
+      "file": "u-uWEiopM2nKs.jpg",
+      "alt": "A white radiator beside a blue armchair"
+    },
+    "flush": {
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "An old cast-iron style radiator"
+    },
+    "cyl": {
+      "file": "6868f8d5f9.jpg",
+      "alt": "Two copper pipes running up a wall"
+    },
+    "explain": {
+      "file": "u-gPu0ZXk6O5w.jpg",
+      "alt": "The valve on the end of a radiator"
+    },
+    "street": {
+      "file": "u-OL84QWu3Ong.jpg",
+      "alt": "A white van parked by a red-brick building"
+    }
+  },
+  "members": [
+    [
+      "Which? Trusted Trader",
+      "Rated 5.0"
+    ],
+    [
+      "109 reviews",
+      "On Which?"
+    ],
+    [
+      "Over 25 years",
+      "In the trade"
+    ],
+    [
+      "Free quotes",
+      "Itemised, line by line"
+    ]
+  ],
+  "sheet": {
+    "title": "You see the price, line by line",
+    "text": "Every job starts with a free itemised quote. You know what you're paying for before any work begins.",
+    "rows": [
+      [
+        "The boiler",
+        "Priced"
+      ],
+      [
+        "Parts and pipework",
+        "Priced"
+      ],
+      [
+        "Fitting it",
+        "Priced"
+      ]
+    ],
+    "total": "Nothing starts until you're happy with it."
+  },
+  "work_title": "What Adrian does",
+  "work_text": "Gone wrong, due a service, or on its last legs.",
+  "explain": {
+    "title": "Three things to check before you ring",
+    "text": "Sometimes it's a two-minute fix, and then you don't need Adrian at all.",
+    "items": [
+      [
+        "Is the pressure low?",
+        "Most boilers like the needle between 1 and 2 when they're cold. Below that, your manual will show you how to top it up."
+      ],
+      [
+        "Is the timer right?",
+        "A power cut or the clocks changing can knock it out. Turn the thermostat right up and see if it fires."
+      ],
+      [
+        "Is there a code on the screen?",
+        "Take a photo and text it to Adrian. It tells him a lot before he gets there."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Over 25 years, and 5.0 out of 5",
+    "text": [
+      "Adrian's been in the heating industry for more than 25 years. He's based in Cheadle and works across South Manchester.",
+      "Which? checks its Trusted Traders before it lets them in, and 109 customers have left Adrian a review since."
+    ],
+    "facts": [
+      "Which? Trusted Trader",
+      "Free itemised quotes",
+      "Over 25 years in the industry",
+      "Based in Cheadle"
+    ]
+  },
+  "advice": "Not sure it's worth a call? Text Adrian a photo and ask.",
+  "faqs": [
+    [
+      "How do quotes work?",
+      "They're free and itemised, so you see each part of the price before you say yes."
+    ],
+    [
+      "How often should a boiler be serviced?",
+      "Once a year. It keeps it safe, and most makers want a yearly service to keep the guarantee going."
+    ],
+    [
+      "Why is my radiator cold at the bottom?",
+      "It's usually sludge that's settled inside. A power flush clears it out."
+    ],
+    [
+      "And cold at the top?",
+      "That's normally trapped air. Bleeding it with a radiator key often sorts it."
+    ],
+    [
+      "Do you fit new boilers as well?",
+      "Yes. Adrian supplies and fits them, with an itemised quote first."
+    ],
+    [
+      "I can smell gas. What do I do?",
+      "Smell gas? Ring the National Gas Emergency Service on 0800 111 999 first. It's free, day or night."
+    ]
+  ],
+  "ask_title": "Tell Adrian what it's doing",
+  "ask_text": "Or not doing. A photo of the boiler helps, and you can text it.",
+  "topics": [
+    "Boiler not working",
+    "Boiler service",
+    "New boiler",
+    "Radiators or heating",
+    "Power flush",
+    "Hot water cylinder",
+    "Something else"
+  ],
+  "form_hint": "What's it doing?"
 }

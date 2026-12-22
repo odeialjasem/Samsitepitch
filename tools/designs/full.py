@@ -23,7 +23,7 @@ def css(design):
 
 def rating(f):
     r = f.get("reviews")
-    return "" if not r else (f'<a class="rating" href="{e(r["url"])}" rel="nofollow">Rated {e(r["score"])} from {r["count"]} reviews on '
+    return "" if not r or not r.get("score") else (f'<a class="rating" href="{e(r["url"])}" rel="nofollow">Rated {e(r["score"])} from {r["count"]} reviews on '
                              f'{e(r.get("short", "Which?"))}</a>')
 
 
@@ -62,7 +62,7 @@ def reviews(f, title="What customers say"):
     figs = "".join(f"<figure><blockquote>“{e(t, quote=False)}”</blockquote><figcaption>{e(w)}</figcaption></figure>" for t, w in r["quotes"])
     return f"""<section class="reviews" id="reviews"><div class="wrap"><h2>{e(title)}</h2>
   <div class="quotes">{figs}</div>
-  <a class="more" href="{e(r['url'])}" rel="nofollow">See all {r['count']} reviews on {e(r.get('short', 'Which?'))}</a>
+  <a class="more" href="{e(r['url'])}" rel="nofollow">{f"See all {r['count']} reviews on" if r.get('count') else "Read more on"} {e(r.get('short', 'Which?'))}</a>
 </div></section>"""
 
 
