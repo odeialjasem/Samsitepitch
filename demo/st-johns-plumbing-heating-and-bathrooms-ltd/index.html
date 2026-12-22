@@ -4,88 +4,160 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>St John&#x27;s Plumbing, Heating &amp; Bathrooms | Milnrow, Rochdale</title>
-<meta name="description" content="Plumbing, heating and bathrooms in Rochdale. Leaks, boilers, new bathrooms and wet rooms. Emergency plumbing jobs taken on.">
+<title>St John&#x27;s Plumbing, Heating &amp; Bathrooms | Plumber and heating engineer in Milnrow, Rochdale</title>
+<meta name="description" content="Bathrooms, boilers and leaks in Rochdale. Paul Hill has been doing all three since 1995. Ring him about a dripping tap or a whole new wet room.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Hepta+Slab:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Hepta+Slab:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/base.css">
 <style>
-/* Concept: a glazed-tile shopfront, like an old mill-town wall. The phone number is set one digit per tile.
-   Colours: oxblood #6d1a26, joint #5c1420, tile #fff, grout #dfe3e3, ink #231a1c, slate #55595b
-   Type: Hepta Slab 700 display, Hanken Grotesk body. Scale 1.333 from 17px. Spacing on 8px.
-   Memorable element: the number tiles. Everything else quiet. */
-:root{--brand:#6d1a26;--focus:#e0a100;--line:#dfe3e3;--ox:#6d1a26;--grout:#dfe3e3;--ink:#231a1c;--slate:#55595b;--d:"Hepta Slab",serif}
-body{font:400 1.0625rem/1.6 "Hanken Grotesk",sans-serif;color:var(--ink);background:#fff}
-h1,h2,dt{font-family:var(--d);font-weight:700;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(1.75rem,4vw,2.4rem);margin-bottom:1rem}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-section{padding:4rem 0}
-p{max-width:36rem;text-wrap:pretty}
+/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
+:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
+h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;white-space:nowrap}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal,.ring{background:var(--brand);color:#fff}
+.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--ink);color:#fff}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r);white-space:nowrap}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
+.topline{background:var(--dark);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
+.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
 
-.wall{color:#fff;padding:1.5rem 0 2.5rem;border-bottom:.75rem solid var(--ink);background:var(--ox) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='96'%3E%3Cpath fill='%235c1420' d='M0 0h192v96H0z'/%3E%3Cg fill='%236d1a26'%3E%3Cpath d='M1 1h94v46H1zM49 49h94v46H49z'/%3E%3Cpath fill='%23701c28' d='M97 1h94v46H97z'/%3E%3Cpath fill='%236a1824' d='M145 49h47v46h-47zM0 49h47v46H0z'/%3E%3C/g%3E%3Cpath stroke='%23fff' stroke-opacity='.09' d='M3 2.5h90M99 2.5h90M51 50.5h90M147 50.5h45M0 50.5h45'/%3E%3C/svg%3E")}
-.firm{font:700 1.15rem/1.3 var(--d);text-wrap:balance}
-.wall h1{margin-top:1.75rem;font-size:clamp(2rem,6.4vw,3.8rem);max-width:17ch}
-.intro{margin-top:1.25rem;font-size:1.15rem}
-.number{display:inline-flex;flex-wrap:wrap;gap:.25rem .25rem;margin-top:1.75rem;text-decoration:none}
-.set{display:flex;gap:.25rem}
-.number i{display:grid;place-items:center;width:min(3.1rem,(100vw - 2.5rem - 1.25rem)/6);aspect-ratio:5/6;background:#fff;color:var(--ox);font:700 clamp(1.7rem,8vw,2.1rem)/1 var(--d);box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 3px var(--ox)}
-.number:hover i{background:var(--grout)}
-.number:active{transform:translateY(1px)}
+.members ul{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem}
+.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
+main>.members{padding:2rem 0}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.5rem;font-weight:600;text-decoration:none;white-space:nowrap}
-.btn:active{transform:translateY(1px)}
-.btn-tile{background:#fff;color:var(--ox)}
-.btn-tile:hover{background:var(--grout)}
-.btn-line{border:2px solid currentColor}
-.btn-signal{background:var(--ox);color:#fff}
-.btn-signal:hover{background:var(--ink)}
-.callbar .btn-line{color:var(--ox)}
-.actions{display:none;gap:.75rem;margin-top:1.5rem}
-.rating{display:inline-block;margin-top:1rem;padding:.6rem 0;font-weight:600;text-underline-offset:4px}
+.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.explain img{height:20rem}
+.explain ol{margin-top:2.25rem}
+.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
+.explain li p{margin-top:.4rem}
 
-.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
-figcaption{margin-top:.5rem;color:var(--slate);font-size:.95rem}
-.feature .wrap{display:grid;gap:2rem}
-.feature blockquote{font-family:var(--d);font-weight:700;font-size:1.3rem;line-height:1.35;color:var(--ox)}
-.feature div div figure{margin:1.75rem 0}
+.jobs{display:grid;gap:3.25rem;margin-top:3rem}
+.jobs article{scroll-margin-top:6.5rem}
+.jobs img{height:16.5rem;border-radius:var(--r)}
+.jobs h3{margin-top:1.4rem;font-size:1.85rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
 
-.services{background:var(--grout)}
-.services dl{display:grid;gap:0 4rem;margin-top:1.5rem}
-.services dl>div{padding:1.1rem 0;border-top:2px solid #fff}
-.services dt{font-size:1.2rem}
-.services dd{margin-top:.25rem;max-width:30rem}
-.safety{margin-top:1.5rem;padding:1rem 1.25rem;background:#fff;font-weight:600}
+.quotes{display:grid;gap:2.5rem;margin-top:3rem}
+blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
+.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
+figcaption{margin-top:1rem;opacity:.82}
+.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
 
-.story p{font-size:1.25rem;line-height:1.55;max-width:40rem}
-.reviews{padding-top:0}
-.quotes{display:grid;gap:2rem;padding-top:2rem;border-top:2px solid var(--ink)}
-.reviews blockquote{font-size:1.35rem;line-height:1.45;max-width:30rem}
-.more{display:inline-block;margin-top:1.5rem;padding:.6rem 0;font-weight:600;color:var(--ox)}
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.facts{display:grid;gap:0;align-self:start}
+.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
 
-.area{border-top:2px solid var(--grout)}
-.area ul{list-style:none;padding:3px;margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--grout)}
-.area li{padding:1rem;background:#fff;font-family:var(--d);font-weight:700}
-footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate);border-top:2px solid var(--grout)}
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(2.2rem,6vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
+table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
+.towns img{height:18rem;border-radius:var(--r)}
 
-@media (min-width:768px){
-  section{padding:6rem 0}
-  .wall{padding:2rem 0 4rem}
-  .wall h1{margin-top:3.5rem}
-  .number{gap:.75rem;margin-top:2.25rem}
-  .number i{width:clamp(3.4rem,6.6vw,4.9rem);font-size:clamp(2.2rem,4.6vw,3.4rem)}
-  .actions{display:flex}
-  .feature .wrap{grid-template-columns:1.15fr 1fr;gap:4rem;align-items:center}
-  .services dl,.quotes{grid-template-columns:1fr 1fr}
-  .story .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:4rem}
-  .area ul{grid-template-columns:repeat(4,1fr)}
-  footer{padding-bottom:4rem}
+footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
+footer .wrap{display:grid;gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer a:hover{text-decoration-color:#fff}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+
+@media (min-width:900px){
+  main>section{padding:7.5rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.65rem}
+  .say p{font-size:1.35rem}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .explain img{height:100%;min-height:40rem;position:relative}
+  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
+  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
+}
+/* Concept: an old glazed-tile shopfront that opens onto a new bathroom. The phone number is set one digit per tile.
+   Colours: oxblood #6d1a26, joint #531019, tile #fff, grout #e6e4e1, ink #231a1c
+   Type: Hepta Slab 700 display, Hanken Grotesk body. Memorable element: the number tiles. */
+:root{--brand:#6d1a26;--focus:#231a1c;--ink:#231a1c;--dark:#3b0d15;--joint:#531019;--line:#231a1c2e;--grout:#efedea;--r:.1rem;--d:"Hepta Slab",serif;--track:-.045em}
+body{font:400 1.125rem/1.6 "Hanken Grotesk",sans-serif;color:var(--ink);background:#fff}
+h2{font-size:clamp(2rem,4.3vw,3.4rem);line-height:1.14}
+.bar{background:#fff;box-shadow:0 1px 0 var(--line)}
+main>.hero,.tiles{color:#fff;background-color:var(--brand);background-image:linear-gradient(#ffffff17 0 2px,#0000 2px),repeating-linear-gradient(0deg,var(--joint) 0 3px,#0000 3px 4rem),repeating-linear-gradient(90deg,var(--joint) 0 3px,#0000 3px 8rem);background-size:auto}
+main>.hero{padding:0;display:grid}
+.say{padding:2rem 1.25rem}
+h1{font-size:clamp(2.5rem,5vw,4.6rem);line-height:1.06}
+.hero .ring{background:#fff;color:var(--brand)}
+.hero .btn-line{background:var(--brand)}
+.hero .btn-line:hover{background:#fff;color:var(--ink)}
+.pane img{width:100%;height:18rem;object-fit:cover}
+.tiles{display:block;padding:1.25rem 0;text-decoration:none}
+.tiles .wrap{display:flex;gap:3px;background:none}
+.tiles i{flex:1;min-width:0;display:grid;place-items:center;aspect-ratio:3/4;background:linear-gradient(#fff,#f1efec);color:var(--brand);font:700 clamp(1.2rem,6.4vw,6.4rem)/1 var(--d);font-style:normal;border-radius:.12rem;box-shadow:inset 0 2px 0 #fff,inset 0 -3px 0 #d5d0ca}
+.tiles s{flex:.35}
+.tiles:hover i{background:var(--grout)}
+main>.members{background:var(--grout)}
+.feature .wrap{display:grid;gap:2.5rem}
+.feature p+p{margin-top:1rem}
+.feature .facts{margin-top:2rem}
+.feature img{width:100%;height:22rem;object-fit:cover}
+.feature figure{margin-top:1.5rem}
+.work{background:var(--grout)}
+.reviews{background:var(--brand);color:#fff}
+.ask{background:var(--dark);color:#fff}
+.questions{background:var(--grout)}
+@media (min-width:900px){
+  main>.hero{grid-template-columns:48vw 52vw;min-height:min(40rem,calc(100vh - 14rem))}
+  .say{padding:4rem 3rem 4rem var(--gut);align-self:center}
+  .pane{position:relative}
+  .pane img{position:absolute;inset:0;height:100%}
+  .tiles{padding:1.75rem 0}
+  .tiles .wrap{gap:.5rem}
+  .tiles i{aspect-ratio:1/1.12}
+  .feature .wrap{grid-template-columns:1fr 1fr;gap:6rem}
+  .feature img{height:38rem}
+  .feature figure{margin:-6rem 0 0 -6rem;position:relative;padding:2rem 2.25rem;background:#fff;width:calc(100% + 2rem)}
+  .jobs{grid-template-columns:repeat(3,1fr);gap:4.5rem 2.5rem}
+  .jobs img{height:20rem}
 }
 </style>
 <!-- og:start -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="St John&#x27;s Plumbing, Heating &amp; Bathrooms | Milnrow, Rochdale">
-<meta property="og:description" content="Plumbing, heating and bathrooms in Rochdale. Leaks, boilers, new bathrooms and wet rooms. Emergency plumbing jobs taken on.">
+<meta property="og:title" content="St John&#x27;s Plumbing, Heating &amp; Bathrooms | Plumber and heating engineer in Milnrow, Rochdale">
+<meta property="og:description" content="Bathrooms, boilers and leaks in Rochdale. Paul Hill has been doing all three since 1995. Ring him about a dripping tap or a whole new wet room.">
 <meta property="og:url" content="https://samsitepitch.co.uk/demo/st-johns-plumbing-heating-and-bathrooms-ltd/">
 <meta property="og:image" content="https://samsitepitch.co.uk/demo/st-johns-plumbing-heating-and-bathrooms-ltd/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -93,42 +165,78 @@ footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate);border-top:2px sol
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta name="theme-color" content="#6d1a26">
+<meta name="theme-color" content="#3b0d15">
 <!-- og:end -->
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to main content</a>
-<header class="wall"><div class="wrap">
-  <p class="firm">St John&#x27;s Plumbing, Heating &amp; Bathrooms</p>
-  <h1>Plumbing, heating and bathrooms in Rochdale.</h1>
-  <a class="number" href="tel:07973510823" aria-label="Call Paul on 07973 510823"><span class="set"><i>0</i><i>7</i><i>9</i><i>7</i><i>3</i></span><span class="set"><i>5</i><i>1</i><i>0</i><i>8</i><i>2</i><i>3</i></span></a>
-  <p class="intro">Leaks, boilers, new bathrooms and wet rooms. Emergency plumbing jobs taken on.</p>
-  <div class="actions"><a class="btn btn-tile" href="tel:07973510823">Call Paul</a><a class="btn btn-line" href="sms:07973510823">Text a photo</a></div>
-  <a class="rating" href="https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/" rel="nofollow">5.0 from 28 reviews on Which?</a>
-</div></header>
+<div class="topline"><div class="wrap"><span>Family business since 1995</span><span>Milnrow, Rochdale and Greater Manchester</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">St John&#x27;s</a><nav class="links" aria-label="Main"><a href="#bathrooms">Bathrooms</a><a href="#work">Plumbing and heating</a><a href="#about">About Paul</a><a href="#reviews">Reviews</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:07973510823">07973 510823</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#bathrooms">Bathrooms</a><a href="#work">Plumbing and heating</a><a href="#about">About Paul</a><a href="#reviews">Reviews</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
 <main id="main">
-<section class="feature"><div class="wrap">
-  <figure class="photo"><img src="img/shower-1400.webp" srcset="img/shower-800.webp 800w, img/shower-1400.webp 1400w" sizes="(min-width: 1024px) 50vw, 100vw" width="1400" height="933" alt="Walk-in shower with white marble tiles and a rainfall shower head" loading="lazy"><figcaption>Stock photo for this preview. Paul&#x27;s own jobs would go here.</figcaption></figure>
-  <div><h2>Wet rooms and walk-in showers</h2><p>Is getting in and out of the bath hard work? Paul designs and fits wet rooms, walk-in showers and bathing aids around the person who&#x27;ll be using them.</p><figure><blockquote>“We now have a safe shower that is modern and beautiful and does not look like a ‘Mobility’ room.”</blockquote><figcaption>Customer in Greater Manchester, June 2023</figcaption></figure><p>Paul has worked with Rochdale council as an approved contractor, fitting specialist bathrooms and wet rooms.</p></div>
+<section class="hero"><div class="say"><h1>Bathrooms, boilers and leaks in Rochdale.</h1><p>Paul Hill has been doing all three since 1995. Ring him about a dripping tap or a whole new wet room.</p>
+    <div class="go"><a class="ring" href="tel:07973510823">Call 07973 510823</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
+    <a class="rating" href="https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/" rel="nofollow">Rated 5.0 from 28 reviews on Which?</a></div><div class="pane"><img src="img/u-Dk_o7KQyGkI-1400.webp" srcset="img/u-Dk_o7KQyGkI-800.webp 800w, img/u-Dk_o7KQyGkI-1400.webp 1400w" sizes="(min-width:900px) 52vw, 100vw" width="1400" height="933" alt="A marble bathroom with a glass walk-in shower" fetchpriority="high"></div></section>
+<a class="tiles" href="tel:07973510823" aria-label="Call Paul on 07973 510823"><span class="wrap" aria-hidden="true"><i>0</i><i>7</i><i>9</i><i>7</i><i>3</i><s></s><i>5</i><i>1</i><i>0</i><i>8</i><i>2</i><i>3</i></span></a>
+<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>Which? Trusted Trader</b><span>Rated 5.0</span></li><li><b>Worcester Bosch</b><span>Approved installer</span></li><li><b>Viessmann</b><span>Approved installer</span></li><li><b>Rochdale council</b><span>Approved contractor</span></li></ul></section>
+<section class="feature" id="bathrooms"><div class="wrap">
+  <div><h2>Is the bath getting hard to climb into?</h2><p class="lead">Paul designs and fits wet rooms, walk-in showers and bathing aids around the person who&#x27;ll be using them.</p><p>He&#x27;s an approved contractor for Rochdale council, fitting specialist bathrooms and wet rooms.</p><ul class="facts"><li>Wet rooms and walk-in showers</li><li>Bathing aids and home adaptations</li><li>Help with the design, then the fitting and tiling</li></ul></div>
+  <div><img src="img/407934f873-1000.webp" srcset="img/407934f873-800.webp 800w, img/407934f873-1000.webp 1000w" sizes="(min-width:900px) 45vw, 100vw" width="1000" height="667" alt="A walk-in stone shower with a wall-mounted hand shower" loading="lazy"><figure><blockquote>“We now have a safe shower that is modern and beautiful and does not look like a ‘Mobility’ room.”</blockquote><figcaption>Customer in Greater Manchester, June 2023. Which? Trusted Traders</figcaption></figure></div>
 </div></section>
-<section class="services"><div class="wrap">
-  <h2>Other work Paul takes on</h2>
-  <dl><div><dt>Boilers</dt><dd>New boilers fitted and existing ones serviced. Approved installer for Viessmann and Worcester Bosch.</dd></div><div><dt>Radiators and central heating</dt><dd>Radiators, full heating systems and power flushing.</dd></div><div><dt>Plumbing</dt><dd>Leaks, toilets, showers and general plumbing, including emergencies.</dd></div><div><dt>Full bathrooms</dt><dd>Help with the design, then the fitting and the tiling.</dd></div><div><dt>Gas cookers and fires</dt><dd>Cookers fitted and repaired. Gas fires repaired and serviced.</dd></div><div><dt>Gas safety checks</dt><dd>Testing and inspection of gas appliances.</dd></div></dl>
-  <p class="safety">Smell gas? Ring the National Gas Emergency Service first, on 0800 111 999. It&#x27;s free, day or night.</p>
+<section class="work" id="work"><div class="wrap">
+  <h2>The rest of the house</h2><p class="lead">All work is reported and certified.</p>
+  <div class="jobs">
+    <article><img src="img/u-U0jpGKtMtWE-1400.webp" srcset="img/u-U0jpGKtMtWE-800.webp 800w, img/u-U0jpGKtMtWE-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="931" alt="Pipework, valves and a pump for a heating system" loading="lazy">
+      <div><h3>Boilers</h3><p>New boilers fitted and old ones serviced.</p><ul><li>Worcester Bosch and Viessmann approved</li></ul></div></article>
+    <article><img src="img/u-l4VElKnNckI-1400.webp" srcset="img/u-l4VElKnNckI-800.webp 800w, img/u-l4VElKnNckI-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="932" alt="A white radiator in a living room" loading="lazy">
+      <div><h3>Radiators and heating</h3><p>Radiators, full systems and power flushing.</p><ul><li>One cold room or the whole house</li></ul></div></article>
+    <article><img src="img/u-x5poguT0ra0-1400.webp" srcset="img/u-x5poguT0ra0-800.webp 800w, img/u-x5poguT0ra0-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="933" alt="Water running from a copper tap" loading="lazy">
+      <div><h3>Plumbing</h3><p>Leaks, toilets, showers and everyday jobs.</p><ul><li>Emergencies taken on</li></ul></div></article>
+    <article><img src="img/u-8WG4EXvdM4M-1400.webp" srcset="img/u-8WG4EXvdM4M-800.webp 800w, img/u-8WG4EXvdM4M-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="933" alt="A small white bathroom with a glass shower" loading="lazy">
+      <div><h3>Full bathrooms</h3><p>Designed, fitted and tiled.</p><ul><li>Electric showers and re-enamelling too</li></ul></div></article>
+    <article><img src="img/u-QdECiEXGCBU-1400.webp" srcset="img/u-QdECiEXGCBU-800.webp 800w, img/u-QdECiEXGCBU-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="933" alt="A blue gas flame on a hob" loading="lazy">
+      <div><h3>Gas cookers and fires</h3><p>Cookers fitted and repaired. Fires repaired and serviced.</p><ul><li>Gas emergencies taken on</li></ul></div></article>
+    <article><img src="img/u-SYdhFwICWJU-1400.webp" srcset="img/u-SYdhFwICWJU-800.webp 800w, img/u-SYdhFwICWJU-1400.webp 1400w" sizes="(min-width:900px) 50vw, 100vw" width="1400" height="933" alt="A gas meter on a white wall" loading="lazy">
+      <div><h3>Gas safety checks</h3><p>Testing and inspection of gas appliances.</p><ul><li>Homes and rented houses</li></ul></div></article></div>
 </div></section>
-<section class="story"><div class="wrap"><h2>Navy engineer first, Rochdale plumber since 1995</h2><p>Paul Hill started out as a marine engineer in the Royal Navy, then worked as a technical engineer at Comet. St John&#x27;s followed in 1995, and it&#x27;s still a small family business.</p></div></section>
-<section class="reviews"><div class="wrap">
-  <h2>What customers told Which?</h2>
-  <div class="quotes"><figure><blockquote>“He arrived on time and finished the job within an hour, just before the coldest day of the year.”</blockquote><figcaption>Customer in Greater Manchester, December 2022</figcaption></figure><figure><blockquote>“Paul arrives as a tradesman and leaves as a friend.”</blockquote><figcaption>Customer in Greater Manchester, March 2019</figcaption></figure></div>
-  <a class="more" href="https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/" rel="nofollow">Read all 28 reviews</a>
+<section class="about" id="about"><div class="wrap">
+  <div><h2>Navy engineer first, Rochdale plumber since 1995</h2><p>Paul started out as a marine engineer in the Royal Navy, then worked as a technical engineer at Comet.</p><p>He set up St John&#x27;s in 1995, and it&#x27;s still a small family business in Milnrow.</p></div><ul class="facts"><li>Rated 5.0 from 28 reviews on Which?</li><li>Recommended by 100% of customers</li><li>Work reported and certified</li><li>Family business</li></ul>
 </div></section>
-<section class="area" id="area"><div class="wrap">
-  <h2>Where Paul works</h2>
-  <p>Based in Milnrow and working across Rochdale and Greater Manchester. If your town isn't here, ring and ask.</p>
-  <ul><li>Rochdale</li><li>Milnrow</li><li>Heywood</li><li>Middleton</li><li>Oldham</li><li>Bury</li><li>Whitefield</li><li>Manchester</li></ul>
+<section class="reviews" id="reviews"><div class="wrap"><h2>What customers say</h2>
+  <div class="quotes"><figure><blockquote>“Paul arrives as a tradesman and leaves as a friend.”</blockquote><figcaption>Customer in Greater Manchester, March 2019</figcaption></figure><figure><blockquote>“He arrived on time and finished the job within an hour, just before the coldest day of the year.”</blockquote><figcaption>Customer in Greater Manchester, December 2022</figcaption></figure></div>
+  <a class="more" href="https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/" rel="nofollow">See all 28 reviews on Which?</a>
+</div></section>
+<section class="explain" id="help"><div class="wrap">
+  <div><img src="img/u-Rmu0QRyZFkY-1400.webp" srcset="img/u-Rmu0QRyZFkY-800.webp 800w, img/u-Rmu0QRyZFkY-1400.webp 1400w" sizes="(min-width:900px) 45vw, 100vw" width="1400" height="802" alt="Pliers and a shower head on a towel" loading="lazy"></div>
+  <div><h2>Got a leak right now?</h2><p class="lead">Do these three things, then ring Paul.</p><ol><li><h3>Turn the water off</h3><p>Find the stopcock and turn it clockwise. It&#x27;s often under the kitchen sink.</p></li><li><h3>Run the cold taps</h3><p>That empties the pipes, so there&#x27;s less left to come out.</p></li><li><h3>Take a photo</h3><p>Text it to Paul, so he knows what to bring.</p></li></ol></div>
+</div></section>
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask</h2><p class="lead">If it&#x27;s about water, heat or a bathroom, Paul&#x27;s probably been asked it before.</p><a class="btn btn-line" href="tel:07973510823">Call 07973 510823</a></div>
+  <div class="faqs"><details open><summary>Can you design the bathroom too?</summary><p>Yes. Paul works out the design with you, then does the fitting and the tiling.</p></details><details><summary>Can you turn a bathroom into a wet room?</summary><p>Yes. He does wet rooms and walk-in showers, and he&#x27;s fitted them for Rochdale council.</p></details><details><summary>Which boilers do you fit?</summary><p>Paul&#x27;s an approved installer for Worcester Bosch and Viessmann. Ask him what would suit your house.</p></details><details><summary>Do you take on emergencies?</summary><p>Yes, emergency plumbing jobs. Ring rather than email.</p></details><details><summary>I can smell gas. What do I do?</summary><p>Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It&#x27;s free, day or night.</p></details></div>
+</div></section>
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Tell Paul what you need</h2><p class="lead">Text him a photo, or fill this in and he&#x27;ll have it in writing.</p>
+    <a class="big" href="tel:07973510823">07973 510823</a></div>
+  <form class="quote" data-to="paulstjohns@aol.com" action="mailto:paulstjohns@aol.com" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>Wet room or walk-in shower</option><option>New bathroom</option><option>Boiler</option><option>Leak or plumbing</option><option>Radiators or heating</option><option>Gas cooker or fire</option><option>Something else</option></select></label>
+  <label class="wide">What are you after?<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+</form>
+</div></section>
+<section class="towns" id="area"><div class="wrap">
+  <div><h2>Where we work</h2><p class="lead">Based in Milnrow and working across Rochdale and Greater Manchester. Not on the list? Ring and ask.</p><ul><li>Rochdale</li><li>Milnrow</li><li>Heywood</li><li>Middleton</li><li>Oldham</li><li>Bury</li><li>Whitefield</li><li>Manchester</li></ul></div>
+  <img src="img/u-HnLAepQTDxg-1600.webp" srcset="img/u-HnLAepQTDxg-800.webp 800w, img/u-HnLAepQTDxg-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1255" alt="A stone cottage with white windows" loading="lazy">
 </div></section>
 </main>
-<footer><div class="wrap">St John&#x27;s Plumbing, Heating and Bathrooms Limited · <a href="tel:07973510823">07973 510823</a><br>Preview made by Sam Site Pitch. Not the official website of St John&#x27;s Plumbing, Heating and Bathrooms Limited.</div></footer>
+<footer><div class="wrap">
+  <div><p class="logo">St John&#x27;s Plumbing, Heating &amp; Bathrooms</p><p>Milnrow, Rochdale</p></div>
+  <nav aria-label="Footer"><a href="#bathrooms">Bathrooms</a><a href="#work">Plumbing and heating</a><a href="#about">About Paul</a><a href="#reviews">Reviews</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:07973510823">07973 510823</a><a href="mailto:paulstjohns@aol.com">paulstjohns@aol.com</a></div>
+  <p class="small">St John&#x27;s Plumbing, Heating and Bathrooms Limited, company 04618501.<br>Preview made by Sam Site Pitch. Not the official website of St John&#x27;s Plumbing, Heating and Bathrooms Limited. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
 <nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:07973510823">Call Paul</a><a class="btn btn-line" href="sms:07973510823">Text a photo</a></nav>
 <button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
 <div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
@@ -136,6 +244,7 @@ footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate);border-top:2px sol
   <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20St%20John%27s%20Plumbing%2C%20Heating%20%26%20Bathrooms">Email Sam</a><button type="button">Close</button></div>
 </div>
 <script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
 <!-- views:start -->
 <script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
 <script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

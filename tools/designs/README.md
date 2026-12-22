@@ -4,16 +4,17 @@ Each design is `<name>.py` (with `META` and `render(facts)`) plus `<name>.css`. 
 
 | Design | Concept | Palette | Fonts |
 |---|---|---|---|
-| livery | Sign-written van: the phone number is the headline | navy / signal yellow / white | Barlow Condensed + Public Sans |
-| jobsheet | A ruled job sheet in the hero holds the key facts | white / carbon blue / stamp red | Familjen Grotesk + Source Sans 3 |
-| counter | Merchant trade counter: services on a green board with dotted leaders | galvanised grey / merchant green / brass | Archivo expanded + IBM Plex Sans |
-| signpost | Areas covered on a primary-route direction sign | route green / route yellow / tarmac | Overpass + Atkinson Hyperlegible |
-| glaze | Glazed-tile shopfront: the phone number is set one digit per tile | oxblood glaze / white tile / grout grey | Hepta Slab + Hanken Grotesk |
+| livery | **Full.** A warm room (plain wall on the photo's left), then the number sign-written across the page | plaster / navy / signal yellow | Barlow Condensed + Public Sans |
+| jobsheet | **Full.** A job sheet with two phone numbers over a photo of the job | carbon blue / paper / stamp red | Familjen Grotesk + Source Sans 3 |
+| counter | **Full.** A trade-counter board with dotted leaders over a workbench, plus a showroom band | merchant green / brass / galvanised | Archivo expanded + IBM Plex Sans |
+| signpost | **Full.** Towns covered on a road sign in front of a van | route green / yellow / tarmac | Overpass + Atkinson Hyperlegible |
+| glaze | **Full.** A glazed-tile wall running into a real bathroom, the number one digit per tile | oxblood / white tile / grout | Hepta Slab + Hanken Grotesk |
 | fuseboard | **Full.** A consumer unit over a kitchen photo: breakers are numbered services, the red main switch makes the call | plaster / board white / switch red | Red Hat Display + Red Hat Text |
 | eaves | **Full.** A photo of a real roof: tap the chimney, tiles, gutter or window (roofers) | lead blue / clay / chalk | Besley + Instrument Sans |
 | inverter | **Full.** An inverter reading 0.0 kW over a solar roof (solar and electrical) | midday yellow / casing white / LCD green | Chivo + Chivo Mono |
 | frontdoor | **Full.** A real front door you can try in five colours, and the accent follows (windows and doors) | stone / white / the door colour | Gabarito + Albert Sans |
+| hearth | **Full.** One blue flame in the dark, then a warm, light house (heating, gas fires, underfloor) | night / flame blue / apricot / linen | Bricolage Grotesque + Figtree |
 
 **Variety rule:** `build.py` won't use a design that appears in the last N built demos, where N = min(3, number of designs - 1). Add designs to make the rule stricter. Before adding one, run it through `.claude/skills/demo-site/checklist.md` in the workspace.
 
-**Full designs** share `full.py` and `full.css` (menu, services with photos, reviews, FAQs, quote form, footer). A new design adds a hero, a section order and a short stylesheet. Designs not marked Full are the old thin ones: don't use them for new demos.
+**Full designs** share `full.py` and `full.css` (menu, services with photos, reviews, FAQs, quote form, footer). A new design adds a hero, a section order and a short stylesheet. To reuse a design, set `colours` in `facts.json` so the two sites don't look alike.

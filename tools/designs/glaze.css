@@ -1,70 +1,44 @@
-/* Concept: a glazed-tile shopfront, like an old mill-town wall. The phone number is set one digit per tile.
-   Colours: oxblood #6d1a26, joint #5c1420, tile #fff, grout #dfe3e3, ink #231a1c, slate #55595b
-   Type: Hepta Slab 700 display, Hanken Grotesk body. Scale 1.333 from 17px. Spacing on 8px.
-   Memorable element: the number tiles. Everything else quiet. */
-:root{--brand:#6d1a26;--focus:#e0a100;--line:#dfe3e3;--ox:#6d1a26;--grout:#dfe3e3;--ink:#231a1c;--slate:#55595b;--d:"Hepta Slab",serif}
-body{font:400 1.0625rem/1.6 "Hanken Grotesk",sans-serif;color:var(--ink);background:#fff}
-h1,h2,dt{font-family:var(--d);font-weight:700;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(1.75rem,4vw,2.4rem);margin-bottom:1rem}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-section{padding:4rem 0}
-p{max-width:36rem;text-wrap:pretty}
-
-.wall{color:#fff;padding:1.5rem 0 2.5rem;border-bottom:.75rem solid var(--ink);background:var(--ox) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='192' height='96'%3E%3Cpath fill='%235c1420' d='M0 0h192v96H0z'/%3E%3Cg fill='%236d1a26'%3E%3Cpath d='M1 1h94v46H1zM49 49h94v46H49z'/%3E%3Cpath fill='%23701c28' d='M97 1h94v46H97z'/%3E%3Cpath fill='%236a1824' d='M145 49h47v46h-47zM0 49h47v46H0z'/%3E%3C/g%3E%3Cpath stroke='%23fff' stroke-opacity='.09' d='M3 2.5h90M99 2.5h90M51 50.5h90M147 50.5h45M0 50.5h45'/%3E%3C/svg%3E")}
-.firm{font:700 1.15rem/1.3 var(--d);text-wrap:balance}
-.wall h1{margin-top:1.75rem;font-size:clamp(2rem,6.4vw,3.8rem);max-width:17ch}
-.intro{margin-top:1.25rem;font-size:1.15rem}
-.number{display:inline-flex;flex-wrap:wrap;gap:.25rem .25rem;margin-top:1.75rem;text-decoration:none}
-.set{display:flex;gap:.25rem}
-.number i{display:grid;place-items:center;width:min(3.1rem,(100vw - 2.5rem - 1.25rem)/6);aspect-ratio:5/6;background:#fff;color:var(--ox);font:700 clamp(1.7rem,8vw,2.1rem)/1 var(--d);box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 3px var(--ox)}
-.number:hover i{background:var(--grout)}
-.number:active{transform:translateY(1px)}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.5rem;font-weight:600;text-decoration:none;white-space:nowrap}
-.btn:active{transform:translateY(1px)}
-.btn-tile{background:#fff;color:var(--ox)}
-.btn-tile:hover{background:var(--grout)}
-.btn-line{border:2px solid currentColor}
-.btn-signal{background:var(--ox);color:#fff}
-.btn-signal:hover{background:var(--ink)}
-.callbar .btn-line{color:var(--ox)}
-.actions{display:none;gap:.75rem;margin-top:1.5rem}
-.rating{display:inline-block;margin-top:1rem;padding:.6rem 0;font-weight:600;text-underline-offset:4px}
-
-.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
-figcaption{margin-top:.5rem;color:var(--slate);font-size:.95rem}
-.feature .wrap{display:grid;gap:2rem}
-.feature blockquote{font-family:var(--d);font-weight:700;font-size:1.3rem;line-height:1.35;color:var(--ox)}
-.feature div div figure{margin:1.75rem 0}
-
-.services{background:var(--grout)}
-.services dl{display:grid;gap:0 4rem;margin-top:1.5rem}
-.services dl>div{padding:1.1rem 0;border-top:2px solid #fff}
-.services dt{font-size:1.2rem}
-.services dd{margin-top:.25rem;max-width:30rem}
-.safety{margin-top:1.5rem;padding:1rem 1.25rem;background:#fff;font-weight:600}
-
-.story p{font-size:1.25rem;line-height:1.55;max-width:40rem}
-.reviews{padding-top:0}
-.quotes{display:grid;gap:2rem;padding-top:2rem;border-top:2px solid var(--ink)}
-.reviews blockquote{font-size:1.35rem;line-height:1.45;max-width:30rem}
-.more{display:inline-block;margin-top:1.5rem;padding:.6rem 0;font-weight:600;color:var(--ox)}
-
-.area{border-top:2px solid var(--grout)}
-.area ul{list-style:none;padding:3px;margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--grout)}
-.area li{padding:1rem;background:#fff;font-family:var(--d);font-weight:700}
-footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate);border-top:2px solid var(--grout)}
-
-@media (min-width:768px){
-  section{padding:6rem 0}
-  .wall{padding:2rem 0 4rem}
-  .wall h1{margin-top:3.5rem}
-  .number{gap:.75rem;margin-top:2.25rem}
-  .number i{width:clamp(3.4rem,6.6vw,4.9rem);font-size:clamp(2.2rem,4.6vw,3.4rem)}
-  .actions{display:flex}
-  .feature .wrap{grid-template-columns:1.15fr 1fr;gap:4rem;align-items:center}
-  .services dl,.quotes{grid-template-columns:1fr 1fr}
-  .story .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:4rem}
-  .area ul{grid-template-columns:repeat(4,1fr)}
-  footer{padding-bottom:4rem}
+/* Concept: an old glazed-tile shopfront that opens onto a new bathroom. The phone number is set one digit per tile.
+   Colours: oxblood #6d1a26, joint #531019, tile #fff, grout #e6e4e1, ink #231a1c
+   Type: Hepta Slab 700 display, Hanken Grotesk body. Memorable element: the number tiles. */
+:root{--brand:#6d1a26;--focus:#231a1c;--ink:#231a1c;--dark:#3b0d15;--joint:#531019;--line:#231a1c2e;--grout:#efedea;--r:.1rem;--d:"Hepta Slab",serif;--track:-.045em}
+body{font:400 1.125rem/1.6 "Hanken Grotesk",sans-serif;color:var(--ink);background:#fff}
+h2{font-size:clamp(2rem,4.3vw,3.4rem);line-height:1.14}
+.bar{background:#fff;box-shadow:0 1px 0 var(--line)}
+main>.hero,.tiles{color:#fff;background-color:var(--brand);background-image:linear-gradient(#ffffff17 0 2px,#0000 2px),repeating-linear-gradient(0deg,var(--joint) 0 3px,#0000 3px 4rem),repeating-linear-gradient(90deg,var(--joint) 0 3px,#0000 3px 8rem);background-size:auto}
+main>.hero{padding:0;display:grid}
+.say{padding:2rem 1.25rem}
+h1{font-size:clamp(2.5rem,5vw,4.6rem);line-height:1.06}
+.hero .ring{background:#fff;color:var(--brand)}
+.hero .btn-line{background:var(--brand)}
+.hero .btn-line:hover{background:#fff;color:var(--ink)}
+.pane img{width:100%;height:18rem;object-fit:cover}
+.tiles{display:block;padding:1.25rem 0;text-decoration:none}
+.tiles .wrap{display:flex;gap:3px;background:none}
+.tiles i{flex:1;min-width:0;display:grid;place-items:center;aspect-ratio:3/4;background:linear-gradient(#fff,#f1efec);color:var(--brand);font:700 clamp(1.2rem,6.4vw,6.4rem)/1 var(--d);font-style:normal;border-radius:.12rem;box-shadow:inset 0 2px 0 #fff,inset 0 -3px 0 #d5d0ca}
+.tiles s{flex:.35}
+.tiles:hover i{background:var(--grout)}
+main>.members{background:var(--grout)}
+.feature .wrap{display:grid;gap:2.5rem}
+.feature p+p{margin-top:1rem}
+.feature .facts{margin-top:2rem}
+.feature img{width:100%;height:22rem;object-fit:cover}
+.feature figure{margin-top:1.5rem}
+.work{background:var(--grout)}
+.reviews{background:var(--brand);color:#fff}
+.ask{background:var(--dark);color:#fff}
+.questions{background:var(--grout)}
+@media (min-width:900px){
+  main>.hero{grid-template-columns:48vw 52vw;min-height:min(40rem,calc(100vh - 14rem))}
+  .say{padding:4rem 3rem 4rem var(--gut);align-self:center}
+  .pane{position:relative}
+  .pane img{position:absolute;inset:0;height:100%}
+  .tiles{padding:1.75rem 0}
+  .tiles .wrap{gap:.5rem}
+  .tiles i{aspect-ratio:1/1.12}
+  .feature .wrap{grid-template-columns:1fr 1fr;gap:6rem}
+  .feature img{height:38rem}
+  .feature figure{margin:-6rem 0 0 -6rem;position:relative;padding:2rem 2.25rem;background:#fff;width:calc(100% + 2rem)}
+  .jobs{grid-template-columns:repeat(3,1fr);gap:4.5rem 2.5rem}
+  .jobs img{height:20rem}
 }

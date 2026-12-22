@@ -23,32 +23,56 @@
     "Bristol"
   ],
   "area_note": "Ashley lives in Taunton and works across Somerset, down to Exeter and up to Bristol.",
-  "headline": "Gas, oil and LPG boilers in Taunton.",
-  "intro": "A Taunton plumber and heating engineer. No job is too small, from a dripping tap to a full central heating system.",
+  "headline": "Gas or oil, Ashley does both.",
+  "intro": "A Taunton plumber and heating engineer. No job's too small, from a dripping tap to a full heating system.",
   "services": [
     [
       "Gas boilers",
-      "Natural gas and LPG boilers installed and serviced."
+      "Natural gas and LPG boilers installed and serviced.",
+      "gas",
+      [
+        "Gas Safe registered"
+      ]
     ],
     [
       "Oil boilers",
-      "Oil and bio-liquid boilers installed and serviced."
+      "Oil and bio-liquid boilers installed and serviced.",
+      "oil",
+      [
+        "OFTEC registered"
+      ]
     ],
     [
       "Landlord gas checks",
-      "Yearly gas safety checks and certificates for rented homes."
+      "Yearly gas safety checks for rented homes.",
+      "cert",
+      [
+        "Certificates for your records"
+      ]
     ],
     [
       "Cookers, hobs and fires",
-      "Gas appliances and water heaters fitted and serviced."
+      "Gas appliances and water heaters.",
+      "cook",
+      [
+        "Fitted and serviced"
+      ]
     ],
     [
       "Central heating",
-      "Full systems planned and fitted."
+      "Full systems planned and fitted.",
+      "heat",
+      [
+        "Radiators, pipes and controls"
+      ]
     ],
     [
       "Plumbing",
-      "Dripping taps and everyday jobs."
+      "Dripping taps and everyday jobs.",
+      "plumb",
+      [
+        "No job too small"
+      ]
     ]
   ],
   "reviews": null,
@@ -64,8 +88,153 @@
     {
       "text": "Active private limited company 17150604, director Ashley Stewart",
       "source": "https://find-and-update.company-information.service.gov.uk/company/17150604"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
     }
   ],
-  "proof": "Gas Safe and OFTEC registered, so Ashley can work on gas and oil. You get an estimate or quote first.",
-  "built_at": "2026-12-21T22:46:04"
+  "built_at": "2026-12-22T00:22:12",
+  "colours": {
+    "--dark": "#17392f",
+    "--brand": "#17392f",
+    "--signal": "#f08a24",
+    "--concrete": "#eef1ec",
+    "--ink": "#12231d",
+    "--wall": "#d9d4cf",
+    "--focus": "#17392f"
+  },
+  "topline": [
+    "Gas Safe and OFTEC registered",
+    "Taunton, Somerset, Exeter and Bristol"
+  ],
+  "sign": "Ring Ashley",
+  "photos": {
+    "hero": {
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "An old column radiator under a window"
+    },
+    "gas": {
+      "file": "u-7cNw5DZAVkc.jpg",
+      "alt": "Heating pipework, valves and a gas meter"
+    },
+    "oil": {
+      "file": "u-U0jpGKtMtWE.jpg",
+      "alt": "Pipework, valves and a pump for a heating system"
+    },
+    "cert": {
+      "file": "u-SYdhFwICWJU.jpg",
+      "alt": "A gas meter on a white wall"
+    },
+    "cook": {
+      "file": "u-QdECiEXGCBU.jpg",
+      "alt": "A blue gas flame on a hob"
+    },
+    "heat": {
+      "file": "u-uWEiopM2nKs.jpg",
+      "alt": "A white radiator beside a blue armchair"
+    },
+    "plumb": {
+      "file": "u-kxuz4YrLxSc.jpg",
+      "alt": "A plumber tightening the pipes under a sink"
+    },
+    "explain": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "A hand setting a heating control on the wall"
+    },
+    "street": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "A stone cottage with white windows"
+    }
+  },
+  "members": [
+    [
+      "Gas Safe",
+      "Registered"
+    ],
+    [
+      "OFTEC",
+      "Registered for oil"
+    ],
+    [
+      "Gas, LPG and oil",
+      "And bio-liquid"
+    ],
+    [
+      "Quote first",
+      "Every time"
+    ]
+  ],
+  "work_title": "What Ashley does",
+  "work_text": "On mains gas, LPG or oil. Whatever's in the tank or the street.",
+  "explain": {
+    "title": "Boiler gone quiet?",
+    "text": "Have a quick look at these before you ring.",
+    "items": [
+      [
+        "Is the pressure low?",
+        "Most boilers like the needle between 1 and 2 when they're cold. Below that, your manual will show you how to top it up."
+      ],
+      [
+        "Is the timer right?",
+        "A power cut or the clocks changing can knock it out. Turn the thermostat right up and see if it fires."
+      ],
+      [
+        "On oil? Check the tank",
+        "It's easy to run out in a cold spell. If there's plenty in there, text Ashley a photo of the boiler."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Lives in Taunton, works all over Somerset",
+    "text": [
+      "Ashley Stewart runs the business from Taunton, and gets down to Exeter and up to Bristol.",
+      "If your village isn't on mains gas, that's no problem. He's registered for oil and LPG as well."
+    ],
+    "facts": [
+      "Gas Safe registered",
+      "OFTEC registered",
+      "Estimate or quote first",
+      "No job too small"
+    ]
+  },
+  "advice": "Can't see yours? Ring Ashley, or text him.",
+  "faqs": [
+    [
+      "Do you work on oil boilers?",
+      "Yes. Ashley's OFTEC registered, so he can fit and service oil boilers, and bio-liquid ones too."
+    ],
+    [
+      "What about LPG?",
+      "Yes, LPG as well as mains gas."
+    ],
+    [
+      "Will I know the price first?",
+      "Yes. You'll get an estimate or a quote before he starts."
+    ],
+    [
+      "Is my job too small?",
+      "No. A dripping tap is fine."
+    ],
+    [
+      "Do you do landlord certificates?",
+      "Yes. Yearly gas safety checks for rented homes."
+    ],
+    [
+      "I can smell gas. What do I do?",
+      "Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It's free, day or night."
+    ]
+  ],
+  "ask_title": "Tell Ashley what's up",
+  "ask_text": "A photo of the boiler helps. You can text it.",
+  "topics": [
+    "Boiler not working",
+    "Boiler service",
+    "New boiler",
+    "Oil boiler",
+    "Landlord gas check",
+    "Plumbing",
+    "Something else"
+  ],
+  "form_hint": "What's happening?"
 }

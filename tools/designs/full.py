@@ -21,6 +21,12 @@ def css(design):
     return BASE + Path(__file__).with_name(design + ".css").read_text()
 
 
+def recolour(f):
+    """Optional facts["colours"] ({"--brand": "#..."}), so two demos on one design don't look the same."""
+    c = f.get("colours")
+    return ":root{" + ";".join(f"{k}:{v}" for k, v in c.items()) + "}\n" if c else ""
+
+
 def rating(f):
     r = f.get("reviews")
     return "" if not r or not r.get("score") else (f'<a class="rating" href="{e(r["url"])}" rel="nofollow">Rated {e(r["score"])} from {r["count"]} reviews on '
@@ -124,12 +130,12 @@ def page(f, design, fonts, links, hero, sections):
 <link href="https://fonts.googleapis.com/css2?{fonts}&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/base.css">
 <style>
-{css(design)}</style>
+{css(design)}{recolour(f)}</style>
 </head>
 <body id="top">
 {SKIP_LINK}
 <div class="topline"><div class="wrap">{top}</div></div>
-{site_header(f, links)}
+{site_header(f, links, e(f["logo"]) if f.get("logo") else None)}
 <main id="main">
 {hero}
 {chr(10).join(sections)}

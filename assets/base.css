@@ -54,7 +54,7 @@ summary:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset
 @media (min-width:640px){.quote{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
 @media (min-width:1024px){
   .links{display:flex;gap:1.75rem}
-  .links a{padding:.5rem 0;font-weight:600}
+  .links a{padding:.5rem 0;font-weight:600;white-space:nowrap}
   .links a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
   .bar .bar-call{display:inline-flex}
   .menu{display:none}

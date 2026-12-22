@@ -2,6 +2,7 @@
   "slug": "st-johns-plumbing-heating-and-bathrooms-ltd",
   "design": "glaze",
   "name": "St John's Plumbing, Heating & Bathrooms",
+  "logo": "St John's",
   "legal_name": "St John's Plumbing, Heating and Bathrooms Limited",
   "company_number": "04618501",
   "first_name": "Paul",
@@ -21,52 +22,73 @@
     "Whitefield",
     "Manchester"
   ],
-  "area_note": "Based in Milnrow and working across Rochdale and Greater Manchester.",
-  "headline": "Plumbing, heating and bathrooms in Rochdale.",
-  "intro": "Leaks, boilers, new bathrooms and wet rooms. Emergency plumbing jobs taken on.",
+  "area_note": "Based in Milnrow and working across Rochdale and Greater Manchester. Not on the list? Ring and ask.",
+  "headline": "Bathrooms, boilers and leaks in Rochdale.",
+  "intro": "Paul Hill has been doing all three since 1995. Ring him about a dripping tap or a whole new wet room.",
   "feature": {
-    "title": "Wet rooms and walk-in showers",
-    "text": "Is getting in and out of the bath hard work? Paul designs and fits wet rooms, walk-in showers and bathing aids around the person who'll be using them.",
-    "note": "Paul has worked with Rochdale council as an approved contractor, fitting specialist bathrooms and wet rooms.",
-    "photo": "img/shower.jpg",
-    "alt": "Walk-in shower with white marble tiles and a rainfall shower head",
-    "caption": "Stock photo for this preview. Paul's own jobs would go here.",
+    "title": "Is the bath getting hard to climb into?",
+    "text": "Paul designs and fits wet rooms, walk-in showers and bathing aids around the person who'll be using them.",
+    "note": "He's an approved contractor for Rochdale council, fitting specialist bathrooms and wet rooms.",
+    "points": [
+      "Wet rooms and walk-in showers",
+      "Bathing aids and home adaptations",
+      "Help with the design, then the fitting and tiling"
+    ],
     "quote": [
       "We now have a safe shower that is modern and beautiful and does not look like a ‘Mobility’ room.",
-      "Customer in Greater Manchester, June 2023"
+      "Customer in Greater Manchester, June 2023. Which? Trusted Traders"
     ]
   },
   "services": [
     [
       "Boilers",
-      "New boilers fitted and existing ones serviced. Approved installer for Viessmann and Worcester Bosch."
+      "New boilers fitted and old ones serviced.",
+      "boiler",
+      [
+        "Worcester Bosch and Viessmann approved"
+      ]
     ],
     [
-      "Radiators and central heating",
-      "Radiators, full heating systems and power flushing."
+      "Radiators and heating",
+      "Radiators, full systems and power flushing.",
+      "rads",
+      [
+        "One cold room or the whole house"
+      ]
     ],
     [
       "Plumbing",
-      "Leaks, toilets, showers and general plumbing, including emergencies."
+      "Leaks, toilets, showers and everyday jobs.",
+      "plumb",
+      [
+        "Emergencies taken on"
+      ]
     ],
     [
       "Full bathrooms",
-      "Help with the design, then the fitting and the tiling."
+      "Designed, fitted and tiled.",
+      "bath",
+      [
+        "Electric showers and re-enamelling too"
+      ]
     ],
     [
       "Gas cookers and fires",
-      "Cookers fitted and repaired. Gas fires repaired and serviced."
+      "Cookers fitted and repaired. Fires repaired and serviced.",
+      "gas",
+      [
+        "Gas emergencies taken on"
+      ]
     ],
     [
       "Gas safety checks",
-      "Testing and inspection of gas appliances."
+      "Testing and inspection of gas appliances.",
+      "check",
+      [
+        "Homes and rented houses"
+      ]
     ]
   ],
-  "safety": "Smell gas? Ring the National Gas Emergency Service first, on 0800 111 999. It's free, day or night.",
-  "story": {
-    "title": "Navy engineer first, Rochdale plumber since 1995",
-    "text": "Paul Hill started out as a marine engineer in the Royal Navy, then worked as a technical engineer at Comet. St John's followed in 1995, and it's still a small family business."
-  },
   "reviews": {
     "score": "5.0",
     "count": 28,
@@ -74,14 +96,15 @@
     "url": "https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/",
     "quotes": [
       [
-        "He arrived on time and finished the job within an hour, just before the coldest day of the year.",
-        "Customer in Greater Manchester, December 2022"
-      ],
-      [
         "Paul arrives as a tradesman and leaves as a friend.",
         "Customer in Greater Manchester, March 2019"
+      ],
+      [
+        "He arrived on time and finished the job within an hour, just before the coldest day of the year.",
+        "Customer in Greater Manchester, December 2022"
       ]
-    ]
+    ],
+    "short": "Which?"
   },
   "claims": [
     {
@@ -107,7 +130,147 @@
     {
       "text": "Active private limited company, 04618501",
       "source": "https://find-and-update.company-information.service.gov.uk/company/04618501"
+    },
+    {
+      "text": "100% recommended; bathroom design, tiling, re-enamelling, electric showers, bathing aids, home adaptations; all work reported and certified; Milnrow",
+      "source": "https://trustedtraders.which.co.uk/businesses/st-john-s-plumbing-heating-bathrooms-ltd/"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
     }
   ],
-  "built_at": "2026-12-21T21:34:41"
+  "built_at": "2026-12-22T00:22:09",
+  "topline": [
+    "Family business since 1995",
+    "Milnrow, Rochdale and Greater Manchester"
+  ],
+  "photos": {
+    "hero": {
+      "file": "u-Dk_o7KQyGkI.jpg",
+      "alt": "A marble bathroom with a glass walk-in shower"
+    },
+    "feature": {
+      "file": "407934f873.jpg",
+      "alt": "A walk-in stone shower with a wall-mounted hand shower"
+    },
+    "boiler": {
+      "file": "u-U0jpGKtMtWE.jpg",
+      "alt": "Pipework, valves and a pump for a heating system"
+    },
+    "rads": {
+      "file": "u-l4VElKnNckI.jpg",
+      "alt": "A white radiator in a living room"
+    },
+    "plumb": {
+      "file": "u-x5poguT0ra0.jpg",
+      "alt": "Water running from a copper tap"
+    },
+    "bath": {
+      "file": "u-8WG4EXvdM4M.jpg",
+      "alt": "A small white bathroom with a glass shower"
+    },
+    "gas": {
+      "file": "u-QdECiEXGCBU.jpg",
+      "alt": "A blue gas flame on a hob"
+    },
+    "check": {
+      "file": "u-SYdhFwICWJU.jpg",
+      "alt": "A gas meter on a white wall"
+    },
+    "explain": {
+      "file": "u-Rmu0QRyZFkY.jpg",
+      "alt": "Pliers and a shower head on a towel"
+    },
+    "street": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "A stone cottage with white windows"
+    }
+  },
+  "members": [
+    [
+      "Which? Trusted Trader",
+      "Rated 5.0"
+    ],
+    [
+      "Worcester Bosch",
+      "Approved installer"
+    ],
+    [
+      "Viessmann",
+      "Approved installer"
+    ],
+    [
+      "Rochdale council",
+      "Approved contractor"
+    ]
+  ],
+  "work_title": "The rest of the house",
+  "work_text": "All work is reported and certified.",
+  "about": {
+    "title": "Navy engineer first, Rochdale plumber since 1995",
+    "text": [
+      "Paul started out as a marine engineer in the Royal Navy, then worked as a technical engineer at Comet.",
+      "He set up St John's in 1995, and it's still a small family business in Milnrow."
+    ],
+    "facts": [
+      "Rated 5.0 from 28 reviews on Which?",
+      "Recommended by 100% of customers",
+      "Work reported and certified",
+      "Family business"
+    ]
+  },
+  "explain": {
+    "title": "Got a leak right now?",
+    "text": "Do these three things, then ring Paul.",
+    "items": [
+      [
+        "Turn the water off",
+        "Find the stopcock and turn it clockwise. It's often under the kitchen sink."
+      ],
+      [
+        "Run the cold taps",
+        "That empties the pipes, so there's less left to come out."
+      ],
+      [
+        "Take a photo",
+        "Text it to Paul, so he knows what to bring."
+      ]
+    ]
+  },
+  "advice": "If it's about water, heat or a bathroom, Paul's probably been asked it before.",
+  "faqs": [
+    [
+      "Can you design the bathroom too?",
+      "Yes. Paul works out the design with you, then does the fitting and the tiling."
+    ],
+    [
+      "Can you turn a bathroom into a wet room?",
+      "Yes. He does wet rooms and walk-in showers, and he's fitted them for Rochdale council."
+    ],
+    [
+      "Which boilers do you fit?",
+      "Paul's an approved installer for Worcester Bosch and Viessmann. Ask him what would suit your house."
+    ],
+    [
+      "Do you take on emergencies?",
+      "Yes, emergency plumbing jobs. Ring rather than email."
+    ],
+    [
+      "I can smell gas. What do I do?",
+      "Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It's free, day or night."
+    ]
+  ],
+  "ask_title": "Tell Paul what you need",
+  "ask_text": "Text him a photo, or fill this in and he'll have it in writing.",
+  "topics": [
+    "Wet room or walk-in shower",
+    "New bathroom",
+    "Boiler",
+    "Leak or plumbing",
+    "Radiators or heating",
+    "Gas cooker or fire",
+    "Something else"
+  ],
+  "form_hint": "What are you after?"
 }

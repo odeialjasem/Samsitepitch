@@ -1,0 +1,33 @@
+/* Concept: one blue flame in the dark, then a warm, light house.
+   Colours: night #0a0e1a, flame #2453c7, apricot #f6c9a3, linen #f7f1ea, ink #161a26
+   Type: Bricolage Grotesque 700 display, Figtree body. Memorable element: the flame. */
+:root{--brand:#2453c7;--focus:#2453c7;--ink:#161a26;--dark:#0a0e1a;--line:#161a262b;--apricot:#f6c9a3;--linen:#f7f1ea;--r:1.25rem;--d:"Bricolage Grotesque",sans-serif;--track:-.045em}
+body{font:400 1.125rem/1.6 Figtree,sans-serif;color:var(--ink);background:var(--linen)}
+.topline{background:var(--apricot);color:var(--ink);font-weight:600}
+.bar{background:var(--dark);color:#fff;--focus:#fff}
+main>.hero{position:relative;padding:0 0 12rem;background:#000;color:#fff;--focus:#fff}
+.hero .cover{position:absolute;inset:auto 0 0;height:17rem;object-position:70% 50%}
+.hero .wrap{position:relative}
+.say{padding:2rem 0}
+h1{font-size:clamp(3rem,7.6vw,7.2rem);line-height:.94}
+.hero .btn-line:hover{background:#fff;color:var(--ink)}
+.btn,.ring{border-radius:99px}
+.about h2{font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:1}
+.jobs img{border-radius:var(--r)}
+main>.work{padding-top:0}
+main>.members{padding:2.5rem 0;background:var(--apricot)}
+.explain{background:#fff}
+.explain img{border-radius:var(--r)}
+.ask{background:var(--brand);color:#fff}
+@media (min-width:900px){
+  main>.hero{padding:0;min-height:min(50rem,calc(100vh - 7.5rem));display:flex;align-items:center}
+  .hero .cover{inset:0;height:100%;object-position:50% 40%}
+  .hero .wrap{width:min(1280px,100% - 2.5rem)}
+  .say{padding:4rem 0;max-width:44rem}
+  .jobs{grid-template-columns:repeat(6,1fr);gap:4.5rem 2rem}
+  .jobs article{grid-column:span 2}
+  .jobs article:nth-child(-n+2){grid-column:span 3}
+  .jobs article:nth-child(-n+2) img{height:28rem}
+  .jobs article:nth-child(6){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .jobs article:nth-child(6) img{height:24rem}
+}
