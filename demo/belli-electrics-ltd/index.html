@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Belli Electrics | Electrician in Poynton</title>
+<meta name="description" content="Rewires in Poynton and Stockport. Rob rewires whole houses, and does the small jobs too. You&#x27;ll get a written quote that says what&#x27;s included.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/base.css">
+<style>
+/* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
+:root{--gut:max(1.25rem,(100vw - 1280px)/2)}
+h1,h2,h3{font-family:var(--d);font-weight:var(--dw,700);text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.75rem);line-height:1.08;letter-spacing:var(--track,-.025em)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.01em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;white-space:nowrap}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal,.ring{background:var(--brand);color:#fff}
+.btn-signal:hover,.ring:hover{filter:brightness(1.18)}
+.btn-line{box-shadow:inset 0 0 0 2px currentColor}
+.btn-line:hover{background:var(--ink);color:#fff}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:1.3rem;text-decoration:none;border-radius:var(--r);white-space:nowrap}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.logo{font-family:var(--d);font-weight:var(--dw,700);font-size:1.25rem;line-height:1.1;letter-spacing:-.02em}
+.topline{background:var(--dark);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+h1{line-height:1.02;letter-spacing:var(--track,-.03em)}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:32rem}
+.cover,.explain img,.jobs img,.towns img{width:100%;object-fit:cover}
+
+.members ul{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 1.5rem}
+.members b{display:block;font-family:var(--d);font-weight:var(--dw,700);font-size:1.2rem;line-height:1.25}
+main>.members{padding:2rem 0}
+
+.explain .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.explain img{height:20rem}
+.explain ol{margin-top:2.25rem}
+.explain li{padding:1.4rem 0;border-top:1px solid var(--line)}
+.explain li p{margin-top:.4rem}
+
+.jobs{display:grid;gap:3.25rem;margin-top:3rem}
+.jobs article{scroll-margin-top:6.5rem}
+.jobs img{height:16.5rem;border-radius:var(--r)}
+.jobs h3{margin-top:1.4rem;font-size:1.85rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
+
+.quotes{display:grid;gap:2.5rem;margin-top:3rem}
+blockquote{font-size:1.35rem;line-height:1.45;text-wrap:pretty}
+.quotes figure:first-child blockquote{font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.2;letter-spacing:-.02em}
+figcaption{margin-top:1rem;opacity:.82}
+.more{display:inline-block;margin-top:2rem;padding:.6rem 0;font-weight:700;text-underline-offset:5px}
+
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.facts{display:grid;gap:0;align-self:start}
+.facts li{padding:1rem 0;border-top:1px solid var(--line);font-weight:600;font-size:1.15rem}
+
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(2.2rem,6vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}
+table{border-collapse:collapse;width:100%;max-width:28rem;margin-top:1.5rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid var(--line);font-weight:400}
+th{font-weight:600}
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.5rem,3vw,2.1rem)}
+.towns img{height:18rem;border-radius:var(--r)}
+
+footer{padding:4rem 0 10rem;background:var(--dark);color:#fff}
+footer .wrap{display:grid;gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer a:hover{text-decoration-color:#fff}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#ffffffc4}
+
+@media (min-width:900px){
+  main>section{padding:7.5rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.65rem}
+  .say p{font-size:1.35rem}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .explain .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .explain img{height:100%;min-height:40rem;position:relative}
+  .quotes{grid-template-columns:1fr 1fr;gap:4rem 5rem}
+  .quotes figure:first-child{grid-column:1/-1;max-width:62rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
+}
+/* Concept: strip back a cable. Brown, blue and green-yellow run the width of the page; you build your list of jobs above them.
+   Colours: live #7a4526, neutral #1d5fa8, earth #4d9a3a on #f2d53c, chalk #f3f4f1, ink #171c22
+   Type: Sora 700 display, Public Sans body. Memorable element: the three cores, and the list that fills in the form. */
+:root{--brand:#1d5fa8;--live:#7a4526;--focus:#171c22;--ink:#171c22;--dark:#171c22;--line:#171c222b;--chalk:#f3f4f1;--r:.5rem;--d:Sora,sans-serif;--track:-.045em}
+body{font:400 1.125rem/1.6 "Public Sans",sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff}
+.cable{display:block;height:2.7rem;background:repeating-linear-gradient(115deg,#4d9a3a 0 2.2rem,#f2d53c 2.2rem 3.4rem) 0 100%/100% .7rem no-repeat,linear-gradient(var(--live) 0 .7rem,transparent .7rem 1rem,var(--brand) 1rem 1.7rem,transparent 1.7rem)}
+main>.hero{padding:2rem 0 0;background:var(--chalk)}
+.hero .wrap{display:grid;gap:2rem}
+h1{font-size:clamp(2.5rem,5.4vw,4.9rem);line-height:1}
+.hero .cover{display:block;height:15rem;margin-top:2.25rem;object-position:50% 25%}
+fieldset{border:0;margin:0;min-width:0;padding:1.4rem;background:#fff;border-radius:calc(var(--r)*2)}
+legend{float:left;width:100%;font:700 1.35rem/1.25 var(--d);letter-spacing:-.02em}
+fieldset div{clear:both;display:grid;padding-top:.75rem}
+fieldset label{display:flex;align-items:center;gap:.9rem;min-height:3.1rem;border-top:1px solid var(--line);font-weight:600;cursor:pointer}
+fieldset input{flex:none;width:1.5rem;height:1.5rem;accent-color:var(--brand);cursor:pointer}
+fieldset .btn{width:100%;margin-top:1rem}
+main>.members{border-bottom:1px solid var(--line)}
+.work{background:var(--chalk)}
+.reviews{background:var(--brand);color:#fff}
+.jobs img,.explain img{border-radius:calc(var(--r)*2)}
+.ask{background:var(--live);color:#fff}
+@media (min-width:900px){
+  main>.hero{padding-top:4.5rem}
+  .hero .wrap{grid-template-columns:7fr 5fr;gap:4.5rem;align-items:end}
+  .hero .say{padding-bottom:8.5rem}
+  .hero .cover{height:25rem;margin-top:-6rem}
+  fieldset{position:relative;padding:2rem;align-self:start;box-shadow:0 2rem 4rem -1.5rem #171c2280}
+  legend{font-size:1.7rem}
+  .jobs{grid-template-columns:repeat(3,1fr);gap:4rem 2.25rem}
+}
+</style>
+<!-- og:start -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Belli Electrics | Electrician in Poynton">
+<meta property="og:description" content="Rewires in Poynton and Stockport. Rob rewires whole houses, and does the small jobs too. You&#x27;ll get a written quote that says what&#x27;s included.">
+<meta property="og:url" content="https://samsitepitch.co.uk/demo/belli-electrics-ltd/">
+<meta property="og:image" content="https://samsitepitch.co.uk/demo/belli-electrics-ltd/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#171c22">
+<!-- og:end -->
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="topline"><div class="wrap"><span>NICEIC registered</span><span>Poynton, Stockport and nearby</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">Belli Electrics</a><nav class="links" aria-label="Main"><a href="#help">Rewires</a><a href="#work">What Rob does</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:07947875038">07947 875038</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#help">Rewires</a><a href="#work">What Rob does</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="say"><h1>Rewires in Poynton and Stockport.</h1><p>Rob rewires whole houses, and does the small jobs too. You&#x27;ll get a written quote that says what&#x27;s included.</p>
+    <div class="go"><a class="ring" href="tel:07947875038">Call 07947 875038</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
+    <a class="rating" href="https://trustedtraders.which.co.uk/businesses/belli-electrics-ltd/" rel="nofollow">Rated 5.0 from 34 reviews on Which?</a></div>
+  <fieldset class="list"><legend>What needs doing?</legend><div><label><input type="checkbox" value="A full rewire"><span>A full rewire</span></label><label><input type="checkbox" value="A new fuse board"><span>A new fuse board</span></label><label><input type="checkbox" value="Extra sockets or lights"><span>Extra sockets or lights</span></label><label><input type="checkbox" value="An EV charger"><span>An EV charger</span></label><label><input type="checkbox" value="A safety report (EICR)"><span>A safety report (EICR)</span></label><label><input type="checkbox" value="Something&#x27;s tripping"><span>Something&#x27;s tripping</span></label></div><a class="btn btn-signal" href="#quote">Ask for a quote</a></fieldset></div>
+  <img src="img/u-U3GiK1u5j24-1600.webp" srcset="img/u-U3GiK1u5j24-800.webp 800w, img/u-U3GiK1u5j24-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="A gloved hand holding cables ready to connect" fetchpriority="high" class="cover"><i class="cable" aria-hidden="true"></i></section>
+<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>NICEIC</b><span>Registered</span></li><li><b>Which? Trusted Trader</b><span>Rated 5.0</span></li><li><b>6 years</b><span>NICEIC Platinum Promise</span></li><li><b>Written quotes</b><span>No obligation</span></li></ul></section>
+<section class="explain" id="help"><div class="wrap">
+  <div><img src="img/u-oj1zW_PNI4k-1600.webp" srcset="img/u-oj1zW_PNI4k-800.webp 800w, img/u-oj1zW_PNI4k-1600.webp 1600w" sizes="(min-width:900px) 45vw, 100vw" width="1600" height="1200" alt="Breakers and wiring inside an open fuse board" loading="lazy"></div>
+  <div><h2>Thinking about a rewire?</h2><p class="lead">It&#x27;s a big job, so here&#x27;s what&#x27;s worth sorting before you book one.</p><ol><li><h3>Do it before you decorate</h3><p>Cables run behind plaster and under floors. New carpet and fresh paint are better left until after.</p></li><li><h3>Walk round with a pen</h3><p>Mark where you want sockets and lights in every room. It&#x27;s much easier to add one now than later.</p></li><li><h3>Think about what&#x27;s coming</h3><p>Planning a new kitchen or an electric car? Tell Rob now, and he can allow for it in the quote.</p></li></ol></div>
+</div></section>
+<section class="work" id="work"><div class="wrap">
+  <h2>What Rob does</h2><p class="lead">One extra socket or the whole house.</p>
+  <div class="jobs">
+    <article><img src="img/u-_2AlIm-F6pw-1600.webp" srcset="img/u-_2AlIm-F6pw-800.webp 800w, img/u-_2AlIm-F6pw-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1068" alt="An electrician wiring a socket on a wall" loading="lazy">
+      <div><h3>Full rewires</h3><p>Rob&#x27;s main line of work, from first cables to final certificate.</p><ul><li>Certified to Building Control</li></ul></div></article>
+    <article><img src="img/u-XBF5CEon_Tg-1600.webp" srcset="img/u-XBF5CEon_Tg-800.webp 800w, img/u-XBF5CEon_Tg-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="An open cabinet with rows of circuit breakers" loading="lazy">
+      <div><h3>Fuse boards</h3><p>New consumer units, and old circuits brought up to date.</p><ul><li>Explained in plain English</li></ul></div></article>
+    <article><img src="img/u-lGEdX8UjA9k-1600.webp" srcset="img/u-lGEdX8UjA9k-800.webp 800w, img/u-lGEdX8UjA9k-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A white kitchen with copper pendant lights" loading="lazy">
+      <div><h3>Sockets and lights</h3><p>An extra socket, a new light or colour-changing downlights.</p><ul><li>Inside and out</li></ul></div></article>
+    <article><img src="img/u-A0L8U-GTL-8-1600.webp" srcset="img/u-A0L8U-GTL-8-800.webp 800w, img/u-A0L8U-GTL-8-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="An electric car charging on a drive" loading="lazy">
+      <div><h3>EV chargers</h3><p>Charge points fitted at home.</p><ul><li>Ask about it alongside a rewire</li></ul></div></article>
+    <article><img src="img/u-PkHf7BUWbtk-1600.webp" srcset="img/u-PkHf7BUWbtk-800.webp 800w, img/u-PkHf7BUWbtk-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1200" alt="Testing the wiring inside a fuse board" loading="lazy">
+      <div><h3>Safety reports</h3><p>An EICR tests what you&#x27;ve got and tells you what state it&#x27;s in.</p><ul><li>For landlords, buyers and sellers</li></ul></div></article>
+    <article><img src="img/u-2uyCMNGYhnM-1600.webp" srcset="img/u-2uyCMNGYhnM-800.webp 800w, img/u-2uyCMNGYhnM-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="A smoke detector on a ceiling" loading="lazy">
+      <div><h3>Faults, fans and alarms</h3><p>Fault finding, repairs, ventilation and alarms.</p><ul><li>Text Rob what&#x27;s tripping</li></ul></div></article></div>
+</div></section>
+<section class="reviews" id="reviews"><div class="wrap"><h2>What customers say</h2>
+  <div class="quotes"><figure><blockquote>“I had to wait 3 months because Rob was so busy, but I’m pleased that I did because his work has been excellent.”</blockquote><figcaption>Customer in Greater Manchester, April 2022. Which? Trusted Traders</figcaption></figure><figure><blockquote>“We chose to use Rob having looked at Which Trusted Trader reviews, what an excellent choice.”</blockquote><figcaption>Customer in Greater Manchester, April 2025. Which? Trusted Traders</figcaption></figure><figure><blockquote>“His quotes are accurate and he always takes the time to explain the work.”</blockquote><figcaption>Customer in Greater Manchester, October 2024. Which? Trusted Traders</figcaption></figure></div>
+  <a class="more" href="https://trustedtraders.which.co.uk/businesses/belli-electrics-ltd/" rel="nofollow">See all 34 reviews on Which?</a>
+</div></section>
+<section class="about" id="about"><div class="wrap">
+  <div><h2>Hi, I&#x27;m Rob</h2><p>Belli Electrics is a friendly electrical company for homes in Poynton, Stockport and the places around them. Most of the work comes from people recommending us, and we&#x27;d like to keep it that way.</p><p>We&#x27;re NICEIC registered, so our work is checked by experts regularly and we can sign it off with Building Control ourselves.</p></div><ul class="facts"><li>Rated 5.0 from 34 reviews on Which?</li><li>Recommended by 100% of customers</li><li>NICEIC registered</li><li>Work backed for 6 years by NICEIC&#x27;s Platinum Promise</li></ul>
+</div></section>
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask</h2><p class="lead">Something else? Ring Rob, or text him a photo.</p><a class="btn btn-line" href="tel:07947875038">Call 07947 875038</a></div>
+  <div class="faqs"><details open><summary>Will I know what&#x27;s included?</summary><p>Yes. You&#x27;ll get a written quote that&#x27;s clear about what&#x27;s in it, and there&#x27;s no obligation.</p></details><details><summary>Will I get a certificate?</summary><p>Yes. Rob&#x27;s NICEIC registered, so he can certify his own work to Building Control.</p></details><details><summary>Is the work guaranteed?</summary><p>It&#x27;s backed for 6 years by NICEIC&#x27;s Platinum Promise.</p></details><details><summary>What&#x27;s an EICR?</summary><p>An Electrical Installation Condition Report. Rob inspects and tests your electrics and tells you what condition they&#x27;re in. Landlords need one, and it&#x27;s useful if you&#x27;re buying or selling.</p></details><details><summary>Do you do small jobs?</summary><p>Yes, even one extra socket or light.</p></details><details><summary>Can you fit a car charger?</summary><p>Yes. If you&#x27;re having a rewire too, ask for both in the same quote.</p></details></div>
+</div></section>
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Tell Rob about the job</h2><p class="lead">Rooms, sockets, rough dates. Whatever you know so far.</p>
+    <a class="big" href="tel:07947875038">07947 875038</a></div>
+  <form class="quote" data-to="rob@bellielectrics.co.uk" action="mailto:rob@bellielectrics.co.uk" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>Full rewire</option><option>New fuse board</option><option>Sockets or lights</option><option>EV charger</option><option>Safety report (EICR)</option><option>Fault or repair</option><option>Something else</option></select></label>
+  <label class="wide">What would you like done?<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+</form>
+</div></section>
+<section class="towns" id="area"><div class="wrap">
+  <div><h2>Where we work</h2><p class="lead">Based in Poynton, working there, in Stockport and in the places around them.</p><ul><li>Poynton</li><li>Stockport</li></ul></div>
+  <img src="img/u-B9nRzMIZ6OE-1600.webp" srcset="img/u-B9nRzMIZ6OE-800.webp 800w, img/u-B9nRzMIZ6OE-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="Brick houses with tiled roofs" loading="lazy">
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div><p class="logo">Belli Electrics</p><p>Poynton</p></div>
+  <nav aria-label="Footer"><a href="#help">Rewires</a><a href="#work">What Rob does</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:07947875038">07947 875038</a><a href="mailto:rob@bellielectrics.co.uk">rob@bellielectrics.co.uk</a></div>
+  <p class="small">Belli Electrics Limited, company 09570433.<br>Preview made by Sam Site Pitch. Not the official website of Belli Electrics Limited. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:07947875038">Call Rob</a><a class="btn btn-line" href="sms:07947875038">Text a photo</a></nav>
+<button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
+<div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
+  <p>This is a preview Sam made for Belli Electrics. Like it? Get in touch.</p>
+  <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Belli%20Electrics">Email Sam</a><button type="button">Close</button></div>
+</div>
+<script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
+<script>
+const box=document.querySelector('.quote textarea'),go=document.querySelector('.list .btn'),on=()=>[...document.querySelectorAll('.list input:checked')].map(i=>i.value);
+document.querySelectorAll('.list input').forEach(i=>i.addEventListener('change',()=>{const n=on().length;go.textContent=n?`Ask about ${n===1?'this':'these '+n}`:'Ask for a quote'}));
+go.addEventListener('click',()=>{if(on().length)box.value='I\'d like: '+on().join(', ')});
+</script>
+</body>
+</html>

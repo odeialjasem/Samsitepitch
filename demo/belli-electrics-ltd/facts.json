@@ -1,0 +1,249 @@
+{
+  "slug": "belli-electrics-ltd",
+  "design": "cores",
+  "name": "Belli Electrics",
+  "legal_name": "Belli Electrics Limited",
+  "company_number": "09570433",
+  "first_name": "Rob",
+  "trade": "Electrician",
+  "phone": "07947875038",
+  "phone_display": "07947 875038",
+  "mobile": true,
+  "email": "rob@bellielectrics.co.uk",
+  "base": "Poynton",
+  "topline": [
+    "NICEIC registered",
+    "Poynton, Stockport and nearby"
+  ],
+  "headline": "Rewires in Poynton and Stockport.",
+  "intro": "Rob rewires whole houses, and does the small jobs too. You'll get a written quote that says what's included.",
+  "pick_title": "What needs doing?",
+  "picks": [
+    "A full rewire",
+    "A new fuse board",
+    "Extra sockets or lights",
+    "An EV charger",
+    "A safety report (EICR)",
+    "Something's tripping"
+  ],
+  "areas": [
+    "Poynton",
+    "Stockport"
+  ],
+  "area_note": "Based in Poynton, working there, in Stockport and in the places around them.",
+  "photos": {
+    "hero": {
+      "file": "u-U3GiK1u5j24.jpg",
+      "alt": "A gloved hand holding cables ready to connect"
+    },
+    "rewire": {
+      "file": "u-_2AlIm-F6pw.jpg",
+      "alt": "An electrician wiring a socket on a wall"
+    },
+    "board": {
+      "file": "u-XBF5CEon_Tg.jpg",
+      "alt": "An open cabinet with rows of circuit breakers"
+    },
+    "small": {
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A white kitchen with copper pendant lights"
+    },
+    "ev": {
+      "file": "u-A0L8U-GTL-8.jpg",
+      "alt": "An electric car charging on a drive"
+    },
+    "report": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a fuse board"
+    },
+    "alarm": {
+      "file": "u-2uyCMNGYhnM.jpg",
+      "alt": "A smoke detector on a ceiling"
+    },
+    "explain": {
+      "file": "u-oj1zW_PNI4k.jpg",
+      "alt": "Breakers and wiring inside an open fuse board"
+    },
+    "street": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs"
+    }
+  },
+  "members": [
+    [
+      "NICEIC",
+      "Registered"
+    ],
+    [
+      "Which? Trusted Trader",
+      "Rated 5.0"
+    ],
+    [
+      "6 years",
+      "NICEIC Platinum Promise"
+    ],
+    [
+      "Written quotes",
+      "No obligation"
+    ]
+  ],
+  "explain": {
+    "link": "Rewires",
+    "title": "Thinking about a rewire?",
+    "text": "It's a big job, so here's what's worth sorting before you book one.",
+    "items": [
+      [
+        "Do it before you decorate",
+        "Cables run behind plaster and under floors. New carpet and fresh paint are better left until after."
+      ],
+      [
+        "Walk round with a pen",
+        "Mark where you want sockets and lights in every room. It's much easier to add one now than later."
+      ],
+      [
+        "Think about what's coming",
+        "Planning a new kitchen or an electric car? Tell Rob now, and he can allow for it in the quote."
+      ]
+    ]
+  },
+  "work_title": "What Rob does",
+  "work_text": "One extra socket or the whole house.",
+  "services": [
+    [
+      "Full rewires",
+      "Rob's main line of work, from first cables to final certificate.",
+      "rewire",
+      [
+        "Certified to Building Control"
+      ]
+    ],
+    [
+      "Fuse boards",
+      "New consumer units, and old circuits brought up to date.",
+      "board",
+      [
+        "Explained in plain English"
+      ]
+    ],
+    [
+      "Sockets and lights",
+      "An extra socket, a new light or colour-changing downlights.",
+      "small",
+      [
+        "Inside and out"
+      ]
+    ],
+    [
+      "EV chargers",
+      "Charge points fitted at home.",
+      "ev",
+      [
+        "Ask about it alongside a rewire"
+      ]
+    ],
+    [
+      "Safety reports",
+      "An EICR tests what you've got and tells you what state it's in.",
+      "report",
+      [
+        "For landlords, buyers and sellers"
+      ]
+    ],
+    [
+      "Faults, fans and alarms",
+      "Fault finding, repairs, ventilation and alarms.",
+      "alarm",
+      [
+        "Text Rob what's tripping"
+      ]
+    ]
+  ],
+  "reviews": {
+    "score": "5.0",
+    "count": 34,
+    "source": "Which? Trusted Traders",
+    "url": "https://trustedtraders.which.co.uk/businesses/belli-electrics-ltd/",
+    "short": "Which?",
+    "quotes": [
+      [
+        "I had to wait 3 months because Rob was so busy, but I’m pleased that I did because his work has been excellent.",
+        "Customer in Greater Manchester, April 2022. Which? Trusted Traders"
+      ],
+      [
+        "We chose to use Rob having looked at Which Trusted Trader reviews, what an excellent choice.",
+        "Customer in Greater Manchester, April 2025. Which? Trusted Traders"
+      ],
+      [
+        "His quotes are accurate and he always takes the time to explain the work.",
+        "Customer in Greater Manchester, October 2024. Which? Trusted Traders"
+      ]
+    ]
+  },
+  "about": {
+    "title": "Hi, I'm Rob",
+    "text": [
+      "Belli Electrics is a friendly electrical company for homes in Poynton, Stockport and the places around them. Most of the work comes from people recommending us, and we'd like to keep it that way.",
+      "We're NICEIC registered, so our work is checked by experts regularly and we can sign it off with Building Control ourselves."
+    ],
+    "facts": [
+      "Rated 5.0 from 34 reviews on Which?",
+      "Recommended by 100% of customers",
+      "NICEIC registered",
+      "Work backed for 6 years by NICEIC's Platinum Promise"
+    ]
+  },
+  "advice": "Something else? Ring Rob, or text him a photo.",
+  "faqs": [
+    [
+      "Will I know what's included?",
+      "Yes. You'll get a written quote that's clear about what's in it, and there's no obligation."
+    ],
+    [
+      "Will I get a certificate?",
+      "Yes. Rob's NICEIC registered, so he can certify his own work to Building Control."
+    ],
+    [
+      "Is the work guaranteed?",
+      "It's backed for 6 years by NICEIC's Platinum Promise."
+    ],
+    [
+      "What's an EICR?",
+      "An Electrical Installation Condition Report. Rob inspects and tests your electrics and tells you what condition they're in. Landlords need one, and it's useful if you're buying or selling."
+    ],
+    [
+      "Do you do small jobs?",
+      "Yes, even one extra socket or light."
+    ],
+    [
+      "Can you fit a car charger?",
+      "Yes. If you're having a rewire too, ask for both in the same quote."
+    ]
+  ],
+  "ask_title": "Tell Rob about the job",
+  "ask_text": "Rooms, sockets, rough dates. Whatever you know so far.",
+  "topics": [
+    "Full rewire",
+    "New fuse board",
+    "Sockets or lights",
+    "EV charger",
+    "Safety report (EICR)",
+    "Fault or repair",
+    "Something else"
+  ],
+  "form_hint": "What would you like done?",
+  "claims": [
+    {
+      "text": "NICEIC registered and self-certifies to Building Control; Platinum Promise 6 years; written no-obligation quotes; services; area; mostly recommendations; rated 5.0 from 34, 100% recommend; review quotes (seen 22 Dec 2026)",
+      "source": "https://trustedtraders.which.co.uk/businesses/belli-electrics-ltd/"
+    },
+    {
+      "text": "Specialises in rewires; colour changing downlights; EICRs for buyers, sellers and landlords",
+      "source": "https://bellielectrics.co.uk/services/"
+    },
+    {
+      "text": "Company number 9570433, registered address in Poynton",
+      "source": "https://bellielectrics.co.uk/"
+    }
+  ],
+  "built_at": "2026-12-22T00:32:07"
+}

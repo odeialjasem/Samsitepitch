@@ -3,7 +3,7 @@
   python3 tools/qa.py [slug ...] [--shots DIR]
 
 Fails (exit 1) on: sideways scroll, badge overlapping the call bar, wrapped button text,
-tap targets under 44px, script errors, no call link in the first screen on phones, broken HTML (unclosed or
+tap targets under 44px, script errors, no call link in the first screen on phones, text covered by something else, broken HTML (unclosed or
 mismatched tags, duplicate ids), or a first load on a phone (390px) over BUDGET_KB: HTML, CSS, JS, fonts and images, not the view counter.
 """
 import datetime, hashlib, json, pathlib, sys, urllib.request
@@ -72,6 +72,17 @@ PROBE = """(w) => {
     const tel = [...document.querySelectorAll('a[href^="tel:"]')].filter(a => vis(a) && !a.closest('.callbar, #callbar'));
     if (!tel.length || Math.min(...tel.map(a => r(a).top)) > 600) out.push('no call link in the first 600px');
   }
+  const pinned = [...document.querySelectorAll('header, .callbar, .badge')]; pinned.forEach(el => el.style.pointerEvents = 'none');
+  for (const el of [...document.querySelectorAll('main :is(h1,h2,h3,p,a,li,legend,blockquote)')].filter(el => vis(el) && !el.closest('details:not([open]) > :not(summary)'))) {
+    el.scrollIntoView({block: 'center', behavior: 'instant'});
+    const range = document.createRange(); range.selectNodeContents(el);
+    const lines = [...range.getClientRects()].filter(b => b.width > 8 && b.height > 8);
+    for (const b of [lines[0], lines.at(-1)]) {
+      const top = b && document.elementFromPoint(b.left + 6, b.top + b.height / 2);
+      if (top && top !== el && !el.contains(top) && !top.contains(el)) { out.push(`text is covered: "${el.textContent.trim().slice(0, 40)}"`); break; }
+    }
+  }
+  scrollTo(0, 0); pinned.forEach(el => el.style.pointerEvents = '');
   return [...new Set(out)];
 }"""
 

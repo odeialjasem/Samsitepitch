@@ -1,0 +1,43 @@
+/* Concept: the firm's own drawing board. A floor plan you can tap, drawn with thick outer walls, thin inner ones and door swings.
+   Colours: drawing blue #1f3f77, tracing #eef2f6, pencil #1b2230, red #c8321f
+   Type: Schibsted Grotesk 800 display, IBM Plex Sans body. Memorable element: the plan. */
+:root{--brand:#c8321f;--blue:#1f3f77;--focus:#1b2230;--ink:#1b2230;--dark:#162c54;--line:#1b22302e;--trace:#eef2f6;--r:0rem;--dw:800;--d:"Schibsted Grotesk",sans-serif;--track:-.04em}
+body{font:400 1.125rem/1.6 "IBM Plex Sans",sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff;box-shadow:0 1px 0 var(--line)}
+main>.hero{padding:2.25rem 0 3rem;background:var(--trace)}
+.hero .wrap{display:grid;gap:2.5rem}
+h1{font-size:clamp(2.7rem,5.6vw,5.1rem);line-height:.98}
+.house p{margin-bottom:.9rem;font:800 1.25rem/1.2 var(--d)}
+.house ul{display:grid;grid-template-columns:1fr 1fr;border:9px solid var(--blue);background:#fff}
+.house li{position:relative;border:2px solid var(--blue)}
+.house li:after{content:"";position:absolute;right:-2px;bottom:-2px;width:2.6rem;height:2.6rem;border:1.5px solid var(--blue);border-width:1.5px 0 0 1.5px;border-top-left-radius:100%;opacity:.55;pointer-events:none}
+.house a{display:grid;align-content:start;min-height:7.5rem;height:100%;padding:.9rem;text-decoration:none;color:var(--blue)}
+.house b{font:800 1.2rem/1.2 var(--d)}
+.house span{margin-top:.25rem;font-size:1rem;line-height:1.35;padding-right:1.2rem}
+.house a:hover,.house a:active{background:var(--blue);color:#fff}
+main>.members{background:var(--blue);color:#fff}
+.feature{display:grid;background:var(--trace);scroll-margin-top:5rem}
+main>.feature{padding:0}
+.feature>img{width:100%;height:22rem;object-fit:cover}
+.feature>div{padding:3rem 1.25rem 4rem}
+.feature ul{margin-top:1.75rem}
+.feature li{padding:.8rem 0;border-top:1px solid var(--line);font-weight:600}
+.feature figure{margin-top:2rem;padding-top:1.75rem;border-top:4px solid var(--brand)}
+.reviews{background:var(--blue);color:#fff}
+.ask{background:var(--trace)}
+.questions{border-top:1px solid var(--line)}
+@media (min-width:900px){
+  main>.hero{padding:4.5rem 0 5rem}
+  .hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:4.5rem;align-items:center}
+  .house ul{grid-template-columns:7fr 5fr;border-width:14px}
+  .house li:nth-child(3){grid-column:2;grid-row:2/4}
+  .house li:nth-child(6){grid-column:1/3}
+  .house a{min-height:8.5rem;padding:1.25rem 1.4rem}
+  .house li:nth-child(6) a{min-height:6.5rem}
+  .house b{font-size:1.5rem}.house span{font-size:1.1rem}
+  .feature{grid-template-columns:1fr 1fr}
+  .feature>img{height:100%;min-height:46rem}
+  .feature>div{padding:6.5rem var(--gut) 6.5rem 5rem;align-self:center}
+  .jobs{grid-template-columns:repeat(2,1fr);gap:5rem 3rem}
+  .jobs img{height:24rem}
+}
