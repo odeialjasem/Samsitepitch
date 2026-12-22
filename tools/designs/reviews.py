@@ -43,36 +43,37 @@ CSS = """
 @media(min-width:75rem){.rv-row{--n:4.7}.rv-row[data-n="3"]{--n:3;--fade:0%;max-width:78rem;padding-inline:1.25rem}.rv-row[data-n="4"]{--n:4;--fade:0%;max-width:94rem;padding-inline:1.25rem}}
 .rv-row[data-n="1"]{--n:1;--fade:0%;max-width:32rem;padding-inline:1.25rem}
 .rv-row.on{overflow:visible;overflow-x:clip;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.rv-row.on:active{cursor:grabbing}.rv-row.on>li{will-change:transform}
-.rv-row.on>li::before{content:"";position:absolute;inset-block:8%;width:5rem;left:calc(100% - 4px);background:linear-gradient(90deg,#DED3C6,#0000);filter:blur(5px);opacity:calc(var(--a,0)*.6);pointer-events:none}.rv-row.on[data-to="-1"]>li::before{left:auto;right:calc(100% - 4px);transform:scaleX(-1)}
-.rv-gh{position:absolute;inset:1.5rem 1.5rem auto;filter:blur(3px);opacity:calc(var(--a,0)*.3);transform:translate3d(calc(var(--v,0)*24px),0,0);pointer-events:none;will-change:transform,opacity}.rv-row.on>li[inert] .rv-gh,.rv-row.on>li[inert]::before{display:none}
+.rv-row.on{position:relative;-webkit-mask-image:none;mask-image:none}.rv-row.on::before,.rv-row.on::after{content:"";position:absolute;z-index:2;inset-block:0;left:0;width:var(--fade);background:linear-gradient(90deg,#FAF8F5,#FAF8F500);pointer-events:none}.rv-row.on::after{left:auto;right:0;transform:scaleX(-1)}
+.rv-tr{position:absolute;inset-block:7%;width:4.5rem;left:calc(100% - 6px);border-radius:0 40% 40% 0/0 50% 50% 0;background:linear-gradient(90deg,#DED3C6,#DED3C680 35%,#DED3C600);opacity:0;pointer-events:none;will-change:opacity}.rv-row.on[data-to="-1"] .rv-tr{left:auto;right:calc(100% - 6px);transform:scaleX(-1)}
 .rv-row.on>li:active>.rv-card{scale:.985}
 @media(hover:hover){.rv .rv-row>li:hover>.rv-card{rotate:0deg;translate:0 -4px;scale:1.01}.rv .rv-row.on>li:active>.rv-card{scale:.985}}
 @media(prefers-reduced-motion:reduce){.rv-card,.rv-go button,.rv-go .st::after,.rv-bar i,a.rv-more{transition:none}}
 """
 
 # The cards ride over a gentle hill, each with its own hand-placed tilt. Each has its own spring (`p` place, `u` speed) and sets off a moment after the one before; `to` is the card at the top.
+# Only transform and opacity change while it moves, and nothing runs while it is still: blurred copies and a mask here halved the frame rate (22 Dec 2026).
 # Arrows and taps settle without a wobble; only a flick carries a slight bounce. A new press always picks up from where the cards are.
 # Without this script it is an ordinary swipe row. With reduced motion the curve stays and the arrows fade.
 JS = """
 document.querySelectorAll('.rv').forEach(sec=>{const row=sec.querySelector('.rv-row'),L=[...row.children],n=L.length,bar=sec.querySelector('.rv-go'),ps=bar.querySelector('.ps'),line=bar.querySelector('.rv-bar'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(n<2)return;
 const p=L.map(()=>0),g=L.map(()=>0),u=L.map(()=>0),v=L.map(()=>0),lag=L.map(()=>0),S=L.map(()=>0),half=n/2;
-L.forEach(l=>{const k=l.firstElementChild,c=k.firstElementChild.cloneNode(true);c.className='rv-gh';c.setAttribute('aria-hidden','true');k.append(c)});
-let to=0,z=1,busy=false,wait=0,off=false,over=false,seen=false,drag=null,prev=0,w=1,shows=1,sh=0,th=0,R=1,auto=false,raf=0;
+const T=L.map(l=>{const t=document.createElement('span');t.className='rv-tr';l.prepend(t);return t}),was=L.map(()=>({}));
+let to=0,z=1,busy=false,timer=0,off=false,over=false,seen=false,drag=null,prev=0,w=1,shows=1,sh=0,th=0,R=1,auto=false,raf=0;
 const at=i=>((i-p[i]+sh+half)%n+n)%n-half;
 const draw=()=>{L.forEach((l,i)=>{const s=S[i]=at(i),a=s*th,x=R*Math.sin(a),y=R*(1-Math.cos(a)),k=Math.abs(v[i]),edge=Math.min(1,(half-Math.abs(s))*4);
  l.style.transform=`translate(${(x+row.mid-i*w).toFixed(2)}px,${y.toFixed(2)}px) scale(${(1+k*.045).toFixed(4)},${(1-k*.018).toFixed(4)})`;
- l.style.opacity=edge.toFixed(2);l.style.setProperty('--v',v[i].toFixed(2));l.style.setProperty('--a',k.toFixed(2));l.inert=Math.abs(s)>shows/2+.1||edge<.5})};
+ const o=edge.toFixed(2),t=(k*.5).toFixed(2),h=Math.abs(s)>shows/2+.1||edge<.5,b=was[i];if(b.o!==o)l.style.opacity=b.o=o;if(b.t!==t)T[i].style.opacity=b.t=t;if(b.h!==h)l.inert=b.h=h})};
 const fit=()=>{row.classList.add('on');const c=getComputedStyle(row),cw=L[0].offsetWidth;w=cw+parseFloat(c.columnGap);shows=Math.min(n,Math.round(parseFloat(c.getPropertyValue('--n'))));auto=n>shows&&!calm;sh=n===shows&&n%2===0?.5:0;
  th=(shows>3?3.2:shows>1?4:5)*Math.PI/180;R=w/th;row.mid=(row.clientWidth-parseFloat(c.paddingLeft)*2-cw)/2;row.style.paddingBottom=Math.ceil(R*(1-Math.cos(th*(shows-1)/2))+52)+'px';bar.hidden=false;ps.hidden=!auto;draw();wake()};
 const aim=(t,wave)=>{const d=Math.sign(t-to)||1;to=t;row.dataset.to=d;line.style.setProperty('--at',(to%n+n)%n);if(calm){p.fill(to);draw();row.animate([{opacity:.2},{opacity:1}],{duration:180,easing:'ease-out'});return}
- L.forEach((l,i)=>{lag[i]=wave?Math.max(0,Math.min(shows,d*S[i]+(shows-1)/2))*38:0});z=wave?1:.8;busy=true;wait=0;wake()};
+ L.forEach((l,i)=>{lag[i]=wave?Math.max(0,Math.min(shows,d*S[i]+(shows-1)/2))*38:0});z=wave?1:.8;busy=true;wake()};
 const go=d=>aim(to+d,true);
 const tick=now=>{raf=0;const dt=Math.max(4,Math.min(60,now-prev));prev=now;if(!seen)return;
  if(drag||busy){let still=!drag;L.forEach((l,i)=>{const was=p[i];if(drag)p[i]=drag.p[i]-drag.d/w;else{if((lag[i]-=dt)<=0)g[i]=to;for(let h=dt/1000;h>0;h-=.004){const e=Math.min(h,.004);u[i]+=(-225*(p[i]-g[i])-30*z*u[i])*e;p[i]+=u[i]*e}if(g[i]!==to||Math.abs(p[i]-to)>.0008||Math.abs(u[i])>.01)still=false;else{p[i]=to;u[i]=0}}
   const sp=Math.max(-1,Math.min(1,(p[i]-was)/dt*230));v[i]+=(sp-v[i])*.45;if(drag)u[i]=(p[i]-was)/dt*1000;if(Math.abs(v[i])>.01)still=false;else v[i]=0});if(drag&&Math.abs(v[0])>.03)row.dataset.to=v[0]>0?1:-1;busy=!still;draw()}
- else if(auto&&!off&&!over){wait+=dt;if(wait>5200)go(1)}
- if(auto||busy||drag)raf=requestAnimationFrame(tick)};
-const wake=()=>{if(seen&&!raf){prev=performance.now();raf=requestAnimationFrame(tick)}};
+ if(busy||drag)raf=requestAnimationFrame(tick);else rest()};
+const rest=()=>{clearTimeout(timer);if(auto&&seen)timer=setTimeout(()=>off||over||busy||drag?rest():go(1),5200)};
+const wake=()=>{clearTimeout(timer);if(seen&&!raf){prev=performance.now();raf=requestAnimationFrame(tick)}};
 row.onpointerdown=e=>{if(e.button)return;drag={x:e.clientX,d:0,p:[...p],t:[]};row.setPointerCapture(e.pointerId);wake()};
 row.onpointermove=e=>{if(!drag)return;drag.t.push([e.timeStamp,e.clientX]);if(drag.t.length>5)drag.t.shift();drag.d=e.clientX-drag.x};
 row.onpointerup=row.onpointercancel=e=>{if(!drag)return;const g=drag;drag=null;const m=-g.d/w;L.forEach((l,i)=>p[i]=g.p[i]+m);
@@ -82,7 +83,7 @@ row.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefa
 row.onpointerenter=e=>{if(e.pointerType==='mouse')over=true};row.onpointerleave=()=>{over=false};row.onfocus=()=>{if(row.matches(':focus-visible'))over=true};row.onblur=()=>{over=false};
 line.onclick=e=>{const b=line.getBoundingClientRect(),k=Math.min(n-1,Math.floor((e.clientX-b.left)/b.width*n))-(to%n+n)%n;if(k)go(k>half?k-n:k<-half?k+n:k)};
 bar.querySelectorAll('.st').forEach(b=>b.onclick=()=>go(+b.dataset.d));ps.onclick=()=>{off=!off;ps.setAttribute('aria-pressed',off);ps.setAttribute('aria-label',off?'Play the reviews':'Pause the reviews')};
-new IntersectionObserver(([x])=>{seen=x.isIntersecting;wake()}).observe(row);new ResizeObserver(fit).observe(sec);sec.reviews=()=>({pos:p[0],to,off,over,auto,busy,shows,s:S.map(x=>+x.toFixed(2))})});
+new IntersectionObserver(([x])=>{seen=x.isIntersecting;seen?wake():clearTimeout(timer)}).observe(row);new ResizeObserver(fit).observe(sec);sec.reviews=()=>({pos:p[0],to,off,over,auto,busy,shows,s:S.map(x=>+x.toFixed(2))})});
 """
 
 

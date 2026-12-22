@@ -100,13 +100,14 @@ summary:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset
 <style>
 /* You go in through the drain cover and down through the drive. Words sit on the quiet part of each photo. */
 :root{--hedge:#22301F;--stone:#3F4345;--block:#B4AFA5;--paper:#F7F7F4;--ink:#1B1D1A;--quiet:#565A54;--deep:#141813;--gt:#F3F5F0;--gq:#CBD0C8;--gut:max(1.25rem,(100vw - 1280px)/2);--d:"Schibsted Grotesk",sans-serif;
---glass:linear-gradient(168deg,rgb(88 94 88/.78),rgb(48 54 49/.85) 45%,rgb(34 39 35/.91))}
+--glass:linear-gradient(168deg,rgb(84 90 84/.86),rgb(48 54 49/.91) 45%,rgb(34 39 35/.95))}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{font:400 1.125rem/1.6 "Public Sans",sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
 a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}ul,ol{list-style:none;padding:0}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 h1,h2,h3{font-family:var(--d);font-weight:700;letter-spacing:-.035em;line-height:1;text-wrap:balance}h2{font-size:clamp(2.4rem,5.4vw,4.5rem)}
 .in{padding-inline:var(--gut)}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.g{background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--gt);border-radius:12px}
+/* Smoky glass without backdrop-filter: a live blur is redrawn on every scrolled frame (15 frames a second on this page before, 22 Dec 2026). */
+.g{background:var(--glass);color:var(--gt);border-radius:12px}
 .tag,.said{position:relative}.g::before{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid rgb(250 255 246/.9);-webkit-mask:linear-gradient(#000,transparent 34%);mask:linear-gradient(#000,transparent 34%);pointer-events:none}
 .no{white-space:nowrap;font-weight:300;letter-spacing:-.04em;line-height:1.1;text-decoration:none;font-variant-numeric:tabular-nums}
 .call{display:inline-flex;align-items:center;min-height:2.9rem;padding:0 1.35rem;border-radius:8px;background:#fff;color:var(--ink);font-weight:700;text-decoration:none}.call:active{transform:translateY(1px)}
@@ -126,7 +127,7 @@ h1{font-size:clamp(2.5rem,min(4.7vw,8.2vh),4.6rem);line-height:.98;margin-top:au
 .rain .g{position:absolute;left:var(--gut);bottom:3.4rem;width:min(33rem,46vw);padding:2rem 2.2rem 2.2rem}.rain p{margin-top:1rem;font-size:1.25rem;line-height:1.45}
 /* 3. Down through the drive: the name, one line, and the question that layer answers. */
 .under{overflow:hidden;background:var(--deep)}
-.layer{position:relative;isolation:isolate;display:grid;grid-template-columns:7fr 6fr;gap:1.5rem 4rem;align-items:center;padding-block:3.6rem;min-height:var(--h);color:#fff;--a:clamp(9px,1.7vw,24px);filter:drop-shadow(0 -5px 7px rgb(0 0 0/.55))}
+.layer{position:relative;isolation:isolate;display:grid;grid-template-columns:7fr 6fr;gap:1.5rem 4rem;align-items:center;padding-block:3.6rem;min-height:var(--h);color:#fff;--a:clamp(9px,1.7vw,24px)}.layer::before{content:"";position:absolute;inset:calc(-1.5rem - 5px) 0 auto;height:6rem;z-index:-1;clip-path:var(--edge);background:rgb(0 0 0/.42)}
 .cut{position:absolute;inset:-1.5rem 0 0;z-index:-1;clip-path:var(--edge)}.cut img{position:absolute;inset:0}.cut::after{content:"";position:absolute;inset:0;background:var(--sh)}
 .l4{align-items:end}.l3 .name{order:2;justify-self:end;width:min(100%,27rem)}.l3{grid-template-columns:6fr 7fr}
 .layer h2{font-size:clamp(3.2rem,8vw,7.4rem);letter-spacing:-.05em;line-height:.92}.name p{margin-top:1rem;font-size:1.3rem;line-height:1.45;max-width:26rem;font-weight:500}
@@ -161,15 +162,15 @@ footer{background:var(--ink);color:var(--block);padding-block:1.8rem calc(var(--
 .core{position:relative;display:grid;grid-template-columns:repeat(7,1fr)}.core a{text-decoration:none;font-size:.95rem;font-weight:600;text-align:center;min-height:2.9rem;display:flex;flex-direction:column;justify-content:center;gap:.35rem;color:var(--gq)}.core a::before{content:"";height:.7rem;background:var(--c)}.core a:first-child::before{border-radius:4px 0 0 4px}.core a:nth-child(7)::before{border-radius:0 4px 4px 0}.core [aria-current]{color:#fff}
 .core i{position:absolute;left:0;top:.2rem;width:3px;height:1.35rem;margin-left:-1.5px;background:#fff;border-radius:2px;translate:var(--at,0) 0}
 .dock .no{font-size:1.75rem}.dock .go{display:flex;align-items:center;gap:1rem}
-.dock.g{background:none;-webkit-backdrop-filter:none;backdrop-filter:none}.dock::before{display:none}
-.skin{position:absolute;inset:0;z-index:-1;background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}.rim{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}.rim path{fill:none;stroke:rgb(250 255 246/.55);stroke-width:1.2}
-.drop{position:absolute;left:0;top:0;width:var(--d);height:var(--d);margin:calc(var(--d)/-2) 0 0 calc(var(--d)/-2);border-radius:50%;pointer-events:none;background:radial-gradient(circle at 34% 26%,rgb(255 255 255/.92) 0 9%,transparent 24%),color-mix(in srgb,var(--c,#7c9a6b),#fff 16%);box-shadow:inset 0 -3px 6px rgb(0 0 0/.26),0 2px 6px rgb(0 0 0/.3);transition:background-color .3s}
+.dock.g{background:none;}.dock::before{display:none}
+.skin{position:absolute;inset:0;z-index:-1;background:var(--glass);}.skin{border-top:1.2px solid rgb(250 255 246/.55)}.rim{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none;will-change:transform}.rim path{fill:#1B201C;stroke:rgb(250 255 246/.55);stroke-width:1.2}
+.drop{will-change:transform;position:absolute;left:0;top:0;width:var(--d);height:var(--d);margin:calc(var(--d)/-2) 0 0 calc(var(--d)/-2);border-radius:50%;pointer-events:none;background:radial-gradient(circle at 34% 26%,rgb(255 255 255/.92) 0 9%,transparent 24%),color-mix(in srgb,var(--c,#7c9a6b),#fff 16%);box-shadow:inset 0 -3px 6px rgb(0 0 0/.26),0 2px 6px rgb(0 0 0/.3);transition:background-color .3s}
 .dock{--d:1.5rem}.core i{display:none}
 @media (max-width:75rem){.dock .call{display:none}.core a{font-size:.88rem}}
 @media (max-width:60rem){
  :root{--dock:4.4rem}
  .hero{height:auto;overflow:visible;background:var(--deep)}.hero>.ph{position:relative;height:66.66vw}.lid{bottom:2.95vw}.lid span{right:auto;left:50%;translate:-50% 0}
- .hall{position:relative;inset:auto;width:auto;border-radius:0;padding:1.1rem var(--gut) 1rem;background:none}.hall::before{display:none}.hall{position:static;-webkit-backdrop-filter:none;backdrop-filter:none}.hero>.hall>b{position:absolute;left:0;top:0;background:var(--deep);padding:.6rem 1rem .6rem var(--gut);border-radius:0 0 8px 0;font-size:1.15rem}
+ .hall{position:relative;inset:auto;width:auto;border-radius:0;padding:1.1rem var(--gut) 1rem;background:none}.hall::before{display:none}.hall{position:static;}.hero>.hall>b{position:absolute;left:0;top:0;background:var(--deep);padding:.6rem 1rem .6rem var(--gut);border-radius:0 0 8px 0;font-size:1.15rem}
  h1{font-size:clamp(2rem,9.6vw,4.4rem);padding:0;margin:0}.hall>p{margin-top:.6rem;font-size:1.08rem;line-height:1.4}.ring{margin:.6rem 0 0;font-size:clamp(2.3rem,11.4vw,5rem)}.rev{margin-top:.8rem;padding-top:.7rem}.lane{min-height:4.6rem}.lane blockquote{font-size:1.2rem}
  .rain{height:36rem}.rain .g{left:.75rem;right:.75rem;bottom:2.4rem;width:auto;padding:1.4rem 1.4rem 1.5rem}.rain p{font-size:1.12rem;margin-top:.7rem}
  .layer{grid-template-columns:minmax(0,1fr);padding-block:2.6rem;align-content:end;--sh:var(--sm)!important}.l1{--h:44rem;--sm:linear-gradient(transparent 20%,rgb(44 22 15/.82) 50%)}.l2{--h:10rem;--sm:rgb(233 219 196/.8);align-content:center}.l3{--h:40rem;--sm:linear-gradient(transparent 12%,rgb(24 26 27/.84) 46%)}.l4{--h:38rem;--sm:linear-gradient(transparent 22%,rgb(18 20 20/.84) 52%)}.l5{--h:38rem;--sm:linear-gradient(transparent 12%,rgb(32 21 12/.86) 46%)}
@@ -262,13 +263,16 @@ $$('.q').forEach(q=>{const B=[...q.querySelectorAll('.tabs button')],P=[...q.que
  const put=()=>{s.setProperty('--x',B[n].offsetLeft+'px');s.setProperty('--w',B[n].offsetWidth+'px')},set=k=>{n=k;B.forEach((b,i)=>b.setAttribute('aria-pressed',i===n));[P,I].forEach(L=>L.forEach((x,i)=>x.classList.toggle('on',i===n)));put()};
  B.forEach((b,i)=>b.onclick=()=>set(i));if(I.length)for(const t of ['pointerenter','pointerdown','focusin'])q.addEventListener(t,()=>$('.l1').classList.add('picked'),{once:true});put();addEventListener('resize',put);document.fonts.ready.then(put)});
 /* How deep you are: the marker moves with the scroll, one stripe per layer. */
-{const A=$$('.core a'),S=A.map(a=>a.hash==='#top'?document.body:$(a.hash)),c=$('.core'),D=$('.dock'),skin=$('.skin'),rim=$('.rim path'),drop=$('.drop'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let due=0,x=null,v=0,aim=0,on=0,last=0;
-/* One dip, three tangent arcs: shoulder, bowl, shoulder. The shoulder behind the drop stretches a little. */
-const dip=(x,r,l,k,W,H)=>{const e=(s,d)=>{const q=Math.sqrt((s+r)**2-s*s),a=x+d*q;return[a,a-d*q*s/(s+r),s-s*s/(s+r)]},A=e(l,-1),B=e(k,1);return[`M0 0L${A[0]} 0A${l} ${l} 0 0 1 ${A[1]} ${A[2]}A${r} ${r} 0 0 0 ${B[1]} ${B[2]}A${k} ${k} 0 0 1 ${B[0]} 0L${W} 0`,`L${W} ${H}L0 ${H}Z`]};
-const draw=()=>{const d=drop.offsetWidth,r=d/2+4,s=d*.34,q=Math.max(-1,Math.min(1,v/1400))*.22,[t,b]=dip(x,r,s*(1+q),s*(1-q),D.clientWidth,D.clientHeight);rim.setAttribute('d',t);skin.style.clipPath=`path('${t+b}')`;drop.style.transform=`translateX(${x.toFixed(1)}px) scale(${(1+Math.abs(q)*.2).toFixed(3)},${(1-Math.abs(q)*.2).toFixed(3)})`};
+{const A=$$('.core a'),S=A.map(a=>a.hash==='#top'?document.body:$(a.hash)),c=$('.core'),D=$('.dock'),rim=$('.rim path'),drop=$('.drop'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let due=0,at=-1,x=null,v=0,aim=0,on=0,last=0;
+/* The dip is drawn once and slid along: recutting the whole bar on every frame made scrolling slow. */
+const cup=()=>{const r=drop.offsetWidth/2+4,s=r*.62,q=Math.sqrt((s+r)**2-s*s),a=q*s/(s+r),h=s-s*s/(s+r);rim.setAttribute('d',`M${-q} 0A${s} ${s} 0 0 1 ${a-q} ${h}A${r} ${r} 0 0 0 ${q-a} ${h}A${s} ${s} 0 0 1 ${q} 0`)};
+const draw=()=>{const q=Math.min(1,Math.abs(v)/1400)*.044,t=`translateX(${x.toFixed(1)}px) `;rim.parentNode.style.transform=t;drop.style.transform=t+`scale(${(1+q).toFixed(3)},${(1-q).toFixed(3)})`};
 const run=n=>{const h=Math.min(.033,(n-last)/1000);last=n;for(let i=0;i<4;i++){v+=(-190*(x-aim)-27.6*v)*h/4;x+=v*h/4}if(Math.abs(x-aim)<.1&&Math.abs(v)<2){x=aim;v=0;on=0;draw();return}draw();on=requestAnimationFrame(run)};
-const go=()=>{due=0;const y=innerHeight*.55,t=S.map(s=>s.getBoundingClientRect().top);let i=0;while(i<6&&t[i+1]<=y)i++;const end=i<6?t[i+1]:document.body.getBoundingClientRect().bottom,f=Math.max(0,Math.min(1,(y-t[i])/(end-t[i])));const cr=c.getBoundingClientRect(),dr=D.getBoundingClientRect(),m=drop.offsetWidth;aim=Math.max(m*1.1,Math.min(dr.width-m*1.1,cr.left-dr.left+(i+f)/7*cr.width));drop.style.setProperty('--c',getComputedStyle(A[i]).getPropertyValue('--c'));if(x===null||still){x=aim;v=0;draw()}else if(!on){last=performance.now();on=requestAnimationFrame(run)}A.forEach((a,k)=>k===i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
-const ask=()=>due||=requestAnimationFrame(go);addEventListener('scroll',ask,{passive:true});addEventListener('resize',()=>{if(x!==null)draw();ask()});go();}
+const go=()=>{due=0;const y=innerHeight*.55,t=S.map(s=>s.getBoundingClientRect().top);let i=0;while(i<6&&t[i+1]<=y)i++;const end=i<6?t[i+1]:document.body.getBoundingClientRect().bottom,f=Math.max(0,Math.min(1,(y-t[i])/(end-t[i])));const cr=c.getBoundingClientRect(),dr=D.getBoundingClientRect(),m=drop.offsetWidth;aim=Math.max(m*1.1,Math.min(dr.width-m*1.1,cr.left-dr.left+(i+f)/7*cr.width));if(x===null||still){x=aim;v=0;draw()}else if(!on){last=performance.now();on=requestAnimationFrame(run)}if(i!==at){at=i;drop.style.setProperty('--c',getComputedStyle(A[i]).getPropertyValue('--c'));A.forEach((a,k)=>k===i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}};
+const ask=()=>due||=requestAnimationFrame(go);addEventListener('scroll',ask,{passive:true});addEventListener('resize',()=>{cup();ask()});cup();go();}
+
+/* Big photos are unpacked a little before they're reached, so scrolling never waits for one. */
+{const o=new IntersectionObserver(E=>E.forEach(e=>{if(e.isIntersecting){o.unobserve(e.target);const i=e.target.querySelector('img');i.loading='eager';i.decode().catch(()=>{})}}),{rootMargin:'0px 0px 1400px'});$$('.layer .cut,.rain,.street,.end').forEach(x=>x.querySelector('img')&&o.observe(x))}
 </script>
 <!-- views:start -->
 <script src="../../assets/views.js" data-code="samsitepitch" defer></script>
