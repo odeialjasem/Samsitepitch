@@ -25,6 +25,7 @@ main{padding:clamp(2.5rem,6vw,5rem) 0}
 .cards p{margin:.75rem 0 .5rem;color:var(--stone)}
 time{color:var(--stone)}
 .prose>*{max-width:min(44rem,100%);margin:1.25rem auto 0}
+.prose>[data-blg-cta]{margin-inline:auto!important}
 .prose>h1{max-width:min(56rem,100%);margin-top:0}
 .prose>img,.prose>figure,.prose>p:has(>img:only-child){max-width:min(56rem,100%);margin-block:2rem}
 .prose img{border-radius:.7rem;margin-inline:auto}

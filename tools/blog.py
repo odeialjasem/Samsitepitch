@@ -15,6 +15,15 @@ AGENT = "samsitepitch-blog/1.0"
 GAP = float(os.environ.get("BLOG_GAP", "2.1"))  # seconds between calls: the limit is 30 a minute
 SLUG = re.compile(r"(?!index$)[A-Za-z0-9][A-Za-z0-9_-]{0,240}")  # it becomes a file name, so nothing else is let in
 e = lambda s: html.escape(str(s or ""), quote=True)
+# The articles are written by AI. These lines said untrue things about Sam Site Pitch, which sells one-page sites.
+FIXES = [
+    ("dedicated pages for the jobs you prefer", "a section for each job you want more of"),
+    ("with dedicated pages for the jobs you want more of and the towns you want to be known in", "with a section for each job you want more of and the towns you cover"),
+    ("with dedicated pages for preferred jobs and towns", "with a section for each job you want more of"),
+    ("we build sites for UK trades this way", "we build one-page sites for UK trades with that job in mind"),
+    ("the four trades we build for most", "four common trades"),
+    ("see your own area pages laid out than imagine them", "see your own site laid out than imagine it"),
+]
 last = 0.0
 
 
@@ -129,8 +138,9 @@ class Clean(HTMLParser):
         self.skip or self.out.append(f"&#{n};")
 
 
-def day(iso):
-    d = datetime.date.fromisoformat(iso[:10])
+def day(a):
+    """The publish date, or the last edit if the publish date is still to come."""
+    d = datetime.date.fromisoformat(min(a["published_at"] or a["created_at"], a["updated_at"])[:10])
     return f'<time datetime="{d}">{d.day} {d:%B %Y}</time>'
 
 
@@ -165,7 +175,12 @@ def page(title, desc, url, body, lang="en-GB", head=""):
 
 def article_page(a):
     c = Clean()
-    c.feed(a["content_html"])
+    text = a["content_html"]
+    for wrong, right in FIXES:
+        text = text.replace(wrong, right)
+    if "dedicated page" in text:
+        print(f"CHECK {a['slug']}: it still mentions dedicated pages")
+    c.feed(text)
     c.close()
     body, url, hero = "".join(c.out), f"{SITE}/blog/{a['slug']}", a.get("hero_image_url")
     if not c.h1:
@@ -176,7 +191,7 @@ def article_page(a):
         body += '\n<script type="application/ld+json">' + json.dumps({k: v for k, v in ld.items() if v}).replace("<", "\\u003c") + "</script>"
     pic = f'<meta property="og:image" content="{e(hero)}">\n' if hero else ""
     head = f'<meta property="og:type" content="article">\n{pic}<meta name="twitter:card" content="{"summary_large_image" if hero else "summary"}">\n<meta name="twitter:title" content="{e(a["title"])}">\n<meta name="twitter:description" content="{e(a["meta_description"])}">\n'
-    foot = f'<p class="posted">Posted {day(a["published_at"] or a["created_at"])}. <a href="/blog/">All articles</a></p>'
+    foot = f'<p class="posted">Posted {day(a)}. <a href="/blog/">All articles</a></p>'
     return page(a["title"], a["meta_description"], url, f'<article class="wrap prose">\n{body}\n{foot}\n</article>', a.get("languageCode") or "en-GB", head)
 
 
@@ -185,7 +200,7 @@ def index_page(items):
     for n, a in enumerate(items):
         got = a.get("hero_image_url") and local_image(a["hero_image_url"], 900)
         img = f'<img src="{got[0]}" width="{got[1]}" height="{got[2]}" alt=""{" loading=lazy" if n else ""}>' if got else ""
-        cards.append(f'<li><a href="/blog/{a["slug"]}">{img}<h2>{e(a["title"])}</h2></a><p>{e(a["meta_description"])}</p>{day(a["published_at"] or a["created_at"])}</li>')
+        cards.append(f'<li><a href="/blog/{a["slug"]}">{img}<h2>{e(a["title"])}</h2></a><p>{e(a["meta_description"])}</p>{day(a)}</li>')
     show = f'<ul class="cards">{"".join(cards)}</ul>' if cards else '<p class="none">Nothing here yet. The first article is on its way.</p>'
     return page("Blog | Sam Site Pitch", "Plain advice on websites and getting found online, for UK trades and local firms.", f"{SITE}/blog/",
                 f'<div class="wrap"><h1>Blog</h1>\n<p class="lead">Websites and getting found online, for trades and local firms.</p>\n{show}</div>', head='<meta property="og:type" content="website">\n')
