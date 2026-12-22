@@ -9,6 +9,7 @@ from html import escape as e
 from pathlib import Path
 
 from fonts import head as fonts_head
+from designs.reviews import from_facts as review_cards
 from designs.parts import SITE_JS, SKIP_LINK, STOCK_NOTE, badge, callbar, faqs, footer_note, photo, quote_form, site_header
 
 BASE = Path(__file__).with_name("full.css").read_text()
@@ -64,15 +65,8 @@ def work(f, ids=None):
 </div></section>"""
 
 
-def reviews(f, title="What customers say"):
-    r = f.get("reviews")
-    if not r or not r.get("quotes"):
-        return ""
-    figs = "".join(f"<figure><blockquote>“{e(t, quote=False)}”</blockquote><figcaption>{e(w)}</figcaption></figure>" for t, w in r["quotes"])
-    return f"""<section class="reviews" id="reviews"><div class="wrap"><h2>{e(title)}</h2>
-  <div class="quotes">{figs}</div>
-  <a class="more" href="{e(r['url'])}" rel="nofollow">{f"See all {r['count']} reviews on" if r.get('count') else "Read more on"} {e(r.get('short', 'Which?'))}</a>
-</div></section>"""
+def reviews(f, title=None):
+    return review_cards(f, title and e(title))
 
 
 def about(f):

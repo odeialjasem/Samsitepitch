@@ -1,0 +1,42 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from designs.reviews import from_facts, heading, section  # noqa: E402
+
+
+def facts(quotes, short="Which?", count=67):
+    return {"reviews": {"short": short, "count": count, "url": "https://example.com/", "quotes": quotes}}
+
+
+class Reviews(unittest.TestCase):
+    def test_no_quotes_no_section(self):
+        self.assertEqual(from_facts(facts([])), "")
+        self.assertEqual(from_facts({"reviews": None}), "")
+
+    def test_count_is_never_rounded_up(self):
+        for count, words in ((251, "Over 250 "), (250, "Over 200 "), (32, "Over 30 "), (30, "Over 20 "), (12, "12 ")):
+            self.assertTrue(heading(count, "Which?").startswith(words), count)
+        self.assertEqual(heading(6, "Which?"), "What our customers say")
+
+    def test_google_only_when_it_is_google(self):
+        page = from_facts(facts([["Good job.", "Peter, Bury, May 2025. Which? Trusted Traders"]]))
+        self.assertNotIn("Google", page)
+        self.assertNotIn("#4285F4", page)
+        self.assertIn("Read more on Which?", page)
+
+    def test_stars_only_when_known(self):
+        self.assertNotIn("out of 5 stars", from_facts(facts([["Good job.", "Peter"]])))
+        self.assertIn("4 out of 5 stars", from_facts(facts([["Good job.", "Peter", 4]])))
+
+    def test_quote_from_own_website_says_so(self):
+        page = from_facts(facts([["Good job.", "Julie H, flat garage roof. From Thomas Roofing's website."]]))
+        self.assertIn("flat garage roof, from their website", page)
+
+    def test_words_are_escaped(self):
+        self.assertNotIn("<script>x", section([{"text": "<script>x</script>", "name": "A"}], "Which?", scripts=False))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -26,3 +26,5 @@ Each design is `<name>.py` (with `META` and `render(facts)`) plus `<name>.css`. 
 **Variety rule:** `build.py` won't use a design that appears in the last N built demos, where N = min(3, number of designs - 1). Add designs to make the rule stricter. Before adding one, run it through `.claude/skills/demo-site/checklist.md` in the workspace.
 
 **Full designs** share `full.py` and `full.css` (menu, services with photos, reviews, FAQs, quote form, footer). A new design adds a hero, a section order and a short stylesheet. To reuse a design, set `colours` in `facts.json` so the two sites don't look alike.
+
+**Reviews** come from `reviews.py` on every full design (from 22 Dec 2026): a centred heading with the real source, a row of cards that goes round, and a link to the source. Save up to 8 real quotes in `facts.json` as `[text, who, stars]`; leave `stars` out unless that reviewer's own rating is known. For a new hand-made design, call `from_facts(f)` or `section(...)`.
