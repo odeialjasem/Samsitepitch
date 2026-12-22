@@ -39,6 +39,23 @@ def check_variety(facts):
                  f"Pick another from: {', '.join(sorted(set(designs) - set(recent)))}, or pass --allow-repeat.")
 
 
+def place_photos(facts, folder):
+    """Copy the library photos the page uses into img/ and record the use."""
+    if not facts.get("photos"):
+        return
+    import images, photos, shutil
+    (folder / "img").mkdir(exist_ok=True)
+    used = {p["file"] for p in facts["photos"].values()}
+    for name in used:
+        shutil.copy(photos.LIB / name, folder / "img" / name)
+    library = photos.load()
+    for p in library:
+        others = [s for s in p["used_in"] if s != facts["slug"]]
+        p["used_in"] = others + [facts["slug"]] if p["file"] in used else others
+    photos.save(library)
+    images.run(facts["slug"])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("facts")
@@ -67,6 +84,8 @@ def main():
         if kept:
             html = html.replace("</body>", kept.group(0) + "</body>", 1)
     out.write_text(html)
+    if not a.out:
+        place_photos(facts, out.parent)
     import write_config
     write_config.main()  # keeps the new facts.json off the live site
     if not a.out:

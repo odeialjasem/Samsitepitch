@@ -479,5 +479,153 @@
     "unsplash_id": "U0jpGKtMtWE",
     "credit": "Immo Wegmann",
     "used_in": []
+  },
+  {
+    "file": "u-Ja8t8nJN2I4.jpg",
+    "alt": "A house with solar panels on a slate roof",
+    "tags": [
+      "solar"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "Ja8t8nJN2I4",
+    "credit": "Watt A Lot",
+    "used_in": [
+      "connect-electric-bury-ltd"
+    ]
+  },
+  {
+    "file": "u-hrIpsXkrAO0.jpg",
+    "alt": "Gloved hands running a cable across a tiled roof",
+    "tags": [
+      "solar"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "hrIpsXkrAO0",
+    "credit": "Jimmy Nilsson Masth",
+    "used_in": [
+      "connect-electric-bury-ltd"
+    ]
+  },
+  {
+    "file": "u-8GS8bmor8_A.jpg",
+    "alt": "Solar panels covering the roof of a brick building",
+    "tags": [
+      "solar"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "8GS8bmor8_A",
+    "credit": "Watt A Lot",
+    "used_in": [
+      "connect-electric-bury-ltd"
+    ]
+  },
+  {
+    "file": "u-wmaP3Tl80ww.jpg",
+    "alt": "An installer lifting a solar panel into place",
+    "tags": [
+      "solar"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "wmaP3Tl80ww",
+    "credit": "Bill Mead",
+    "used_in": []
+  },
+  {
+    "file": "u-_2AlIm-F6pw.jpg",
+    "alt": "An electrician wiring a socket on a wall",
+    "tags": [
+      "electrician"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "_2AlIm-F6pw",
+    "credit": "Emmanuel Ikwuegbu",
+    "used_in": [
+      "connect-electric-bury-ltd"
+    ]
+  },
+  {
+    "file": "u-PkHf7BUWbtk.jpg",
+    "alt": "Testing the wiring inside a fuse board",
+    "tags": [
+      "electrician"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "PkHf7BUWbtk",
+    "credit": "Toolmash Expo",
+    "used_in": [
+      "connect-electric-bury-ltd"
+    ]
+  },
+  {
+    "file": "u-YawPVmsnCbw.jpg",
+    "alt": "Plugging a cable into a car charger on a brick wall",
+    "tags": [
+      "ev"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "YawPVmsnCbw",
+    "credit": "Zaptec",
+    "used_in": [
+      "connect-electric-bury-ltd"
+    ]
+  },
+  {
+    "file": "u-A0L8U-GTL-8.jpg",
+    "alt": "An electric car charging on a drive",
+    "tags": [
+      "ev"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "A0L8U-GTL-8",
+    "credit": "Andersen EV",
+    "used_in": []
+  },
+  {
+    "file": "u-KNt4zd8HPb0.jpg",
+    "alt": "A white security camera on a rendered wall",
+    "tags": [
+      "cctv"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "KNt4zd8HPb0",
+    "credit": "Alan J. Hendry",
+    "used_in": []
+  },
+  {
+    "file": "u-jJYLXHPgwWs.jpg",
+    "alt": "Two security cameras on a metal wall",
+    "tags": [
+      "cctv"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "jJYLXHPgwWs",
+    "credit": "Fer Troulik",
+    "used_in": [
+      "connect-electric-bury-ltd"
+    ]
+  },
+  {
+    "file": "u-bBdA8WKhPBY.jpg",
+    "alt": "A street of red-brick terraced houses",
+    "tags": [
+      "street"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "bBdA8WKhPBY",
+    "credit": "Egor Myznik",
+    "used_in": [
+      "connect-electric-bury-ltd"
+    ]
   }
 ]

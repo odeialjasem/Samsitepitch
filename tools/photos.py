@@ -2,15 +2,20 @@
 
   python3 tools/photos.py report                    # how often each photo is used
   python3 tools/photos.py pick <tag> [--avoid N]    # least-used photo with that tag
-  UNSPLASH_ACCESS_KEY=... python3 tools/photos.py fetch "<query>" <tag> [count]
+  python3 tools/photos.py search "<query>" [...]    # contact sheets in ~/.cache/unsplash, thumbnails only
+  python3 tools/photos.py keep <id> <tag> "<alt>"   # add one searched photo to the library
+
+Always search, look at the sheet, then keep: never add a photo nobody has looked at.
 
 The key comes from the environment only. Never commit it.
 """
 import env  # noqa: F401  (loads .env)
-import json, os, pathlib, sys, urllib.parse, urllib.request
+import io, json, os, pathlib, re, sys, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 LIB = pathlib.Path(__file__).resolve().parent.parent / "assets" / "photos"
 MANIFEST = LIB / "manifest.json"
+CACHE = pathlib.Path.home() / ".cache" / "unsplash"
 
 
 def load():
@@ -29,32 +34,43 @@ def pick(tag, avoid=()):
     return min(pool, key=lambda p: len(p["used_in"]))
 
 
-def fetch(query, tag, count=10):
+def api(url):
     key = os.environ.get("UNSPLASH_ACCESS_KEY")
     if not key:
         sys.exit("set UNSPLASH_ACCESS_KEY (free at unsplash.com/developers)")
-    url = "https://api.unsplash.com/search/photos?" + urllib.parse.urlencode(
-        {"query": query, "per_page": count, "orientation": "landscape", "content_filter": "high"})
-    req = urllib.request.Request(url, headers={"Authorization": f"Client-ID {key}", "Accept-Version": "v1"})
-    results = json.load(urllib.request.urlopen(req))["results"]
-    items, have = load(), {p.get("unsplash_id") for p in load()}
-    for r in results:
-        if r["id"] in have:
-            continue
-        name = f"u-{r['id']}.jpg"
-        try:
-            # Unsplash API guidelines: trigger the download endpoint for every photo kept
-            urllib.request.urlopen(urllib.request.Request(r["links"]["download_location"],
-                                                          headers={"Authorization": f"Client-ID {key}"}))
-            urllib.request.urlretrieve(r["urls"]["raw"] + "&w=1400&q=68&fm=jpg", LIB / name)
-        except urllib.error.HTTPError as ex:
-            print(f"stopped at {r['id']}: HTTP {ex.code} (the free key allows 50 requests an hour)")
-            break
-        items.append({"file": name, "alt": r.get("alt_description") or query, "tags": [tag],
-                      "source": "Unsplash", "licence": "Unsplash License", "unsplash_id": r["id"],
-                      "credit": r["user"]["name"], "used_in": []})
-        print("added", name)
+    return urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": f"Client-ID {key}", "Accept-Version": "v1"}))
+
+
+def search(query):
+    from PIL import Image, ImageDraw
+    found = json.load(api("https://api.unsplash.com/search/photos?" + urllib.parse.urlencode(
+        {"query": query, "per_page": 15, "orientation": "landscape", "content_filter": "high"})))["results"]
+    CACHE.mkdir(parents=True, exist_ok=True)
+    sheet = Image.new("RGB", (1500, 660), "white")
+    for i, r in enumerate(found):
+        im = Image.open(io.BytesIO(urllib.request.urlopen(r["urls"]["small"]).read())).convert("RGB")
+        im.thumbnail((290, 195))
+        x, y = i % 5 * 300, i // 5 * 220
+        sheet.paste(im, (x, y))
+        ImageDraw.Draw(sheet).text((x + 2, y + 198), r["id"], fill="black")
+        (CACHE / f"{r['id']}.json").write_text(json.dumps(r))
+    out = CACHE / (re.sub(r"\W+", "-", query) + ".png")
+    sheet.save(out)
+    return out
+
+
+def keep(uid, tag, alt):
+    items = load()
+    if any(p.get("unsplash_id") == uid for p in items):
+        return
+    r = json.loads((CACHE / f"{uid}.json").read_text())
+    api(r["links"]["download_location"])  # Unsplash asks for this call on every photo used
+    name = f"u-{uid}.jpg"
+    urllib.request.urlretrieve(r["urls"]["raw"] + "&w=1600&q=72&fm=jpg", LIB / name)
+    items.append({"file": name, "alt": alt, "tags": tag.split(","), "source": "Unsplash", "licence": "Unsplash License",
+                  "unsplash_id": uid, "credit": r["user"]["name"], "used_in": []})
     save(items)
+    print("added", name)
 
 
 def main():
@@ -68,7 +84,13 @@ def main():
         n = int(cmd[cmd.index("--avoid") + 1]) if "--avoid" in cmd else 0
         print(pick(cmd[1], avoid=cmd[3:3 + n] if n else ())["file"])
     elif cmd[0] == "fetch":
-        fetch(cmd[1], cmd[2], int(cmd[3]) if len(cmd) > 3 else 10)
+        sys.exit("use search, then keep")
+    elif cmd[0] == "search":
+        with ThreadPoolExecutor(4) as pool:
+            for out in pool.map(search, cmd[1:]):
+                print(out)
+    elif cmd[0] == "keep":
+        keep(*cmd[1:4])
 
 
 if __name__ == "__main__":

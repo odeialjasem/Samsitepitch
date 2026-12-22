@@ -13,74 +13,13 @@
   "base": "Whitefield",
   "areas": [
     "Whitefield",
+    "Prestwich",
+    "Radcliffe",
     "Bury",
     "Manchester"
   ],
-  "area_note": "368 Bury New Road, Whitefield, M45 7SY. We work across Bury, Manchester and a bit beyond.",
-  "hours": "The phone's on from 8.30am to 5pm.",
   "headline": "Sunny out, but your solar says zero?",
   "intro": "We repair solar panels and inverters across Bury and Manchester. Ring us and tell us what the screen says.",
-  "fault": {
-    "title": "What it usually is",
-    "text": "Zero after dark is normal. Zero at lunchtime on a bright day needs a look.",
-    "items": [
-      [
-        "The inverter",
-        "The most common one. It's the box on the wall that turns what your panels make into power you can use, and it wears out before they do."
-      ],
-      [
-        "Birds and dirt",
-        "Birds nest under the panels and muck builds up on top. Bird mesh keeps them out."
-      ],
-      [
-        "An electrical fault",
-        "We're electricians, so we can trace the wiring as well as the panels."
-      ]
-    ]
-  },
-  "services": [
-    [
-      "New solar and batteries",
-      "Panels designed and fitted for homes and businesses. Add a battery and you can use your own power in the evening."
-    ],
-    [
-      "Rewires",
-      "Full house rewires, with skimming and finishing included in the quote if you want it."
-    ],
-    [
-      "Testing",
-      "Electrical inspection reports (EICRs) for homeowners, landlords and businesses."
-    ],
-    [
-      "Car chargers",
-      "Charging points for home and work, with or without a fixed cable."
-    ],
-    [
-      "CCTV",
-      "New camera systems, and old ones brought up to date. Homes, shops, pubs and bigger sites."
-    ]
-  ],
-  "times": {
-    "title": "How long will you be here?",
-    "items": [
-      [
-        "Fitting a car charger",
-        "2 to 3 hours",
-        "Usually. Then you can plug in at home."
-      ],
-      [
-        "Rewiring a house",
-        "About a week",
-        "It's loud and messy, and we won't pretend it isn't. If you're living there we go room by room."
-      ]
-    ]
-  },
-  "members": [
-    "Which? Trusted Trader since 2014",
-    "NAPIT member 14690",
-    "MCS certified for solar",
-    "TrustMark registered"
-  ],
   "reviews": {
     "score": "5.0",
     "count": 56,
@@ -123,7 +62,227 @@
     {
       "text": "Private limited company 07071086, active",
       "source": "https://find-and-update.company-information.service.gov.uk/company/07071086"
+    },
+    {
+      "text": "Family run; started over a decade ago in Whitefield with fault finding and testing; advice is free; they come round to quote",
+      "source": "https://www.connectelectric.co.uk/"
+    },
+    {
+      "text": "Inverters typically last 5-7 years; solar on 2 bed townhouses to industrial warehouses; batteries store daytime power",
+      "source": "https://www.connectelectric.co.uk/solar-panels-installation/"
+    },
+    {
+      "text": "Wiring over 20 years old may need rewiring; extra sockets and lighting; room to room",
+      "source": "https://www.connectelectric.co.uk/full-house-rewires/"
+    },
+    {
+      "text": "EICR covers all fixed wiring and the fuse board, occupied or not; commercial at least every 5 years, industrial often 3",
+      "source": "https://www.connectelectric.co.uk/electrical-testing-and-inspection/"
+    },
+    {
+      "text": "7kW charger recharges a Tesla Model 3 in around 8 hours; Type 2 connectors, others on request",
+      "source": "https://www.connectelectric.co.uk/electric-car-chargers-installation/"
+    },
+    {
+      "text": "CCTV: 4K, infrared night recording, live feed on a phone",
+      "source": "https://www.connectelectric.co.uk/cctv-supply-and-install/"
+    },
+    {
+      "text": "Areas: Prestwich, Bury, Radcliffe, Whitefield",
+      "source": "https://www.solarpanelsmanchester.com/book-your-solar-panels-repair/"
     }
   ],
-  "built_at": "2026-12-21T22:57:26"
+  "built_at": "2026-12-22T00:03:04",
+  "topline": [
+    "Phone's on 8.30am to 5pm",
+    "Family-run electricians, 368 Bury New Road, Whitefield"
+  ],
+  "address": "368 Bury New Road, Whitefield, Manchester, M45 7SY",
+  "hours": "The phone's on from 8.30am to 5pm.",
+  "area_note": "We're based in Whitefield and work across Bury, Manchester and a little beyond. Not sure if you're too far out? Ring and ask.",
+  "photos": {
+    "hero": {
+      "file": "u-Ja8t8nJN2I4.jpg",
+      "alt": "A house with solar panels on its roof under a blue sky"
+    },
+    "fault": {
+      "file": "u-hrIpsXkrAO0.jpg",
+      "alt": "Gloved hands running a cable across a tiled roof"
+    },
+    "feature": {
+      "file": "u-8GS8bmor8_A.jpg",
+      "alt": "Solar panels covering the roof of a brick building"
+    },
+    "rewire": {
+      "file": "u-_2AlIm-F6pw.jpg",
+      "alt": "An electrician working on a wall socket"
+    },
+    "testing": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a distribution board"
+    },
+    "ev": {
+      "file": "u-YawPVmsnCbw.jpg",
+      "alt": "Plugging a cable into a car charger on a brick wall"
+    },
+    "cctv": {
+      "file": "u-jJYLXHPgwWs.jpg",
+      "alt": "Two security cameras on an outside wall"
+    },
+    "street": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses"
+    }
+  },
+  "members": [
+    [
+      "Which? Trusted Trader",
+      "since 2014"
+    ],
+    [
+      "NAPIT member",
+      "No. 14690"
+    ],
+    [
+      "MCS certified",
+      "NAP 14690"
+    ],
+    [
+      "TrustMark",
+      "registered"
+    ]
+  ],
+  "fault": {
+    "title": "What it usually is",
+    "text": "Zero after dark is normal. Zero at lunchtime on a bright day needs a look.",
+    "items": [
+      [
+        "Most common",
+        "The inverter",
+        "It's the box on the wall that turns what your panels make into power you can use. They usually last 5 to 7 years, so it often goes long before the panels do."
+      ],
+      [
+        "Next most common",
+        "Birds and dirt",
+        "Birds nest underneath and muck builds up on top. Bird mesh round the edge keeps them out."
+      ],
+      [
+        "And sometimes",
+        "An electrical fault",
+        "We're electricians by trade, so we can trace the wiring as well as the panels."
+      ]
+    ]
+  },
+  "feature": {
+    "title": "Thinking about new panels?",
+    "text": "We design and fit solar for homes and businesses, from two-bed townhouses to industrial warehouses.",
+    "points": [
+      "Add a battery and use your own power in the evening",
+      "We'll recommend the right setup for your place",
+      "Repairs and maintenance on systems you already have"
+    ]
+  },
+  "work_title": "We're electricians first",
+  "work_text": "Solar is a big part of what we do, but it's not all of it.",
+  "services": [
+    [
+      "Full house rewires",
+      "If your wiring went in more than 20 years ago, it's worth having it looked at.",
+      "rewire",
+      [
+        "Skimming and finishing in the same quote, if you want it",
+        "Extra sockets and lighting while we're at it"
+      ]
+    ],
+    [
+      "Testing and reports",
+      "Electrical condition reports (EICRs) for homeowners, landlords and businesses.",
+      "testing",
+      [
+        "All the fixed wiring and the fuse board",
+        "Done with people living or working there, or empty"
+      ]
+    ],
+    [
+      "Car chargers",
+      "A charging point at home or at work.",
+      "ev",
+      [
+        "With a fixed cable or without",
+        "Type 2 as standard, others if you ask"
+      ]
+    ],
+    [
+      "CCTV",
+      "New camera systems, and old ones brought up to date. Homes, pubs, shops and bigger sites.",
+      "cctv",
+      [
+        "See the cameras live on your phone",
+        "Night-time recording and 4K if you need it"
+      ]
+    ]
+  ],
+  "times": {
+    "title": "How long will you be here?",
+    "items": [
+      [
+        "Fitting a car charger",
+        "2 to 3 hours",
+        3,
+        "Usually. Then you can plug in at home."
+      ],
+      [
+        "Rewiring a house",
+        "About a week",
+        56,
+        "It's loud and messy, and we won't pretend it isn't. If you're living there, we go room by room."
+      ]
+    ]
+  },
+  "about": {
+    "title": "A family firm on Bury New Road",
+    "text": [
+      "Connect Electric started over a decade ago in Whitefield, doing small jobs like fault finding and testing. Rewires, installations and bigger commercial work came later.",
+      "We take our time and do a proper job. If you've got an electrical question, ring us. Advice is free."
+    ]
+  },
+  "advice": "Advice is free, so ring if yours isn't here.",
+  "faqs": [
+    [
+      "My solar shows zero. Is it broken?",
+      "Not if it's dark out. If it's a bright day and the screen still says zero, something needs looking at, and the inverter is the first thing we'd check."
+    ],
+    [
+      "How long does an inverter last?",
+      "Usually 5 to 7 years. They wear out, a bit like a boiler part would, and can be replaced without changing the panels."
+    ],
+    [
+      "Is a battery worth adding?",
+      "Your panels make most of their power in the middle of the day, when a lot of people are out. A battery keeps what you don't use for later."
+    ],
+    [
+      "Can we stay in the house during a rewire?",
+      "Yes. We work room to room so you can move things around. It's quicker and easier if the house is empty, though."
+    ],
+    [
+      "How often does a business need an EICR?",
+      "For many it's at least every 5 years. Industrial sites often need one every 3 years, or sooner."
+    ],
+    [
+      "How fast will a home charger fill my car?",
+      "A 7kW charger takes about 8 hours for something like a Tesla Model 3, so plug in at night and it's ready in the morning."
+    ]
+  ],
+  "ask_title": "Tell us what the screen says",
+  "ask_text": "Or what's tripping, buzzing or needs fitting. We'll come round and give you a quote.",
+  "topics": [
+    "Solar repair",
+    "New solar or battery",
+    "Rewire",
+    "Testing or EICR",
+    "Car charger",
+    "CCTV",
+    "Something else"
+  ],
+  "form_hint": "What's going on?"
 }

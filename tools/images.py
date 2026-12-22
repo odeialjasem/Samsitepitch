@@ -2,14 +2,14 @@
 
   python3 tools/images.py [slug ...]
 
-For each <img src="img/x.jpg">: writes img/x-800.webp and img/x-1400.webp, then rewrites the tag
+For each <img src="img/x.jpg">: writes img/x-800.webp and img/x-1600.webp, then rewrites the tag
 with srcset, sizes, width and height. Files in img/ that no page uses are deleted. Safe to re-run.
 """
 import pathlib, re, sys
 from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-WIDTHS = (800, 1400)
+WIDTHS = (800, 1600)
 
 
 def convert(src):
@@ -30,7 +30,8 @@ def fix_tag(tag, d):
         return tag
     variants, (w, h) = convert(d / "img" / m.group(1))
     hero = "inset-0" in tag or 'fetchpriority="high"' in tag
-    sizes = "100vw" if hero else "(min-width: 1024px) 50vw, 100vw"
+    own = re.search(r'sizes="([^"]+)"', tag)
+    sizes = own.group(1) if own else "100vw" if hero else "(min-width: 1024px) 50vw, 100vw"
     srcset = ", ".join(f"img/{n} {vw}w" for vw, n in variants.items())
     tag = re.sub(r'\s(?:width|height|srcset|sizes)="[^"]*"', "", tag)
     tag = tag.replace(m.group(0), f'src="img/{variants[max(variants)]}" srcset="{srcset}" sizes="{sizes}" '

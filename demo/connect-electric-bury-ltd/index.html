@@ -11,78 +11,157 @@
 <link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;800&family=Chivo+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/base.css">
 <style>
-/* Concept: a solar inverter on a sunny wall, and its screen says zero.
+/* Concept: a solar inverter that says zero, in front of a sunny roof.
    Colours: midday #ffd554, casing #f7f8f7, lcd #bccbb0, graphite #20262b, fault red #b3261e, slate #525c63
-   Type: Chivo 800 display and 400 body, Chivo Mono on the screen only. Scale 1.333 from 17px. Spacing on 8px.
-   Memorable element: the 0.0 on the screen. Everything below is plain rows. */
-:root{--brand:#20262b;--focus:#20262b;--line:#d3d8da;--sun:#ffd554;--ink:#20262b;--slate:#525c63;--m:"Chivo Mono",monospace}
-body{font:400 1.0625rem/1.6 Chivo,sans-serif;color:var(--ink);background:#fff}
-h1,h2{font-weight:800;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(1.75rem,4vw,2.4rem)}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-section{padding:4rem 0}
-p{max-width:36rem;text-wrap:pretty}
+   Type: Chivo 800 display and 400 body, Chivo Mono for screens and membership numbers. Scale 1.333 from 18px.
+   Memorable element: the 0.0 on the screen, overlapping the roof photo. */
+:root{--brand:#20262b;--focus:#20262b;--line:#c9d0d3;--sun:#ffd554;--ink:#20262b;--slate:#525c63;--m:"Chivo Mono",monospace;--gut:max(1.25rem,(100vw - 1280px)/2)}
+body{font:400 1.125rem/1.6 Chivo,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(2.2rem,5vw,4rem)}
+h3{font-size:1.6rem;line-height:1.2;letter-spacing:-.02em}
+.wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
+main>section{padding:5rem 0}
+p{max-width:38rem;text-wrap:pretty}
+ul,ol{list-style:none;padding:0}
+.lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:.4rem;text-decoration:none;white-space:nowrap}
+.btn:active,.ring:active{transform:translateY(1px)}
+.btn-signal{background:var(--ink);color:#fff}
+.btn-signal:hover,.ring:hover{background:#3a434a}
+.btn-line{box-shadow:inset 0 0 0 2px var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
 
-header{background:var(--sun);padding:1.25rem 0 2.5rem}
-header .wrap{display:grid;gap:2rem}
-.firm{font-weight:600;font-size:1.1rem}
-h1{margin-top:1.25rem;font-size:clamp(2.2rem,6vw,4rem);max-width:13ch}
-.intro{margin-top:.9rem}
-.ring{display:inline-block;margin-top:1.25rem;padding:.65rem 1.1rem;background:var(--ink);color:#fff;font-weight:800;font-size:1.4rem;line-height:1.3;text-decoration:none;border-radius:.4rem;white-space:nowrap}
-.ring:hover{background:#3a434a}
-.ring:active{transform:translateY(1px)}
-.rating{display:block;width:fit-content;margin-top:.5rem;padding:.6rem 0;font-weight:600;text-underline-offset:4px}
+.topline{background:var(--ink);color:#fff;font-size:.95rem}
+.topline .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.45rem 0}
+.topline span+span{display:none}
+.bar{background:var(--sun)}
+.logo{font-size:1.45rem;letter-spacing:-.03em;font-weight:800}
 
-.unit{justify-self:center;width:min(100%,24rem);padding:1.25rem 1.25rem 1rem;background:#f7f8f7;border-radius:1rem;box-shadow:inset 0 0 0 1px #fff,inset 0 -.4rem 0 #dfe3e2,0 1.2rem 1.6rem -.8rem #6b520099,0 0 0 1px #c9a22e}
-.lcd{padding:.9rem 1rem;background:#bccbb0;border-radius:.35rem;box-shadow:inset 0 .2rem .5rem #20262b66;font:500 .95rem/1.4 var(--m);color:#252d22}
+main>.hero{display:grid;gap:2rem;padding:1.5rem 0 0;background:var(--sun)}
+.say{padding:0 var(--gut)}
+h1{font-size:clamp(2.75rem,6.6vw,5.9rem);line-height:.98;letter-spacing:-.045em}
+.say p{margin-top:1.25rem;font-size:1.25rem;line-height:1.5;max-width:30rem}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.ring{display:inline-flex;align-items:center;min-height:3.75rem;padding:0 1.5rem;background:var(--ink);color:#fff;font-weight:800;font-size:1.3rem;text-decoration:none;border-radius:.4rem;white-space:nowrap}
+.go .btn{min-height:3.75rem}
+.rating{display:inline-block;margin-top:.75rem;padding:.6rem 0;font-weight:600;text-underline-offset:5px}
+.scene{position:relative}
+.scene>img{width:100%;height:24rem;object-fit:cover}
+.unit{position:absolute;left:1.25rem;bottom:-1.5rem;width:15rem;padding:.9rem .9rem .7rem;background:#f7f8f7;border-radius:.9rem;box-shadow:inset 0 0 0 1px #fff,inset 0 -.35rem 0 #dfe3e2,0 1.5rem 2.5rem -.5rem #0008}
+.lcd{padding:.7rem .8rem;background:#bccbb0;border-radius:.3rem;box-shadow:inset 0 .2rem .5rem #20262b66;font:500 .8rem/1.4 var(--m);color:#252d22}
 .lcd p{display:flex;justify-content:space-between}
-.lcd div{display:flex;align-items:flex-end;justify-content:center;gap:.75rem;margin:.9rem 0}
+.lcd div{display:flex;align-items:flex-end;justify-content:center;gap:.6rem;margin:.7rem 0}
 .lcd svg{width:68%;fill:#252d22}
-.lcd b{font-weight:500;font-size:1.5rem;line-height:1}
-.leds{display:flex;gap:1.5rem;margin-top:.9rem;padding-bottom:.4rem;font-size:.9rem;color:var(--slate)}
+.lcd b{font-weight:500;font-size:1.2rem;line-height:1}
+.leds{display:flex;gap:1.25rem;margin-top:.6rem;padding-bottom:.35rem;font-size:.9rem;color:var(--slate)}
 .leds span::before{content:"";display:inline-block;width:.6rem;height:.6rem;margin-right:.45rem;border-radius:50%;background:#c3cacc}
 .leds .on{color:#b3261e;font-weight:600}
 .leds .on::before{background:#d92d20}
 
-section p{margin-top:1rem}
-dl{border-top:2px solid var(--ink)}
-dl>div{padding:1.1rem 0;border-bottom:1px solid var(--line)}
-dt{font-weight:800;font-size:1.25rem;line-height:1.3}
-dd{margin:.35rem 0 0;max-width:38rem}
-.fault .wrap,.work .wrap{display:grid;gap:2rem}
-.work{background:#eef1f1}
+main>.members{padding:3.5rem 0 1.75rem;background:var(--ink);color:#fff}
+.members ul{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.members b{display:block;font-size:1.25rem;line-height:1.25}
+.members span{font:500 1rem/1.5 var(--m);color:var(--sun)}
 
-.times ul{list-style:none;padding:0;margin-top:2rem;display:grid;gap:2rem}
-.times span{font-weight:600}
-.times b{display:block;font-weight:800;font-size:2.4rem;line-height:1.15;letter-spacing:-.03em}
-.times li p{margin-top:.4rem}
+.fault .wrap,.about .wrap,.questions .wrap,.ask .wrap,.towns .wrap{display:grid;gap:2.5rem}
+.pic img{width:100%;height:22rem;object-fit:cover}
+.fault ol{margin-top:2.5rem}
+.fault li{padding:1.5rem 0;border-top:2px solid var(--ink)}
+.fault li span{font:500 1rem/1.4 var(--m);color:var(--slate)}
+.fault h3{margin-top:.35rem}
+.fault li p{margin-top:.5rem}
 
-.area{background:var(--sun)}
-.area .wrap{display:grid;gap:2rem}
-.big{display:inline-block;margin-top:1rem;padding:.4rem 0;font-weight:800;font-size:clamp(2rem,6vw,3rem);line-height:1.1;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-.big:hover{text-decoration:underline}
-.members{list-style:none;padding:0}
-.members li{padding:.75rem 0;border-top:1px solid #20262b4d;font-weight:600}
-footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate)}
+main>.feature{padding:0;background:var(--sun)}
+.feature>img{width:100%;height:20rem;object-fit:cover}
+.panel{padding:2.5rem 0 3.5rem}
+.panel p{margin-top:1.25rem}
+.panel ul{margin:1.5rem 0 2rem;border-top:1px solid #20262b66}
+.panel li{padding:.7rem 0;border-bottom:1px solid #20262b66;font-weight:600}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.25rem;font-weight:600;border-radius:.4rem;text-decoration:none;white-space:nowrap}
-.btn:active{transform:translateY(1px)}
-.btn-signal{background:var(--ink);color:#fff}
-.btn-line{box-shadow:inset 0 0 0 2px var(--ink)}
+.jobs{display:grid;gap:3.5rem;margin-top:3rem}
+.jobs img{width:100%;height:17rem;object-fit:cover}
+.jobs h3{margin-top:1.5rem;font-size:2rem}
+.jobs p{margin-top:.6rem}
+.jobs ul{margin-top:1rem}
+.jobs li{padding:.55rem 0;border-top:1px solid var(--line);font-size:1.05rem}
 
-@media (min-width:768px){
-  section{padding:6rem 0}
-  header{padding:2rem 0 5rem}
-  header .wrap{grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center}
-  h1{margin-top:2.5rem}
-  .intro{font-size:1.2rem}
-  .ring{font-size:1.75rem;padding:.7rem 1.4rem}
-  .unit{justify-self:end;margin-top:2rem}
-  .fault .wrap,.work .wrap{grid-template-columns:1fr 1.5fr;gap:4rem}
-  .times ul{grid-template-columns:1fr 1fr;gap:4rem}
-  .times b{font-size:3.2rem}
-  .area .wrap{grid-template-columns:1.4fr 1fr;gap:4rem}
-  footer{padding-bottom:4rem}
+.times{background:var(--ink);color:#fff}
+.times ul{display:grid;gap:3.5rem;margin-top:3rem}
+.times h3{font-weight:600;font-size:1.25rem;letter-spacing:0}
+.times b{display:block;margin-top:.25rem;font-weight:800;font-size:clamp(2.7rem,6.6vw,6rem);line-height:1.05;letter-spacing:-.05em;color:var(--sun);white-space:nowrap}
+.week{height:2.5rem;margin:1.5rem 0 1.25rem;background:repeating-linear-gradient(90deg,#39434a 0 calc(100%/7 - 4px),transparent 0 calc(100%/7));position:relative}
+.week i{position:absolute;inset:0 auto 0 0;background:var(--sun)}
+.week::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/7 - 4px),var(--ink) 0 calc(100%/7))}
+
+.about p{margin-top:1.25rem;font-size:1.2rem}
+.score{display:block;align-self:start;padding:2rem;background:#eef1f1;text-decoration:none}
+.score b{display:block;font-size:clamp(6rem,14vw,11rem);line-height:.9;letter-spacing:-.06em}
+.score span{display:block;margin:1rem 0;font-size:1.2rem;line-height:1.4;max-width:20rem}
+.score u{font-weight:700;text-underline-offset:5px}
+.score:hover{background:#e2e7e7}
+
+.questions{background:#eef1f1}
+.questions .btn{margin-top:1.75rem}
+.faqs{border-top:2px solid var(--ink)}
+
+.ask{background:var(--sun)}
+.big{display:inline-block;margin-top:1.5rem;font-weight:800;font-size:clamp(2.3rem,6vw,4.25rem);line-height:1.2;letter-spacing:-.04em;text-decoration:none;white-space:nowrap}
+.big:hover{text-decoration:underline;text-decoration-thickness:4px}
+address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
+.quote{padding:1.5rem;background:#fff;border-radius:.6rem}
+
+.towns ul{display:flex;flex-wrap:wrap;gap:.25rem 2rem;margin-top:1.75rem;font-weight:800;font-size:clamp(1.6rem,3vw,2.25rem);letter-spacing:-.03em}
+.towns img{width:100%;height:18rem;object-fit:cover}
+
+footer{padding:4rem 0 10rem;background:var(--ink);color:#fff}
+footer .wrap{display:grid;gap:2.25rem}
+footer p,footer a{font-size:1.05rem}
+footer .logo{font-size:2rem;margin-bottom:.5rem}
+footer nav,footer div div{display:grid;gap:.2rem;align-content:start}
+footer a{padding:.3rem 0;text-underline-offset:4px;text-decoration-color:#fff6;width:fit-content}
+footer a:hover{color:var(--sun)}
+footer .small{max-width:none;padding-top:1.75rem;border-top:1px solid #fff3;font-size:.95rem;color:#c5ccd0}
+footer :focus-visible,.times :focus-visible{outline-color:var(--sun)}
+
+@media (min-width:900px){
+  main>section{padding:8rem 0}
+  .topline span+span{display:inline}
+  .bar .wrap{min-height:5.25rem}
+  .logo{font-size:1.7rem}
+  main>.hero{grid-template-columns:minmax(0,1fr) 54vw;gap:0;padding:0;min-height:min(46rem,calc(100vh - 7.5rem))}
+  .say{align-self:center;padding:3rem 0 4rem var(--gut);position:relative;z-index:1}
+  h1{margin-right:-4rem}
+  .say p{font-size:1.4rem}
+  .scene{margin-left:5rem}
+  .scene>img{position:absolute;inset:0;height:100%}
+  .unit{left:auto;right:var(--gut);bottom:-3rem;width:24rem;padding:1.25rem 1.25rem 1rem;border-radius:1.1rem}
+  .lcd{padding:1rem 1.1rem;font-size:1rem}
+  .lcd b{font-size:1.6rem}
+  main>.members{padding:2.75rem 0}
+  .members ul{grid-template-columns:repeat(4,auto);justify-content:start;gap:3.5rem}
+  .fault .wrap{grid-template-columns:5fr 6fr;gap:6rem}
+  .pic img{height:100%;min-height:44rem;position:relative}
+  main>.feature{position:relative;background:none;padding:0}
+  .feature>img{height:46rem}
+  .feature .wrap{position:absolute;inset:0;display:flex;align-items:flex-end}
+  .panel{width:36rem;padding:3.5rem;background:var(--sun);margin-bottom:-4rem}
+  main>.work{padding-top:13rem}
+  .jobs{grid-template-columns:repeat(12,1fr);gap:6rem 2.5rem;margin-top:4rem}
+  .jobs article{grid-column:span 7}
+  .jobs article:nth-child(4n+2),.jobs article:nth-child(4n+3){grid-column:span 5}
+  .jobs img{height:27rem}
+  .times ul{grid-template-columns:1fr 1fr;gap:5rem;margin-top:4rem}
+  .about .wrap{grid-template-columns:7fr 5fr;gap:6rem}
+  .score{padding:3rem}
+  .questions .wrap{grid-template-columns:5fr 7fr;gap:6rem}
+  .ask .wrap{grid-template-columns:1fr 1fr;gap:5rem}
+  .quote{padding:2.5rem}
+  .towns .wrap{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .towns img{height:30rem}
+  footer{padding:6rem 0 5rem}
+  footer .wrap{grid-template-columns:2fr 1fr 1.5fr}
+  footer .small{grid-column:1/-1}
 }
 </style>
 <!-- og:start -->
@@ -96,52 +175,108 @@ footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate)}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta name="theme-color" content="#ffd554">
+<meta name="theme-color" content="#20262b">
 <!-- og:end -->
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to main content</a>
-<header><div class="wrap">
+<div class="topline"><div class="wrap"><span>Phone&#x27;s on 8.30am to 5pm</span><span>Family-run electricians, 368 Bury New Road, Whitefield</span></div></div>
+<header class="bar"><div class="wrap"><a class="logo" href="#top">Connect Electric</a><nav class="links" aria-label="Main"><a href="#faults">Solar repairs</a><a href="#work">What we do</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav><a class="btn btn-signal bar-call" href="tel:01617666848">0161 766 6848</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#faults">Solar repairs</a><a href="#work">What we do</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav></details></div></header>
+<main id="main">
+<section class="hero">
   <div class="say">
-    <p class="firm">Connect Electric, Whitefield</p>
     <h1>Sunny out, but your solar says zero?</h1>
-    <p class="intro">We repair solar panels and inverters across Bury and Manchester. Ring us and tell us what the screen says.</p>
-    <a class="ring" href="tel:01617666848">0161 766 6848</a>
+    <p>We repair solar panels and inverters across Bury and Manchester. Ring us and tell us what the screen says.</p>
+    <div class="go"><a class="ring" href="tel:01617666848">Call 0161 766 6848</a><a class="btn btn-line" href="#quote">Get a quote</a></div>
     <a class="rating" href="https://trustedtraders.which.co.uk/businesses/connect-electric-bury-ltd/" rel="nofollow">Rated 5.0 from 56 reviews on Which?</a>
   </div>
-  <div class="unit" role="img" aria-label="A solar inverter with its screen reading 0.0 kilowatts">
-    <div class="lcd"><p><span>Output now</span><span>12:40</span></p><div><svg viewBox="0 0 112 70" aria-hidden="true"><path d="M6 2h28l-5 6H11zM3 5l6 6v18l-4 4-2-2zM37 5l-6 6v18l4 4 2-2zM3 39l2-2 4 4v18l-6 6zM37 39l-2-2-4 4v18l6 6zM6 68h28l-5-6H11z"/><path d="M46 60h8v8h-8z"/><path transform="translate(60)" d="M6 2h28l-5 6H11zM3 5l6 6v18l-4 4-2-2zM37 5l-6 6v18l4 4 2-2zM3 39l2-2 4 4v18l-6 6zM37 39l-2-2-4 4v18l6 6zM6 68h28l-5-6H11z"/></svg><b>kW</b></div><p><span>Today</span><span>0.0 kWh</span></p></div>
-    <p class="leds"><span>Grid</span><span class="on">Fault</span></p>
+  <div class="scene"><img src="img/u-Ja8t8nJN2I4-1600.webp" srcset="img/u-Ja8t8nJN2I4-800.webp 800w, img/u-Ja8t8nJN2I4-1600.webp 1600w" sizes="(min-width:900px) 58vw, 100vw" width="1600" height="901" alt="A house with solar panels on its roof under a blue sky" fetchpriority="high">
+    <div class="unit" role="img" aria-label="A solar inverter with its screen reading 0.0 kilowatts">
+      <div class="lcd"><p><span>Output now</span><span>12:40</span></p><div><svg viewBox="0 0 112 70" aria-hidden="true"><path d="M6 2h28l-5 6H11zM3 5l6 6v18l-4 4-2-2zM37 5l-6 6v18l4 4 2-2zM3 39l2-2 4 4v18l-6 6zM37 39l-2-2-4 4v18l6 6zM6 68h28l-5-6H11z"/><path d="M46 60h8v8h-8z"/><path transform="translate(60)" d="M6 2h28l-5 6H11zM3 5l6 6v18l-4 4-2-2zM37 5l-6 6v18l4 4 2-2zM3 39l2-2 4 4v18l-6 6zM37 39l-2-2-4 4v18l6 6zM6 68h28l-5-6H11z"/></svg><b>kW</b></div><p><span>Today</span><span>0.0 kWh</span></p></div>
+      <p class="leds"><span>Grid</span><span class="on">Fault</span></p>
+    </div>
   </div>
-</div></header>
-<main id="main">
-<section class="fault"><div class="wrap">
-  <div><h2>What it usually is</h2><p>Zero after dark is normal. Zero at lunchtime on a bright day needs a look.</p></div>
-  <dl><div><dt>The inverter</dt><dd>The most common one. It&#x27;s the box on the wall that turns what your panels make into power you can use, and it wears out before they do.</dd></div><div><dt>Birds and dirt</dt><dd>Birds nest under the panels and muck builds up on top. Bird mesh keeps them out.</dd></div><div><dt>An electrical fault</dt><dd>We&#x27;re electricians, so we can trace the wiring as well as the panels.</dd></div></dl>
+</section>
+<section class="members" aria-label="Memberships"><ul class="wrap"><li><b>Which? Trusted Trader</b><span>since 2014</span></li><li><b>NAPIT member</b><span>No. 14690</span></li><li><b>MCS certified</b><span>NAP 14690</span></li><li><b>TrustMark</b><span>registered</span></li></ul></section>
+
+<section class="fault" id="faults"><div class="wrap">
+  <div class="pic"><img src="img/u-hrIpsXkrAO0-1600.webp" srcset="img/u-hrIpsXkrAO0-800.webp 800w, img/u-hrIpsXkrAO0-1600.webp 1600w" sizes="(min-width:900px) 45vw, 100vw" width="1600" height="1067" alt="Gloved hands running a cable across a tiled roof" loading="lazy"></div>
+  <div>
+    <h2>What it usually is</h2>
+    <p class="lead">Zero after dark is normal. Zero at lunchtime on a bright day needs a look.</p>
+    <ol><li><span>Most common</span><h3>The inverter</h3><p>It&#x27;s the box on the wall that turns what your panels make into power you can use. They usually last 5 to 7 years, so it often goes long before the panels do.</p></li><li><span>Next most common</span><h3>Birds and dirt</h3><p>Birds nest underneath and muck builds up on top. Bird mesh round the edge keeps them out.</p></li><li><span>And sometimes</span><h3>An electrical fault</h3><p>We&#x27;re electricians by trade, so we can trace the wiring as well as the panels.</p></li></ol>
+  </div>
 </div></section>
-<section class="work"><div class="wrap">
-  <h2>We’re electricians first</h2>
-  <dl><div><dt>New solar and batteries</dt><dd>Panels designed and fitted for homes and businesses. Add a battery and you can use your own power in the evening.</dd></div><div><dt>Rewires</dt><dd>Full house rewires, with skimming and finishing included in the quote if you want it.</dd></div><div><dt>Testing</dt><dd>Electrical inspection reports (EICRs) for homeowners, landlords and businesses.</dd></div><div><dt>Car chargers</dt><dd>Charging points for home and work, with or without a fixed cable.</dd></div><div><dt>CCTV</dt><dd>New camera systems, and old ones brought up to date. Homes, shops, pubs and bigger sites.</dd></div></dl>
+
+<section class="feature">
+  <img src="img/u-8GS8bmor8_A-1600.webp" srcset="img/u-8GS8bmor8_A-800.webp 800w, img/u-8GS8bmor8_A-1600.webp 1600w" sizes="100vw" width="1600" height="901" alt="Solar panels covering the roof of a brick building" loading="lazy">
+  <div class="wrap"><div class="panel"><h2>Thinking about new panels?</h2><p>We design and fit solar for homes and businesses, from two-bed townhouses to industrial warehouses.</p><ul><li>Add a battery and use your own power in the evening</li><li>We&#x27;ll recommend the right setup for your place</li><li>Repairs and maintenance on systems you already have</li></ul>
+  <a class="btn btn-signal" href="#quote">Ask about solar</a></div></div>
+</section>
+
+<section class="work" id="work"><div class="wrap">
+  <h2>We&#x27;re electricians first</h2>
+  <p class="lead">Solar is a big part of what we do, but it&#x27;s not all of it.</p>
+  <div class="jobs">
+    <article><img src="img/u-_2AlIm-F6pw-1600.webp" srcset="img/u-_2AlIm-F6pw-800.webp 800w, img/u-_2AlIm-F6pw-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1068" alt="An electrician working on a wall socket" loading="lazy">
+      <h3>Full house rewires</h3><p>If your wiring went in more than 20 years ago, it&#x27;s worth having it looked at.</p><ul><li>Skimming and finishing in the same quote, if you want it</li><li>Extra sockets and lighting while we&#x27;re at it</li></ul></article>
+    <article><img src="img/u-PkHf7BUWbtk-1600.webp" srcset="img/u-PkHf7BUWbtk-800.webp 800w, img/u-PkHf7BUWbtk-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1200" alt="Testing the wiring inside a distribution board" loading="lazy">
+      <h3>Testing and reports</h3><p>Electrical condition reports (EICRs) for homeowners, landlords and businesses.</p><ul><li>All the fixed wiring and the fuse board</li><li>Done with people living or working there, or empty</li></ul></article>
+    <article><img src="img/u-YawPVmsnCbw-1600.webp" srcset="img/u-YawPVmsnCbw-800.webp 800w, img/u-YawPVmsnCbw-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="Plugging a cable into a car charger on a brick wall" loading="lazy">
+      <h3>Car chargers</h3><p>A charging point at home or at work.</p><ul><li>With a fixed cable or without</li><li>Type 2 as standard, others if you ask</li></ul></article>
+    <article><img src="img/u-jJYLXHPgwWs-1600.webp" srcset="img/u-jJYLXHPgwWs-800.webp 800w, img/u-jJYLXHPgwWs-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1067" alt="Two security cameras on an outside wall" loading="lazy">
+      <h3>CCTV</h3><p>New camera systems, and old ones brought up to date. Homes, pubs, shops and bigger sites.</p><ul><li>See the cameras live on your phone</li><li>Night-time recording and 4K if you need it</li></ul></article></div>
 </div></section>
+
 <section class="times"><div class="wrap">
   <h2>How long will you be here?</h2>
-  <ul><li><span>Fitting a car charger</span><b>2 to 3 hours</b><p>Usually. Then you can plug in at home.</p></li><li><span>Rewiring a house</span><b>About a week</b><p>It&#x27;s loud and messy, and we won&#x27;t pretend it isn&#x27;t. If you&#x27;re living there we go room by room.</p></li></ul>
+  <ul><li><h3>Fitting a car charger</h3><b>2 to 3 hours</b><div class="week" aria-hidden="true"><i style="width:5.4%"></i></div><p>Usually. Then you can plug in at home.</p></li><li><h3>Rewiring a house</h3><b>About a week</b><div class="week" aria-hidden="true"><i style="width:100.0%"></i></div><p>It&#x27;s loud and messy, and we won&#x27;t pretend it isn&#x27;t. If you&#x27;re living there, we go room by room.</p></li></ul>
 </div></section>
-<section class="area" id="area"><div class="wrap">
-  <div><h2>Where to find us</h2>
-  <p>368 Bury New Road, Whitefield, M45 7SY. We work across Bury, Manchester and a bit beyond.</p><p>The phone&#x27;s on from 8.30am to 5pm.</p>
-  <a class="big" href="tel:01617666848">0161 766 6848</a></div>
-  <ul class="members"><li>Which? Trusted Trader since 2014</li><li>NAPIT member 14690</li><li>MCS certified for solar</li><li>TrustMark registered</li></ul>
+
+<section class="about" id="about"><div class="wrap">
+  <div><h2>A family firm on Bury New Road</h2><p>Connect Electric started over a decade ago in Whitefield, doing small jobs like fault finding and testing. Rewires, installations and bigger commercial work came later.</p><p>We take our time and do a proper job. If you&#x27;ve got an electrical question, ring us. Advice is free.</p></div>
+  <a class="score" href="https://trustedtraders.which.co.uk/businesses/connect-electric-bury-ltd/" rel="nofollow"><b>5.0</b><span>out of 5, from 56 customer reviews on Which? Trusted Traders</span><u>Read them on Which?</u></a>
+</div></section>
+
+<section class="questions" id="questions"><div class="wrap">
+  <div><h2>Things people ask us</h2><p class="lead">Advice is free, so ring if yours isn&#x27;t here.</p><a class="btn btn-line" href="tel:01617666848">Call 0161 766 6848</a></div>
+  <div class="faqs"><details open><summary>My solar shows zero. Is it broken?</summary><p>Not if it&#x27;s dark out. If it&#x27;s a bright day and the screen still says zero, something needs looking at, and the inverter is the first thing we&#x27;d check.</p></details><details><summary>How long does an inverter last?</summary><p>Usually 5 to 7 years. They wear out, a bit like a boiler part would, and can be replaced without changing the panels.</p></details><details><summary>Is a battery worth adding?</summary><p>Your panels make most of their power in the middle of the day, when a lot of people are out. A battery keeps what you don&#x27;t use for later.</p></details><details><summary>Can we stay in the house during a rewire?</summary><p>Yes. We work room to room so you can move things around. It&#x27;s quicker and easier if the house is empty, though.</p></details><details><summary>How often does a business need an EICR?</summary><p>For many it&#x27;s at least every 5 years. Industrial sites often need one every 3 years, or sooner.</p></details><details><summary>How fast will a home charger fill my car?</summary><p>A 7kW charger takes about 8 hours for something like a Tesla Model 3, so plug in at night and it&#x27;s ready in the morning.</p></details></div>
+</div></section>
+
+<section class="ask" id="quote"><div class="wrap">
+  <div><h2>Tell us what the screen says</h2><p class="lead">Or what&#x27;s tripping, buzzing or needs fitting. We&#x27;ll come round and give you a quote.</p>
+    <a class="big" href="tel:01617666848">0161 766 6848</a>
+    <address>368 Bury New Road, Whitefield, Manchester, M45 7SY</address><p>The phone&#x27;s on from 8.30am to 5pm.</p></div>
+  <form class="quote" data-to="info@connectelectric.co.uk" action="mailto:info@connectelectric.co.uk" method="post" enctype="text/plain">
+  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
+  <label>Postcode<input name="Postcode" autocomplete="postal-code"></label>
+  <label>What do you need?<select name="Job"><option>Solar repair</option><option>New solar or battery</option><option>Rewire</option><option>Testing or EICR</option><option>Car charger</option><option>CCTV</option><option>Something else</option></select></label>
+  <label class="wide">What&#x27;s going on?<textarea name="Message" rows="4"></textarea></label>
+  <button class="btn btn-signal wide" type="submit">Write my email</button>
+  <p class="wide">This opens your email app with everything filled in. You press send.</p>
+</form>
+</div></section>
+
+<section class="towns"><div class="wrap">
+  <div><h2>Where we work</h2><p class="lead">We&#x27;re based in Whitefield and work across Bury, Manchester and a little beyond. Not sure if you&#x27;re too far out? Ring and ask.</p><ul><li>Whitefield</li><li>Prestwich</li><li>Radcliffe</li><li>Bury</li><li>Manchester</li></ul></div>
+  <img src="img/u-bBdA8WKhPBY-1600.webp" srcset="img/u-bBdA8WKhPBY-800.webp 800w, img/u-bBdA8WKhPBY-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1071" alt="A street of red-brick terraced houses" loading="lazy">
 </div></section>
 </main>
-<footer><div class="wrap">Connect Electric (Bury) Limited · 0161 766 6848<br>Preview made by Sam Site Pitch. Not the official website of Connect Electric (Bury) Limited.</div></footer>
-<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01617666848">Call us</a><a class="btn btn-line" href="mailto:info@connectelectric.co.uk">Email</a></nav>
+<footer><div class="wrap">
+  <div><p class="logo">Connect Electric</p><p>368 Bury New Road, Whitefield, Manchester, M45 7SY</p></div>
+  <nav aria-label="Footer"><a href="#faults">Solar repairs</a><a href="#work">What we do</a><a href="#about">About</a><a href="#questions">Questions</a><a href="#quote">Get a quote</a></nav>
+  <div><a href="tel:01617666848">0161 766 6848</a><a href="mailto:info@connectelectric.co.uk">info@connectelectric.co.uk</a><p>The phone&#x27;s on from 8.30am to 5pm.</p></div>
+  <p class="small">Connect Electric (Bury) Limited, company 07071086.<br>Preview made by Sam Site Pitch. Not the official website of Connect Electric (Bury) Limited. Photos are stock pictures for this preview. Your own jobs would go here.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick contact"><a class="btn btn-signal" href="tel:01617666848">Call us</a><a class="btn btn-line" href="#quote">Get a quote</a></nav>
 <button class="badge" type="button" aria-controls="pv" aria-expanded="false">Preview by Sam Site Pitch</button>
 <div class="card" id="pv" role="dialog" aria-label="About this preview" hidden>
   <p>This is a preview Sam made for Connect Electric. Like it? Get in touch.</p>
   <div class="row"><a href="mailto:Sam@samsitepitch.co.uk?subject=Website%20for%20Connect%20Electric">Email Sam</a><button type="button">Close</button></div>
 </div>
 <script src="../../assets/badge.js" defer></script>
+<script src="../../assets/site.js" defer></script>
 <!-- views:start -->
 <script>document.querySelectorAll('a[href^="tel:"],a[href^="sms:"]').forEach(a=>{const k=a.protocol=='tel:'?'call':'text';a.dataset.goatcounterClick=k+location.pathname;a.dataset.goatcounterTitle=k+' button tapped'})</script>
 <script data-goatcounter="https://samsitepitch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

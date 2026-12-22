@@ -1,0 +1,8 @@
+// Quote form: open the visitor's email app with the message written. Menu: close after a choice.
+document.querySelectorAll('form.quote').forEach(form => form.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const d = new FormData(form);
+  const body = [...d].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n');
+  location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(d.get('Job') + ', ' + (d.get('Postcode') || d.get('Name')))}&body=${encodeURIComponent(body)}`;
+}));
+document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => a.closest('details').open = false));
