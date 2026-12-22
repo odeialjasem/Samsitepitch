@@ -1,79 +1,47 @@
 /* Concept: stand at your own front door and try it in another colour. The page's accent is whatever you pick.
-   Colours: cloud #e4e9ed, white frame, ink #1d2328, slate #55606a, door blue #28527e / green #24533f / red #8c2126 / grey #454c52 / black #1c1d20
-   Type: Gabarito 700 display, Albert Sans body. Scale 1.333 from 17px. Spacing on 8px.
-   Memorable element: the door. Everything else is quiet type. */
-:root{--door:#28527e;--brand:var(--door);--focus:#1d2328;--line:#cfd6db;--cloud:#e4e9ed;--ink:#1d2328;--slate:#55606a;--d:Gabarito,sans-serif}
-:root:has(#d-green:checked){--door:#24533f}
-:root:has(#d-red:checked){--door:#8c2126}
-:root:has(#d-grey:checked){--door:#454c52}
-:root:has(#d-black:checked){--door:#1c1d20}
-body{font:400 1.0625rem/1.6 "Albert Sans",sans-serif;color:var(--ink);background:#fff}
-h1,h2{font-family:var(--d);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(1.9rem,4vw,2.6rem)}
-.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-section{padding:4rem 0}
-p{max-width:36rem;text-wrap:pretty}
-
-header{background:linear-gradient(var(--cloud) calc(100% - 1.6rem),#c3cacf 0);padding-top:1.25rem}
-header .wrap{display:grid;grid-template-columns:7.5rem 1fr;column-gap:1.25rem}
-.say{grid-column:1/-1}
-.firm{font-weight:600;font-size:1.1rem}
-h1{margin-top:1rem;font-size:clamp(2.3rem,7vw,4.4rem);max-width:12ch}
-.intro{margin-top:.75rem}
-.ring{display:inline-block;margin-top:1rem;padding:.7rem 1.1rem;background:var(--door);color:#fff;font:700 1.3rem/1.3 var(--d);text-decoration:none;border-radius:.6rem;white-space:nowrap;transition:background .25s}
-.ring:hover{filter:brightness(1.15)}
-.ring:active{transform:translateY(1px)}
-.rating{display:block;width:fit-content;margin-top:.25rem;padding:.6rem 0;font-weight:600;text-underline-offset:4px}
-
-fieldset{border:0;padding:0;margin-top:1.25rem;min-width:0}
-legend{font-weight:600;padding:0 0 .25rem}
-label{display:flex;align-items:center;gap:.7rem;min-height:2.75rem;cursor:pointer}
-label.blue{--c:#28527e}label.green{--c:#24533f}label.red{--c:#8c2126}label.grey{--c:#454c52}label.black{--c:#1c1d20}
-input{appearance:none;flex:none;width:2rem;height:2rem;margin:0;border-radius:.4rem;background:var(--c);cursor:pointer}
-input:checked{box-shadow:0 0 0 3px var(--cloud),0 0 0 6px var(--ink)}
-input:focus-visible{outline:3px solid var(--ink);outline-offset:7px}
-fieldset p{margin:.75rem 0 2.5rem;font-size:.9rem;line-height:1.4;color:var(--slate)}
-.door{align-self:end;margin-top:1.25rem}
-.door svg{display:block;width:100%;max-width:19rem;margin-left:auto;filter:drop-shadow(0 .3rem .5rem #1d232826)}
-.slab{fill:var(--door);transition:fill .25s}
-
-.story h2{color:var(--door);max-width:16ch}
-figure{margin-top:1.5rem}
-blockquote{font-size:1.3rem;line-height:1.5;max-width:44rem;text-wrap:pretty}
-figcaption{margin-top:.6rem;color:var(--slate)}
-
-.fits{background:var(--door);color:#fff;transition:background .25s}
-.fits dl{display:grid;gap:2rem;margin-top:2rem}
-.fits dt{font:700 1.45rem/1.2 var(--d)}
-.fits dd{margin:.4rem 0 0;max-width:32rem}
-.about p{margin-top:1rem}
-.area{background:var(--cloud)}
-.area p{margin-top:1rem}
-.big{display:inline-block;margin-top:1rem;padding:.4rem 0;font:700 clamp(2.2rem,7vw,3.6rem)/1.1 var(--d);color:var(--door);text-decoration:none;white-space:nowrap}
-.big:hover{text-decoration:underline}
-footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--slate)}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1.25rem;font-weight:600;border-radius:.6rem;text-decoration:none;white-space:nowrap}
-.btn:active{transform:translateY(1px)}
-.btn-signal{background:var(--door);color:#fff}
-.btn-line{box-shadow:inset 0 0 0 2px var(--ink)}
-
-@media (min-width:768px){
-  section{padding:6rem 0}
-  header{padding-top:2rem}
-  header .wrap{grid-template-columns:minmax(0,1fr) 7rem minmax(12rem,34%);column-gap:clamp(1.25rem,3vw,2.5rem)}
-  .say{grid-column:1;padding-bottom:5rem}
-  h1{margin-top:2.5rem}
-  .intro{font-size:1.2rem}
-  .ring{font-size:clamp(1.3rem,2.2vw,1.6rem)}
-  fieldset{align-self:end}
-  fieldset p{margin-bottom:3.5rem}
-  .door{margin-top:1rem}
-  .door svg{max-width:none}
-  .story .wrap,.about .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem}
-  .about .wrap{grid-template-columns:1fr 1fr}
-  .story figure,.about figure{margin-top:0}
-  .story blockquote{font-size:1.6rem;line-height:1.4}
-  .fits dl{grid-template-columns:1fr 1fr;gap:2.5rem 4rem}
-  footer{padding-bottom:4rem}
+   Colours: stone #ece8e3, white, ink #1d2328, door red #8c1e24 / blue #264a78 / green #224e3c / grey #424950 / black #1e1f22
+   Type: Gabarito 700 display, Albert Sans body. Memorable element: the real door that changes colour. */
+:root{--door:#8c1e24;--brand:var(--door);--focus:#1d2328;--ink:#1d2328;--dark:#1d2328;--line:#1d232830;--stone:#ece8e3;--r:.75rem;--d:Gabarito,sans-serif;--track:-.03em}
+:root:has(#d-blue:checked){--door:#264a78}
+:root:has(#d-green:checked){--door:#224e3c}
+:root:has(#d-grey:checked){--door:#424950}
+:root:has(#d-black:checked){--door:#1e1f22}
+body{font:400 1.125rem/1.6 "Albert Sans",sans-serif;color:var(--ink);background:#fff}
+.topline{background:var(--door);transition:background .3s}
+.bar{background:var(--stone)}
+main>.hero{padding:1.5rem 0 0;background:var(--stone);display:grid;gap:1.5rem}
+.say{padding:0 var(--gut)}
+h1{font-size:clamp(2.9rem,6.6vw,6.2rem);line-height:.95}
+.ring,.btn-signal{transition:background .3s}
+.door{position:relative;height:30rem}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:0;transition:opacity .35s}
+:root:has(#d-red:checked) .door .red,:root:has(#d-blue:checked) .door .blue,:root:has(#d-green:checked) .door .green,:root:has(#d-grey:checked) .door .grey,:root:has(#d-black:checked) .door .black{opacity:1}
+fieldset{border:0;min-width:0;padding:1.25rem 1.25rem 1.75rem;margin:0}
+legend{font:700 1.5rem/1.2 var(--d);float:left;width:100%}
+fieldset div{clear:both;display:flex;flex-wrap:wrap;gap:.6rem;padding-top:.9rem}
+fieldset label{display:grid;justify-items:center;gap:.35rem;width:3.7rem;cursor:pointer;font-weight:600;font-size:1rem}
+label.red{--c:#8c1e24}label.blue{--c:#264a78}label.green{--c:#224e3c}label.grey{--c:#424950}label.black{--c:#1e1f22}
+fieldset input{appearance:none;width:3.25rem;height:3.25rem;margin:.3rem;border-radius:.6rem;background:var(--c);cursor:pointer}
+fieldset input:checked{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink)}
+fieldset input:focus-visible{outline:3px solid var(--ink);outline-offset:8px}
+fieldset p{margin-top:.75rem;font-size:1rem;color:#4b545b}
+main>.members{border-bottom:1px solid var(--line)}
+.reviews{background:var(--door);color:#fff;transition:background .3s}
+.explain{background:var(--stone)}
+.ask{background:var(--stone)}
+.ask .big{color:var(--door)}
+.questions{border-top:1px solid var(--line)}
+@media (min-width:900px){
+  main>.hero{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:0 3rem;padding:0;grid-template-rows:1fr auto}
+  .say{padding:4rem 0 2rem var(--gut);align-self:center}
+  .door{grid-row:1/3;grid-column:2;height:min(54rem,calc(100vh - 7.5rem));min-height:40rem}
+  .door img{object-position:50% 20%}
+  fieldset{padding:0 0 3rem var(--gut)}
+  fieldset div{gap:1rem}
+  .jobs{gap:7rem}
+  .jobs article{display:grid;grid-template-columns:7fr 5fr;gap:5rem;align-items:center}
+  .jobs article:nth-child(even){grid-template-columns:5fr 7fr}
+  .jobs article:nth-child(even) img{order:2}
+  .jobs img{height:32rem}
+  .jobs h3{margin:0;font-size:2.75rem;line-height:1.05}
 }

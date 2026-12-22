@@ -19,47 +19,67 @@
     "Wirral"
   ],
   "area_note": "Based in Deeside, working across Chester, Cheshire, North Wales and the Wirral. Not sure if you're too far out? Ring and ask.",
-  "headline": "Which bit of your roof needs looking at?",
-  "intro": "Tap it below, or ring free for a quote. We cover Chester, North Wales and the Wirral.",
+  "headline": "Which bit of your roof is leaking?",
+  "intro": "Tap it on the photo, or ring us free. We cover Chester, North Wales and the Wirral.",
   "services": [
     [
       "Slates and tiles",
-      "Slipped tiles, storm damage, full re-roofs. If the weather's bad we'll make the loose parts safe first, then come back to finish the job."
+      "A few slipped tiles after a windy night, or a full re-roof. If the weather's still bad, we'll make the loose parts safe first and come back to finish.",
+      "tiles",
+      [
+        "Help choosing the right tile for your house",
+        "Flat roofs changed to pitched ones, from design to finish",
+        "Moss cleaned off and ridge tiles repointed"
+      ]
     ],
     [
       "Flat roofs",
-      "Rubber (EPDM) and fibreglass (GRP) roofs for garages and extensions. We can often repair one section, so you don't pay for a whole new roof."
-    ],
-    [
-      "Velux windows",
-      "Certified Velux installers. We fit new ones, and sort out leaks, draughts and condensation on the ones you've got."
+      "Rubber (EPDM) and fibreglass (GRP) for garages, dormers, porches and extensions.",
+      "flat",
+      [
+        "We can often repair one section, not the whole roof"
+      ]
     ],
     [
       "Chimneys and lead",
-      "Repointing, new lead flashing, pots and cowls. We can steady a loose stack or take it down."
+      "Repointing, new lead flashing, pots and cowls. We can steady a loose stack or take it down.",
+      "chimney",
+      [
+        "Loose pots are a danger to people below, so don't leave them"
+      ]
+    ],
+    [
+      "Velux windows",
+      "We fit new ones, and sort out leaks, draughts and condensation on the ones you've got.",
+      "window",
+      [
+        "The tiles and flashing around it are made watertight too"
+      ]
     ],
     [
       "Gutters and fascias",
-      "Gutters cleared, repaired or replaced, and matched to the house. Fascias and soffits in wood or uPVC."
+      "Cleared, repaired or replaced, and matched to your house and next door's.",
+      "gutter",
+      [
+        "Fascias and soffits in wood or uPVC"
+      ]
     ],
     [
-      "Solar panels",
-      "Dirt and bird droppings cleaned off your panels."
+      "Solar panel cleaning",
+      "Dirt and bird droppings cleaned off, so your panels catch more sun.",
+      "solar",
+      [
+        "No need to get a ladder out yourself"
+      ]
     ]
   ],
   "spots": [
     "tiles",
     "flat",
-    "window",
     "chimney",
+    "window",
     "gutter",
     "solar"
-  ],
-  "promises": [
-    "Quotes are free, with no obligation.",
-    "We won't quote for work your roof doesn't need.",
-    "Insurance-backed guarantees when you ask for one.",
-    "Members of the Confederation of Roofing Contractors and Trading Standards' Buy with Confidence scheme."
   ],
   "hours": [
     [
@@ -86,12 +106,16 @@
     "url": "https://trustedtraders.which.co.uk/businesses/thomas-roofing-limited/",
     "quotes": [
       [
-        "He took care to find good condition recovered slates so the patch is not noticeable.",
-        "Chimney taken down and the roof patched. Review on Thomas Roofing's own website."
+        "He took care to find good condition recovered slates so the patch is not noticeable. I was so impressed I asked him to repair my elderly mother's roof.",
+        "Chester R, who had a chimney taken down. From Thomas Roofing's website."
       ],
       [
         "The guys were really pleasant and efficient despite the extreme heat (and also the unexpected rain) on the two days they were here, and kept us informed of progress.",
-        "Flat garage roof replaced with rubber. Review on Thomas Roofing's own website."
+        "Julie H, flat garage roof. From Thomas Roofing's website."
+      ],
+      [
+        "Any problem they come back straight away and sort it. They turn up when they say they will and do a good job. Will use again.",
+        "Tina H. From Thomas Roofing's website."
       ]
     ]
   },
@@ -131,7 +155,182 @@
     {
       "text": "Private limited company 08700125, active",
       "source": "https://find-and-update.company-information.service.gov.uk/company/08700125"
+    },
+    {
+      "text": "Established over 25 years; Claire House Children's Hospice supporters; White Bear FC sponsors 2026/27; reviews by Alyson P",
+      "source": "https://www.thomasroofing.org.uk/"
+    },
+    {
+      "text": "Reviews by Tina H; flat to pitched conversions from design to completion; tile advice; patch repairs on rubber roofs",
+      "source": "https://www.thomasroofing.org.uk/pitch-and-flat-roofing"
+    },
+    {
+      "text": "Full review by Chester R; unstable pots and cowls are a danger to the public",
+      "source": "https://www.thomasroofing.org.uk/chimney-and-leadwork"
+    },
+    {
+      "text": "Tiles and flashing replaced around new Velux windows to keep them watertight; assess leaks, draughts and condensation before advising",
+      "source": "https://www.thomasroofing.org.uk/velux-windows"
     }
   ],
-  "built_at": "2026-12-21T22:50:59"
+  "built_at": "2026-12-22T00:10:37",
+  "topline": [
+    "Free phone, free quotes",
+    "Roofers for Chester, North Wales and the Wirral"
+  ],
+  "address": "Clwyd Close, Deeside, CH5 3PZ",
+  "photos": {
+    "hero": {
+      "file": "u-W9_OfuYmF4E.jpg",
+      "alt": "Two brick houses with tiled roofs, chimneys and a dormer window"
+    },
+    "tiles": {
+      "file": "u-t7XtmgozucU.jpg",
+      "alt": "Grey slates on a pitched roof"
+    },
+    "flat": {
+      "file": "u-nTzln3Hf4Fw.jpg",
+      "alt": "A flat-roofed garage with a timber door"
+    },
+    "window": {
+      "file": "u-wEcXRsOd0HE.jpg",
+      "alt": "A bright loft room with a window in the roof"
+    },
+    "chimney": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots"
+    },
+    "gutter": {
+      "file": "u-kBc9SXXjezA.jpg",
+      "alt": "A gutter running along the edge of a tiled roof"
+    },
+    "solar": {
+      "file": "u-4Wl2YkDqHjU.jpg",
+      "alt": "Solar panels on a hipped roof"
+    },
+    "explain": {
+      "file": "u-sKiCvM6sPtU.jpg",
+      "alt": "Two roofers working on a slate roof"
+    },
+    "street": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs behind a stone wall"
+    }
+  },
+  "taps": [
+    [
+      "chimney",
+      "Chimney",
+      57,
+      37
+    ],
+    [
+      "tiles",
+      "Tiles",
+      21,
+      53
+    ],
+    [
+      "window",
+      "Window",
+      80,
+      83
+    ],
+    [
+      "gutter",
+      "Gutter",
+      38,
+      69
+    ]
+  ],
+  "members": [
+    [
+      "Trading Standards",
+      "Buy with Confidence"
+    ],
+    [
+      "Confederation of Roofing Contractors",
+      "Member"
+    ],
+    [
+      "Velux",
+      "Certified installers"
+    ],
+    [
+      "Which? Trusted Trader",
+      "Rated 5.0"
+    ]
+  ],
+  "work_title": "Whatever's up there, we'll sort it",
+  "work_text": "One slipped slate or the whole roof. We don't quote for work your roof doesn't need.",
+  "explain": {
+    "title": "Tiles on the lawn this morning?",
+    "text": "Here's what to do before the next lot of rain.",
+    "items": [
+      [
+        "Stay off the roof",
+        "Look from the ground, or from an upstairs window across the way. Keep people away from underneath anything loose."
+      ],
+      [
+        "Take a photo",
+        "A quick picture of the gap, and of any damp patch inside, tells us a lot before we set off."
+      ],
+      [
+        "Ring us",
+        "If it's rough out there, we'll make it safe first and come back to do the full repair."
+      ]
+    ]
+  },
+  "about": {
+    "title": "Over 25 years on other people's roofs",
+    "text": [
+      "We're based in Deeside and work across Chester, Cheshire, North Wales and the Wirral. We'll take on any size of job.",
+      "We also support Claire House Children's Hospice, and sponsor White Bear FC."
+    ],
+    "facts": [
+      "Free quotes, with no obligation",
+      "Insurance-backed guarantees if you ask for one",
+      "We only quote for what your roof needs",
+      "We tidy up before we go"
+    ]
+  },
+  "advice": "Not sure what's wrong? Describe it and we'll tell you what it sounds like.",
+  "faqs": [
+    [
+      "Is a quote free?",
+      "Yes, and there's no obligation. The call's free too."
+    ],
+    [
+      "Can you repair part of a flat roof?",
+      "Often, yes. We can patch one section so you don't pay for a whole new roof."
+    ],
+    [
+      "Do you guarantee the work?",
+      "We offer insurance-backed guarantees when you ask for one. Just mention it when we quote."
+    ],
+    [
+      "My Velux is dripping. Is it the window or the roof?",
+      "It could be condensation, a leak or a draught. We'll look at it first, then tell you whether it needs a repair or a new window."
+    ],
+    [
+      "Do you work in bad weather?",
+      "We'll come out and make loose parts safe. The full repair might wait for a drier day."
+    ],
+    [
+      "How far do you travel?",
+      "Chester, Cheshire, North Wales and all over the Wirral. A bit further out? Ring and ask."
+    ]
+  ],
+  "ask_title": "Tell us what you can see",
+  "ask_text": "Missing tiles, a drip in the loft, a gutter hanging off. We'll come and quote for free.",
+  "topics": [
+    "Slates or tiles",
+    "Flat roof",
+    "Chimney or lead",
+    "Velux window",
+    "Gutters or fascias",
+    "Solar panel cleaning",
+    "Something else"
+  ],
+  "form_hint": "What can you see?"
 }

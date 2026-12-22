@@ -1,102 +1,38 @@
-/* Concept: the page is a house. Sky, a slate roof you can tap, a gutter, then everything else on the rendered wall below.
-   Colours: sky #dbe5ec, slate #4c4a5b, ink #24232e, lead #7c848c, brick #8d4a38, render #fbfbf9
-   Type: Besley 700 display, Instrument Sans body. Scale 1.333 from 17px. Spacing on 8px.
-   Memorable element: the roof. The wall below stays plain. */
-:root{--brand:#8d4a38;--focus:#24232e;--line:#cdd3d8;--sky:#dbe5ec;--slate:#4c4a5b;--ink:#24232e;--lead:#59616a;--render:#fbfbf9;--d:Besley,serif}
-html{scroll-behavior:smooth}
-body{font:400 1.0625rem/1.6 "Instrument Sans",sans-serif;color:var(--ink);background:var(--render)}
-h1,h2{font-family:var(--d);font-weight:700;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(1.75rem,4vw,2.4rem)}
-.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
-section{padding:4rem 0}
-p{max-width:36rem;text-wrap:pretty}
-
-header{background:var(--sky)}
-.sky{padding:1.25rem 0 1.5rem}
-.firm{font-weight:600;font-size:1.1rem}
-h1{margin-top:1rem;font-size:clamp(2.1rem,6vw,4rem);max-width:15ch}
-.intro{margin-top:.75rem}
-.ring{display:inline-block;margin-top:1rem;padding:.65rem 1rem;background:var(--brand);color:#fff;font:700 1.3rem/1.2 var(--d);text-decoration:none;border-radius:.15rem;white-space:nowrap}
-.ring:hover{background:#733a2b}
-.ring:active{transform:translateY(1px)}
-.rating{display:inline-block;max-width:13rem;margin-top:.4rem;padding:.6rem 0;font-weight:600;line-height:1.35;text-underline-offset:4px}
-
-.roof{position:relative;height:19rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='156'%3E%3Cpath fill='%234c4a5b' d='M0 0h256v156H0z'/%3E%3Cpath fill='%23545264' d='M0 0h32v26h-32zM224 0h32v26h-32zM160 104h32v26h-32zM112 130h32v26h-32z'/%3E%3Cpath fill='%23464454' d='M64 0h32v26h-32zM208 26h32v26h-32zM0 52h32v26h-32zM160 52h32v26h-32zM208 78h32v26h-32zM192 104h32v26h-32z'/%3E%3Cpath fill='%23504a58' d='M160 0h32v26h-32zM16 26h32v26h-32zM80 26h32v26h-32zM128 52h32v26h-32zM224 52h32v26h-32zM80 78h32v26h-32zM144 78h32v26h-32zM176 78h32v26h-32zM96 104h32v26h-32zM16 130h32v26h-32zM80 130h32v26h-32zM144 130h32v26h-32z'/%3E%3Cpath stroke='%232f2d3b' stroke-width='2' d='M0 25h256M0 51h256M0 77h256M0 103h256M0 129h256M0 155h256'/%3E%3Cpath stroke='%233a3847' d='M0.5 0v26M32.5 0v26M64.5 0v26M96.5 0v26M128.5 0v26M160.5 0v26M192.5 0v26M224.5 0v26M16.5 26v26M48.5 26v26M80.5 26v26M112.5 26v26M144.5 26v26M176.5 26v26M208.5 26v26M240.5 26v26M0.5 52v26M32.5 52v26M64.5 52v26M96.5 52v26M128.5 52v26M160.5 52v26M192.5 52v26M224.5 52v26M16.5 78v26M48.5 78v26M80.5 78v26M112.5 78v26M144.5 78v26M176.5 78v26M208.5 78v26M240.5 78v26M0.5 104v26M32.5 104v26M64.5 104v26M96.5 104v26M128.5 104v26M160.5 104v26M192.5 104v26M224.5 104v26M16.5 130v26M48.5 130v26M80.5 130v26M112.5 130v26M144.5 130v26M176.5 130v26M208.5 130v26M240.5 130v26'/%3E%3C/svg%3E")}
-.roof::before{content:"";position:absolute;inset:-.7rem 0 auto;height:1.1rem;background:repeating-linear-gradient(90deg,#6b6878 0 3.8rem,#3a3847 3.8rem 4rem);border-radius:.3rem .3rem 0 0}
-.roof .wrap{position:relative;height:100%}
-.roof ul{list-style:none;padding:0}
-.roof li{position:absolute}
-.roof li a{display:flex;align-items:center;min-height:2.75rem;padding:0 .8rem;background:var(--render);color:var(--ink);font-weight:600;font-size:.95rem;text-decoration:none;white-space:nowrap;border-radius:.15rem;box-shadow:0 2px 0 #24232e80}
-.roof li a:hover{background:var(--sky)}
-.roof li a:active{transform:translateY(2px);box-shadow:none}
-.chimney{position:absolute;right:.5rem;bottom:calc(100% - 2.6rem);width:5.6rem}
-.velux,.panels,.dormer{position:absolute}
-.velux{left:1rem;top:1.6rem;width:4.6rem;height:5.6rem;border:.35rem solid #2f3440;background:linear-gradient(125deg,#b9d0de 0 38%,#d8e6ee 38% 52%,#a9c3d3 52%);box-shadow:0 0 0 .2rem #7c848c}
-.panels{right:.5rem;top:7.8rem;width:9.5rem;height:4.6rem;background:repeating-linear-gradient(90deg,#aeb6bf 0 2px,#0000 2px 3.150rem),repeating-linear-gradient(0deg,#33507055 0 1px,#0000 1px .75rem),#17263a;border:2px solid #aeb6bf}
-.dormer{display:none}
-.at-window{left:0;top:7.900rem}
-.at-chimney{right:0;top:3.2rem}
-.at-solar{right:0;top:12.900rem}
-.at-tiles{left:0;top:11.700rem}
-.at-flat{left:0;top:15.200rem}
-.at-gutter{right:0;bottom:-1.500rem;z-index:2}
-.gutter{position:relative;height:2.6rem;background:linear-gradient(#2b2d33 0 .15rem,#4a4e57 .15rem .7rem,#2b2d33 1rem 1.1rem,#fff 1.1rem 2.5rem,#c9ced2 2.5rem)}
-
-.wall{background:linear-gradient(#24232e2e,#24232e00 3.5rem);padding-top:4.5rem}
-.wall dl{display:grid;gap:2rem;margin-top:2rem}
-.wall dl>div{scroll-margin-top:2rem}
-.wall dt{font:700 1.33rem/1.25 var(--d)}
-.wall dd{margin:.5rem 0 0;max-width:34rem}
-.wall div:target dt{text-decoration:underline;text-decoration-thickness:.2em;text-underline-offset:.25em;text-decoration-color:var(--brand)}
-
-.promises{background:var(--slate);color:#fff}
-.promises ul{list-style:none;padding:0;margin-top:1.75rem}
-.promises li{padding:1rem 0;border-top:1px solid #ffffff40;font-size:1.15rem;line-height:1.45;max-width:46rem}
-
-.reviews figure{margin-top:2rem}
-blockquote{font-size:1.3rem;line-height:1.5;max-width:42rem;text-wrap:pretty}
-figcaption{margin-top:.5rem;color:var(--lead)}
-
-.area{background:var(--sky)}
-.area .wrap{display:grid;gap:2.5rem}
-.area p{margin-top:1rem}
-.big{display:inline-block;margin-top:1rem;padding:.4rem 0;font:700 clamp(2rem,6vw,3rem)/1.1 var(--d);text-decoration:none;white-space:nowrap}
-.big:hover{text-decoration:underline}
-table{border-collapse:collapse;width:100%;max-width:26rem}
-caption{text-align:left;font:700 1.33rem/1.25 var(--d);padding-bottom:.75rem}
-th,td{text-align:left;padding:.65rem 0;border-top:1px solid #24232e33;font-weight:400}
-th{font-weight:600}
-footer{padding:2rem 0 9rem;font-size:.9rem;color:var(--lead)}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:0 1rem;font-weight:600;border-radius:.15rem;text-decoration:none;white-space:nowrap}
-.btn:active{transform:translateY(1px)}
-.btn-signal{background:var(--brand);color:#fff}
-.btn-line{box-shadow:inset 0 0 0 2px var(--ink)}
-
-@media (min-width:768px){
-  section{padding:6rem 0}
-  .sky{padding:2rem 0 2.5rem}
-  h1{margin-top:2.5rem}
-  .intro{font-size:1.2rem;margin-top:1rem}
-  .ring{margin:1.5rem 1.5rem 0 0;padding:.7rem 1.4rem;font-size:1.75rem}
-  .rating{max-width:none}
-  .roof{height:21rem}
-  .chimney{right:7%;width:9.5rem;bottom:calc(100% - 4rem)}
-  .velux{left:4%;top:3.2rem;width:7rem;height:8.500rem}
-  .panels{left:auto;right:5%;top:9.2rem;width:16rem;height:7rem;background:repeating-linear-gradient(90deg,#aeb6bf 0 2px,#0000 2px 3.950rem),repeating-linear-gradient(0deg,#33507055 0 1px,#0000 1px .8rem),#17263a}
-  .dormer{display:block;left:34%;top:4.500rem;width:15rem;height:9.500rem;background:linear-gradient(#7c848c 0 .9rem,#fff .9rem 1.7rem,#0000 1.7rem),linear-gradient(90deg,#fff 0 1rem,#0000 1rem calc(50% - .3rem),#fff calc(50% - .3rem) calc(50% + .3rem),#0000 calc(50% + .3rem) calc(100% - 1rem),#fff calc(100% - 1rem)),linear-gradient(#0000 calc(100% - 1.2rem),#fff 0),linear-gradient(125deg,#9fb8c8 0 40%,#c4d6e1 40% 55%,#93aebf 55%);box-shadow:0 .3rem .8rem #24232e99}
-  .at-window{left:4%;top:12.500rem}
-  .at-chimney{right:7%;top:4.600rem}
-  .at-solar{right:5%;top:16.900rem}
-  .at-tiles{left:4%;top:16.900rem}
-  .at-flat{left:34%;top:14.700rem}
-  .at-gutter{left:34%;right:auto}
-  .wall{padding-top:6rem}
-  .wall dl{grid-template-columns:1fr 1fr;gap:2.5rem 4rem;margin-top:2.5rem}
-  .promises .wrap,.area .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem}
-  .promises ul{margin:0}
-  .area .wrap{grid-template-columns:1.4fr 1fr}
-  .reviews figure:nth-of-type(2){margin-left:25%}
-  footer{padding-bottom:4rem}
+/* Concept: stand back, look at the roof, and tap the bit that's leaking.
+   Colours: lead #2f3d4a, clay #a6432b, chalk #f4f3f0, sky #d5e6ea, ink #1f262c
+   Type: Besley 700 display, Instrument Sans body. Memorable element: the tappable roof photo. */
+:root{--brand:#a6432b;--focus:#1f262c;--ink:#1f262c;--dark:#2f3d4a;--line:#1f262c33;--sky:#d5e6ea;--chalk:#f4f3f0;--r:.2rem;--d:Besley,serif}
+body{font:400 1.125rem/1.6 "Instrument Sans",sans-serif;color:var(--ink);background:#fff}
+.bar{background:#fff;box-shadow:0 1px 0 var(--line)}
+main>.hero{padding:2rem 0 0;background:var(--sky);display:grid;gap:2rem}
+.say{padding:0 var(--gut)}
+h1{font-size:clamp(2.5rem,5.4vw,4.9rem)}
+.roof{position:relative;aspect-ratio:4/3;overflow:hidden}
+.roof img{width:100%;height:100%;object-fit:cover}
+.roof li{position:absolute;transform:translate(-50%,-50%)}
+.roof a{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:0 .9rem 0 .7rem;background:#fff;color:var(--ink);font-weight:700;font-size:1rem;text-decoration:none;white-space:nowrap;border-radius:99px;box-shadow:0 .4rem 1.2rem #0006}
+.roof a::before{content:"";width:.8rem;height:.8rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 .25rem #a6432b40}
+.roof a:hover{background:var(--brand);color:#fff}
+.roof a:hover::before{background:#fff}
+main>.members{background:var(--dark);color:#fff}
+.work .jobs article:target h3{color:var(--brand)}
+.reviews{background:var(--brand);color:#fff}
+.explain{background:var(--chalk)}
+.questions{background:var(--sky)}
+.ask{background:var(--dark);color:#fff;--line:#fff4}
+.quote{--line:#1f262c33}
+@media (min-width:900px){
+  main>.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:3.5rem;padding:0;align-items:center}
+  .say{padding:3rem 0 3rem var(--gut)}
+  .roof{aspect-ratio:auto;height:min(50rem,calc(100vh - 7.5rem));min-height:36rem}
+  .roof a{min-height:3.25rem;font-size:1.15rem;padding:0 1.25rem 0 1rem}
+  .jobs{grid-template-columns:repeat(6,1fr);gap:5rem 2.5rem}
+  .jobs article{grid-column:span 2}
+  .jobs article:nth-child(1){grid-column:1/-1;display:grid;grid-template-columns:1.5fr 1fr;gap:4rem;align-items:center}
+  .jobs article:nth-child(1) img{height:33rem}
+  .jobs article:nth-child(1) h3{font-size:2.6rem;margin:0}
+  .jobs article:nth-child(2),.jobs article:nth-child(3){grid-column:span 3}
+  .jobs article:nth-child(2) img,.jobs article:nth-child(3) img{height:23rem}
+  .explain .wrap{grid-template-columns:6fr 5fr}
+  .explain .wrap>:first-child{order:2}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

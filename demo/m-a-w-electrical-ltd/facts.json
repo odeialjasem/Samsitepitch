@@ -18,58 +18,69 @@
     "North Wales"
   ],
   "area_note": "Working across Wirral, Liverpool, Cheshire and North Wales.",
-  "shop": "167 Old Chester Road, Bebington, Wirral, CH63 8NE",
-  "headline": "Wirral electricians, from one light fitting to a full rewire.",
-  "intro": "Homes, landlords and businesses. Ring the shop and tell Mike's team what's up.",
+  "headline": "Something keeps tripping?",
+  "intro": "Ring the shop and tell Mike's team what's happening. They do everything from one light fitting to a full rewire.",
   "services": [
     [
       "Fuse boards",
-      "Old fuse boards swapped for modern consumer units, fitted to current regulations. Usually done in a morning."
+      "Old boards swapped for modern consumer units, to current regulations.",
+      "board",
+      [
+        "Usually done in a morning",
+        "Certified when it's finished"
+      ]
     ],
     [
       "Rewiring",
-      "Full and part rewires, with a certificate when the work's finished."
+      "Full and part rewires, for one room or the whole house.",
+      "rewire",
+      [
+        "More sockets and wall lights while the walls are open",
+        "A certificate at the end"
+      ]
     ],
     [
       "Testing",
-      "Electrical inspection reports (EICRs) for homes, landlords and businesses. Free estimates, often over the phone."
+      "Inspection reports (EICRs) for homes, landlords and businesses.",
+      "testing",
+      [
+        "Free estimates, often over the phone"
+      ]
     ],
     [
       "EV chargers",
-      "Electric car chargers fitted at homes and business premises."
+      "Electric car chargers fitted at home or at work.",
+      "ev",
+      [
+        "Registered installers"
+      ]
     ],
     [
       "Fire alarms",
-      "Fire alarms planned, fitted, tested and looked after. Extinguishers supplied and serviced too."
+      "Planned, fitted, tested and looked after.",
+      "fire",
+      [
+        "Extinguishers supplied and serviced too"
+      ]
     ],
     [
       "CCTV",
-      "Camera systems for homes, shops, schools and care homes."
+      "Camera systems for homes, shops, schools and care homes.",
+      "cctv",
+      [
+        "House alarms fitted and serviced too"
+      ]
     ],
     [
       "PAT testing",
-      "Portable appliances tested for businesses, with a full record and a reminder when the next test is due."
+      "Portable appliances tested for businesses.",
+      "pat",
+      [
+        "A full record, and a reminder when the next test is due"
+      ]
     ]
   ],
   "safety": "Burning smell or a hot socket? Turn the power off at your main switch first, then ring.",
-  "faq": {
-    "title": "Does your fuse board need changing?",
-    "text": "Breakers that keep tripping, fuses that keep blowing, or a board more than 20 years old are all good reasons to get it looked at. Quotes are free.",
-    "items": [
-      [
-        "How long does it take?",
-        "Usually a morning. Some jobs take longer."
-      ],
-      [
-        "Will my power be off?",
-        "Yes, while the work's being done. Charge your phone and boil the kettle first."
-      ],
-      [
-        "Do I get a certificate?",
-        "Yes. MAW are ECA approved electricians and every installation is certified."
-      ]
-    ]
-  },
   "reviews": {
     "score": "5.0",
     "count": 81,
@@ -79,6 +90,10 @@
       [
         "They explained everything they were doing in a way that a layperson can understand and left us not only with a full repair, but also a better understanding of our fusebox.",
         "Customer in Merseyside, August 2026"
+      ],
+      [
+        "Mike and Sam have done a lot of electrical work for my 95 year old Mum. They were thoughtful and caring and a pleasure to have in the house.",
+        "Customer in Merseyside, December 2025"
       ],
       [
         "Mike and Sam have done a fantastic job rewiring our kitchen, excellent customer service, reliable and conscientious.",
@@ -122,7 +137,161 @@
     {
       "text": "Private limited company 04575516; Michael Andrew Wignal is an officer",
       "source": "https://find-and-update.company-information.service.gov.uk/company/04575516"
+    },
+    {
+      "text": "Mike and Sam do the work, Jackie is in the office; review about 95 year old Mum; faults traced to a single switch; alarms fitted and serviced",
+      "source": "https://maw-electrical.co.uk/testimonials/"
+    },
+    {
+      "text": "Over 30 years experience of full and part rewires; registered EV charger installers; long-established; light fitting to heavy industrial plant",
+      "source": "https://maw-electrical.co.uk/"
+    },
+    {
+      "text": "PAT testing with a full record and reminders",
+      "source": "https://maw-electrical.co.uk/services/portable-appliance-testing/"
+    },
+    {
+      "text": "CCTV for homes, shops, schools and care homes",
+      "source": "https://maw-electrical.co.uk/services/cctv/"
     }
   ],
-  "built_at": "2026-12-21T22:38:56"
+  "built_at": "2026-12-22T00:11:29",
+  "topline": [
+    "Shop: 167 Old Chester Road, Bebington",
+    "Electricians for Wirral, Liverpool, Cheshire and North Wales"
+  ],
+  "address": "167 Old Chester Road, Bebington, Wirral, CH63 8NE",
+  "photos": {
+    "hero": {
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A bright kitchen with copper pendant lights"
+    },
+    "explain": {
+      "file": "u-oj1zW_PNI4k.jpg",
+      "alt": "Breakers and wiring inside an open fuse board"
+    },
+    "board": {
+      "file": "u-XBF5CEon_Tg.jpg",
+      "alt": "An open cabinet with rows of circuit breakers"
+    },
+    "rewire": {
+      "file": "u-U3GiK1u5j24.jpg",
+      "alt": "A gloved hand holding cables ready to connect"
+    },
+    "testing": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a distribution board"
+    },
+    "ev": {
+      "file": "u-A0L8U-GTL-8.jpg",
+      "alt": "An electric car charging on a drive"
+    },
+    "fire": {
+      "file": "u-2uyCMNGYhnM.jpg",
+      "alt": "A smoke detector on a ceiling"
+    },
+    "cctv": {
+      "file": "u-KNt4zd8HPb0.jpg",
+      "alt": "A white security camera on a rendered wall"
+    },
+    "pat": {
+      "file": "u-ShL1XI5cxcc.jpg",
+      "alt": "Plug sockets on an office desk"
+    },
+    "street": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses"
+    }
+  },
+  "members": [
+    [
+      "ECA approved",
+      "Every installation certified"
+    ],
+    [
+      "Which? Trusted Trader",
+      "Rated 5.0"
+    ],
+    [
+      "EV chargers",
+      "Registered installers"
+    ],
+    [
+      "Over 30 years",
+      "Doing rewires"
+    ]
+  ],
+  "work_title": "What's on the board",
+  "work_text": "The numbers match the switches at the top of the page.",
+  "explain": {
+    "title": "Does your fuse board need changing?",
+    "text": "Any one of these is a good reason to have it looked at. Quotes are free.",
+    "items": [
+      [
+        "Breakers keep tripping",
+        "It might be the board, or just one bad switch or socket. Mike will track it down."
+      ],
+      [
+        "Fuses keep blowing",
+        "If you're still changing fuse wire, the board's due for a modern one."
+      ],
+      [
+        "It's more than 20 years old",
+        "Boards have got a lot safer since then. A new one is usually a morning's work."
+      ]
+    ]
+  },
+  "about": {
+    "title": "There's a real shop, with real people in it",
+    "text": [
+      "MAW is a long-established Wirral firm. Mike and Sam do the work, and Jackie's in the office to book you in.",
+      "They'll take on a single light fitting or heavy industrial plant, so nothing's too small to ring about."
+    ],
+    "facts": [
+      "Homes, landlords and businesses",
+      "ECA approved electricians",
+      "Free quotes",
+      "Every installation certified"
+    ]
+  },
+  "advice": "Yours not here? Ring the shop and ask.",
+  "faqs": [
+    [
+      "How long does a new fuse board take?",
+      "Usually a morning. Some jobs take longer, and Mike will tell you before he starts."
+    ],
+    [
+      "Will my power be off?",
+      "Yes, while the work's being done. Charge your phone and boil the kettle first."
+    ],
+    [
+      "Do I get a certificate?",
+      "Yes. MAW are ECA approved and every installation is certified."
+    ],
+    [
+      "Will you come out for a small job?",
+      "Yes. They change single light fittings as well as rewiring whole houses."
+    ],
+    [
+      "What does an inspection cost?",
+      "Estimates are free and can often be done over the phone, so have your number of rooms handy."
+    ],
+    [
+      "Do you do rented houses?",
+      "Yes. They test and report on rented homes, and can fix what they find."
+    ]
+  ],
+  "ask_title": "Tell Mike what's up",
+  "ask_text": "Ring, call in at the shop, or write it down here.",
+  "topics": [
+    "Something keeps tripping",
+    "New fuse board",
+    "Rewire",
+    "Testing or EICR",
+    "EV charger",
+    "Fire alarm or CCTV",
+    "PAT testing",
+    "Something else"
+  ],
+  "form_hint": "What's happening?"
 }

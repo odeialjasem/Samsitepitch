@@ -14,47 +14,80 @@
   "areas": [
     "Warrington"
   ],
-  "area_note": "Based in Winwick, Warrington. Further out? Ring Neil and ask.",
+  "area_note": "If you're nearby, Neil can come and have a look. Further out? Ring and ask.",
   "hours": "Monday to Friday, 8am to 5pm.",
-  "headline": "What colour's your next front door?",
-  "intro": "Neil fits doors, windows and rooflines in Warrington. Text him a photo of your old one, or ring for a free quote.",
+  "headline": "Try your front door in red.",
+  "intro": "Or blue, or green. Then ring Neil, who'll come and fit the real one.",
   "colour_note": "Just to get you started. Ask Neil what the makers offer.",
-  "story": {
-    "title": "They moved house. They rang Neil again.",
-    "quote": "When we decided to install one at the new house we didn’t even look around as Neil did such a good job previously.",
-    "who": "Rockdoor customer, February 2024. Which? Trusted Traders review, shown on Neil's own website."
-  },
   "services": [
     [
       "Front and back doors",
-      "Neil's an approved Rockdoor installer. Pick the style and colour, and he'll do the rest."
+      "Neil's an approved Rockdoor installer. Pick the style and colour, and he'll do the rest.",
+      "doors",
+      [
+        "Styles for old houses and new ones",
+        "Choose your glass, handles and security"
+      ]
     ],
     [
       "Windows",
-      "Double glazing made to measure, from plain grey frames to older heritage styles."
+      "Double glazing made to measure, from plain grey frames to older heritage styles.",
+      "windows",
+      [
+        "Energy-efficient glass",
+        "Made to fit your house, not the other way round"
+      ]
     ],
     [
       "Bi-fold doors",
-      "For a brighter room that opens out."
+      "Open the back of the house up and let some light in.",
+      "bifold",
+      [
+        "A choice of makers, so you can get the look you want"
+      ]
     ],
     [
       "Fascias, soffits and gutters",
-      "New rooflines in a range of colours, with next to no upkeep."
+      "New rooflines to keep the weather off the house.",
+      "roofline",
+      [
+        "A range of colours",
+        "Next to no upkeep"
+      ]
     ]
   ],
   "about": {
     "title": "Over 30 years in the trade",
-    "text": "Neil's a Which? Trusted Trader and FENSA registered. The business has been going since 2008."
-  },
-  "tidy": {
-    "quote": "All the team were tidy and efficient and all mess was removed every night.",
-    "who": "Customer, October 2023. Which? Trusted Traders review, shown on Neil's own website."
+    "text": [
+      "Neil's been running the business since 2008, and was in the trade a long time before that.",
+      "He's a Which? Trusted Trader, FENSA registered and an approved Rockdoor installer for the area."
+    ],
+    "facts": [
+      "Free quotes, no obligation",
+      "FENSA registered",
+      "Approved Rockdoor installer",
+      "Rated 5.0 from 83 reviews on Which?"
+    ]
   },
   "reviews": {
     "score": "5.0",
     "count": 83,
     "source": "Which? Trusted Traders",
-    "url": "https://trustedtraders.which.co.uk/businesses/neil-billington-upvc/"
+    "url": "https://trustedtraders.which.co.uk/businesses/neil-billington-upvc/",
+    "quotes": [
+      [
+        "When we decided to install one at the new house we didn’t even look around as Neil did such a good job previously. He arrived on time the finish is immaculate and he takes a real pride in what he does.",
+        "Rockdoor customer, February 2024. Which? review, shown on Neil's website."
+      ],
+      [
+        "All the team were tidy and efficient and all mess was removed every night.",
+        "Customer, October 2023. Which? review, shown on Neil's website."
+      ],
+      [
+        "Neil fitted a rock door for us and we are very pleased with the results.",
+        "Customer, April 2024. Which? review, shown on Neil's website."
+      ]
+    ]
   },
   "claims": [
     {
@@ -76,7 +109,127 @@
     {
       "text": "Private limited company 10523681, active",
       "source": "https://find-and-update.company-information.service.gov.uk/company/10523681"
+    },
+    {
+      "text": "April 2024 and full February 2024 reviews; products from trusted suppliers throughout the UK; approved Rockdoor installer for the area",
+      "source": "https://neilbillington.co.uk/"
+    },
+    {
+      "text": "Door options with colour, style and security; energy efficient glass; bi-folds from a range of manufacturers",
+      "source": "https://neilbillington.co.uk/services"
+    },
+    {
+      "text": "FENSA registered installers self-certify that replacement windows and doors meet building regulations",
+      "source": "https://www.fensa.org.uk/"
     }
   ],
-  "built_at": "2026-12-21T23:00:19"
+  "built_at": "2026-12-22T00:10:34",
+  "topline": [
+    "Free quotes, Monday to Friday, 8am to 5pm",
+    "Doors, windows and rooflines in Warrington"
+  ],
+  "address": "Winwick, Warrington",
+  "photos": {
+    "doors": {
+      "file": "u-Vl0QaoLmHNE.jpg",
+      "alt": "A brick cottage with white windows and a white front door"
+    },
+    "windows": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "White windows in a stone cottage"
+    },
+    "bifold": {
+      "file": "u-NwW0XgGjDks.jpg",
+      "alt": "Wide glass doors opening onto a garden"
+    },
+    "roofline": {
+      "file": "u-Mjiz3aXo_sQ.jpg",
+      "alt": "The edge of a roof with a dark gutter"
+    },
+    "explain": {
+      "file": "u-LYdXESrw4dY.jpg",
+      "alt": "A pale blue front door with leaded glass, beside a diamond-shaped window"
+    },
+    "street": {
+      "file": "u-Hw67HuisCtU.jpg",
+      "alt": "A red-brick house with white windows"
+    }
+  },
+  "members": [
+    [
+      "Rockdoor",
+      "Approved installer"
+    ],
+    [
+      "FENSA",
+      "Registered"
+    ],
+    [
+      "Which? Trusted Trader",
+      "Rated 5.0"
+    ],
+    [
+      "Since 2008",
+      "Over 30 years in the trade"
+    ]
+  ],
+  "reviews_title": "They moved house. They rang Neil again.",
+  "work_title": "What Neil fits",
+  "work_text": "He buys from makers all over the UK, so you're not stuck with one range.",
+  "explain": {
+    "title": "How a quote works",
+    "text": "It's free, and there's no obligation.",
+    "items": [
+      [
+        "Text Neil a photo",
+        "Your old door, window or gutter, and roughly where you are."
+      ],
+      [
+        "He comes to measure up",
+        "He'll talk you through styles, colours and glass, and give you a free quote."
+      ],
+      [
+        "He fits it and clears up",
+        "One customer said all the mess was gone every night."
+      ]
+    ]
+  },
+  "advice": "Ring Neil, or text him a photo and your question.",
+  "faqs": [
+    [
+      "Is the quote free?",
+      "Yes, and there's no obligation."
+    ],
+    [
+      "What's FENSA?",
+      "It's the scheme that covers replacement windows and doors. A FENSA-registered fitter can sign off that the work meets building regulations."
+    ],
+    [
+      "Can I have grey frames?",
+      "Yes. Plain grey is popular, and there are heritage styles if you've got an older house."
+    ],
+    [
+      "What's a Rockdoor?",
+      "A make of composite front door. Neil's an approved installer for the area."
+    ],
+    [
+      "Do new fascias need painting?",
+      "No. They're made to need next to no looking after, and they come in different colours."
+    ],
+    [
+      "Do you work outside Warrington?",
+      "Ring and ask. Neil's based in Winwick."
+    ]
+  ],
+  "ask_title": "Tell Neil what you're after",
+  "ask_text": "Rough sizes are fine. He'll come and measure up properly.",
+  "area_title": "Based in Winwick, Warrington",
+  "topics": [
+    "Front or back door",
+    "Windows",
+    "Bi-fold doors",
+    "Fascias, soffits or gutters",
+    "Something else"
+  ],
+  "form_hint": "What are you thinking of?"
 }

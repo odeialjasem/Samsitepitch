@@ -7,6 +7,8 @@ tap targets under 44px, script errors, no call link in the first screen on phone
 mismatched tags, duplicate ids), or a first load on a phone (390px) over BUDGET_KB: HTML, CSS, JS, fonts and images, not the view counter.
 """
 import datetime, hashlib, json, pathlib, sys, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from threading import Lock
 from playwright.sync_api import sync_playwright
 from pagecheck import wellformed
 
@@ -16,6 +18,7 @@ AXE_URL = "https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.10.2/axe.min.js"
 AXE_FILE = pathlib.Path.home() / ".cache" / "axe-4.10.2.min.js"
 BUDGET_KB = 500
 NOT_COUNTED = ("gc.zgo.at", "goatcounter.com")
+LOCK = Lock()
 RESULTS = ROOT / ".qa.json"  # git-ignored: the last result per page, read by status.py
 
 
@@ -113,8 +116,8 @@ def run(slugs, shots=None):
             failed += bool(problems)
             results[slug] = {"ok": not problems, "hash": page_hash(slug), "on": datetime.date.today().isoformat()}
         browser.close()
-    save_results(results)
-    print(f"\n{len(slugs) - failed}/{len(slugs)} pages pass")
+    with LOCK:
+        save_results(results)
     return failed
 
 
@@ -125,4 +128,9 @@ if __name__ == "__main__":
         i = args.index("--shots"); shots = args[i + 1]; del args[i:i + 2]
         pathlib.Path(shots).mkdir(parents=True, exist_ok=True)
     slugs = args or sorted(d.name for d in (ROOT / "demo").iterdir() if (d / "index.html").exists())
-    sys.exit(1 if run(slugs, shots) else 0)
+    axe_source()
+    halves = [h for h in (slugs[::2], slugs[1::2]) if h]
+    with ThreadPoolExecutor(2) as pool:  # each run starts its own browser
+        failed = sum(pool.map(lambda h: run(h, shots), halves))
+    print(f"\n{len(slugs) - failed}/{len(slugs)} pages pass")
+    sys.exit(1 if failed else 0)
