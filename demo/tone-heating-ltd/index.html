@@ -6,10 +6,76 @@
 <meta name="robots" content="noindex">
 <title>Tone Heating | Heating engineers in Taunton</title>
 <meta name="description" content="No heat in Taunton? That&#x27;s us. Breakdowns, new boilers and full heating systems, on mains gas or LPG, anywhere in Somerset.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/base.css">
+<link rel="preload" href="../../assets/fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/atkinson-hyperlegible-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../../assets/fonts/atkinson-hyperlegible-400.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../../assets/fonts/atkinson-hyperlegible-700.woff2) format("woff2")}
+@font-face{font-family:"Overpass";font-weight:800;font-display:swap;src:url(../../assets/fonts/overpass-800.woff2) format("woff2")}
+/* Shared by every demo. Designs set --ink, --brand, --line and --focus. */
+*{box-sizing:border-box;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:.5rem;z-index:100;background:#fff;color:#111;padding:.6rem 1rem;border-radius:.3rem;font-weight:600}
+.skip:focus{left:.5rem}
+img{display:block;max-width:100%;height:auto}
+
+/* Mobile call bar: always visible on phones, hidden from 768px */
+.callbar{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line,#ddd)}
+.callbar .btn{min-width:0;padding:0 .5rem;font-size:1.05rem}
+
+/* Preview badge: sits above the call bar, never covers it */
+.badge{position:fixed;left:.75rem;bottom:5.25rem;z-index:30;font:600 .8rem system-ui,sans-serif;border:2px solid #fff;border-radius:99px;padding:.6rem 1rem;background:var(--ink,#111);color:#fff;cursor:pointer;min-height:2.75rem}
+.card{position:fixed;left:.75rem;right:.75rem;bottom:8rem;z-index:31;max-width:22rem;padding:1.1rem;border-radius:.375rem;background:#fff;color:#111;box-shadow:0 8px 24px #0003}
+.card[hidden]{display:none}
+.card p{font-size:.95rem}
+.card .row{display:flex;gap:.5rem;margin-top:.9rem}
+.card a{background:var(--brand,#111);color:#fff;padding:.6rem .9rem;border-radius:.25rem;font-weight:600;text-decoration:none;font-size:.9rem}
+.card button{background:none;border:1px solid #cfd5dc;border-radius:.25rem;padding:.6rem .9rem;cursor:pointer;font:inherit;font-size:.9rem}
+
+@media (min-width:768px){
+  .callbar{display:none}
+  .badge{bottom:1rem}
+  .card{bottom:4rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Full sites: header, FAQs and quote form. Designs restyle with their own colours and type. */
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+.bar{position:sticky;top:0;z-index:15}
+.bar .wrap{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
+.logo{margin-right:auto;text-decoration:none;font-weight:800}
+.links{display:none}
+.bar .bar-call{display:none}
+.links a,.menu nav a{text-decoration:none}
+.menu summary{display:flex;align-items:center;min-height:2.75rem;padding:0 1rem;list-style:none;cursor:pointer;font-weight:600;border:2px solid;border-radius:.4rem}
+.menu summary::-webkit-details-marker{display:none}
+.menu nav{position:absolute;inset:100% 0 auto;display:grid;padding:.5rem 1.25rem 1.25rem;background:inherit;box-shadow:0 1rem 1.5rem #0002}
+.menu nav a{padding:.85rem 0;font-weight:600;font-size:1.15rem;border-bottom:1px solid #0002}
+.menu,.bar .wrap{background:inherit}
+.faqs details{border-bottom:1px solid var(--line,#ccc)}
+.faqs summary{display:flex;justify-content:space-between;gap:1rem;padding:1.25rem 0;list-style:none;cursor:pointer;font-weight:700;font-size:1.2rem;line-height:1.35}
+.faqs summary::-webkit-details-marker{display:none}
+.faqs summary::after{content:"+";font-weight:400;font-size:1.6rem;line-height:1}
+.faqs [open] summary::after{content:"\2212"}
+.faqs p{padding-bottom:1.5rem}
+.quote{display:grid;gap:1rem}
+.quote label{display:grid;gap:.35rem;font-weight:600;font-size:1rem}
+.quote input,.quote select,.quote textarea{width:100%;min-height:3.1rem;padding:.7rem .85rem;font:inherit;font-weight:400;color:inherit;background:#fff;border:1px solid #7d868c;border-radius:.3rem}
+.quote :is(input,select,textarea):focus-visible{outline:3px solid var(--focus,#111);outline-offset:1px}
+.quote button{border:0;font:inherit;font-weight:700;cursor:pointer}
+.quote p{font-size:.95rem}
+summary:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset:3px}
+@media (min-width:640px){.quote{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}}
+@media (min-width:1024px){
+  .links{display:flex;gap:1.75rem}
+  .links a{padding:.5rem 0;font-weight:600;white-space:nowrap}
+  .links a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+  .bar .bar-call{display:inline-flex}
+  .menu{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 <style>
 /* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
 :root{--gut:max(1.25rem,(100vw - 1280px)/2)}

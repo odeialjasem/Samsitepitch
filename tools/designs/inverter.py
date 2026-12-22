@@ -6,6 +6,7 @@ services as [name, text, photo key, points], times, about, members as [name, num
 from html import escape as e
 from pathlib import Path
 
+from fonts import head as fonts_head
 from designs.parts import (SITE_JS, SKIP_LINK, STOCK_NOTE, badge, callbar, faqs, footer_note, photo, quote_form, site_header)
 
 META = {"palette": "midday yellow / casing white / LCD green / graphite", "fonts": "Chivo + Chivo Mono",
@@ -44,11 +45,7 @@ def render(f):
 <meta name="robots" content="noindex">
 <title>{e(f['name'])} | {e(f['trade'])} in {e(f['base'])}</title>
 <meta name="description" content="{e(f['headline'])} {e(f['intro'])}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;800&family=Chivo+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/base.css">
-<style>
+{fonts_head("family=Chivo:wght@400;600;800&family=Chivo+Mono:wght@500")}<style>
 {CSS}</style>
 </head>
 <body id="top">

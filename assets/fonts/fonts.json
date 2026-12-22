@@ -1,0 +1,212 @@
+{
+ "family=Young+Serif&family=Figtree:wght@400;600;700": [
+  [
+   "Figtree",
+   "400 700",
+   "",
+   "figtree-400-700.woff2"
+  ],
+  [
+   "Young Serif",
+   "400",
+   "",
+   "young-serif-400.woff2"
+  ]
+ ],
+ "family=Barlow+Condensed:wght@800&family=Public+Sans:wght@400;600;700": [
+  [
+   "Barlow Condensed",
+   "800",
+   "",
+   "barlow-condensed-800.woff2"
+  ],
+  [
+   "Public Sans",
+   "400 700",
+   "",
+   "public-sans-400-700.woff2"
+  ]
+ ],
+ "family=Rethink+Sans:wght@800&family=Figtree:wght@400;600;700": [
+  [
+   "Figtree",
+   "400 700",
+   "",
+   "figtree-400-700.woff2"
+  ],
+  [
+   "Rethink Sans",
+   "800",
+   "",
+   "rethink-sans-800.woff2"
+  ]
+ ],
+ "family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600;700": [
+  [
+   "Bricolage Grotesque",
+   "700",
+   "100%",
+   "bricolage-grotesque-700.woff2"
+  ],
+  [
+   "Figtree",
+   "400 700",
+   "",
+   "figtree-400-700.woff2"
+  ]
+ ],
+ "family=Besley:wght@700&family=Instrument+Sans:wght@400;600;700": [
+  [
+   "Besley",
+   "700",
+   "",
+   "besley-700.woff2"
+  ],
+  [
+   "Instrument Sans",
+   "400 700",
+   "100%",
+   "instrument-sans-400-700.woff2"
+  ]
+ ],
+ "family=Familjen+Grotesk:wght@700&family=Source+Sans+3:wght@400;600;700": [
+  [
+   "Familjen Grotesk",
+   "700",
+   "",
+   "familjen-grotesk-700.woff2"
+  ],
+  [
+   "Source Sans 3",
+   "400 700",
+   "",
+   "source-sans-3-400-700.woff2"
+  ]
+ ],
+ "family=Overpass:wght@800&family=Atkinson+Hyperlegible:wght@400;700": [
+  [
+   "Atkinson Hyperlegible",
+   "400",
+   "",
+   "atkinson-hyperlegible-400.woff2"
+  ],
+  [
+   "Atkinson Hyperlegible",
+   "700",
+   "",
+   "atkinson-hyperlegible-700.woff2"
+  ],
+  [
+   "Overpass",
+   "800",
+   "",
+   "overpass-800.woff2"
+  ]
+ ],
+ "family=Sora:wght@700&family=Public+Sans:wght@400;600;700": [
+  [
+   "Public Sans",
+   "400 700",
+   "",
+   "public-sans-400-700.woff2"
+  ],
+  [
+   "Sora",
+   "700",
+   "",
+   "sora-700.woff2"
+  ]
+ ],
+ "family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;600;700": [
+  [
+   "Red Hat Display",
+   "800",
+   "",
+   "red-hat-display-800.woff2"
+  ],
+  [
+   "Red Hat Text",
+   "400 700",
+   "",
+   "red-hat-text-400-700.woff2"
+  ]
+ ],
+ "family=Archivo:wdth,wght@125,800&family=IBM+Plex+Sans:wght@400;600;700": [
+  [
+   "Archivo",
+   "800",
+   "125%",
+   "archivo-800.woff2"
+  ],
+  [
+   "IBM Plex Sans",
+   "400 700",
+   "100%",
+   "ibm-plex-sans-400-700.woff2"
+  ]
+ ],
+ "family=Schibsted+Grotesk:wght@800&family=IBM+Plex+Sans:wght@400;600;700": [
+  [
+   "IBM Plex Sans",
+   "400 700",
+   "100%",
+   "ibm-plex-sans-400-700.woff2"
+  ],
+  [
+   "Schibsted Grotesk",
+   "800",
+   "",
+   "schibsted-grotesk-800.woff2"
+  ]
+ ],
+ "family=Chivo:wght@400;600;800&family=Chivo+Mono:wght@500": [
+  [
+   "Chivo",
+   "400 800",
+   "",
+   "chivo-400-800.woff2"
+  ],
+  [
+   "Chivo Mono",
+   "500",
+   "",
+   "chivo-mono-500.woff2"
+  ]
+ ],
+ "family=Gabarito:wght@700&family=Albert+Sans:wght@400;600;700": [
+  [
+   "Albert Sans",
+   "400 700",
+   "",
+   "albert-sans-400-700.woff2"
+  ],
+  [
+   "Gabarito",
+   "700",
+   "",
+   "gabarito-700.woff2"
+  ]
+ ],
+ "family=Hanken+Grotesk:wght@400;600;700&family=Hepta+Slab:wght@700": [
+  [
+   "Hanken Grotesk",
+   "400 700",
+   "",
+   "hanken-grotesk-400-700.woff2"
+  ],
+  [
+   "Hepta Slab",
+   "700",
+   "",
+   "hepta-slab-700.woff2"
+  ]
+ ],
+ "family=Hanken+Grotesk:wght@400;600;800": [
+  [
+   "Hanken Grotesk",
+   "400 800",
+   "",
+   "hanken-grotesk-400-800.woff2"
+  ]
+ ]
+}

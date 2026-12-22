@@ -8,6 +8,7 @@ topics [], form_hint, links {"#help": "Menu name"} to rename a menu item. With a
 from html import escape as e
 from pathlib import Path
 
+from fonts import head as fonts_head
 from designs.parts import SITE_JS, SKIP_LINK, STOCK_NOTE, badge, callbar, faqs, footer_note, photo, quote_form, site_header
 
 BASE = Path(__file__).with_name("full.css").read_text()
@@ -129,11 +130,7 @@ def page(f, design, fonts, links, hero, sections):
 <meta name="robots" content="noindex">
 <title>{e(f['name'])} | {e(f['trade'])} in {e(f['base'])}</title>
 <meta name="description" content="{e(f['headline'])} {e(f['intro'])}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?{fonts}&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/base.css">
-<style>
+{fonts_head(fonts)}<style>
 {css(design)}{recolour(f)}</style>
 </head>
 <body id="top">

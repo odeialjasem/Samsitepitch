@@ -38,12 +38,12 @@ def schema(f, url):
 
 def convert(f, page, domain, practice, code):
     url = f"https://{domain}/"
-    base = (ROOT / "assets" / "base.css").read_text()
-    base = re.sub(r"/\* Preview badge.*?(?=@media \(min-width:768px\))", "", base, flags=re.S)
+    shared = (ROOT / "assets" / "base.css").read_text()
+    base = re.sub(r"/\* Preview badge.*?(?=@media \(min-width:768px\))", "", shared, flags=re.S)
     base = re.sub(r"\n  \.(?:badge|card)\{[^}]*\}", "", base)
     page = MARK.sub("", page)
     page = swap(page, badge(f) + "\n", "", "preview badge")
-    page = swap(page, '<link rel="stylesheet" href="../../assets/base.css">\n', f"<style>\n{base}</style>\n", "base.css link")
+    page = swap(page, shared, base, "copy of base.css").replace("../../assets/fonts/", "fonts/")
     page = page.replace(f"https://samsitepitch.co.uk/demo/{f['slug']}/", url)
     if not practice:
         page = swap(page, '<meta name="robots" content="noindex">\n', "", "noindex tag")
@@ -86,6 +86,9 @@ def main():
         shutil.rmtree(out)
     out.mkdir(parents=True)
     (out / "index.html").write_text(page)
+    (out / "fonts").mkdir()
+    for name in set(re.findall(r"fonts/([\w-]+\.woff2)", page)):
+        shutil.copy(ROOT / "assets" / "fonts" / name, out / "fonts")
     for item in demo.iterdir():
         if item.name == "img":
             shutil.copytree(item, out / "img")
