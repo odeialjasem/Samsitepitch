@@ -1,4 +1,5 @@
 """Checks every generated page must pass. build.py runs these after writing a page."""
+import os
 import re
 
 REQUIRED = {
@@ -20,7 +21,7 @@ def first_screen(path, width=360, limit=600):
     except ImportError:
         return ["playwright not installed: first-screen check skipped"]
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        b = p.chromium.launch(headless=not os.environ.get("DISPLAY"))
         pg = b.new_page(viewport={"width": width, "height": 800}, is_mobile=True)
         pg.goto(path.resolve().as_uri())
         top = pg.evaluate("""() => Math.min(...[...document.querySelectorAll('a[href^="tel:"]')]

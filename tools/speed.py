@@ -2,6 +2,7 @@
 
   python3 tools/speed.py https://samsitepitch.co.uk demo/<slug>/ [...]
 """
+import os
 import sys,statistics as st
 from playwright.sync_api import sync_playwright
 weak = "--weak" in sys.argv
@@ -12,7 +13,7 @@ NET = dict(offline=False, latency=150 if weak else 70, downloadThroughput=(1.6e6
 JS='''()=>new Promise(r=>{let l=0;new PerformanceObserver(e=>e.getEntries().forEach(x=>l=x.startTime)).observe({type:'largest-contentful-paint',buffered:true});let c=0;new PerformanceObserver(e=>e.getEntries().forEach(x=>{if(!x.hadRecentInput)c+=x.value})).observe({type:'layout-shift',buffered:true});
 setTimeout(()=>{const n=performance.getEntriesByType('navigation')[0],p=performance.getEntriesByName('first-contentful-paint')[0];r([p?p.startTime:0,l,c*1000,n.responseStart,performance.getEntriesByType('resource').length])},300)})'''
 with sync_playwright() as p:
-    b=p.chromium.launch(); allv=[]
+    b=p.chromium.launch(headless=not os.environ.get("DISPLAY")); allv=[]
     for s in sys.argv[2:]:
         rs=[]
         for _ in range(3):

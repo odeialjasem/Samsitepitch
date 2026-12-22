@@ -6,6 +6,7 @@ Fails (exit 1) on: sideways scroll, badge overlapping the call bar, wrapped butt
 tap targets under 44px, script errors, no call link in the first screen on phones, text covered by something else, broken HTML (unclosed or
 mismatched tags, duplicate ids), or a first load on a phone (390px) over BUDGET_KB: HTML, CSS, JS, fonts and images, not the view counter.
 """
+import os
 import datetime, hashlib, json, pathlib, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from threading import Lock
@@ -104,8 +105,8 @@ MENU = """() => {
 def run(slugs, shots=None):
     failed, weights, results = 0, {}, {}
     with sync_playwright() as p:
-        browser = p.chromium.launch()
-        large = p.chromium.launch(args=["--blink-settings=defaultFontSize=32"])  # a phone set to double-size text
+        browser = p.chromium.launch(headless=not os.environ.get("DISPLAY"))
+        large = p.chromium.launch(headless=not os.environ.get("DISPLAY"), args=["--blink-settings=defaultFontSize=32"])  # a phone set to double-size text
         for slug in slugs:
             page_file = ROOT / "demo" / slug / "index.html"
             problems = {}

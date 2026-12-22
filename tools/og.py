@@ -2,6 +2,7 @@
 
   python3 tools/og.py [slug ...]      # all demos if none given; safe to re-run
 """
+import os
 import html, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -77,7 +78,7 @@ def apply(slug, browser):
 def main(slugs):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        b = p.chromium.launch(headless=not os.environ.get("DISPLAY"))
         for s in slugs:
             apply(s, b)
         b.close()
