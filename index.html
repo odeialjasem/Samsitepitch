@@ -36,6 +36,7 @@ img{display:block;width:100%;height:auto}
 .top{background:var(--tomato)}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1rem}
 .logo{font-weight:800;font-size:1.3rem;text-decoration:none}
+nav{display:flex;gap:1.5rem}
 header a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
 .hero{display:grid;gap:3rem;padding-block:2.5rem 4rem}
 .hero h1{font-size:clamp(2.8rem,5.6vw,4.9rem)}.hero h1 span{display:block;text-wrap:balance}
@@ -111,8 +112,7 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
 <div class="top">
 <header><div class="wrap">
   <a class="logo" href="/">Sam Site Pitch</a>
-  <a class="mail" href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a>
-  <a class="tel" href="tel:+447539399418">Ring Sam</a>
+  <nav aria-label="Main"><a href="/blog/">Blog</a> <a class="mail" href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a> <a class="tel" href="tel:+447539399418">Ring Sam</a></nav>
 </div></header>
 <section class="hero wrap" aria-label="Introduction">
   <div>
@@ -185,7 +185,7 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
     <div><dt>Why I use it</dt><dd>To show you a preview and ask whether you'd like a website. You'll get one email and at most one follow-up, or one letter in the post. The legal basis is legitimate interests under UK GDPR: finding customers for my web design work. I only contact limited companies and LLPs. No decision about you is made by a computer alone.</dd></div>
     <div><dt>How long I keep it</dt><dd>If you don't reply, I delete your details within 3 months. If you ask me to stop, I keep only your business name and contact details on a do-not-contact list, so you're never contacted again.</dd></div>
     <div><dt>Who else handles it</dt><dd>I don't sell it. These companies store or process it for me: Namecheap and Google (email), n8n (lead list), GitHub (this website and backups) and Anthropic (the AI tool that helps me build and check previews). Some of them are outside the UK, mainly in the US. Ask me how your details are protected there and I'll tell you.</dd></div>
-    <div><dt>When you visit</dt><dd>GitHub hosts this site and logs visitors' IP addresses to keep it secure. Previews are hidden from search engines. Preview pages also count visits with GoatCounter: the page, the site you came from, your type of browser and device, screen width, language and country, and whether a call or text button was tapped. Your IP address is used to avoid counting you twice and isn't stored. There are no cookies. To say no, use the button below, or "Cookies and visits" at the bottom of any preview. It covers every preview in that browser. I use the totals to make the previews better. Emails have no tracking at all.
+    <div><dt>When you visit</dt><dd>GitHub hosts this site and logs visitors' IP addresses to keep it secure. Previews are hidden from search engines. Preview pages also count visits with GoatCounter: the page, the site you came from, your type of browser and device, screen width, language and country, and whether a call or text button was tapped. Your IP address is used to avoid counting you twice and isn't stored. There are no cookies. To say no, use the button below, or "Cookies and visits" at the bottom of any preview. It covers every preview in that browser. I use the totals to make the previews better. Blog pages aren't counted. If a blog article includes a YouTube or Vimeo video, that company sees your IP address when the video loads and may store things in your browser if you play it. Emails have no tracking at all.
       <button type="button" class="nocount" id="nocount">Don't count my visits</button> <span id="counted" role="status"></span></dd></div>
     <div><dt>The quote forms on previews</dt><dd>They open your own email app, with a message addressed to the business. Nothing you type is saved here or sent to me.</dd></div>
     <div><dt>Your rights</dt><dd><strong>You can object to being contacted at any time, and I'll stop.</strong> You can also ask for a copy of what I hold, or ask me to correct it, delete it or stop using it. If you're not happy, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</dd></div>
