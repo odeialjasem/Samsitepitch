@@ -21,7 +21,7 @@ def badge(f):
 
 def footer_note(f):
     if f.get("example"):
-        return 'An example made by Sam Site Pitch, for a firm that doesn\'t exist. Not the official website of anyone. <a href="../../">See who Sam is</a>. <a href="../../#privacy">Privacy</a>.'
+        return 'An example made by Sam Site Pitch. Not the official website of a real firm. <a href="../../">See who Sam is</a>. <a href="../../#privacy">Privacy</a>.'
     return (f"Preview made by Sam Site Pitch. Not the official website of {e(f['legal_name'])}. "
             '<a href="../../#privacy">Privacy, and how to have this taken down</a>.')
 

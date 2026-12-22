@@ -76,6 +76,20 @@ summary:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset
   .menu{display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Very large text on a phone (200% and up): let everything shrink, wrap and stack */
+@media (max-width:17em){
+  *{min-width:0!important}
+  body{overflow-wrap:anywhere}
+  main :is(a,b,strong,small,span,label){white-space:normal!important}
+  main :is(p,div,dl,ul,li,a){flex-wrap:wrap!important}
+  .members ul,main .wrap{grid-template-columns:minmax(0,1fr)!important}
+  .badge{padding:.4rem .7rem;font-size:.45rem;min-height:1.4rem}
+  .bar .logo{font-size:.85rem;line-height:1.15}
+  .menu{flex:none}
+  .menu summary{padding:0 .5rem;overflow-wrap:normal}
+  .unit{width:calc(100% - 2.5rem)!important}
+}
 </style>
 <style>
 /* Structure shared by the full-site designs. Each design sets the colours, type and layout twists after this. */
@@ -88,7 +102,7 @@ main>section{padding:5rem 0}
 p{max-width:38rem;text-wrap:pretty}
 ul,ol{list-style:none;padding:0}
 .lead{margin-top:1.25rem;font-size:1.25rem;line-height:1.5}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.4rem;font-weight:700;border-radius:var(--r);text-decoration:none;text-align:center;line-height:1.25}
 .btn:active,.ring:active{transform:translateY(1px)}
 .btn-signal,.ring{background:var(--brand);color:#fff}
 .btn-signal:hover,.ring:hover{filter:brightness(1.18)}
@@ -136,7 +150,7 @@ figcaption{margin-top:1rem;opacity:.82}
 
 .questions .btn{margin-top:1.75rem}
 .faqs{border-top:2px solid}
-.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.8rem,1rem + 4.5vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.big{display:inline-block;margin-top:1.5rem;font-family:var(--d);font-weight:var(--dw,700);font-size:clamp(1.8rem,1rem + 4.5vw,4rem);line-height:1.2;letter-spacing:-.02em;text-decoration:none}
 .big:hover{text-decoration:underline;text-decoration-thickness:4px}
 address{font-style:normal;margin:1rem 0 .25rem;font-weight:600}
 .quote{padding:1.5rem;background:#fff;color:var(--ink);border-radius:calc(var(--r)*1.5)}

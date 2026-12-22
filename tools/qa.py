@@ -105,6 +105,7 @@ def run(slugs, shots=None):
     failed, weights, results = 0, {}, {}
     with sync_playwright() as p:
         browser = p.chromium.launch()
+        large = p.chromium.launch(args=["--blink-settings=defaultFontSize=32"])  # a phone set to double-size text
         for slug in slugs:
             page_file = ROOT / "demo" / slug / "index.html"
             problems = {}
@@ -136,6 +137,12 @@ def run(slugs, shots=None):
                 if shots and w in (390, 1440):
                     pg.screenshot(path=str(pathlib.Path(shots) / f"{slug}-{w}.png"))
                 pg.close()
+            pg = large.new_page(viewport={"width": 390, "height": 844})
+            pg.goto(page_file.as_uri())
+            wide = pg.evaluate("document.documentElement.scrollWidth")
+            if wide > 391:
+                problems["390 large-text "] = [f"sideways scroll ({wide}px wide)"]
+            pg.close()
             print(("FAIL " if problems else "ok   ") + f"{slug}  ({weights.get(slug, 0):.0f} KB)")
             for w, found in problems.items():
                 for msg in found:
@@ -143,6 +150,7 @@ def run(slugs, shots=None):
             failed += bool(problems)
             results[slug] = {"ok": not problems, "hash": page_hash(slug), "on": datetime.date.today().isoformat()}
         browser.close()
+        large.close()
     with LOCK:
         save_results(results)
     return failed

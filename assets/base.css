@@ -63,3 +63,17 @@ summary:focus-visible{outline:3px solid var(--focus,currentColor);outline-offset
   .menu{display:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Very large text on a phone (200% and up): let everything shrink, wrap and stack */
+@media (max-width:17em){
+  *{min-width:0!important}
+  body{overflow-wrap:anywhere}
+  main :is(a,b,strong,small,span,label){white-space:normal!important}
+  main :is(p,div,dl,ul,li,a){flex-wrap:wrap!important}
+  .members ul,main .wrap{grid-template-columns:minmax(0,1fr)!important}
+  .badge{padding:.4rem .7rem;font-size:.45rem;min-height:1.4rem}
+  .bar .logo{font-size:.85rem;line-height:1.15}
+  .menu{flex:none}
+  .menu summary{padding:0 .5rem;overflow-wrap:normal}
+  .unit{width:calc(100% - 2.5rem)!important}
+}
