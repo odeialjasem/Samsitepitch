@@ -75,8 +75,8 @@
       "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "radiator": {
-      "file": "u-N6KVqGA44ZI.jpg",
-      "alt": "A white radiator under a window with a floor lamp beside it",
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "White column radiator under a window",
       "sizes": "100vw"
     },
     "toilet": {
@@ -229,7 +229,7 @@
     },
     "work": {
       "title": "From a drip to a new boiler",
-      "lead": "Whatever it is, you speak to Jay."
+      "lead": "For homes in and around Heald Green."
     },
     "moment": [
       "moment",
@@ -304,5 +304,5 @@
       }
     }
   },
-  "built_at": "2026-12-23T06:09:00"
+  "built_at": "2026-12-23T06:25:13"
 }

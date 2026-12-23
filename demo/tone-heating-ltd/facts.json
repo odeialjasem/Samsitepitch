@@ -76,8 +76,8 @@
       "sizes": "100vw"
     },
     "radiator": {
-      "file": "u-N6KVqGA44ZI.jpg",
-      "alt": "A white radiator under a window with a floor lamp beside it",
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "White column radiator under a window",
       "sizes": "100vw"
     },
     "village": {
@@ -101,13 +101,13 @@
       "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "talk": {
-      "file": "u-N6KVqGA44ZI.jpg",
-      "alt": "A white radiator under a window with a floor lamp beside it",
+      "file": "u-l4MSGX319CE.jpg",
+      "alt": "Tall cast-iron radiator against a dark wall",
       "sizes": "100vw"
     },
     "end": {
-      "file": "u-N6KVqGA44ZI.jpg",
-      "alt": "A white radiator under a window with a floor lamp beside it",
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "White column radiator under a window",
       "sizes": "(max-width:60rem) 170vw, 100vw"
     }
   },
@@ -296,5 +296,5 @@
       }
     }
   },
-  "built_at": "2026-12-23T05:49:29"
+  "built_at": "2026-12-23T06:19:07"
 }
