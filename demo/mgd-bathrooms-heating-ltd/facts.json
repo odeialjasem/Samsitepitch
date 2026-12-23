@@ -1,0 +1,297 @@
+{
+  "slug": "mgd-bathrooms-heating-ltd",
+  "trade": "Bathroom fitters",
+  "services": [
+    [
+      "Bathrooms",
+      "All of it or part of it, to suit what you want to spend.",
+      "bath",
+      [
+        "Design and supply too"
+      ]
+    ],
+    [
+      "Wet rooms",
+      "No tray to step over.",
+      "wet",
+      []
+    ],
+    [
+      "Toilets and basins",
+      "One new toilet, or a whole cloakroom.",
+      "cloak",
+      []
+    ],
+    [
+      "Radiators",
+      "Moved to a better wall, or swapped for a new one.",
+      "rad",
+      []
+    ],
+    [
+      "Kitchen plumbing",
+      "Sinks and taps.",
+      "tap",
+      []
+    ],
+    [
+      "Fitting only",
+      "You’ve bought the suite already. We’ll quote to put it in.",
+      "basin",
+      []
+    ]
+  ],
+  "topics": [
+    "A whole bathroom",
+    "Part of a bathroom",
+    "A wet room",
+    "A toilet or basin",
+    "A radiator",
+    "I’ve bought it, I need it fitted",
+    "Something else"
+  ],
+  "form_hint": "What’s in there now?",
+  "ask_title": "Tell Max about the room",
+  "ask_text": "What’s staying, and what’s going.",
+  "design": "pinned",
+  "name": "MGD Bathrooms & Heating",
+  "legal_name": "MGD Bathrooms & Heating Ltd",
+  "first_name": "Max",
+  "phone": "07903490483",
+  "phone_display": "07903 490483",
+  "mobile": true,
+  "email": "mgdplumbingheating@gmail.com",
+  "base": "Kidderminster, Worcestershire",
+  "headline": "No nasty surprises. Bathroom fitters in Kidderminster.",
+  "intro": "Bathroom fitters in Kidderminster. No hidden costs, and we clean up after ourselves.",
+  "areas": [
+    "Kidderminster",
+    "Worcestershire"
+  ],
+  "area_note": "We cover Worcestershire and nearby. Ring if you're not sure we reach you.",
+  "company_number": "14553936",
+  "photos": {
+    "hero": {
+      "file": "u-bkRunGG4WCI.jpg",
+      "alt": "A small cloakroom with a wall-hung toilet and basin",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "bath": {
+      "file": "u-uuHm2UOHRvk.jpg",
+      "alt": "A bath, toilet and basin in a small white bathroom",
+      "sizes": "100vw"
+    },
+    "wet": {
+      "file": "u-3utObo8pdZ8.jpg",
+      "alt": "A shower room with a dark tiled floor",
+      "sizes": "100vw"
+    },
+    "cloak": {
+      "file": "u-clEunYaIhNg.jpg",
+      "alt": "A cloakroom with a round basin and a toilet",
+      "sizes": "100vw"
+    },
+    "rad": {
+      "file": "u--_JBOJJVw34.jpg",
+      "alt": "A vase of flowers on top of a white radiator",
+      "sizes": "100vw"
+    },
+    "tap": {
+      "file": "u-x1cPojx3CNs.jpg",
+      "alt": "A black kitchen tap over a white sink",
+      "sizes": "100vw"
+    },
+    "basin": {
+      "file": "u-2X9H1lD_k2Q.jpg",
+      "alt": "A bathroom with two oval mirrors, an oak unit and a bath",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-3utObo8pdZ8.jpg",
+      "alt": "A shower room with a dark tiled floor",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-clEunYaIhNg.jpg",
+      "alt": "A cloakroom with a round basin and a toilet",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-uuHm2UOHRvk.jpg",
+      "alt": "A bath, toilet and basin in a small white bathroom",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 69,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=MGD%20Bathrooms%20%26%20Heating%20LTD&query_place_id=ChIJo5g4UuTCoGMRDO9iFk_JygU",
+    "short": "Google",
+    "quotes": [
+      [
+        "Max, Will and the team were superb throughout, from the quote and advice at the start all the way through to the last day with the finishing touches. The job was carried out on time, on the dates that we scheduled months in advance and Max was brilliant with communicating with us throughout, which was really appreciated. Would happily recommend to anyone 😊",
+        "Ben L",
+        5
+      ],
+      [
+        "Max fitted a new cloakroom toilet and basin for me. Really happy thank you! Really professional and really happy with then end product!",
+        "Jennifer M",
+        5
+      ],
+      [
+        "Max was very clear in his communication, and turned up exactly when he said he would. He did an excellent job of mending a concealed cistern toilet, and replacing a leaking radiator. He was quick and efficient, and he was considerate about working around my work-from-home commitments. Highly recommended!!",
+        "Dawn G",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "A bathroom’s a mess before it’s nice",
+    "text": [
+      "You’ll be without it for a while, and there’ll be dust. So we’re straight with you about the cost, and we clean up after ourselves.",
+      "We can design it and supply it, or fit what you’ve already chosen."
+    ],
+    "facts": [
+      [
+        "No hidden costs",
+        "You know before we start"
+      ],
+      [
+        "Any budget",
+        "Whole rooms or part of one"
+      ],
+      [
+        "Homes and businesses",
+        "Across Worcestershire"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Full and part bathroom renovations, wet rooms, general plumbing, installation, design, supply; domestic and commercial; covering Worcestershire and surrounding areas; all budgets; happy to quote to install only; basic kitchen and bathroom plumbing, radiator moving or replacement; no nasty surprises or hidden costs; we clean up after ourselves (seen 23 Dec 2026)",
+      "source": "https://mgdplumbingandheating.co.uk/"
+    },
+    {
+      "text": "Google: 5 from 69 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=MGD%20Bathrooms%20%26%20Heating%20LTD&query_place_id=ChIJo5g4UuTCoGMRDO9iFk_JygU"
+    },
+    {
+      "text": "Active company 14553936",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14553936"
+    }
+  ],
+  "summary": "Bathrooms, wet rooms, toilets, basins and radiators around Kidderminster and Worcestershire.",
+  "scene": {
+    "look": "dark",
+    "accent": "#C9A24A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s changing?",
+      "kind": "pick",
+      "options": [
+        [
+          "The toilet",
+          "cloak",
+          "Even if the cistern’s in the wall",
+          "One customer had a hidden cistern that needed mending. Max sorted it."
+        ],
+        [
+          "The basin",
+          "basin",
+          "Swap it on its own",
+          "You don’t have to change the whole room to get a new basin."
+        ],
+        [
+          "The walls",
+          "wet",
+          "Thinking of a wet room?",
+          "There’s no tray to step over. Tell us what the walls and floor are now."
+        ],
+        [
+          "All of it",
+          "bath",
+          "Start with what’s staying",
+          "Then we can quote for the rest, or only to fit it if you’ve bought it."
+        ]
+      ]
+    },
+    "work": {
+      "title": "The whole room, or one bit of it",
+      "lead": "For homes and businesses."
+    },
+    "moment": [
+      "moment",
+      "Already bought the suite?",
+      "We’ll quote to fit it."
+    ],
+    "talk": {
+      "title": "How a text might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "We want a new bathroom.",
+          "Is anything in there staying?"
+        ],
+        [
+          "Only the window.",
+          "Right. Send me a photo from the door and I’ll have a look."
+        ]
+      ],
+      "more": [
+        [
+          "Will the price go up once you’ve started?",
+          "No nasty surprises and no hidden costs. That’s how we work."
+        ],
+        [
+          "We’ve bought the suite. Will you fit it?",
+          "Yes, we can quote to fit it and nothing else."
+        ],
+        [
+          "Who clears up?",
+          "We do."
+        ],
+        [
+          "Can you move a radiator?",
+          "Yes, or swap it for a new one."
+        ],
+        [
+          "Do you do small jobs?",
+          "Yes. A toilet, a basin, a leaking radiator."
+        ]
+      ]
+    },
+    "open": {
+      "big": "No nasty\nsurprises.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Kidderminster bathrooms, 5.0 stars",
+      "deep": "#373A31",
+      "ground": "#EAE9E3",
+      "vars": "--ratio:1.4995;--hx:4.2vw;--hy:17%;--hs:7.2cqw;--mw:165vw;--mx:47%;--mhx:22.4%;--mhy:34.6%;--mhs:14vw;--wash:radial-gradient(44rem 32rem at 0 86%,rgb(55 58 49/.76),rgb(55 58 49/.5) 45%,transparent);--mwash:0;--fade:linear-gradient(transparent,color-mix(in srgb,#373A31 86%,transparent) 18rem);--mpad:4.6rem;--mfade:4rem;--wall:#b9b8ae",
+      "front": [],
+      "pins": {
+        "The toilet": [
+          "l",
+          "--x:58.5%;--y:68%;--dl:7rem;--ml:5rem;--mpx:58.5%;--mpy:67%"
+        ],
+        "The basin": [
+          "r",
+          "--x:33.8%;--y:53.5%;--dl:7rem;--ml:5rem;--mpx:33.8%;--mpy:56%"
+        ],
+        "The walls": [
+          "r",
+          "--x:43.6%;--y:44%;--dl:7rem;--ml:4rem;--mpx:66.5%;--mpy:53%"
+        ],
+        "All of it": [
+          "r",
+          "--x:74%;--y:28%;--dl:7rem;--ml:4rem;--mpx:66.5%;--mpy:35%"
+        ]
+      }
+    }
+  },
+  "built_at": "2026-12-23T04:30:37"
+}

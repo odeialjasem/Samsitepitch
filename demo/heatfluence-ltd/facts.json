@@ -1,0 +1,303 @@
+{
+  "slug": "heatfluence-ltd",
+  "trade": "Bathrooms and heating",
+  "services": [
+    [
+      "Bathrooms",
+      "The whole room, or only the plumbing. You choose.",
+      "shower",
+      [
+        "Waterproofed before it’s tiled"
+      ]
+    ],
+    [
+      "Kitchens",
+      "A new kitchen, fitted and plumbed in.",
+      "kitchen",
+      []
+    ],
+    [
+      "Heating",
+      "Full heating systems, from the boiler to the radiators.",
+      "radiator",
+      [
+        "Gas Safe registered"
+      ]
+    ],
+    [
+      "Boilers",
+      "Serviced, and repaired when they stop.",
+      "pipes",
+      []
+    ],
+    [
+      "Shower rooms",
+      "A new en suite, or a bath swapped for a shower.",
+      "ensuite",
+      []
+    ],
+    [
+      "Repairs",
+      "A toilet that won’t behave, a leak, a radiator that’s cold.",
+      "basin",
+      []
+    ]
+  ],
+  "topics": [
+    "A new bathroom",
+    "A new kitchen",
+    "Heating or a boiler",
+    "Something’s leaking",
+    "Something else"
+  ],
+  "form_hint": "Which room, and what’s in there now?",
+  "ask_title": "Tell Kye about the room",
+  "ask_text": "What’s there now, and what you’d like instead.",
+  "design": "pinned",
+  "name": "Heatfluence",
+  "legal_name": "Heatfluence Ltd",
+  "first_name": "Kye",
+  "phone": "01935677074",
+  "phone_display": "01935 677074",
+  "mobile": false,
+  "email": "info@heatfluence.co.uk",
+  "base": "Yeovil, Somerset",
+  "headline": "Behind the tiles. Bathroom fitters in Yeovil.",
+  "intro": "Bathroom fitters in Yeovil. The part you can’t see is what keeps the water in.",
+  "areas": [
+    "Yeovil",
+    "Somerset"
+  ],
+  "area_note": "Based in Yeovil. Ring if you're not sure we reach you.",
+  "company_number": "14547852",
+  "photos": {
+    "hero": {
+      "file": "u-_cP2JPH04Bk.jpg",
+      "alt": "A tiled bathroom wall with a shower, a long basin and plants",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "shower": {
+      "file": "u-i9RGUQGrhwg.jpg",
+      "alt": "A glass shower screen beside a white basin",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-BmqCwvRKAks.jpg",
+      "alt": "A white kitchen with a sink under a wide window",
+      "sizes": "100vw"
+    },
+    "radiator": {
+      "file": "u-wQkIGp6uK0A.jpg",
+      "alt": "A tall black radiator beside a bath",
+      "sizes": "100vw"
+    },
+    "pipes": {
+      "file": "e199b228d6.jpg",
+      "alt": "Plumber working on pipework in a wall",
+      "sizes": "100vw"
+    },
+    "ensuite": {
+      "file": "u-Omz4pLzWHfg.jpg",
+      "alt": "A towel on hooks beside a tiled shower",
+      "sizes": "100vw"
+    },
+    "basin": {
+      "file": "u-FwPEZgVJPdQ.jpg",
+      "alt": "A small basin under a sloping ceiling",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-UtLUJqLN-5k.jpg",
+      "alt": "A white bath against a plain tiled wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-Omz4pLzWHfg.jpg",
+      "alt": "A towel on hooks beside a tiled shower",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-i9RGUQGrhwg.jpg",
+      "alt": "A glass shower screen beside a white basin",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 34,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Heatfluence&query_place_id=ChIJR3xGrPlX6IEREOVG337J_8g",
+    "short": "Google",
+    "quotes": [
+      [
+        "Kye has just completed my new bathroom and I could not be any more happy with the outcome. His work ethic, attention to detail and craftsmanship is just amazing. This room is now transformed and I can't stop admiring it! Thank you so much Kye for a truly top job. 💯👍🏻",
+        "Ian L",
+        5
+      ],
+      [
+        "We are absolutely delighted with our new Shower room .\nKye is very professional, he kept us updated throughout, returned our calls quickly, he cleaned up throughout and afterwards.\nWe felt he had our best interests in mind throughout.\nKye is punctual and pleasant to deal with ,\nwe couldn’t be happier with the finish it is beautiful and his workmanship is of a very high standard.",
+        "Lorraine S",
+        5
+      ],
+      [
+        "Kye has carried out numerous tasks for me, including Boiler repair and servicing. Fitting a new en suite and repairing a fault with my toilet. All jobs have been completed efficiently and to a fantastic standard. Highly recommended ⭐️",
+        "Tom J",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "The bit nobody sees, done properly",
+    "text": [
+      "Tiles and grout look waterproof, but they aren’t what keeps the water in. Before we tile a wet area we line it with waterproof board, then seal it.",
+      "We’re Gas Safe registered, so the heating and the bathroom can be one job with one firm."
+    ],
+    "facts": [
+      [
+        "Over 18 years",
+        "Of experience"
+      ],
+      [
+        "Detailed quotes",
+        "With no hidden costs"
+      ],
+      [
+        "Gas Safe",
+        "Registered for gas work"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Over 18 years of experience; bathroom and kitchen renovations, full heating installs, plumbing and heating maintenance; detailed quotes, no hidden costs; Gas Safe registered (seen 23 Dec 2026)",
+      "source": "https://www.heatfluence.co.uk/"
+    },
+    {
+      "text": "Full project or just the plumbing; all wet areas fully waterproofed, not just tiled, with waterproof boards, compounds and sealants (seen 23 Dec 2026)",
+      "source": "https://www.heatfluence.co.uk/bathrooms"
+    },
+    {
+      "text": "Google: 5 from 34 reviews, comments copied word for word; boiler repair and servicing, an en suite and a toilet repair are described by a customer (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Heatfluence&query_place_id=ChIJR3xGrPlX6IEREOVG337J_8g"
+    },
+    {
+      "text": "Active company 14547852",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14547852"
+    }
+  ],
+  "summary": "Bathrooms, kitchens, heating and repairs in Yeovil. Gas Safe registered.",
+  "scene": {
+    "look": "dark",
+    "accent": "#6F9A55",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Tap a part of the room.",
+      "kind": "pick",
+      "options": [
+        [
+          "The wall",
+          "hero",
+          "Board first, then tiles",
+          "Behind the tiles goes waterproof board, then sealant."
+        ],
+        [
+          "The shower",
+          "shower",
+          "Where most of the water goes",
+          "So we seal it before a single tile goes up. Tell us if it’s a tray or a wet floor."
+        ],
+        [
+          "The basin",
+          "basin",
+          "Just want this changed?",
+          "That’s fine. We can do the plumbing and leave the rest of the room alone."
+        ],
+        [
+          "The towel",
+          "radiator",
+          "It’d be warmer on a radiator",
+          "We’re Gas Safe registered, so the heating can be part of the same job."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one tap to the whole room",
+      "lead": "Bathrooms, kitchens and the heating that goes with them."
+    },
+    "moment": [
+      "moment",
+      "Tiles aren’t what keeps the water in",
+      "The board and sealant behind them do that."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "We want the bath out and a shower in.",
+          "Which wall is the bath on now?"
+        ],
+        [
+          "The outside one, under the window.",
+          "Good, that tells me where the pipes run."
+        ]
+      ],
+      "more": [
+        [
+          "Can you do only the plumbing?",
+          "Yes. We can take on the whole room, or leave the rest to you."
+        ],
+        [
+          "Will the quote change halfway through?",
+          "It’s a detailed quote with no hidden costs, so you’ll know what’s in it before we start."
+        ],
+        [
+          "Do you waterproof it all?",
+          "Every wet area, before it’s tiled. That’s board, then sealant."
+        ],
+        [
+          "Are you Gas Safe registered?",
+          "Yes. Ask to see the card, whoever you use."
+        ],
+        [
+          "Can you look at my boiler too?",
+          "Yes. We service and repair them, and fit full heating systems."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Behind\nthe tiles.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Yeovil bathrooms, 5.0 on Google",
+      "deep": "#3B322E",
+      "ground": "#ECEDEE",
+      "vars": "--ratio:1.4995;--hx:25vw;--hy:20.5%;--hs:7cqw;--mw:178vw;--mx:43%;--mhx:22%;--mhy:32.6%;--mhs:14vw;--wash:radial-gradient(46rem 36rem at 0 86%,rgb(59 50 46/.94),rgb(59 50 46/.78) 45%,transparent);--mwash:.45;--fade:linear-gradient(transparent,color-mix(in srgb,#3B322E 92%,transparent) 25rem);--mpad:4.6rem;--mfade:4rem;--wall:#dedfe0",
+      "front": [
+        "polygon(23.4% 34%,24.6% 34%,26.6% 40.4%,25.8% 40.4%)"
+      ],
+      "pins": {
+        "The wall": [
+          "r",
+          "--x:47.4%;--y:52%;--dl:6rem;--ml:5rem;--mpx:47.4%;--mpy:57%"
+        ],
+        "The shower": [
+          "l",
+          "--x:79%;--y:23%;--dl:6rem;--ml:5rem;--mpx:69.4%;--mpy:34%"
+        ],
+        "The basin": [
+          "r",
+          "--x:29.6%;--y:64%;--dl:7rem;--ml:5rem;--mpx:27%;--mpy:64.6%"
+        ],
+        "The towel": [
+          "r",
+          "--x:59.6%;--y:29%;--dl:7rem;--ml:5rem;--mpx:59.6%;--mpy:47%"
+        ]
+      }
+    }
+  },
+  "built_at": "2026-12-23T04:30:34"
+}

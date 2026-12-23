@@ -91,7 +91,8 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "used_in": [
-      "bolton-plumbing-and-heating-ltd"
+      "bolton-plumbing-and-heating-ltd",
+      "heatfluence-ltd"
     ]
   },
   {
@@ -401,7 +402,7 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "b6fns2kOFsk",
-    "credit": "Jan Kop\u0159iva",
+    "credit": "Jan Kopřiva",
     "used_in": [
       "genies-plumbing-and-heating-experts-limited"
     ]
@@ -1504,7 +1505,7 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "i6V6diaf71A",
-    "credit": "Sol\u00f8men",
+    "credit": "Solømen",
     "used_in": [
       "example-extension",
       "n-t-building-and-maintenance-limited",
@@ -2241,7 +2242,7 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "JnagYT1WBv0",
-    "credit": "Ahmet Y\u00fcksek \u272a",
+    "credit": "Ahmet Yüksek ✪",
     "used_in": [
       "example-stoves"
     ]
@@ -2549,7 +2550,8 @@
     "credit": "Point3D Commercial Imaging Ltd.",
     "used_in": [
       "example-bathroom",
-      "spc-bathrooms-ltd"
+      "spc-bathrooms-ltd",
+      "mgd-bathrooms-heating-ltd"
     ]
   },
   {
@@ -3206,7 +3208,7 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "1LWUKBjcRKI",
-    "credit": "Jakub \u017berdzicki",
+    "credit": "Jakub Żerdzicki",
     "used_in": [
       "rudd-electrical-services-ltd"
     ]
@@ -3279,6 +3281,188 @@
     "credit": "Andres Siimon",
     "used_in": [
       "willows-garden-care-ltd"
+    ]
+  },
+  {
+    "file": "u-BmqCwvRKAks.jpg",
+    "alt": "A white kitchen with a sink under a wide window",
+    "tags": [
+      "kitchen"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "BmqCwvRKAks",
+    "credit": "Zac Gudakov",
+    "used_in": [
+      "heatfluence-ltd"
+    ]
+  },
+  {
+    "file": "u-FwPEZgVJPdQ.jpg",
+    "alt": "A small basin under a sloping ceiling",
+    "tags": [
+      "basin"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "FwPEZgVJPdQ",
+    "credit": "Lisa Anna",
+    "used_in": [
+      "heatfluence-ltd"
+    ]
+  },
+  {
+    "file": "u-Omz4pLzWHfg.jpg",
+    "alt": "A towel on hooks beside a tiled shower",
+    "tags": [
+      "shower"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "Omz4pLzWHfg",
+    "credit": "swabdesign",
+    "used_in": [
+      "heatfluence-ltd"
+    ]
+  },
+  {
+    "file": "u-UtLUJqLN-5k.jpg",
+    "alt": "A white bath against a plain tiled wall",
+    "tags": [
+      "bath"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "UtLUJqLN-5k",
+    "credit": "Kelli McClintock",
+    "used_in": [
+      "heatfluence-ltd"
+    ]
+  },
+  {
+    "file": "u-_cP2JPH04Bk.jpg",
+    "alt": "A tiled bathroom wall with a shower, a long basin and plants",
+    "tags": [
+      "shower"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "_cP2JPH04Bk",
+    "credit": "Lisa Anna",
+    "used_in": [
+      "heatfluence-ltd"
+    ]
+  },
+  {
+    "file": "u-i9RGUQGrhwg.jpg",
+    "alt": "A glass shower screen beside a white basin",
+    "tags": [
+      "shower"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "i9RGUQGrhwg",
+    "credit": "Lisa Anna",
+    "used_in": [
+      "heatfluence-ltd"
+    ]
+  },
+  {
+    "file": "u-wQkIGp6uK0A.jpg",
+    "alt": "A tall black radiator beside a bath",
+    "tags": [
+      "radiator"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "wQkIGp6uK0A",
+    "credit": "James Hollingworth",
+    "used_in": [
+      "heatfluence-ltd"
+    ]
+  },
+  {
+    "file": "u--_JBOJJVw34.jpg",
+    "alt": "A vase of flowers on top of a white radiator",
+    "tags": [
+      "radiator"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "-_JBOJJVw34",
+    "credit": "Marc Pell",
+    "used_in": [
+      "mgd-bathrooms-heating-ltd"
+    ]
+  },
+  {
+    "file": "u-3utObo8pdZ8.jpg",
+    "alt": "A shower room with a dark tiled floor",
+    "tags": [
+      "shower"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "3utObo8pdZ8",
+    "credit": "Alex Tyson",
+    "used_in": [
+      "mgd-bathrooms-heating-ltd"
+    ]
+  },
+  {
+    "file": "u-bkRunGG4WCI.jpg",
+    "alt": "A small cloakroom with a wall-hung toilet and basin",
+    "tags": [
+      "toilet"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "bkRunGG4WCI",
+    "credit": "Alex Tyson",
+    "used_in": [
+      "mgd-bathrooms-heating-ltd"
+    ]
+  },
+  {
+    "file": "u-clEunYaIhNg.jpg",
+    "alt": "A cloakroom with a round basin and a toilet",
+    "tags": [
+      "toilet"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "clEunYaIhNg",
+    "credit": "Lisa Anna",
+    "used_in": [
+      "mgd-bathrooms-heating-ltd"
+    ]
+  },
+  {
+    "file": "u-uuHm2UOHRvk.jpg",
+    "alt": "A bath, toilet and basin in a small white bathroom",
+    "tags": [
+      "bath"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "uuHm2UOHRvk",
+    "credit": "Point3D Commercial Imaging Ltd.",
+    "used_in": [
+      "mgd-bathrooms-heating-ltd"
+    ]
+  },
+  {
+    "file": "u-x1cPojx3CNs.jpg",
+    "alt": "A black kitchen tap over a white sink",
+    "tags": [
+      "tap"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "x1cPojx3CNs",
+    "credit": "Franco Debartolo",
+    "used_in": [
+      "mgd-bathrooms-heating-ltd"
     ]
   }
 ]
