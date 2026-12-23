@@ -143,7 +143,8 @@
     "credit": "hessam nabavi",
     "used_in": [
       "trust-boiler-care-limited",
-      "tone-heating-ltd"
+      "tone-heating-ltd",
+      "gas-care-services-ltd"
     ]
   },
   {
@@ -159,7 +160,8 @@
     "used_in": [
       "tone-heating-ltd",
       "c-and-j-plumbing-and-heating-limited",
-      "genies-plumbing-and-heating-experts-limited"
+      "genies-plumbing-and-heating-experts-limited",
+      "gas-care-services-ltd"
     ]
   },
   {
@@ -373,7 +375,7 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "b6fns2kOFsk",
-    "credit": "Jan Kopřiva",
+    "credit": "Jan Kop\u0159iva",
     "used_in": []
   },
   {
@@ -470,7 +472,8 @@
     "credit": "he gong",
     "used_in": [
       "trust-boiler-care-limited",
-      "ripley-plumbing-and-heating-ltd"
+      "ripley-plumbing-and-heating-ltd",
+      "gas-care-services-ltd"
     ]
   },
   {
@@ -491,7 +494,8 @@
       "tone-heating-ltd",
       "ace-plumbing-and-heating",
       "genies-plumbing-and-heating-experts-limited",
-      "c-and-j-plumbing-and-heating-limited"
+      "c-and-j-plumbing-and-heating-limited",
+      "gas-care-services-ltd"
     ]
   },
   {
@@ -525,7 +529,9 @@
       "trust-boiler-care-limited",
       "grays-plumbing-services-limited",
       "tone-heating-ltd",
-      "ace-plumbing-and-heating"
+      "ace-plumbing-and-heating",
+      "gas-care-services-ltd",
+      "coastal-gas-and-heating-ltd"
     ]
   },
   {
@@ -556,7 +562,8 @@
     "used_in": [
       "grays-plumbing-services-limited",
       "a-stewart-plumber-and-heating",
-      "ripley-plumbing-and-heating-ltd"
+      "ripley-plumbing-and-heating-ltd",
+      "gas-care-services-ltd"
     ]
   },
   {
@@ -585,7 +592,8 @@
     "unsplash_id": "Ja8t8nJN2I4",
     "credit": "Watt A Lot",
     "used_in": [
-      "connect-electric-bury-ltd"
+      "connect-electric-bury-ltd",
+      "stainsby-electrical-contractors-ltd"
     ]
   },
   {
@@ -642,7 +650,8 @@
       "connect-electric-bury-ltd",
       "belli-electrics-ltd",
       "brampton-electrical-services-ltd",
-      "michael-hall-carpentry-services-ltd"
+      "michael-hall-carpentry-services-ltd",
+      "stainsby-electrical-contractors-ltd"
     ]
   },
   {
@@ -660,7 +669,8 @@
       "belli-electrics-ltd",
       "m-a-w-electrical-ltd",
       "brampton-electrical-services-ltd",
-      "rudd-electrical-services-ltd"
+      "rudd-electrical-services-ltd",
+      "stainsby-electrical-contractors-ltd"
     ]
   },
   {
@@ -705,7 +715,8 @@
     "unsplash_id": "KNt4zd8HPb0",
     "credit": "Alan J. Hendry",
     "used_in": [
-      "m-a-w-electrical-ltd"
+      "m-a-w-electrical-ltd",
+      "stainsby-electrical-contractors-ltd"
     ]
   },
   {
@@ -1001,7 +1012,8 @@
       "caldy-construction-ltd",
       "m-a-w-electrical-ltd",
       "brampton-electrical-services-ltd",
-      "michael-hall-carpentry-services-ltd"
+      "michael-hall-carpentry-services-ltd",
+      "stainsby-electrical-contractors-ltd"
     ]
   },
   {
@@ -1018,7 +1030,8 @@
       "belli-electrics-ltd",
       "m-a-w-electrical-ltd",
       "brampton-electrical-services-ltd",
-      "rudd-electrical-services-ltd"
+      "rudd-electrical-services-ltd",
+      "stainsby-electrical-contractors-ltd"
     ]
   },
   {
@@ -1097,7 +1110,8 @@
     "unsplash_id": "ShL1XI5cxcc",
     "credit": "Mike Winkler",
     "used_in": [
-      "m-a-w-electrical-ltd"
+      "m-a-w-electrical-ltd",
+      "stainsby-electrical-contractors-ltd"
     ]
   },
   {
@@ -1475,7 +1489,7 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "i6V6diaf71A",
-    "credit": "Solømen",
+    "credit": "Sol\u00f8men",
     "used_in": [
       "example-extension",
       "n-t-building-and-maintenance-limited",
@@ -2043,7 +2057,8 @@
     "used_in": [
       "st-johns-plumbing-heating-and-bathrooms-ltd",
       "andrew-park-and-sons-ltd",
-      "tone-heating-ltd"
+      "tone-heating-ltd",
+      "coastal-gas-and-heating-ltd"
     ]
   },
   {
@@ -2211,7 +2226,7 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "JnagYT1WBv0",
-    "credit": "Ahmet Yüksek ✪",
+    "credit": "Ahmet Y\u00fcksek \u272a",
     "used_in": [
       "example-stoves"
     ]
@@ -2241,7 +2256,8 @@
     "unsplash_id": "1LtwLstsQXI",
     "credit": "Matt Seymour",
     "used_in": [
-      "c-and-j-plumbing-and-heating-limited"
+      "c-and-j-plumbing-and-heating-limited",
+      "coastal-gas-and-heating-ltd"
     ]
   },
   {
@@ -2462,7 +2478,8 @@
     "credit": "Zac Gudakov",
     "used_in": [
       "example-bathroom",
-      "spc-bathrooms-ltd"
+      "spc-bathrooms-ltd",
+      "coastal-gas-and-heating-ltd"
     ]
   },
   {
@@ -2478,7 +2495,8 @@
     "used_in": [
       "example-bathroom",
       "grays-plumbing-services-limited",
-      "ace-plumbing-and-heating"
+      "ace-plumbing-and-heating",
+      "coastal-gas-and-heating-ltd"
     ]
   },
   {
@@ -2834,7 +2852,8 @@
     "unsplash_id": "39Npb2siceI",
     "credit": "Michael Kahn",
     "used_in": [
-      "brampton-electrical-services-ltd"
+      "brampton-electrical-services-ltd",
+      "stainsby-electrical-contractors-ltd"
     ]
   },
   {
@@ -3183,7 +3202,7 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "unsplash_id": "1LWUKBjcRKI",
-    "credit": "Jakub Żerdzicki",
+    "credit": "Jakub \u017berdzicki",
     "used_in": [
       "rudd-electrical-services-ltd"
     ]
@@ -3241,7 +3260,8 @@
     "unsplash_id": "I2EpGVnGzlU",
     "credit": "Hsu-Han",
     "used_in": [
-      "rudd-electrical-services-ltd"
+      "rudd-electrical-services-ltd",
+      "stainsby-electrical-contractors-ltd"
     ]
   },
   {
@@ -3677,7 +3697,8 @@
     "unsplash_id": "vgrUU9YUPi8",
     "credit": "Annie Spratt",
     "used_in": [
-      "tone-heating-ltd"
+      "tone-heating-ltd",
+      "gas-care-services-ltd"
     ]
   },
   {
@@ -3717,7 +3738,8 @@
     "unsplash_id": "XMsD_vbUrX0",
     "credit": "Annie Spratt",
     "used_in": [
-      "a-stewart-plumber-and-heating"
+      "a-stewart-plumber-and-heating",
+      "gas-care-services-ltd"
     ]
   },
   {
@@ -3818,5 +3840,99 @@
     "used_in": [
       "c-and-j-plumbing-and-heating-limited"
     ]
+  },
+  {
+    "file": "u-US4OPRS2mLU.jpg",
+    "alt": "Whitby harbour with snow on the red roofs",
+    "tags": [
+      "town"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "US4OPRS2mLU",
+    "credit": "Jack Barber",
+    "used_in": [
+      "coastal-gas-and-heating-ltd"
+    ]
+  },
+  {
+    "file": "u-vB-ROXjfUNQ.jpg",
+    "alt": "Sunlit houses above the harbour in Whitby",
+    "tags": [
+      "town"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "vB-ROXjfUNQ",
+    "credit": "Dave Lowe",
+    "used_in": [
+      "coastal-gas-and-heating-ltd"
+    ]
+  },
+  {
+    "file": "u-ONZIRho_-TM.jpg",
+    "alt": "Copper pipe fittings sorted into blue bins",
+    "tags": [
+      "fittings"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "ONZIRho_-TM",
+    "credit": "Guille B",
+    "used_in": [
+      "gas-care-services-ltd"
+    ]
+  },
+  {
+    "file": "u-V00jhBeRDUA.jpg",
+    "alt": "A brick house with a dark front door and pink flowers",
+    "tags": [
+      "house"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "V00jhBeRDUA",
+    "credit": "George Pagan III",
+    "used_in": []
+  },
+  {
+    "file": "u-ApnrxGVFBfA.jpg",
+    "alt": "A red brick house with a white front door, on the corner of a street",
+    "tags": [
+      "house"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "ApnrxGVFBfA",
+    "credit": "David Walker | Walker Design Co.",
+    "used_in": [
+      "stainsby-electrical-contractors-ltd"
+    ]
+  },
+  {
+    "file": "u-2WWTL_y6fgU.jpg",
+    "alt": "Beach huts above the sand near Whitby",
+    "tags": [
+      "coast"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "2WWTL_y6fgU",
+    "credit": "Andy Carne",
+    "used_in": [
+      "coastal-gas-and-heating-ltd"
+    ]
+  },
+  {
+    "file": "u-6zT3hFuRJIU.jpg",
+    "alt": "A steep street of painted houses running down to the sea",
+    "tags": [
+      "street"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "6zT3hFuRJIU",
+    "credit": "BEN ELLIOTT",
+    "used_in": []
   }
 ]

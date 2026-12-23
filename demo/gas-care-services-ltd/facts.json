@@ -1,0 +1,297 @@
+{
+  "slug": "gas-care-services-ltd",
+  "trade": "Heating engineers",
+  "services": [
+    [
+      "Boiler repairs",
+      "Breakdowns, leaks and thermostat faults.",
+      "valve",
+      []
+    ],
+    [
+      "Boiler care plans",
+      "A yearly service, and a year’s cover on parts and labour.",
+      "stat",
+      [
+        "24-hour call-out, 365 days a year"
+      ]
+    ],
+    [
+      "New boilers and heating",
+      "A new boiler, a radiator, or the whole system.",
+      "rad",
+      [
+        "Free quote and advice"
+      ]
+    ],
+    [
+      "Powerflushing",
+      "A deep clean for the inside of your heating.",
+      "column",
+      []
+    ],
+    [
+      "Gas fires, cookers and cylinders",
+      "Ring for a price on any of the three.",
+      "cooker",
+      []
+    ]
+  ],
+  "topics": [
+    "Boiler breakdown",
+    "Boiler service",
+    "Care plan",
+    "New boiler",
+    "Radiators or heating",
+    "Powerflush",
+    "Gas fire or cooker",
+    "Something else"
+  ],
+  "form_hint": "What’s it doing, and what make is the boiler?",
+  "ask_title": "Tell us what’s wrong",
+  "ask_text": "If it can’t wait, ring instead.",
+  "design": "pinned",
+  "name": "Gas Care Services",
+  "legal_name": "Gas Care Services Ltd",
+  "first_name": "us",
+  "phone": "01623635635",
+  "phone_display": "01623 635635",
+  "mobile": false,
+  "email": "info@gascaremansfield.co.uk",
+  "base": "Mansfield Woodhouse, Nottinghamshire",
+  "headline": "We carry the parts. Heating engineers in Mansfield.",
+  "intro": "Family-run heating engineers in Mansfield Woodhouse. Boilers, radiators and gas fires.",
+  "areas": [
+    "Mansfield",
+    "Mansfield Woodhouse",
+    "Sutton in Ashfield",
+    "Kirkby in Ashfield",
+    "Ollerton",
+    "Edwinstowe",
+    "Warsop",
+    "Shirebrook"
+  ],
+  "area_note": "We also go to Farnsfield, Bilsthorpe, Boughton, Pinxton, Pleasley, Annesley, Kirton and Meden Vale. Ring if you’re not sure.",
+  "company_number": "16739663",
+  "photos": {
+    "hero": {
+      "file": "u-ONZIRho_-TM.jpg",
+      "alt": "Copper pipe fittings sorted into blue bins",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "valve": {
+      "file": "u-gPu0ZXk6O5w.jpg",
+      "alt": "Thermostatic valve on a radiator",
+      "sizes": "100vw"
+    },
+    "stat": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
+    },
+    "rad": {
+      "file": "u-2VCtLsPEaWI.jpg",
+      "alt": "Cat asleep on a warm white radiator",
+      "sizes": "100vw"
+    },
+    "column": {
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "White column radiator under a window",
+      "sizes": "100vw"
+    },
+    "cooker": {
+      "file": "u-XMsD_vbUrX0.jpg",
+      "alt": "A range cooker in a pale green kitchen",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-vgrUU9YUPi8.jpg",
+      "alt": "A brick cottage with a neat lawn",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-kxuz4YrLxSc.jpg",
+      "alt": "Plumber tightening a fitting under a sink",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-l4MSGX319CE.jpg",
+      "alt": "Tall cast-iron radiator against a dark wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.8",
+    "count": 49,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Gas%20Care%20Services%20Ltd&query_place_id=ChIJM0axxJ69eUgRzzlv-a6GLds",
+    "short": "Google",
+    "quotes": [
+      [
+        "Just had a new Combi Boiler installed by Gas  Care. Dave, Jay & Dave were a pleasure to work with. Told it may take a day & a half to complete the installation  they arrived 6.30am Tuesday morning & completed the installation by 3.00pm. Competitively priced & great customer service. Would highly recommend.",
+        "Nigel J",
+        5
+      ],
+      [
+        "Brilliant service from start to finish. Woman on the phone who booked me in was fantastic. Engineer who arrived and completed the service was spot on. Explained what exactly he was doing and gave a break down on the boiler itself. 👍",
+        "Joshua G",
+        5
+      ],
+      [
+        "Had new combi boiler installed by Gas Care, Dave, Jay and Dave went above and beyond to get my new system up and running. Very hard working and a pleasure to deal with. A very big thank you to the lady on the phone who also went the extra mile. Can highly recommend.",
+        "Julie S",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "Family-run, on Welbeck Road",
+    "text": [
+      "Gas Care is a family-run local firm in Mansfield Woodhouse. We look after boilers and central heating.",
+      "Our engineers carry a large stock of parts, so where possible the repair gets done on the first visit."
+    ],
+    "facts": [
+      [
+        "First visit",
+        "Mended there and then, where possible"
+      ],
+      [
+        "Gas Safe",
+        "Registered"
+      ],
+      [
+        "Free",
+        "Quotes and advice"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Family run local firm in Mansfield Woodhouse; 24 hour emergency call out 365 days a year; large stock of parts carried so that where possible the repair is completed on the first visit; care plan with annual service, 12 months parts and labour; powerflushing; replacing radiators, boilers and heating systems; free quote and advice; areas (seen 23 Dec 2026)",
+      "source": "https://www.gascaremansfield.co.uk/"
+    },
+    {
+      "text": "Gas fires, gas cookers, hot water cylinders, radiators; Gas Safe registered; 29 Welbeck Road NG19 9JY; areas covered (seen 23 Dec 2026)",
+      "source": "https://www.gascaremansfield.co.uk/services.html"
+    },
+    {
+      "text": "Google: 4.8 from 49 reviews, comments copied word for word; one describes a combi boiler expected to take a day and a half, started 6.30am and finished by 3.00pm (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Gas%20Care%20Services%20Ltd&query_place_id=ChIJM0axxJ69eUgRzzlv-a6GLds"
+    },
+    {
+      "text": "Active private limited company 16739663, registered at 29 Welbeck Road, Mansfield, NG19 9JY",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16739663"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
+    }
+  ],
+  "summary": "Boiler repairs, care plans, new boilers and powerflushing from a family-run firm in Mansfield Woodhouse.",
+  "scene": {
+    "look": "dark",
+    "accent": "#D98A55",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s it doing?",
+      "kind": "pick",
+      "options": [
+        [
+          "Water leak",
+          "valve",
+          "A drip, or a stream?",
+          "Put a bowl under a drip and ring us. For a stream, turn off the stopcock first and keep clear of the electrics. Smell gas? Ring 0800 111 999 before anyone."
+        ],
+        [
+          "No hot water",
+          "stat",
+          "Is there a code on the boiler?",
+          "Write it down and read it to us when you ring. It helps us bring the right part."
+        ],
+        [
+          "Cold radiators",
+          "column",
+          "One cold, or all of them?",
+          "One may just need the air letting out. All of them? Check the timer, then ring."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Boilers, and the rest of the heating",
+      "lead": "In Mansfield, and the towns and villages round it."
+    },
+    "moment": [
+      "moment",
+      "In at 6.30am, done by 3pm",
+      "A new combi boiler for one customer, who’d been told it might take a day and a half."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "The boiler’s stopped.",
+          "What does the screen say?"
+        ],
+        [
+          "There’s a code on it.",
+          "Read it out, and we’ll bring the right parts if we can."
+        ]
+      ],
+      "more": [
+        [
+          "Will it be fixed on the first visit?",
+          "Where possible, yes. Our engineers carry a large stock of parts so they don’t have to come back."
+        ],
+        [
+          "What’s in a care plan?",
+          "A yearly service, and cover for parts and labour for 12 months. Ring for the current price."
+        ],
+        [
+          "Do you come out at night?",
+          "There’s a 24-hour call-out, 365 days a year. If you don’t have a care plan with us, ring and ask how it works."
+        ],
+        [
+          "Is a quote free?",
+          "Yes, and so is the advice."
+        ],
+        [
+          "The carbon monoxide alarm’s gone off. What now?",
+          "Turn the boiler or fire off if you can do it safely, open the windows and get everyone outside. Then ring 0800 111 999. If anyone feels ill, ring 999."
+        ],
+        [
+          "I can smell gas. What do I do?",
+          "Don’t touch switches or light anything. Open the windows and doors, get outside, then ring the National Gas Emergency Service on 0800 111 999 before anyone else. It’s free, day or night."
+        ]
+      ]
+    },
+    "open": {
+      "big": "We carry the parts.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Mansfield heating, 4.8 on Google",
+      "deep": "#1C1F38",
+      "ground": "#ECECF1",
+      "on": "#F0EDE8",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.4884;--hx:47vw;--hy:23%;--hs:5.7cqw;--mw:190vw;--mx:0%;--mhx:2.6%;--mhy:8%;--mhs:10.2vw;--mwash:0;--wash:linear-gradient(200deg,rgb(28 31 56/.72),transparent 46%),radial-gradient(44rem 32rem at 0 84%,rgb(28 31 56/.9),rgb(28 31 56/.62) 45%,transparent);--fade:linear-gradient(transparent,color-mix(in srgb,#1C1F38 92%,transparent) 20rem);--mpad:10rem;--mfade:5rem;--wall:#2a2c38",
+      "front": [],
+      "pins": {
+        "Water leak": [
+          "r",
+          "--x:24%;--y:26%;--dl:7rem;--ml:6rem;--mpx:24%;--mpy:25%"
+        ],
+        "No hot water": [
+          "r",
+          "--x:33%;--y:42%;--dl:8rem;--ml:6.8rem;--mpx:30%;--mpy:40%"
+        ],
+        "Cold radiators": [
+          "r",
+          "--x:43%;--y:57%;--dl:8.6rem;--ml:7.4rem;--mpx:9%;--mpy:52%"
+        ]
+      }
+    }
+  }
+}

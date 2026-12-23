@@ -1,0 +1,289 @@
+{
+  "slug": "stainsby-electrical-contractors-ltd",
+  "trade": "Electricians",
+  "services": [
+    [
+      "CCTV and alarms",
+      "Cameras, burglar alarms and door entry.",
+      "camera",
+      [
+        "Homes and businesses"
+      ]
+    ],
+    [
+      "Electrics at home",
+      "A new socket, a new light, or a fault that needs finding.",
+      "socket",
+      []
+    ],
+    [
+      "Emergency call-outs",
+      "We’ll usually find the fault there and then, or make it safe.",
+      "board",
+      []
+    ],
+    [
+      "Testing",
+      "Inspections, emergency lighting and PAT testing.",
+      "test",
+      [
+        "NAPIT reviewed every year"
+      ]
+    ],
+    [
+      "Solar and car chargers",
+      "Solar panels fitted and maintained. Car chargers too.",
+      "solar",
+      []
+    ],
+    [
+      "Data and wifi",
+      "For the house or the office.",
+      "office",
+      []
+    ]
+  ],
+  "topics": [
+    "Something’s stopped working",
+    "CCTV or an alarm",
+    "Sockets or lights",
+    "Inspection or testing",
+    "Solar or car charger",
+    "Data or wifi",
+    "A business job",
+    "Something else"
+  ],
+  "form_hint": "What’s it doing, or what would you like fitted?",
+  "ask_title": "Tell Josh what you need",
+  "ask_text": "If it’s an emergency, ring instead.",
+  "design": "pinned",
+  "name": "Stainsby Electrical",
+  "legal_name": "Stainsby Electrical Contractors Ltd",
+  "first_name": "Josh",
+  "phone": "01476852600",
+  "phone_display": "01476 852600",
+  "mobile": false,
+  "email": "info@stainsbyelectrical.co.uk",
+  "base": "Grantham, Lincolnshire",
+  "headline": "Sockets to CCTV. Electricians in Grantham.",
+  "intro": "Electricians in Grantham, for homes and businesses. Emergencies too.",
+  "areas": [
+    "Grantham",
+    "Lincolnshire"
+  ],
+  "area_note": "Based in Grantham.",
+  "company_number": "14802962",
+  "photos": {
+    "hero": {
+      "file": "u-ApnrxGVFBfA.jpg",
+      "alt": "A red brick house with a white front door, on the corner of a street",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "camera": {
+      "file": "u-KNt4zd8HPb0.jpg",
+      "alt": "A white security camera on a rendered wall",
+      "sizes": "100vw"
+    },
+    "socket": {
+      "file": "u-39Npb2siceI.jpg",
+      "alt": "Electrician fitting a wall switch",
+      "sizes": "100vw"
+    },
+    "board": {
+      "file": "u-oj1zW_PNI4k.jpg",
+      "alt": "Breakers and wiring inside an open fuse board",
+      "sizes": "100vw"
+    },
+    "test": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring in an electrical panel",
+      "sizes": "100vw"
+    },
+    "solar": {
+      "file": "u-Ja8t8nJN2I4.jpg",
+      "alt": "A house with solar panels on a slate roof",
+      "sizes": "100vw"
+    },
+    "office": {
+      "file": "u-ShL1XI5cxcc.jpg",
+      "alt": "Plug sockets on an office desk",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-I2EpGVnGzlU.jpg",
+      "alt": "A black lamp on a brick wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-_2AlIm-F6pw.jpg",
+      "alt": "An electrician in a hard hat working at a wall box",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A kitchen with copper pendant lights",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 27,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Stainsby%20Electrical%20Contractors%20Ltd&query_place_id=ChIJyYov03tzIkkRqvMqdpRpEeI",
+    "short": "Google",
+    "quotes": [
+      [
+        "Such an outstanding service from Stainsby Electrical. We had an urgent situation over the bank holiday and Josh with us within the hour. Everything was resolved so quickly and professionally, absolutely saved the day! Would recommend and we’ll be using them again.",
+        "Liam B",
+        5
+      ],
+      [
+        "Had 4 CCTV cameras and Smart doorbell fitted by Stainsby Electrical. Very good communication with Josh who answered all our queries professionally. Polite, reliable, reasonably priced and all work finished off neat and tidy. I will be using again if I need anymore electrical work doing. Would definitely recommend.",
+        "Trevor K",
+        5
+      ],
+      [
+        "The key to good service for me is communication. Josh always stayed contactable, let me know his availability and always arrived as per plan. Josh is very professional and quite evidently, rightly proud of his high standards of work. Highly recommended and I will certainly use him again.",
+        "Richard C",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "Josh’s team, in Grantham",
+    "text": [
+      "We do the everyday electrics, and cameras, wifi, solar and car chargers as well.",
+      "Our electricians hold ECS Gold Cards, and NAPIT reviews our work every year."
+    ],
+    "facts": [
+      [
+        "NAPIT",
+        "Reviewed every year"
+      ],
+      [
+        "ECS",
+        "Gold Card electricians"
+      ],
+      [
+        "Homes",
+        "And businesses"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Commercial and domestic electrical work; CCTV cameras, burglar alarms, access control, door entry; solar installation and maintenance; inspection and testing, emergency lighting, PAT testing; data and wifi; car charging; emergency call-out; ECS Gold Cards; annual NAPIT reviews; trading address in Grantham; company number 14802962 (seen 23 Dec 2026)",
+      "source": "https://www.stainsbyelectrical.co.uk/"
+    },
+    {
+      "text": "Emergency call-out: usually able to find the issue there and then or make it safe for continued use (seen 23 Dec 2026)",
+      "source": "https://www.stainsbyelectrical.co.uk/emergency-electricians"
+    },
+    {
+      "text": "Google: 5.0 from 27 reviews, comments copied word for word; one describes Josh arriving within the hour over a bank holiday, another four CCTV cameras and a smart doorbell (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Stainsby%20Electrical%20Contractors%20Ltd&query_place_id=ChIJyYov03tzIkkRqvMqdpRpEeI"
+    },
+    {
+      "text": "Active private limited company 14802962; director Joshua Stainsby",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14802962"
+    }
+  ],
+  "summary": "Electricians in Grantham for homes and businesses: repairs, testing, CCTV, alarms, solar, car chargers and emergency call-outs.",
+  "scene": {
+    "look": "dark",
+    "accent": "#DE7A45",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What are you after?",
+      "kind": "pick",
+      "options": [
+        [
+          "A camera",
+          "camera",
+          "Which bit do you want to see?",
+          "The drive, the door or the back gate. Email us a photo from outside and we’ll talk it through."
+        ],
+        [
+          "No power",
+          "board",
+          "Is next door off as well?",
+          "If it is, ring 105 for free. If it’s only you, ring us and leave the fuse board alone."
+        ],
+        [
+          "A new socket",
+          "socket",
+          "Indoors or out?",
+          "Tell us which room, and what you’ll plug in. An outdoor one has to be the weatherproof kind."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From a socket to a solar panel",
+      "lead": "Homes and businesses in and around Grantham."
+    },
+    "moment": [
+      "moment",
+      "A bank holiday, within the hour",
+      "That’s how quickly Josh got to one customer who couldn’t wait."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "Half the house has no power.",
+          "Has something tripped in the fuse board?"
+        ],
+        [
+          "One switch keeps dropping.",
+          "Leave it off, and we’ll come and look."
+        ]
+      ],
+      "more": [
+        [
+          "Do you do emergencies?",
+          "Yes. We can usually find the fault there and then, or make it safe until it’s fixed."
+        ],
+        [
+          "Can you fit cameras and a doorbell together?",
+          "Yes. One customer had four cameras and a smart doorbell done."
+        ],
+        [
+          "Do you work for businesses?",
+          "Yes. Testing, emergency lighting, door entry, wifi and maintenance."
+        ],
+        [
+          "Are you qualified?",
+          "Our electricians hold ECS Gold Cards, and NAPIT reviews our work every year."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Sockets to CCTV.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Grantham electricians, 5.0 on Google",
+      "deep": "#2B2422",
+      "ground": "#F1EDE7",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.4995;--hx:4.2vw;--hy:28%;--hs:5.9cqw;--mw:190vw;--mx:46%;--mhx:24.4%;--mhy:15.5%;--mhs:10.2vw;--mwash:0;--wash:radial-gradient(44rem 32rem at 0 84%,rgb(43 36 34/.9),rgb(43 36 34/.62) 45%,transparent);--fade:linear-gradient(transparent,color-mix(in srgb,#2B2422 92%,transparent) 20rem);--mpad:7.4rem;--mfade:4rem;--wall:#eef2f3",
+      "front": [],
+      "pins": {
+        "A camera": [
+          "l",
+          "--x:47.4%;--y:38%;--dl:6.4rem;--ml:5.6rem;--mpx:47.4%;--mpy:38%"
+        ],
+        "No power": [
+          "r",
+          "--x:55.6%;--y:41%;--dl:6.2rem;--ml:5.4rem;--mpx:54%;--mpy:46%"
+        ],
+        "A new socket": [
+          "l",
+          "--x:53.4%;--y:60%;--dl:8.2rem;--ml:7rem;--mpx:55%;--mpy:59%"
+        ]
+      }
+    }
+  }
+}

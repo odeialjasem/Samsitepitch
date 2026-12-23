@@ -1,0 +1,297 @@
+{
+  "slug": "coastal-gas-and-heating-ltd",
+  "trade": "Plumbing and heating",
+  "services": [
+    [
+      "Boilers",
+      "Gas, oil, LPG and solid fuel. Fitted and serviced.",
+      "stat",
+      [
+        "Gas Safe and OFTEC registered"
+      ]
+    ],
+    [
+      "Stoves",
+      "Fitted to HETAS standards.",
+      "stove",
+      [
+        "HETAS registered"
+      ]
+    ],
+    [
+      "Bathrooms",
+      "We design it and we fit it, tiling and underfloor heating included.",
+      "bath",
+      [
+        "Wet rooms too"
+      ]
+    ],
+    [
+      "Caravans and mobile homes",
+      "Gas checks, and the plumbing.",
+      "caravan",
+      []
+    ],
+    [
+      "Landlord gas checks",
+      "The safety check and the boiler service, for homes you rent out.",
+      "rent",
+      []
+    ]
+  ],
+  "topics": [
+    "New boiler",
+    "Boiler service",
+    "Stove",
+    "Bathroom",
+    "Caravan or mobile home",
+    "Landlord gas check",
+    "A leak or a drip",
+    "Something else"
+  ],
+  "form_hint": "Where are you, and what’s there now?",
+  "ask_title": "Tell Dean what you need",
+  "ask_text": "Say which town you’re in, and what you’d like done.",
+  "design": "pinned",
+  "name": "Coastal Gas & Heating",
+  "legal_name": "Coastal Gas & Heating Limited",
+  "first_name": "Dean",
+  "phone": "01723353307",
+  "phone_display": "01723 353307",
+  "mobile": false,
+  "email": "info@coastalplumbers.co.uk",
+  "base": "Scarborough, North Yorkshire",
+  "headline": "Whitby to Bridlington. Plumbing and heating from Scarborough.",
+  "intro": "Husband and wife team in Scarborough. Boilers, stoves and bathrooms since 2001.",
+  "areas": [
+    "Scarborough",
+    "Whitby",
+    "Bridlington",
+    "Malton",
+    "Driffield"
+  ],
+  "area_note": "And everywhere in between.",
+  "company_number": "04992741",
+  "photos": {
+    "hero": {
+      "file": "u-vB-ROXjfUNQ.jpg",
+      "alt": "Sunlit houses above the harbour in Whitby",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "stat": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
+    },
+    "stove": {
+      "file": "u-1LtwLstsQXI.jpg",
+      "alt": "A wood stove burning in a brick alcove with logs beside it",
+      "sizes": "100vw"
+    },
+    "bath": {
+      "file": "u-ODU4mXpF-5I.jpg",
+      "alt": "A long grey bathroom with a white bath under the window",
+      "sizes": "100vw"
+    },
+    "caravan": {
+      "file": "u-2WWTL_y6fgU.jpg",
+      "alt": "Beach huts above the sand",
+      "sizes": "100vw"
+    },
+    "rent": {
+      "file": "u-3-O7XTJo9qk.jpg",
+      "alt": "A row of stone cottages with slate roofs",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-US4OPRS2mLU.jpg",
+      "alt": "Whitby harbour with snow on the red roofs",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-RMnc22CwVVA.jpg",
+      "alt": "A white bathroom with a freestanding bath and two green windows",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-US4OPRS2mLU.jpg",
+      "alt": "Whitby harbour with snow on the red roofs",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.7",
+    "count": 38,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Coastal%20Gas%20%26%20Heating%20Ltd&query_place_id=ChIJo473FH44f0gRqVgGvTwodlo",
+    "short": "Google",
+    "quotes": [
+      [
+        "We had a complete bathroom refurb with Dean and I cannot recommend Coastal Gas and Heating more. From start to finish the job was completed to the highest standard and upmost professionalism. Dean is always on time, keeps his promises and his attention to detail is spot on (and we are quite picky customers). … We are so happy we are having them back to do our kitchen. …",
+        "Billie K",
+        5
+      ],
+      [
+        "Dean is an oustanding worker-clean, efficient and knowledgeable. He replaced our boiler at a fraction of other quotes . He is discreet and explains everything with clarity.  We now would always contact Coastal Gas & Heating. Thank you Dean.",
+        "Philip M",
+        5
+      ],
+      [
+        "We recently used Dean for our bathroom refurbishment and boiler replacement. The work was completed to a high standard. Dean was reliable and gave great advice regarding design improvements. We highly recommend Dean and his wife and will definitely be using his services again in the near future.",
+        "Nigel B",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "A husband and wife team, since 2001",
+    "text": [
+      "We’ve looked after homes from Whitby down to Bridlington for more than 20 years, and inland to Malton and Driffield.",
+      "Boilers run on all sorts round here. We work on gas, oil, LPG and solid fuel."
+    ],
+    "facts": [
+      [
+        "Gas Safe",
+        "And OFTEC, for oil"
+      ],
+      [
+        "HETAS",
+        "For stoves"
+      ],
+      [
+        "Mon to Fri",
+        "8am to 6pm"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Husband and wife plumbing and heating engineers; Scarborough to Bridlington, Whitby, Malton, Driffield and all areas in between since 2001; Gas Safe, OFTEC and HETAS registered; free quote; insured, work guaranteed; Mon to Fri 8am to 6pm, weekends by appointment (seen 23 Dec 2026)",
+      "source": "https://www.coastalplumbers.co.uk/"
+    },
+    {
+      "text": "Gas, oil, LPG and solid fuel boilers installed and serviced; stoves; bathroom design and installation with wet rooms, underfloor heating and tiling; landlord gas checks; gas checks and plumbing on caravans and mobile homes (seen 23 Dec 2026)",
+      "source": "https://www.coastalplumbers.co.uk/services"
+    },
+    {
+      "text": "Google: 4.7 from 38 reviews, comments copied word for word, cuts shown with …; one customer had a bathroom done and is having them back for the kitchen (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Coastal%20Gas%20%26%20Heating%20Ltd&query_place_id=ChIJo473FH44f0gRqVgGvTwodlo"
+    },
+    {
+      "text": "Active private limited company 04992741, 163 Burniston Road, Scarborough",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/04992741"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
+    }
+  ],
+  "summary": "Boilers, stoves, bathrooms and caravans from a husband and wife team in Scarborough, covering Whitby to Bridlington since 2001.",
+  "scene": {
+    "look": "dark",
+    "accent": "#DFA95A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What needs doing?",
+      "kind": "pick",
+      "options": [
+        [
+          "The boiler",
+          "stat",
+          "What does it run on?",
+          "Gas, oil, LPG or solid fuel, we’ll look at it. Have the make and model ready when you ring."
+        ],
+        [
+          "A stove",
+          "stove",
+          "Is there a chimney already?",
+          "Send us a photo of the fireplace. We’re HETAS registered, so it’s fitted to the right standard."
+        ],
+        [
+          "The bathroom",
+          "bath",
+          "New bath, or the whole room?",
+          "We design and fit it, tiling and underfloor heating too. Tell us roughly how big it is."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Boilers, baths and caravans",
+      "lead": "On the coast, and inland to Malton and Driffield."
+    },
+    "moment": [
+      "moment",
+      "Bathroom first, then the kitchen",
+      "One customer liked the first job enough to have us back for the second."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "Do you come out to Whitby?",
+          "We do. What’s the job?"
+        ],
+        [
+          "An old oil boiler.",
+          "That’s fine. We’re OFTEC registered."
+        ]
+      ],
+      "more": [
+        [
+          "Do you work on oil boilers?",
+          "Yes. Gas, oil, LPG and solid fuel."
+        ],
+        [
+          "Can you check the gas in my caravan?",
+          "Yes. We do gas checks and plumbing on caravans and mobile homes."
+        ],
+        [
+          "Do you come out at weekends?",
+          "By appointment. In the week it’s 8am to 6pm."
+        ],
+        [
+          "Is a quote free?",
+          "Yes. Ring or email, and we’ll arrange a time to come and look."
+        ],
+        [
+          "The carbon monoxide alarm’s gone off. What now?",
+          "Turn the boiler or fire off if you can do it safely, open the windows and get everyone outside. Then ring 0800 111 999. If anyone feels ill, ring 999."
+        ],
+        [
+          "I can smell gas. What do I do?",
+          "Don’t touch switches or light anything. Open the windows and doors, get outside, then ring the National Gas Emergency Service on 0800 111 999 before anyone else. It’s free, day or night."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Whitby to Bridlington.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Scarborough heating, 4.7 on Google",
+      "deep": "#22263A",
+      "ground": "#EEECE7",
+      "on": "#F3EFE7",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.5009;--hx:4.2vw;--hy:25%;--hs:5.4cqw;--mw:190vw;--mx:14%;--mhx:9.2%;--mhy:22%;--mhs:9vw;--mwash:0;--wash:radial-gradient(44rem 32rem at 0 84%,rgb(34 38 58/.9),rgb(34 38 58/.62) 45%,transparent);--fade:linear-gradient(transparent,color-mix(in srgb,#22263A 92%,transparent) 20rem);--mpad:5.6rem;--mfade:9rem;--wall:#46517c",
+      "front": [],
+      "pins": {
+        "The boiler": [
+          "l",
+          "--x:26.8%;--y:43%;--dl:5.6rem;--ml:5.8rem;--mpx:26.6%;--mpy:45%"
+        ],
+        "A stove": [
+          "r",
+          "--x:36.5%;--y:43%;--dl:5.6rem;--ml:4.8rem;--mpx:36.5%;--mpy:43%"
+        ],
+        "The bathroom": [
+          "l",
+          "--x:46.6%;--y:60%;--dl:8rem;--ml:7rem;--mpx:46.6%;--mpy:58%"
+        ]
+      }
+    }
+  },
+  "built_at": "2026-12-23T09:38:53"
+}
