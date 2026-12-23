@@ -18,6 +18,8 @@ class GoLive(unittest.TestCase):
                 f.update(registered_office="1 High Street, Anytown", registered_in="England and Wales")
                 page = convert(f, (path.parent / "index.html").read_text(), "example.co.uk", False, None)
                 self.assertEqual(sorted({m.group(0) for m in LEFTOVERS.finditer(page)}), [])
+                foot = re.sub(r"<[^>]+>", "", page[page.rfind("<footer"):page.rfind("</footer>")])
+                self.assertEqual(foot.count(f["company_number"]), 1, "company number shown once")
                 for name in re.findall(r"assets/([\w/-]+\.\w+)", page):
                     self.assertTrue((ROOT / "assets" / name).exists(), name)
         self.assertGreater(len(done), 5)

@@ -49,10 +49,13 @@ def convert(f, page, domain, practice, code):
     if not practice:
         page = swap(page, '<meta name="robots" content="noindex">\n', "", "noindex tag")
     office = f"Registered in {f.get('registered_in', '[country]')}, company number {f.get('company_number', '[number]')}. Registered office: {f.get('registered_office', '[address]')}."
+    if f"company {f.get('company_number')}" in page:  # some designs already give it just before this note
+        office = office.replace(f", company number {f['company_number']}", "")
     page = swap(page, footer_note(f), e(office), "footer note")
     page = page.replace(STOCK_NOTE, "Some photos are stock pictures.")
     page = re.sub(r"/\* Concept:.*?\*/\n", "", page, flags=re.S)
     page = page.replace("</head>", f'<link rel="canonical" href="{url}">\n' + schema(f, url) + "</head>", 1)
+    page = page.replace("</head>", "<style>.dock>:only-child{margin-left:auto}</style>\n</head>", 1)  # the badge was holding it on the right
     if code:
         page = page.replace("</body>", snippet(code, "") + "</body>", 1)
     return page
