@@ -1,6 +1,6 @@
 {
   "slug": "warminster-fencing-ltd",
-  "design": "scene",
+  "design": "pinned",
   "name": "Warminster Fencing",
   "legal_name": "Warminster Fencing Limited",
   "company_number": "09474581",
@@ -215,7 +215,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=Warminster%20Fencing%20Limited&query_place_id=ChIJTXh5fizSc0gRQDBkm_89RSU"
     }
   ],
-  "built_at": "2026-12-22T21:29:27",
+  "built_at": "2026-12-23T00:00:45",
   "summary": "Close board, panels, gates, trellis and rail fencing around Warminster.",
   "scene": {
     "look": "dark",
@@ -226,12 +226,6 @@
       "title": "Which fence?",
       "kind": "pick",
       "options": [
-        [
-          "Close board",
-          "hero",
-          "Close board",
-          "Overlapping boards on rails. Solid, private and hard to climb."
-        ],
         [
           "Panels",
           "panel",
@@ -255,6 +249,12 @@
           "trellis",
           "Trellis",
           "On its own, or along the top for a bit more privacy."
+        ],
+        [
+          "Close board",
+          "hero",
+          "Close board",
+          "Overlapping boards on rails. Solid, private and hard to climb."
         ]
       ]
     },
@@ -264,8 +264,8 @@
     },
     "moment": [
       "moment",
-      "2 metres",
-      "That’s usually as high as a garden fence can go without planning permission. Next to a road, it’s 1 metre."
+      "Two metres is the usual limit",
+      "That’s as high as a garden fence can usually go without planning permission. Next to a road, it’s 1 metre."
     ],
     "talk": {
       "title": "How a call might go",
@@ -306,6 +306,15 @@
       "source": "Buy With Confidence",
       "url": "https://www.buywithconfidence.gov.uk/profile/warminster-fencing-ltd/11639/",
       "short": "Buy With Confidence"
+    },
+    "open": {
+      "big": "Good fences",
+      "rest": "for Warminster",
+      "kind": "side",
+      "deep": "#3A2314",
+      "ground": "#F1E8DE",
+      "on": "#FFF4E4",
+      "vars": "--ratio:1.4652;--hy:26%;--hs:11cqw;--mw:165vw;--mx:0%;--mhx:3.2%;--mhy:43%;--mhs:16vw;--wash:linear-gradient(90deg,rgb(44 24 10/.52),rgb(44 24 10/.3) 60%,rgb(44 24 10/.12));--fade:linear-gradient(transparent,color-mix(in srgb,#2C1A0E 86%,transparent) 21rem);--mpad:1rem;--mfade:3rem;--wall:#5d3d24;--mwash:.85"
     }
   }
 }

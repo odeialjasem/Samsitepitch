@@ -1,6 +1,6 @@
 {
   "slug": "michael-hall-carpentry-services-ltd",
-  "design": "scene",
+  "design": "pinned",
   "name": "Michael Hall Carpentry",
   "legal_name": "Michael Hall Carpentry Services Ltd",
   "company_number": "06681215",
@@ -175,7 +175,7 @@
       "source": "https://www.michaelhallcarpentry.co.uk/"
     }
   ],
-  "built_at": "2026-12-22T20:10:17",
+  "built_at": "2026-12-23T00:00:48",
   "summary": "Doors, stairs, floors, kitchens and electrics around Denmead and Waterlooville.",
   "scene": {
     "look": "light",
@@ -230,8 +230,8 @@
     },
     "moment": [
       "moment",
-      "30 years",
-      "Over 30 years in carpentry and construction, and he knows who to bring in for the rest."
+      "Over 30 years in the trade",
+      "Carpentry and construction, and he knows who to bring in for the rest."
     ],
     "talk": {
       "title": "How a call might go",
@@ -265,6 +265,14 @@
           "Yes, and there’s no obligation."
         ]
       ]
+    },
+    "open": {
+      "big": "One carpenter",
+      "rest": "for the whole list",
+      "kind": "side",
+      "deep": "#40291A",
+      "ground": "#F2ECE5",
+      "vars": "--ratio:1.4995;--hy:25%;--hs:10.4cqw;--mw:150vw;--mx:20%;--mhx:9.4%;--mhy:31%;--mhs:14vw;--wash:linear-gradient(90deg,rgb(247 242 236/.42),rgb(247 242 236/.22) 60%,transparent);--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 80%,transparent) 20rem);--mpad:3.2rem;--mfade:4rem;--wall:#cbcbca"
     }
   }
 }

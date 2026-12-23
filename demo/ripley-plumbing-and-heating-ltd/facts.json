@@ -1,6 +1,6 @@
 {
   "slug": "ripley-plumbing-and-heating-ltd",
-  "design": "scene",
+  "design": "pinned",
   "name": "Ripley Plumbing & Heating",
   "legal_name": "Ripley Plumbing & Heating Limited",
   "first_name": "Ripley",
@@ -10,7 +10,7 @@
   "mobile": true,
   "email": "e-mail@ripleyph.co.uk",
   "base": "Willingdon, Eastbourne",
-  "headline": "282 reviews. Now it’s your boiler’s turn.",
+  "headline": "Rated 4.97 out of 5 by 282 customers.",
   "intro": "Boilers, heating and plumbing around Eastbourne.",
   "services": [
     [
@@ -171,7 +171,7 @@
       "source": "https://www.ripleyph.co.uk/"
     }
   ],
-  "built_at": "2026-12-22T21:29:18",
+  "built_at": "2026-12-23T00:00:26",
   "summary": "Boilers, servicing, bathrooms and plumbing around Eastbourne, from Gas Safe registered engineers.",
   "scene": {
     "look": "light",
@@ -214,8 +214,8 @@
     },
     "moment": [
       "moment",
-      "282",
-      "That’s how many customers have left a review with Trading Standards. The average is 4.97 out of 5."
+      "Boilers are the speciality",
+      "Fitted, serviced and repaired around Eastbourne by Gas Safe registered engineers."
     ],
     "talk": {
       "title": "How a call might go",
@@ -249,6 +249,33 @@
           "Yes. Trading Standards approves us through its Buy With Confidence scheme."
         ]
       ]
+    },
+    "open": {
+      "big": "4.97 out of 5.",
+      "rest": "from 282 customer reviews",
+      "kind": "rail",
+      "deep": "#33261F",
+      "ground": "#E3E2DE",
+      "vars": "--ratio:1.3333;--tall:61vw;--hy:23.1%;--hs:14.2cqw;--mw:140vw;--mx:90%;--mhx:28.8%;--mhy:24.6%;--mhs:13.4vw;--wall:#aca094;--fade:linear-gradient(transparent,var(--ground) 11rem);--mpad:4.5rem;--mfade:5rem;--wall:#aca095",
+      "front": "img/cat-front.webp",
+      "pins": {
+        "All warm": [
+          "d k",
+          "--x:8%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:35%"
+        ],
+        "Stone cold": [
+          "d k",
+          "--x:21%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:51%"
+        ],
+        "Dripping": [
+          "d k",
+          "--x:34%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:67.5%"
+        ],
+        "It’s a rental": [
+          "d k",
+          "--x:62%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:85%"
+        ]
+      }
     }
   }
 }

@@ -10,7 +10,7 @@
   "form_hint": "What’s there now?",
   "ask_title": "Tell Gary about the job",
   "ask_text": "For a bathroom, the rough size helps.",
-  "design": "scene",
+  "design": "pinned",
   "name": "Gray's Plumbing Services",
   "legal_name": "Gray's Plumbing Services Limited",
   "first_name": "Gary",
@@ -192,7 +192,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=Gray%27s%20Plumbing%20services&query_place_id=ChIJZ0KvW9YViEgRS4RIIPZ2lCE"
     }
   ],
-  "built_at": "2026-12-22T21:29:10",
+  "built_at": "2026-12-23T00:00:36",
   "summary": "Bathrooms, tiling and plumbing repairs around Hamilton, from one firm.",
   "scene": {
     "look": "dark",
@@ -203,12 +203,6 @@
       "title": "Which one do you need?",
       "kind": "pick",
       "options": [
-        [
-          "Both",
-          "hero",
-          "That’s a bathroom",
-          "The pipes and the tiles, from the same firm. Nobody to chase in between."
-        ],
         [
           "The tiler",
           "tiles",
@@ -226,6 +220,12 @@
           "shower",
           "New, or put right",
           "Walk-in or over the bath."
+        ],
+        [
+          "Both",
+          "hero",
+          "That’s a bathroom",
+          "The pipes and the tiles, from the same firm. Nobody to chase in between."
         ]
       ]
     },
@@ -235,8 +235,8 @@
     },
     "moment": [
       "moment",
-      "Pipes first",
-      "They go in behind the wall, and the tiles go on top. It helps when it’s the same firm."
+      "The pipes go in, then the tiles",
+      "Gary’s firm does both, so there’s nobody to chase in between."
     ],
     "talk": {
       "title": "How a call might go",
@@ -277,6 +277,15 @@
       "source": "Buy With Confidence",
       "url": "https://www.buywithconfidence.gov.uk/profile/grays-plumbing-services-ltd/10393/",
       "short": "Buy With Confidence"
+    },
+    "open": {
+      "big": "Plumber\nand tiler.",
+      "rest": "One phone call.",
+      "kind": "strip",
+      "deep": "#26302F",
+      "ground": "#E6E7E4",
+      "on": "#F3F2EE",
+      "vars": "--ratio:1.4134;--hy:18%;--hs:8.2cqw;--mw:150vw;--mx:8%;--mhx:6.4%;--mhy:25%;--mhs:14vw;--wash:linear-gradient(90deg,rgb(30 38 37/.66),rgb(30 38 37/.3) 42%,transparent 66%);--fade:linear-gradient(transparent,color-mix(in srgb,#26302F 93%,transparent) 21rem);--mpad:4.4rem;--mfade:5rem;--wall:#38413f;--mwash:.85"
     }
   }
 }

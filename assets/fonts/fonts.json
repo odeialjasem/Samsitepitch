@@ -286,5 +286,33 @@
    "",
    "hanken-grotesk-300-700.woff2"
   ]
+ ],
+ "family=Fraunces:opsz,wght@144,200;144,300;144,400&family=Hanken+Grotesk:wght@300;400;600;700": [
+  [
+   "Fraunces",
+   "200 400",
+   "",
+   "fraunces-200-400.woff2"
+  ],
+  [
+   "Hanken Grotesk",
+   "300 700",
+   "",
+   "hanken-grotesk-300-700.woff2"
+  ]
+ ],
+ "family=Fraunces:opsz,wght@72,200;72,300;72,400&family=Hanken+Grotesk:wght@300;400;600;700": [
+  [
+   "Fraunces",
+   "200 400",
+   "",
+   "fraunces-200-400.woff2"
+  ],
+  [
+   "Hanken Grotesk",
+   "300 700",
+   "",
+   "hanken-grotesk-300-700.woff2"
+  ]
  ]
 }

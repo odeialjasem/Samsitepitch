@@ -555,8 +555,8 @@
       "c-and-j-plumbing-and-heating-limited",
       "devine-plumbing-and-heating-services-ltd",
       "trust-boiler-care-limited",
-      "grays-plumbing-services-limited",
-      "ripley-plumbing-and-heating-ltd"
+      "ripley-plumbing-and-heating-ltd",
+      "grays-plumbing-services-limited"
     ]
   },
   {
@@ -673,8 +673,8 @@
     "used_in": [
       "connect-electric-bury-ltd",
       "belli-electrics-ltd",
-      "michael-hall-carpentry-services-ltd",
-      "brampton-electrical-services-ltd"
+      "brampton-electrical-services-ltd",
+      "michael-hall-carpentry-services-ltd"
     ]
   },
   {
@@ -768,8 +768,8 @@
       "n-t-building-and-maintenance-limited",
       "devine-plumbing-and-heating-services-ltd",
       "m-a-w-electrical-ltd",
-      "ripley-plumbing-and-heating-ltd",
-      "doors-and-windows-limited"
+      "doors-and-windows-limited",
+      "ripley-plumbing-and-heating-ltd"
     ]
   },
   {
@@ -879,9 +879,9 @@
       "ashton-roofing-and-building-construction-ltd",
       "hartshill-pvcu-ltd",
       "thomas-roofing-ltd",
+      "doors-and-windows-limited",
       "andrew-park-and-sons-ltd",
-      "l-goodes-roofing-ltd",
-      "doors-and-windows-limited"
+      "l-goodes-roofing-ltd"
     ]
   },
   {
@@ -944,9 +944,9 @@
     "credit": "Bruno Martins",
     "used_in": [
       "hartshill-pvcu-ltd",
-      "errington-locksmiths-and-security-ltd",
       "m-and-g-windows-ynys-mon-ltd",
-      "mark-robbins-improvements-ltd"
+      "mark-robbins-improvements-ltd",
+      "errington-locksmiths-and-security-ltd"
     ]
   },
   {
@@ -1013,8 +1013,8 @@
     "used_in": [
       "example-extension",
       "neil-billington-upvc-ltd",
-      "michael-hall-carpentry-services-ltd",
-      "mark-robbins-improvements-ltd"
+      "mark-robbins-improvements-ltd",
+      "michael-hall-carpentry-services-ltd"
     ]
   },
   {
@@ -1034,8 +1034,8 @@
       "bolton-plumbing-and-heating-ltd",
       "caldy-construction-ltd",
       "m-a-w-electrical-ltd",
-      "michael-hall-carpentry-services-ltd",
-      "brampton-electrical-services-ltd"
+      "brampton-electrical-services-ltd",
+      "michael-hall-carpentry-services-ltd"
     ]
   },
   {
@@ -1114,8 +1114,8 @@
       "a-m-decorating-ltd",
       "neil-billington-upvc-ltd",
       "icknield-home-improvements-ltd",
-      "errington-locksmiths-and-security-ltd",
-      "doors-and-windows-limited"
+      "doors-and-windows-limited",
+      "errington-locksmiths-and-security-ltd"
     ]
   },
   {
@@ -1366,9 +1366,9 @@
     "credit": "T",
     "used_in": [
       "hartshill-pvcu-ltd",
+      "doors-and-windows-limited",
       "brampton-electrical-services-ltd",
-      "errington-locksmiths-and-security-ltd",
-      "doors-and-windows-limited"
+      "errington-locksmiths-and-security-ltd"
     ]
   },
   {
@@ -1383,8 +1383,8 @@
     "credit": "Andy Wang",
     "used_in": [
       "hartshill-pvcu-ltd",
-      "crown-carpentry-ltd",
-      "mark-robbins-improvements-ltd"
+      "mark-robbins-improvements-ltd",
+      "crown-carpentry-ltd"
     ]
   },
   {
@@ -1449,8 +1449,8 @@
     "credit": "Franco Debartolo",
     "used_in": [
       "need-a-joiner-ltd",
-      "michael-hall-carpentry-services-ltd",
-      "crown-carpentry-ltd"
+      "crown-carpentry-ltd",
+      "michael-hall-carpentry-services-ltd"
     ]
   },
   {
@@ -1467,8 +1467,8 @@
       "need-a-joiner-ltd",
       "example-extension",
       "n-t-building-and-maintenance-limited",
-      "michael-hall-carpentry-services-ltd",
-      "crown-carpentry-ltd"
+      "crown-carpentry-ltd",
+      "michael-hall-carpentry-services-ltd"
     ]
   },
   {
@@ -1802,8 +1802,8 @@
     "unsplash_id": "5Dp7XJxILTk",
     "credit": "Ries Bosch",
     "used_in": [
-      "errington-locksmiths-and-security-ltd",
-      "mark-robbins-improvements-ltd"
+      "mark-robbins-improvements-ltd",
+      "errington-locksmiths-and-security-ltd"
     ]
   },
   {
@@ -2075,8 +2075,8 @@
     "credit": "Pix Tresa",
     "used_in": [
       "st-johns-plumbing-heating-and-bathrooms-ltd",
-      "andrew-park-and-sons-ltd",
-      "m-and-g-windows-ynys-mon-ltd"
+      "m-and-g-windows-ynys-mon-ltd",
+      "andrew-park-and-sons-ltd"
     ]
   },
   {
@@ -2136,8 +2136,8 @@
     "credit": "George Ciobra",
     "used_in": [
       "avon-door-and-lock-company-ltd",
-      "brampton-electrical-services-ltd",
-      "mark-robbins-improvements-ltd"
+      "mark-robbins-improvements-ltd",
+      "brampton-electrical-services-ltd"
     ]
   },
   {
@@ -2152,8 +2152,8 @@
     "credit": "Jonathan Farber",
     "used_in": [
       "dorking-paving-and-landscapes-ltd",
-      "crown-carpentry-ltd",
-      "mark-robbins-improvements-ltd"
+      "mark-robbins-improvements-ltd",
+      "crown-carpentry-ltd"
     ]
   },
   {
@@ -2182,9 +2182,9 @@
     "unsplash_id": "crpGIXfVgd8",
     "credit": "BEN ELLIOTT",
     "used_in": [
-      "ripley-plumbing-and-heating-ltd",
       "doors-and-windows-limited",
-      "m-and-g-windows-ynys-mon-ltd"
+      "m-and-g-windows-ynys-mon-ltd",
+      "ripley-plumbing-and-heating-ltd"
     ]
   },
   {
@@ -2200,9 +2200,9 @@
     "used_in": [
       "a-stewart-plumber-and-heating",
       "ace-plumbing-and-heating",
+      "mark-robbins-improvements-ltd",
       "warminster-fencing-ltd",
-      "crown-carpentry-ltd",
-      "mark-robbins-improvements-ltd"
+      "crown-carpentry-ltd"
     ]
   },
   {

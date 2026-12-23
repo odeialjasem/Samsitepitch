@@ -48,7 +48,7 @@
   "form_hint": "What’s going on?",
   "ask_title": "Tell Jonathan what’s wrong",
   "ask_text": "What was on when it happened?",
-  "design": "scene",
+  "design": "pinned",
   "name": "Brampton Electrical Services",
   "legal_name": "Brampton Electrical Services Limited",
   "first_name": "Jonathan",
@@ -57,7 +57,7 @@
   "email": "info@bramptonelectricalservicesltd.co.uk",
   "base": "Brixworth, Northamptonshire",
   "headline": "Keeps tripping? Ring Jonathan.",
-  "intro": "An electrician in Brixworth. Tap what’s wrong.",
+  "intro": "An electrician in Brixworth. Tap what’s wrong and see what to check first.",
   "areas": [
     "Brixworth",
     "Northampton",
@@ -191,7 +191,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=Brampton%20Electrical%20Services%20Ltd&query_place_id=ChIJSzSzkCAPd0gRYzN-JWa3R6I"
     }
   ],
-  "built_at": "2026-12-22T21:29:01",
+  "built_at": "2026-12-23T00:00:34",
   "summary": "Fuse boards, faults, rewires, lights and sockets around Brixworth and Northampton.",
   "scene": {
     "look": "light",
@@ -202,12 +202,6 @@
       "title": "What’s it doing?",
       "kind": "pick",
       "options": [
-        [
-          "Lights",
-          "hero",
-          "New, moved or flickering",
-          "Over the table, over the sink or outside by the door."
-        ],
         [
           "Keeps tripping",
           "board",
@@ -225,6 +219,12 @@
           "cable",
           "Test it first",
           "You may not need a rewire. A test tells you what you’ve got."
+        ],
+        [
+          "Lights",
+          "hero",
+          "New, moved or flickering",
+          "Over the table, over the sink or outside by the door."
         ]
       ]
     },
@@ -234,8 +234,8 @@
     },
     "moment": [
       "moment",
-      "4.96",
-      "The average from 112 customers who’ve left a review with Trading Standards."
+      "One socket or a whole house",
+      "Jonathan does both, in Brixworth and nearby."
     ],
     "talk": {
       "title": "How a call might go",
@@ -276,6 +276,18 @@
       "source": "Buy With Confidence",
       "url": "https://www.buywithconfidence.gov.uk/profile/brampton-electrical-services-ltd/9426/",
       "short": "Buy With Confidence"
+    },
+    "open": {
+      "big": "Keeps tripping?",
+      "rest": "Ring Jonathan.",
+      "kind": "strip",
+      "deep": "#3A2417",
+      "ground": "#F1ECE7",
+      "vars": "--ratio:1.4995;--hy:22.3%;--sm:.28em;--hs:12.6cqw;--mw:185vw;--mx:23%;--mhx:14.2%;--mhy:18.5%;--mhs:13.2vw;--wash:linear-gradient(rgb(246 240 234/.55),rgb(246 240 234/.12) 45%);--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 94%,transparent) 14rem);--mpad:4.9rem;--mfade:4rem;--wall:#bbb4b3",
+      "front": [
+        "polygon(32.3% 0,33.3% 0,33.3% 21.3%,34.2% 21.9%,38.4% 32.2%,37.9% 34.2%,26.1% 34.2%,25.7% 32.2%,31% 21.9%,32.3% 21.3%)",
+        "polygon(70.9% 0,71.9% 0,71.9% 22.2%,72.9% 22.8%,78.3% 33%,77.7% 35%,65.2% 35%,64.7% 33%,70% 22.8%,70.9% 22.2%)"
+      ]
     }
   }
 }

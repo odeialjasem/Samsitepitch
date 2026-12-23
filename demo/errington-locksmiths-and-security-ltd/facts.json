@@ -1,6 +1,6 @@
 {
   "slug": "errington-locksmiths-and-security-ltd",
-  "design": "scene",
+  "design": "pinned",
   "name": "Errington Locksmiths",
   "legal_name": "Errington Locksmiths and Security Limited",
   "company_number": "10999495",
@@ -12,7 +12,7 @@
   "email": "info@erringtonlocksmiths.co.uk",
   "base": "Milton Keynes",
   "headline": "Locked out? Ring, any hour.",
-  "intro": "A Milton Keynes locksmith, day and night. Checked by Trading Standards. You get the price on the phone first.",
+  "intro": "A Milton Keynes locksmith, checked by Trading Standards. You get the price on the phone first.",
   "photos": {
     "hero": {
       "file": "u-5Dp7XJxILTk.jpg",
@@ -200,7 +200,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=Errington%20Locksmiths%20and%20Security%20LTD&query_place_id=ChIJXyB9RshUdkgRZKIn5cmUAAE"
     }
   ],
-  "built_at": "2026-12-22T21:29:05",
+  "built_at": "2026-12-23T00:00:42",
   "summary": "Lockouts, door repairs, new locks and alarms in Milton Keynes, 24 hours a day.",
   "scene": {
     "look": "dark",
@@ -211,12 +211,6 @@
       "title": "What’s happened?",
       "kind": "pick",
       "options": [
-        [
-          "Locked out",
-          "hero",
-          "Ring now, any hour",
-          "We’ll work it out over the phone and give you a quote before we set off."
-        ],
         [
           "Door won’t lock",
           "upvc",
@@ -234,6 +228,12 @@
           "old",
           "Ask about BS3621",
           "It’s the British Standard home insurers often ask for. We fit locks that meet it."
+        ],
+        [
+          "Locked out",
+          "hero",
+          "Ring now, any hour",
+          "We’ll work it out over the phone and give you a quote before we set off."
         ]
       ]
     },
@@ -243,8 +243,8 @@
     },
     "moment": [
       "moment",
-      "24 hours",
-      "The emergency line is open all day and all night, across Milton Keynes and nearby."
+      "Open all day and all night",
+      "The emergency line covers Milton Keynes and nearby."
     ],
     "talk": {
       "title": "How a call might go",
@@ -285,6 +285,15 @@
       "source": "Buy With Confidence",
       "url": "https://www.buywithconfidence.gov.uk/profile/errington-locksmiths-and-security-limited/12073/",
       "short": "Buy With Confidence"
+    },
+    "open": {
+      "big": "Locked out?",
+      "rest": "Ring, any hour.",
+      "kind": "strip",
+      "number": true,
+      "deep": "#2A2422",
+      "ground": "#E4E2E1",
+      "vars": "--ratio:1.4995;--hy:21%;--hs:10.2cqw;--mw:165vw;--mx:58%;--mhx:26%;--mhy:26%;--mhs:14.4vw;--wash:linear-gradient(90deg,rgb(228 226 225/.5),transparent 55%);--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 92%,transparent) 19rem);--mpad:4rem;--mfade:5rem;--wall:#a39f9f"
     }
   }
 }

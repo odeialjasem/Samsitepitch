@@ -1,6 +1,6 @@
 {
   "slug": "crown-carpentry-ltd",
-  "design": "scene",
+  "design": "pinned",
   "name": "Crown Carpentry",
   "legal_name": "Crown Carpentry Limited",
   "first_name": "Crown",
@@ -10,8 +10,8 @@
   "mobile": true,
   "email": "benham.crown@gmail.com",
   "base": "Waltham Chase, Hampshire",
-  "headline": "Wood moves. Crown puts it right.",
-  "intro": "A carpenter in Waltham Chase, Hampshire. Tap what’s bothering you.",
+  "headline": "Gates that drag, doors that stick, stairs that creak.",
+  "intro": "Crown Carpentry in Waltham Chase puts them right. Tap what’s bothering you.",
   "services": [
     [
       "Gates and outside",
@@ -173,12 +173,6 @@
       "kind": "pick",
       "options": [
         [
-          "A gate that drags",
-          "hero",
-          "It’s probably dropped",
-          "Lift the free end. If it moves, look at the hinges before anyone cuts the bottom off."
-        ],
-        [
           "A door that sticks",
           "door",
           "Is it worse in the wet?",
@@ -195,6 +189,12 @@
           "floor",
           "Give it a season",
           "Boards shrink when the heating’s on. If the gaps stay in summer, get them looked at."
+        ],
+        [
+          "A gate that drags",
+          "hero",
+          "It’s probably dropped",
+          "Lift the free end. If it moves, look at the hinges before anyone cuts the bottom off."
         ]
       ]
     },
@@ -204,8 +204,8 @@
     },
     "moment": [
       "moment",
-      "4.94 out of 5",
-      "That’s the average from 24 reviews on Trading Standards’ Buy With Confidence site."
+      "Small jobs are worth a text",
+      "One door, one creak or one gate. Send a photo and say where you are."
     ],
     "talk": {
       "title": "How a text might go",
@@ -250,7 +250,16 @@
       "source": "Buy With Confidence",
       "url": "https://www.buywithconfidence.gov.uk/profile/crown-carpentry-ltd/8228/",
       "short": "Buy With Confidence"
+    },
+    "open": {
+      "big": "Gates that drag.",
+      "rest": "Doors that stick, stairs that creak.",
+      "kind": "strip",
+      "deep": "#33221A",
+      "ground": "#EFE8E0",
+      "on": "#FFF6EA",
+      "vars": "--ratio:1.3333;--hy:21.5%;--hs:10.6cqw;--mw:165vw;--mx:50%;--mhx:22.4%;--mhy:23.5%;--mhs:12.6vw;--wash:linear-gradient(rgb(36 22 14/.42),rgb(36 22 14/.42) 24%,transparent 36%);--fade:linear-gradient(transparent,color-mix(in srgb,#33221A 93%,transparent) 21rem);--mpad:3.4rem;--mfade:4rem;--wall:#5b483b;--mwash:.85"
     }
   },
-  "built_at": "2026-12-22T21:29:31"
+  "built_at": "2026-12-23T00:00:45"
 }

@@ -54,7 +54,7 @@
   "form_hint": "What have you noticed?",
   "ask_title": "Tell us about the roof",
   "ask_text": "Where it’s coming in, and how long for.",
-  "design": "scene",
+  "design": "pinned",
   "name": "Andrew Park & Sons",
   "legal_name": "Andrew Park and Sons Limited",
   "first_name": "Andrew Park",
@@ -186,7 +186,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=Andrew%20Park%20%26%20Sons%20Ltd&query_place_id=ChIJ9cl11BoWiEgR_DrBexvMN14"
     }
   ],
-  "built_at": "2026-12-22T21:28:57",
+  "built_at": "2026-12-23T00:00:27",
   "summary": "Roofing, guttering, cladding, plastering and joinery in Strathaven, since 1925.",
   "scene": {
     "look": "dark",
@@ -197,12 +197,6 @@
       "title": "Where’s the trouble?",
       "kind": "pick",
       "options": [
-        [
-          "The roof",
-          "hero",
-          "Look from the street",
-          "A slipped slate shows up well in a photo from the ground. Stay off the ladder."
-        ],
         [
           "Slates",
           "slate",
@@ -220,6 +214,12 @@
           "ceiling",
           "Roof first, then plaster",
           "We do both, so the stain goes as well as the leak."
+        ],
+        [
+          "The roof",
+          "hero",
+          "Look from the street",
+          "A slipped slate shows up well in a photo from the ground. Stay off the ladder."
         ]
       ]
     },
@@ -229,8 +229,8 @@
     },
     "moment": [
       "moment",
-      "1925",
-      "The year Andrew Park & Sons started. The Currie family took it on in 1993 and still run it."
+      "A hundred years on the same roofs",
+      "Andrew Park & Sons started in 1925. The Currie family took it on in 1993 and still run it."
     ],
     "talk": {
       "title": "How a call might go",
@@ -271,6 +271,15 @@
       "source": "Buy With Confidence",
       "url": "https://www.buywithconfidence.gov.uk/profile/andrew-park-sons-ltd/10377/",
       "short": "Buy With Confidence"
+    },
+    "open": {
+      "big": "Since 1925.",
+      "rest": "Roofing Strathaven",
+      "kind": "strip",
+      "deep": "#14233A",
+      "ground": "#E4E8EC",
+      "on": "#EAF1FA",
+      "vars": "--ratio:1.4995;--hy:21.4%;--hs:11cqw;--mw:170vw;--mx:20%;--mhx:16.6%;--mhy:28%;--mhs:16vw;--wash:linear-gradient(rgb(14 26 46/.38),transparent 34%);--fade:linear-gradient(transparent,color-mix(in srgb,#14233A 92%,transparent) 21rem);--mpad:3.4rem;--mfade:4rem;--wall:#164174"
     }
   }
 }

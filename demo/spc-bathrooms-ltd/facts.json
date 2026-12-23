@@ -10,7 +10,7 @@
   "form_hint": "What’s there now?",
   "ask_title": "Tell Steve about the bathroom",
   "ask_text": "Rough size, and what you’d get rid of first.",
-  "design": "scene",
+  "design": "pinned",
   "name": "SPC Bathrooms",
   "legal_name": "SPC Bathrooms Limited",
   "first_name": "Steve",
@@ -19,8 +19,8 @@
   "phone_display": "023 8178 4224",
   "email": "steve.spcbathrooms@gmail.com",
   "base": "Chandler's Ford",
-  "headline": "Bathrooms. It’s in the name.",
-  "intro": "A bathroom firm in Chandler’s Ford. Tap what you’d change first.",
+  "headline": "Bathrooms in Chandler’s Ford.",
+  "intro": "Steve fits new bathrooms, showers and tiles. Tap what you’d change first.",
   "services": [
     [
       "Whole bathrooms",
@@ -152,7 +152,7 @@
       "source": "https://find-and-update.company-information.service.gov.uk/company/09380345"
     }
   ],
-  "built_at": "2026-12-22T21:29:23",
+  "built_at": "2026-12-23T00:00:36",
   "summary": "New bathrooms, showers and tiling around Chandler’s Ford and Eastleigh.",
   "scene": {
     "look": "light",
@@ -163,12 +163,6 @@
       "title": "What would you change first?",
       "kind": "pick",
       "options": [
-        [
-          "The lot",
-          "hero",
-          "Old one out, new one in",
-          "Tell Steve what you hate about it. That’s the best place to start."
-        ],
         [
           "The shower",
           "shower",
@@ -186,6 +180,12 @@
           "basin",
           "Smaller changes count",
           "New taps or a basin can lift a room without redoing it."
+        ],
+        [
+          "The lot",
+          "hero",
+          "Old one out, new one in",
+          "Tell Steve what you hate about it. That’s the best place to start."
         ]
       ]
     },
@@ -195,7 +195,7 @@
     },
     "moment": [
       "moment",
-      "Tape measure",
+      "Before you ring, measure the room",
       "Length, width, and where the window is. That’s plenty for a first call."
     ],
     "talk": {
@@ -230,6 +230,15 @@
           "Yes. Trading Standards approves us through its Buy With Confidence scheme."
         ]
       ]
+    },
+    "open": {
+      "big": "Bathrooms",
+      "rest": "in Chandler’s Ford",
+      "kind": "strip",
+      "deep": "#3B2C22",
+      "ground": "#EEEAE6",
+      "vars": "--ratio:1.4995;--hy:21%;--hs:6.7cqw;--mw:185vw;--mx:14%;--mhx:9.2%;--mhy:7%;--mhs:16vw;--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 95%,transparent) 14rem);--mpad:9.3rem;--mfade:8rem;--wall:#cac6c0",
+      "pins": {}
     }
   }
 }
