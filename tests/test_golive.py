@@ -18,6 +18,10 @@ class GoLive(unittest.TestCase):
                 f.update(registered_office="1 High Street, Anytown", registered_in="England and Wales")
                 page = convert(f, (path.parent / "index.html").read_text(), "example.co.uk", False, None)
                 self.assertEqual(sorted({m.group(0) for m in LEFTOVERS.finditer(page)}), [])
+                sends = convert(f, (path.parent / "index.html").read_text(), "example.co.uk", False, None, "https://form.example/abc") if f.get("email") else ""
+                if sends:
+                    self.assertIn('action="https://form.example/abc"', sends)
+                    self.assertNotIn('action="mailto:', sends)
                 foot = re.sub(r"<[^>]+>", "", page[page.rfind("<footer"):page.rfind("</footer>")])
                 self.assertEqual(foot.count(f["company_number"]), 1, "company number shown once")
                 for name in re.findall(r"assets/([\w/-]+\.\w+)", page):

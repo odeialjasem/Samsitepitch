@@ -2,6 +2,8 @@
 
   python3 tools/golive.py <slug> <domain> [--goatcounter CODE]     # the real thing
   python3 tools/golive.py <slug> example.co.uk --practice          # a rehearsal, still hidden from Google
+  ... --form https://...                  the client's own address at a form service, so messages land in their inbox.
+                                          Without it the form opens the visitor's email app. Name the service on the privacy page.
 
 Writes clients/<slug>/ (git-ignored). Never changes the demo. The real thing refuses to run until facts.json has:
   "client_confirmed": "YYYY-MM-DD"        the client said in writing that every fact is right
@@ -36,7 +38,23 @@ def schema(f, url):
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
 
 
-def convert(f, page, domain, practice, code):
+THANKS = """<!DOCTYPE html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Message sent</title>
+<body style="font:1.2rem/1.5 system-ui,sans-serif;max-width:32rem;margin:20vh auto;padding:0 1.5rem"><h1 style="font-weight:500">Thanks, that's sent.</h1><p>{name} will get back to you. If it can't wait, ring <a href="tel:{phone}">{shown}</a>.</p><p><a href="./">Back to the website</a></p>
+"""
+
+
+def send_itself(page, url, form):
+    """Post the message to a form service instead of opening the visitor's email app."""
+    page, n = re.subn(r'<form class="(quote[^"]*)" data-to="[^"]*" action="mailto:[^"]*" method="post" enctype="text/plain">',
+                      lambda m: f'<form class="{m[1]}" action="{e(form)}" method="post"><input type="hidden" name="subject" value="Message from your website">'
+                                f'<input type="hidden" name="redirect" value="{e(url)}sent.html"><input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display:none">', page)
+    if n != 1:
+        sys.exit(f"expected one message form, found {n}")
+    page = swap(page, ">Write my email</button>", ">Send message</button>", "form button")
+    return swap(page, "This opens your email app with everything filled in. You press send. Nothing is saved on this page.", "We only use this to get back to you.", "form note")
+
+
+def convert(f, page, domain, practice, code, form=None):
     url = f"https://{domain}/"
     shared = (ROOT / "assets" / "base.css").read_text()
     base = re.sub(r"/\* Preview badge.*?(?=@media \(min-width:48em\))", "", shared, flags=re.S)
@@ -46,6 +64,8 @@ def convert(f, page, domain, practice, code):
         page = swap(page, part, "", "preview badge")
     page = swap(page, shared, base, "copy of base.css").replace("../../assets/", "assets/")
     page = page.replace(f"https://samsitepitch.co.uk/demo/{f['slug']}/", url)
+    if form:
+        page = send_itself(page, url, form)
     if not practice:
         page = swap(page, '<meta name="robots" content="noindex">\n', "", "noindex tag")
     office = f"Registered in {f.get('registered_in', '[country]')}, company number {f.get('company_number', '[number]')}. Registered office: {f.get('registered_office', '[address]')}."
@@ -67,7 +87,10 @@ def main():
     ap.add_argument("domain")
     ap.add_argument("--practice", action="store_true")
     ap.add_argument("--goatcounter", help="a GoatCounter code for this client (their own, not samsitepitch)")
+    ap.add_argument("--form", help="https address the message form posts to")
     a = ap.parse_args()
+    if a.form and not re.fullmatch(r"https://[\w./-]+", a.form):
+        sys.exit("--form must be an https:// address")
     if not re.fullmatch(r"(?:[a-z0-9-]+\.)+[a-z]{2,}", a.domain):
         sys.exit("give the bare domain, e.g. smithplumbing.co.uk")
     if a.goatcounter and (a.goatcounter == "samsitepitch" or not re.fullmatch(r"[a-z0-9-]+", a.goatcounter)):
@@ -83,7 +106,7 @@ def main():
         problems += [f'facts.json needs "{k}"' for k in NEEDED if not f.get(k)]
     if problems:
         sys.exit("not ready:\n  " + "\n  ".join(problems))
-    page = convert(f, (demo / "index.html").read_text(), a.domain, a.practice, a.goatcounter)
+    page = convert(f, (demo / "index.html").read_text(), a.domain, a.practice, a.goatcounter, a.form)
     left = sorted({m.group(0) for m in LEFTOVERS.finditer(page)} - ({"noindex"} if a.practice else set()))
     bad = wellformed(page) + [f'still says "{x}"' for x in left]
     if bad and not a.practice:
@@ -99,6 +122,12 @@ def main():
     for name in set(re.findall(r"assets/([\w/-]+\.\w+)", page)):  # fonts, site.js, and door or room photos
         (out / "assets" / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(ROOT / "assets" / name, out / "assets" / name)
+    if a.form:
+        (out / "sent.html").write_text(THANKS.format(name=e(f["name"]), phone=f["phone"], shown=e(f["phone_display"])))
+        js = out / "assets" / "site.js"  # this script would open the email app instead
+        js.write_text(swap(js.read_text(), "'form.quote'", "'form.quote[data-to]'", "form script"))
+    else:
+        print("the form still opens the visitor's email app: use --form for a paying client")
     for item in demo.iterdir():
         if item.name == "img":
             shutil.copytree(item, out / "img")
