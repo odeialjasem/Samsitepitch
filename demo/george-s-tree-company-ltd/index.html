@@ -248,7 +248,7 @@ footer{align-items:baseline}
 @media (max-width:33.99rem){:is(.strip,.side){--below:12.4rem}:is(.strip,.side):has(.bignum){--below:15.8rem}:is(.strip,.side) .stage{margin-bottom:min(0px,calc(max(100svh,37rem) - var(--dock) - var(--below) - 3.5rem - (var(--mpad,0rem) - 4rem) - var(--mw)/var(--ratio)))}:is(.strip,.side) .first{position:relative;background:var(--ground)}:is(.strip,.side) .words{display:flex;flex-direction:column;align-items:flex-start}:is(.strip,.side) .words .intro{order:1;margin-top:1rem}:is(.strip,.side) .score{margin-top:.7rem;font-size:1rem}.score .nw{white-space:nowrap}}
 @media (min-width:60.01rem) and (max-height:45rem){.roof .first:has(.tool.g) .words .intro{display:none}}
 /* Choices pinned to the photo, answered on a glass card */
-@media (min-width:60.01rem){.roof .tool.g{top:auto;bottom:calc(var(--dock) + 1.4rem);left:auto;width:25rem;padding:1.5rem 1.7rem 1.6rem}.roof .tool.g h2{font-size:1.9rem}.roof .first:has(.tool.g) .words .intro{max-width:min(24vw,26rem)}}
+@media (min-width:60.01rem){.roof .tool.g{top:auto;bottom:calc(var(--dock) + 1.4rem);left:auto;width:25rem;padding:1.5rem 1.7rem 1.6rem}.roof .tool.g h2{font-size:1.9rem}.roof .first:has(.tool.g) .words .intro{max-width:var(--iw,min(24vw,26rem))}}
 @media (max-width:33.99rem){.roof:has(.tool.g) .stage{margin-bottom:min(0px,calc(max(100svh,37rem) - var(--dock) - 10.6rem - 3.5rem - (var(--mpad,0rem) - 4rem) - var(--mw)/var(--ratio)))}.roof .first:has(.tool.g){position:relative;background:var(--ground)}}
 @media (max-width:60rem){.roof .tool.g{order:-1;padding:1.4rem 1.3rem}.roof .tool.g h2{font-family:var(--head);font-weight:400;font-size:1.9rem;letter-spacing:-.015em}}
 </style>
@@ -268,7 +268,7 @@ footer{align-items:baseline}
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to main content</a>
-<div class="page" style='--brand:#D9652B;--head:"Fraunces";--text:"Hanken Grotesk";--deep:#22301D;--ground:#EBEEE6;--on:var(--deep);--ratio:1.4995;--hx:7vw;--hy:24.6%;--hs:10.6cqw;--mw:190vw;--mx:44%;--mhx:23.2%;--mhy:22%;--mhs:14.4vw;--mwash:0;--fade:linear-gradient(transparent,color-mix(in srgb,#22301D 90%,transparent) 21rem);--mpad:5.6rem;--mfade:4rem;--wall:#dcdfe2'>
+<div class="page" style='--brand:#D9652B;--head:"Fraunces";--text:"Hanken Grotesk";--deep:#22301D;--ground:#EBEEE6;--on:var(--deep);--iw:min(20vw,26rem);--ratio:1.4995;--hx:7vw;--hy:24.6%;--hs:10.6cqw;--mw:190vw;--mx:44%;--mhx:23.2%;--mhy:22%;--mhs:14.4vw;--mwash:0;--fade:linear-gradient(transparent,color-mix(in srgb,#22301D 90%,transparent) 21rem);--mpad:5.6rem;--mfade:4rem;--wall:#dcdfe2'>
 <nav class="tabs glide-box" aria-label="Jump to"><i class="ghost"></i><i class="ghost"></i><i class="glide"></i><a href="#reviews">Reviews</a><a href="#ask">Questions</a><a href="#form">Message</a></nav>
 <div class="hero roof">
 <header class="in"><b>George’s Tree Company</b><a class="topcall" href="tel:07730461109">Call George</a></header>
@@ -348,10 +348,10 @@ new IntersectionObserver(([x])=>{seen=x.isIntersecting;seen?wake():clearTimeout(
 <section class="talk in" id="ask"><img src="img/u-sNt9xYxAd5o-1600.webp" srcset="img/u-sNt9xYxAd5o-800.webp 800w, img/u-sNt9xYxAd5o-1600.webp 1600w" sizes="100vw" width="1600" height="1073" alt="Tall trees over the roof of a house" loading="lazy"><div><h2>Questions people ask</h2></div><div class="qa"><details open><summary>Do I need permission to cut a tree?</summary><p>You might. Ask the council if it has a preservation order on it, or if you live in a conservation area.</p></details><details><summary>Is a quote free?</summary><p>Yes, and there’s no obligation.</p></details><details><summary>Does the whole tree have to come down?</summary><p>Not always. Taking some of the height and width off is sometimes enough.</p></details><details><summary>Are you insured?</summary><p>Yes, for public and employers’ liability. We hold NPTC certificates too.</p></details><details><summary>Can you take the stump out as well?</summary><p>Yes. We grind it down, so you can use the space again.</p></details></div></section>
 <section class="end in" id="form"><img src="img/u-dvjWB4uN25c-1600.webp" srcset="img/u-dvjWB4uN25c-800.webp 800w, img/u-dvjWB4uN25c-1600.webp 1600w" sizes="100vw" width="1600" height="1070" alt="A cottage garden with trees and a hedge" loading="lazy"><div><h2>Tell George about the tree</h2><p class="sub">How big it is, and what’s underneath.</p><a class="no" href="tel:07730461109">07730 461109</a></div>
 <form class="quote g" data-to="georgestreecompany@gmail.com" action="mailto:georgestreecompany@gmail.com" method="post" enctype="text/plain">
-  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Your name<input name="Name" autocomplete="name" spellcheck="false" required></label>
   <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
   <label>Postcode (optional)<input name="Postcode" autocomplete="postal-code"></label>
-  <label>What do you need?<select name="Job"><option>A tree to come down</option><option>A tree to trim</option><option>A stump</option><option>Hedges</option><option>An overgrown garden</option><option>Something else</option></select></label>
+  <label>What do you need?<select name="Job"><option value="">Choose one</option><option>A tree to come down</option><option>A tree to trim</option><option>A stump</option><option>Hedges</option><option>An overgrown garden</option><option>Something else</option></select></label>
   <label class="wide">How tall is it, and what’s it near? (optional)<textarea name="Message" rows="4"></textarea></label>
   <button class="btn btn-signal wide" type="submit">Write my email</button>
   <p class="wide">This opens your email app with everything filled in. You press send. Nothing is saved on this page.</p>

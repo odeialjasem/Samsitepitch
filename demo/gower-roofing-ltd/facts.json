@@ -1,0 +1,301 @@
+{
+  "slug": "gower-roofing-ltd",
+  "trade": "Roofers",
+  "services": [
+    [
+      "Roof repairs",
+      "Leaks, loose slates and worn lead.",
+      "slate",
+      [
+        "Emergency call-outs"
+      ]
+    ],
+    [
+      "New roofs",
+      "The old one off and a new one on, flat or pitched.",
+      "flat",
+      []
+    ],
+    [
+      "Chimneys and lead",
+      "Stacks looked after, and the lead around them.",
+      "chimney",
+      []
+    ],
+    [
+      "Gutters",
+      "Downpipes, outlets and hopper heads too.",
+      "gutter",
+      []
+    ],
+    [
+      "Roof windows",
+      "Velux and other roof lights.",
+      "rooflight",
+      []
+    ],
+    [
+      "Painting outside",
+      "The outside walls of your house, painted.",
+      "gable",
+      []
+    ]
+  ],
+  "topics": [
+    "A leak",
+    "A new roof",
+    "A chimney",
+    "Gutters",
+    "A roof window",
+    "Painting outside",
+    "Something else"
+  ],
+  "form_hint": "Which room is it coming in, and since when?",
+  "ask_title": "Tell us about the roof",
+  "ask_text": "Where it’s wet, and what’s above it.",
+  "design": "pinned",
+  "name": "Gower Roofing",
+  "legal_name": "Gower Roofing Ltd",
+  "first_name": "us",
+  "phone": "01792233761",
+  "phone_display": "01792 233761",
+  "mobile": false,
+  "email": "info@gowerroofing.co.uk",
+  "base": "Swansea",
+  "headline": "Rain getting in? Roofers in Swansea.",
+  "intro": "Roofers in Swansea. Emergency call-outs and free estimates, across South Wales.",
+  "areas": [
+    "Swansea",
+    "South Wales"
+  ],
+  "area_note": "We work right across South Wales. Ring if you're not sure we reach you.",
+  "company_number": "12778619",
+  "photos": {
+    "hero": {
+      "file": "u-Yp3tEw_vu2I.jpg",
+      "alt": "A row of brick chimneys on terraced roofs under a cloudy sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "slate": {
+      "file": "u-OqAK43_YXIQ.jpg",
+      "alt": "Stone chimneys on a slate roof above a valley",
+      "sizes": "100vw"
+    },
+    "flat": {
+      "file": "u-MnggHtsB2TE.jpg",
+      "alt": "A long white house with a slate roof",
+      "sizes": "100vw"
+    },
+    "chimney": {
+      "file": "u-9oUf_RxKMPo.jpg",
+      "alt": "A white chimney against a blue sky",
+      "sizes": "100vw"
+    },
+    "gutter": {
+      "file": "u-ZLJm6wZfV4I.jpg",
+      "alt": "A black downpipe on a stone wall",
+      "sizes": "100vw"
+    },
+    "rooflight": {
+      "file": "u-nmw1IO9CCno.jpg",
+      "alt": "Two roof windows letting light into a white room",
+      "sizes": "100vw"
+    },
+    "gable": {
+      "file": "u-w18sGYiRJnk.jpg",
+      "alt": "A white painted house with a chimney",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-SV_9qWNh0Es.jpg",
+      "alt": "A white extension with a flat roof behind a house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-ZLJm6wZfV4I.jpg",
+      "alt": "A black downpipe on a stone wall",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-OqAK43_YXIQ.jpg",
+      "alt": "Stone chimneys on a slate roof above a valley",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 93,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Gower%20Roofing%20Ltd&query_place_id=ChIJFwHa1wmNbkgREmReX2iSlOQ",
+    "short": "Google",
+    "quotes": [
+      [
+        "A large flat roof that they replaced to a very high standard in a day and a half. The team were charming and very efficient. Everything they said they would do, they did. And the price was very fair. Delighted customer.",
+        "Jonathan H",
+        5
+      ],
+      [
+        "Great company! Very professional, great communication from Chris and very timely work. Would 100% recommend, Thanks, Dyfan",
+        "Dyfan P",
+        5
+      ],
+      [
+        "These guys are great, reliable and very helpful and quick to respond. Friendly service and always do a great job.",
+        "Derwyn J",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "Over 30 years in roofing",
+    "text": [
+      "We look after roofs across South Wales, on houses and on business premises.",
+      "If it’s urgent, we do emergency call-outs. If it isn’t, we’ll come and give you a free estimate, with no obligation."
+    ],
+    "facts": [
+      [
+        "Over 30 years",
+        "Of experience"
+      ],
+      [
+        "Free estimates",
+        "And no obligation"
+      ],
+      [
+        "Call-outs",
+        "When it can’t wait"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Over 30 years of experience in the industry; domestic and commercial customers across South Wales; free no obligation estimate (seen 23 Dec 2026)",
+      "source": "https://www.gowerroofing.co.uk/"
+    },
+    {
+      "text": "Roof repairs, renewals, lead work, cleaning and planned maintenance, gutters, downpipes, outlets and hopper heads, chimney stack maintenance, roof lights and Velux windows, timber replacement and insulation, exterior house painting, emergency call outs (seen 23 Dec 2026)",
+      "source": "https://www.gowerroofing.co.uk/what-we-offer"
+    },
+    {
+      "text": "Google: 4.9 from 93 reviews, comments copied word for word; one describes a large flat roof replaced in a day and a half (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Gower%20Roofing%20Ltd&query_place_id=ChIJFwHa1wmNbkgREmReX2iSlOQ"
+    },
+    {
+      "text": "Active company 12778619",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/12778619"
+    }
+  ],
+  "summary": "Roof repairs, new roofs, chimneys, lead and gutters in Swansea and across South Wales.",
+  "scene": {
+    "look": "dark",
+    "accent": "#E08A45",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Where’s it coming in?",
+      "kind": "pick",
+      "options": [
+        [
+          "The chimney",
+          "chimney",
+          "Is the damp near a fireplace?",
+          "Then look at the chimney first. Rain gets in around the stack, not only down it."
+        ],
+        [
+          "The lead",
+          "flat",
+          "The grey strip along the join",
+          "It seals the gap where a roof meets a wall. If it lifts or splits, water runs in behind."
+        ],
+        [
+          "The slates",
+          "slate",
+          "See one on the ground?",
+          "Then there’s a gap up there. Don’t climb up for a look. Ring us."
+        ],
+        [
+          "Can’t tell",
+          "gutter",
+          "That’s all right",
+          "Tell us which room it’s in, and if it’s worse when the wind blows."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one slate to a new roof",
+      "lead": "For homes and businesses, across South Wales."
+    },
+    "moment": [
+      "moment",
+      "A day and a half",
+      "That’s how long one customer’s large flat roof took to replace."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "There’s a brown patch on the bedroom ceiling.",
+          "Is there a chimney above it?"
+        ],
+        [
+          "Just to the side, yes.",
+          "Then that’s where I’d look first."
+        ]
+      ],
+      "more": [
+        [
+          "Can you come out in an emergency?",
+          "Yes, we do emergency call-outs. Ring, and put a bucket under it."
+        ],
+        [
+          "Is an estimate free?",
+          "Yes, with no obligation."
+        ],
+        [
+          "Do you do flat roofs?",
+          "Yes, and pitched ones too."
+        ],
+        [
+          "Do you clean gutters?",
+          "We look after gutters, downpipes and hopper heads, and we do planned roof cleaning too."
+        ],
+        [
+          "Do you work on business premises?",
+          "Yes, as well as homes."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Rain getting in?",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Swansea roofers, 4.9 on Google",
+      "deep": "#22303D",
+      "ground": "#E8ECEF",
+      "vars": "--iw:max(19vw,14.5rem);--ratio:1.4995;--hx:4.2vw;--hy:23%;--hs:7.3cqw;--mw:190vw;--mx:27.4%;--mhx:15.4%;--mhy:29.4%;--mhs:12.4vw;--mwash:.2;--fade:linear-gradient(transparent,color-mix(in srgb,#22303D 92%,transparent) 20rem);--mpad:4.6rem;--mfade:4rem;--wall:#a9bccb",
+      "front": [],
+      "pins": {
+        "The chimney": [
+          "l",
+          "--x:45.4%;--y:49%;--dl:8rem;--ml:6.6rem;--mpx:45.4%;--mpy:49%"
+        ],
+        "The lead": [
+          "l",
+          "--x:53.4%;--y:56.6%;--dl:7rem;--ml:5rem;--mpx:57%;--mpy:57.4%"
+        ],
+        "The slates": [
+          "l",
+          "--x:47.4%;--y:65%;--dl:7rem;--ml:6rem;--mpx:47.4%;--mpy:66%"
+        ],
+        "Can’t tell": [
+          "l",
+          "--x:30.6%;--y:55%;--dl:7rem;--ml:5rem;--mpx:30.6%;--mpy:56%"
+        ]
+      }
+    }
+  },
+  "built_at": "2026-12-23T05:02:26"
+}

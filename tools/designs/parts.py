@@ -59,9 +59,9 @@ def quote_form(f, topics, label="What's it about?", hint="What's going on?"):
     """Opens the visitor's own email app with the message written. Nothing is stored or sent by the page."""
     if not f.get("email"):
         return ""
-    opts = "".join(f"<option>{e(t)}</option>" for t in topics)
+    opts = '<option value="">Choose one</option>' + "".join(f"<option>{e(t)}</option>" for t in topics)
     return f"""<form class="quote" data-to="{e(f['email'])}" action="mailto:{e(f['email'])}" method="post" enctype="text/plain">
-  <label>Your name<input name="Name" autocomplete="name" required></label>
+  <label>Your name<input name="Name" autocomplete="name" spellcheck="false" required></label>
   <label>Phone<input name="Phone" type="tel" autocomplete="tel" required></label>
   <label>Postcode (optional)<input name="Postcode" autocomplete="postal-code"></label>
   <label>{e(label)}<select name="Job">{opts}</select></label>

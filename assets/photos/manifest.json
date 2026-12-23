@@ -91,8 +91,7 @@
     "source": "Unsplash",
     "licence": "Unsplash License",
     "used_in": [
-      "bolton-plumbing-and-heating-ltd",
-      "heatfluence-ltd"
+      "bolton-plumbing-and-heating-ltd"
     ]
   },
   {
@@ -603,7 +602,8 @@
       "a-stewart-plumber-and-heating",
       "c-and-j-plumbing-and-heating-limited",
       "st-johns-plumbing-heating-and-bathrooms-ltd",
-      "trust-boiler-care-limited"
+      "trust-boiler-care-limited",
+      "heatfluence-ltd"
     ]
   },
   {
@@ -2179,8 +2179,8 @@
     "credit": "BEN ELLIOTT",
     "used_in": [
       "doors-and-windows-limited",
-      "ripley-plumbing-and-heating-ltd",
-      "m-and-g-windows-ynys-mon-ltd"
+      "m-and-g-windows-ynys-mon-ltd",
+      "ripley-plumbing-and-heating-ltd"
     ]
   },
   {
@@ -3463,6 +3463,230 @@
     "credit": "Franco Debartolo",
     "used_in": [
       "mgd-bathrooms-heating-ltd"
+    ]
+  },
+  {
+    "file": "u-Yp3tEw_vu2I.jpg",
+    "alt": "A row of brick chimneys on terraced roofs under a cloudy sky",
+    "tags": [
+      "chimney"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "Yp3tEw_vu2I",
+    "credit": "Richard Bell",
+    "used_in": [
+      "gower-roofing-ltd"
+    ]
+  },
+  {
+    "file": "u-OqAK43_YXIQ.jpg",
+    "alt": "Stone chimneys on a slate roof above a valley",
+    "tags": [
+      "slate"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "OqAK43_YXIQ",
+    "credit": "C",
+    "used_in": [
+      "gower-roofing-ltd"
+    ]
+  },
+  {
+    "file": "u-nmw1IO9CCno.jpg",
+    "alt": "Two roof windows letting light into a white room",
+    "tags": [
+      "rooflight"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "nmw1IO9CCno",
+    "credit": "Brett Jordan",
+    "used_in": [
+      "gower-roofing-ltd"
+    ]
+  },
+  {
+    "file": "u-SV_9qWNh0Es.jpg",
+    "alt": "A white extension with a flat roof behind a house",
+    "tags": [
+      "flat-roof"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "SV_9qWNh0Es",
+    "credit": "Brett Jordan",
+    "used_in": [
+      "gower-roofing-ltd"
+    ]
+  },
+  {
+    "file": "u-ZLJm6wZfV4I.jpg",
+    "alt": "A black downpipe on a stone wall",
+    "tags": [
+      "gutter"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "ZLJm6wZfV4I",
+    "credit": "Aubree Herrick",
+    "used_in": [
+      "gower-roofing-ltd"
+    ]
+  },
+  {
+    "file": "u-w18sGYiRJnk.jpg",
+    "alt": "A white painted house with a chimney",
+    "tags": [
+      "gable"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "w18sGYiRJnk",
+    "credit": "T",
+    "used_in": [
+      "gower-roofing-ltd"
+    ]
+  },
+  {
+    "file": "u-9oUf_RxKMPo.jpg",
+    "alt": "A white chimney against a blue sky",
+    "tags": [
+      "chimney"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "9oUf_RxKMPo",
+    "credit": "C",
+    "used_in": [
+      "gower-roofing-ltd"
+    ]
+  },
+  {
+    "file": "u-LRTVPRmMXi0.jpg",
+    "alt": "Stone cottages with timber windows and a porch",
+    "tags": [
+      "cottage"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "LRTVPRmMXi0",
+    "credit": "Marek Omasta",
+    "used_in": [
+      "oakleigh-joinery-ltd"
+    ]
+  },
+  {
+    "file": "u-b68RTMes38M.jpg",
+    "alt": "Oak framed windows looking out on a garden",
+    "tags": [
+      "window"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "b68RTMes38M",
+    "credit": "Anna Mould",
+    "used_in": [
+      "oakleigh-joinery-ltd"
+    ]
+  },
+  {
+    "file": "u-n0Hc77iyEAI.jpg",
+    "alt": "A wooden staircase with turned spindles",
+    "tags": [
+      "stairs"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "n0Hc77iyEAI",
+    "credit": "Pavel Egorov",
+    "used_in": [
+      "oakleigh-joinery-ltd"
+    ]
+  },
+  {
+    "file": "u-Op2L6N0V6Uc.jpg",
+    "alt": "A white timber orangery on a lawn",
+    "tags": [
+      "orangery"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "Op2L6N0V6Uc",
+    "credit": "Dorin Seremet",
+    "used_in": [
+      "oakleigh-joinery-ltd"
+    ]
+  },
+  {
+    "file": "u-cKZrChL0G5A.jpg",
+    "alt": "Glazed doors opening into a dining room",
+    "tags": [
+      "bifold"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "cKZrChL0G5A",
+    "credit": "Artur Aleksanian",
+    "used_in": [
+      "oakleigh-joinery-ltd"
+    ]
+  },
+  {
+    "file": "u-Onty3BSYdGU.jpg",
+    "alt": "Lengths of timber stacked in a workshop",
+    "tags": [
+      "workshop"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "Onty3BSYdGU",
+    "credit": "Brett Jordan",
+    "used_in": [
+      "oakleigh-joinery-ltd"
+    ]
+  },
+  {
+    "file": "u-v8vz-Roj8zo.jpg",
+    "alt": "Chisels on a wooden bench",
+    "tags": [
+      "tools"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "v8vz-Roj8zo",
+    "credit": "Dominik Scythe",
+    "used_in": [
+      "oakleigh-joinery-ltd"
+    ]
+  },
+  {
+    "file": "u-ap3n3KnB5H4.jpg",
+    "alt": "A planked wooden door and leaded window in a stone wall",
+    "tags": [
+      "door"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "ap3n3KnB5H4",
+    "credit": "Simona Sergi",
+    "used_in": [
+      "oakleigh-joinery-ltd"
+    ]
+  },
+  {
+    "file": "u-MnggHtsB2TE.jpg",
+    "alt": "A long white house with a slate roof",
+    "tags": [
+      "roofs"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "MnggHtsB2TE",
+    "credit": "T",
+    "used_in": [
+      "gower-roofing-ltd"
     ]
   }
 ]

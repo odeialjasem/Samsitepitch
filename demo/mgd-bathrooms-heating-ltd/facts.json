@@ -23,8 +23,8 @@
       []
     ],
     [
-      "Radiators",
-      "Moved to a better wall, or swapped for a new one.",
+      "Heating",
+      "Radiators moved or swapped, and the rest of the heating too.",
       "rad",
       []
     ],
@@ -46,7 +46,7 @@
     "Part of a bathroom",
     "A wet room",
     "A toilet or basin",
-    "A radiator",
+    "Heating or a radiator",
     "I’ve bought it, I need it fitted",
     "Something else"
   ],
@@ -147,15 +147,15 @@
     ]
   },
   "about": {
-    "title": "A bathroom’s a mess before it’s nice",
+    "title": "Open and honest about it",
     "text": [
-      "You’ll be without it for a while, and there’ll be dust. So we’re straight with you about the cost, and we clean up after ourselves.",
+      "We’re straight with you about what it costs, and we clean up after ourselves.",
       "We can design it and supply it, or fit what you’ve already chosen."
     ],
     "facts": [
       [
         "No hidden costs",
-        "You know before we start"
+        "And no nasty surprises"
       ],
       [
         "Any budget",
@@ -169,7 +169,7 @@
   },
   "claims": [
     {
-      "text": "Full and part bathroom renovations, wet rooms, general plumbing, installation, design, supply; domestic and commercial; covering Worcestershire and surrounding areas; all budgets; happy to quote to install only; basic kitchen and bathroom plumbing, radiator moving or replacement; no nasty surprises or hidden costs; we clean up after ourselves (seen 23 Dec 2026)",
+      "text": "Site title: Kidderminster Gas Heating Specialists. Full and part bathroom renovations, wet rooms, general plumbing, installation, design, supply; domestic and commercial; covering Worcestershire and surrounding areas; all budgets; happy to quote to install only; basic kitchen and bathroom plumbing, radiator moving or replacement; no nasty surprises or hidden costs; we clean up after ourselves (seen 23 Dec 2026)",
       "source": "https://mgdplumbingandheating.co.uk/"
     },
     {
@@ -242,8 +242,8 @@
       ],
       "more": [
         [
-          "Will the price go up once you’ve started?",
-          "No nasty surprises and no hidden costs. That’s how we work."
+          "Are there any hidden costs?",
+          "No. No nasty surprises either."
         ],
         [
           "We’ve bought the suite. Will you fit it?",
@@ -271,12 +271,12 @@
       "lead": "Kidderminster bathrooms, 5.0 stars",
       "deep": "#373A31",
       "ground": "#EAE9E3",
-      "vars": "--ratio:1.4995;--hx:4.2vw;--hy:17%;--hs:7.2cqw;--mw:165vw;--mx:47%;--mhx:22.4%;--mhy:34.6%;--mhs:14vw;--wash:radial-gradient(44rem 32rem at 0 86%,rgb(55 58 49/.76),rgb(55 58 49/.5) 45%,transparent);--mwash:0;--fade:linear-gradient(transparent,color-mix(in srgb,#373A31 86%,transparent) 18rem);--mpad:4.6rem;--mfade:4rem;--wall:#b9b8ae",
+      "vars": "--ratio:1.4995;--hx:4.2vw;--hy:17%;--hs:7.2cqw;--mw:165vw;--mx:47%;--mhx:22.4%;--mhy:33%;--mhs:12.6vw;--wash:radial-gradient(44rem 32rem at 0 86%,rgb(55 58 49/.76),rgb(55 58 49/.5) 45%,transparent);--mwash:0;--fade:linear-gradient(transparent,color-mix(in srgb,#373A31 86%,transparent) 18rem);--mpad:4.6rem;--mfade:4rem;--wall:#b9b8ae",
       "front": [],
       "pins": {
         "The toilet": [
           "l",
-          "--x:58.5%;--y:68%;--dl:7rem;--ml:5rem;--mpx:58.5%;--mpy:67%"
+          "--x:53.4%;--y:67%;--dl:7rem;--ml:5rem;--mpx:58.5%;--mpy:67%"
         ],
         "The basin": [
           "r",
@@ -293,5 +293,5 @@
       }
     }
   },
-  "built_at": "2026-12-23T04:30:37"
+  "built_at": "2026-12-23T04:52:21"
 }

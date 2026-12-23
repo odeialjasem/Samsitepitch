@@ -1,0 +1,303 @@
+{
+  "slug": "oakleigh-joinery-ltd",
+  "trade": "Joiners",
+  "services": [
+    [
+      "Front doors",
+      "Oak, or another wood if you’d rather.",
+      "door",
+      [
+        "Locks and hinges already on"
+      ]
+    ],
+    [
+      "Windows",
+      "Slim glass for an old house, or triple glazed.",
+      "window",
+      []
+    ],
+    [
+      "French and folding doors",
+      "They come glazed and painted. Folding doors can go in within a few hours.",
+      "fold",
+      []
+    ],
+    [
+      "Staircases",
+      "Made to suit the space you’ve got.",
+      "stairs",
+      []
+    ],
+    [
+      "Orangeries",
+      "In timber, and conservatories too.",
+      "orangery",
+      []
+    ],
+    [
+      "Skirting and trim",
+      "Send a sketch or a sample and we can match it.",
+      "workshop",
+      [
+        "Architrave and beading"
+      ]
+    ]
+  ],
+  "topics": [
+    "A front door",
+    "Windows",
+    "Folding doors",
+    "A staircase",
+    "An orangery",
+    "Matching something old",
+    "Something else"
+  ],
+  "form_hint": "Rough sizes, and how old the house is",
+  "ask_title": "Tell Simon what you need",
+  "ask_text": "Rough sizes will do for now.",
+  "design": "pinned",
+  "name": "Oakleigh Joinery",
+  "legal_name": "Oakleigh Joinery Ltd",
+  "first_name": "Simon",
+  "phone": "01452771290",
+  "phone_display": "01452 771290",
+  "mobile": false,
+  "email": "info@oakleighjoinery.co.uk",
+  "base": "Stroud, Gloucestershire",
+  "headline": "Made to fit. Joiners in Stroud.",
+  "intro": "Joiners in Stroud. Doors, windows and stairs, made in our own workshop.",
+  "areas": [
+    "Stroud",
+    "Gloucestershire"
+  ],
+  "area_note": "Our workshop’s at Stancombe, near Stroud. Ring if you're not sure we reach you.",
+  "company_number": "04583181",
+  "photos": {
+    "hero": {
+      "file": "u-LRTVPRmMXi0.jpg",
+      "alt": "Stone cottages with timber windows and a porch",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "door": {
+      "file": "u-ap3n3KnB5H4.jpg",
+      "alt": "A planked wooden door and leaded window in a stone wall",
+      "sizes": "100vw"
+    },
+    "window": {
+      "file": "u-b68RTMes38M.jpg",
+      "alt": "Oak framed windows looking out on a garden",
+      "sizes": "100vw"
+    },
+    "fold": {
+      "file": "u-cKZrChL0G5A.jpg",
+      "alt": "Glazed doors opening into a dining room",
+      "sizes": "100vw"
+    },
+    "stairs": {
+      "file": "u-n0Hc77iyEAI.jpg",
+      "alt": "A wooden staircase with turned spindles",
+      "sizes": "100vw"
+    },
+    "orangery": {
+      "file": "u-Op2L6N0V6Uc.jpg",
+      "alt": "A white timber orangery on a lawn",
+      "sizes": "100vw"
+    },
+    "workshop": {
+      "file": "u-Onty3BSYdGU.jpg",
+      "alt": "Lengths of timber stacked in a workshop",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-v8vz-Roj8zo.jpg",
+      "alt": "Chisels on a wooden bench",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-Onty3BSYdGU.jpg",
+      "alt": "Lengths of timber stacked in a workshop",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-ap3n3KnB5H4.jpg",
+      "alt": "A planked wooden door and leaded window in a stone wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 23,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Oakleigh%20Joinery%20Ltd&query_place_id=ChIJNzaVer8NcUgRTH28_U1cO0s",
+    "short": "Google",
+    "quotes": [
+      [
+        "Simon and the two Harrys have done a fantastic job of making and installing our bespoke oak front door. Excellent quality and it is already proving to be well fitted and weather proof with no draughts at all.",
+        "Annabel P",
+        5
+      ],
+      [
+        "Simon and the two Harrys made beautiful windows (some a very difficult shape) and and a fabulous new oak front door with a Gothic arch for our converted chapel. We are absolutely delighted with the results. Ten out of ten and a Gold Star for quality, attention to detail and taking care inside the house. Thank you so much!",
+        "Joanna E",
+        5
+      ],
+      [
+        "Simon and the team were absolutely brilliant with installing my new front door and panels to 'The Hidden House' in Stroud. They explained the job thoroughly beforehand- were courteous and attentive to detail on the job and left everything clean and tidy. It was costly, but you pay for quality wood and craftsmanship. I wouldnt hesitate in recommending Oakleigh Joinery to others needing craftsmanship in carpentry.",
+        "Abi W",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "We make it, then we bring it",
+    "text": [
+      "The glass, the paint, the locks and the hinges go on in our workshop. So when it gets to you, it’s ready to go in.",
+      "We work for homeowners, and for builders and the trade."
+    ],
+    "facts": [
+      [
+        "Since 2002",
+        "As a company"
+      ],
+      [
+        "Own spray shop",
+        "And glazing"
+      ],
+      [
+        "Oak to cedar",
+        "And plenty in between"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Porches, T&G flooring, wooden windows, doors, staircases, conservatories, furniture; oak, sapele, iroko, ash, Douglas fir, Western red cedar and more; skirting, architrave and beading made to match a sketch or sample; for the public and the trade; units at Ansteads Farm, Stancombe, Stroud (seen 23 Dec 2026)",
+      "source": "https://www.oakleighjoinery.co.uk/"
+    },
+    {
+      "text": "Slimlite windows and doors, triple glazed windows and doors, orangeries, conservatories, bespoke staircases; own spray shop and glazing; locks, hinges and accessories fitted before delivery; folding doors come prepared and can be fitted in a few hours (seen 23 Dec 2026)",
+      "source": "https://www.oakleighjoinery.co.uk/doors"
+    },
+    {
+      "text": "Google: 5 from 23 reviews, comments copied word for word; one describes very difficult window shapes for a converted chapel (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Oakleigh%20Joinery%20Ltd&query_place_id=ChIJNzaVer8NcUgRTH28_U1cO0s"
+    },
+    {
+      "text": "Active company 04583181, incorporated 6 November 2002",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/04583181"
+    }
+  ],
+  "summary": "Wooden doors, windows, staircases and orangeries, made in Stroud.",
+  "scene": {
+    "look": "dark",
+    "accent": "#E0AE3E",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What needs making?",
+      "kind": "pick",
+      "options": [
+        [
+          "The door",
+          "door",
+          "Oak, iroko, cedar?",
+          "Tell us if it gets the rain and the sun. That helps us pick the wood."
+        ],
+        [
+          "The windows",
+          "window",
+          "Is the house listed?",
+          "Tell us when you ring. You may need the council’s consent before anything’s changed."
+        ],
+        [
+          "The porch",
+          "workshop",
+          "We make those too",
+          "Email us a photo taken from the path, and the width of the doorway."
+        ],
+        [
+          "An odd shape",
+          "fold",
+          "Bring it on",
+          "One customer had a converted chapel with some very difficult windows. We made those."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What we make",
+      "lead": "In oak, ash, cedar and plenty of other woods."
+    },
+    "moment": [
+      "moment",
+      "One old piece is enough",
+      "Send a sketch or a sample of your skirting, and we can match it."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "The front door’s rotten at the bottom.",
+          "Is it just the door, or the frame as well?"
+        ],
+        [
+          "Both, I think.",
+          "Then measure the hole, not the door. Roughly is fine."
+        ]
+      ],
+      "more": [
+        [
+          "Can you match my old skirting?",
+          "Yes. Send a sketch or a sample. We can do architrave and beading too."
+        ],
+        [
+          "Do you fit it as well?",
+          "Yes. We made and fitted Annabel’s oak front door, and her review’s on this page."
+        ],
+        [
+          "Which woods do you use?",
+          "Oak, sapele, iroko, ash, Douglas fir and cedar, to name a few."
+        ],
+        [
+          "Can I have thin glass in an old house?",
+          "Yes, we make slim double glazed windows and doors. If the house is listed, check with the council first."
+        ],
+        [
+          "Do you sell to the trade?",
+          "Yes, to builders as well as homeowners."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Made to fit.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Stroud joiners, 5.0 on Google",
+      "deep": "#3A2E24",
+      "ground": "#ECEAE5",
+      "vars": "--iw:max(19vw,14.5rem);--ratio:1.3333;--hx:4.2vw;--hy:14%;--hs:5.3cqw;--mw:165vw;--mx:9%;--mhx:6.1%;--mhy:16.4%;--mhs:11.6vw;--mwash:.08;--wash:radial-gradient(44rem 30rem at 0 72%,rgb(58 46 36/.8),rgb(58 46 36/.5) 45%,transparent);--fade:linear-gradient(transparent,color-mix(in srgb,#3A2E24 90%,transparent) 21rem);--mpad:7.8rem;--mfade:4rem;--wall:#c3cbd8",
+      "front": [],
+      "pins": {
+        "The door": [
+          "l",
+          "--x:51.6%;--y:57%;--dl:7rem;--ml:4rem;--mpx:48.6%;--mpy:55.6%"
+        ],
+        "The windows": [
+          "l",
+          "--x:35%;--y:57.6%;--dl:6.6rem;--ml:6.4rem;--mpx:33%;--mpy:55.6%"
+        ],
+        "The porch": [
+          "l",
+          "--x:46%;--y:46%;--dl:7rem;--ml:5.4rem;--mpx:45%;--mpy:45%"
+        ],
+        "An odd shape": [
+          "l",
+          "--x:62.6%;--y:15%;--dl:8.4rem;--ml:7rem;--mpx:33.4%;--mpy:26%"
+        ]
+      }
+    }
+  },
+  "built_at": "2026-12-23T05:02:30"
+}

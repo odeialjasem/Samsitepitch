@@ -171,7 +171,7 @@
       "source": "https://www.ripleyph.co.uk/"
     }
   ],
-  "built_at": "2026-12-23T03:32:19",
+  "built_at": "2026-12-23T05:06:16",
   "summary": "Boilers, servicing, bathrooms and plumbing around Eastbourne, from Gas Safe registered engineers.",
   "scene": {
     "look": "light",
@@ -261,19 +261,19 @@
       "pins": {
         "All warm": [
           "d k",
-          "--x:8%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:36%"
+          "--x:8%;--y:44.6%;--dl:clamp(2.7rem,calc(16vw - 10rem),4.2rem);--ml:2.6rem;--mpx:36%"
         ],
         "Stone cold": [
           "d k",
-          "--x:21%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:51.6%"
+          "--x:21%;--y:44.6%;--dl:clamp(2.7rem,calc(16vw - 10rem),4.2rem);--ml:2.6rem;--mpx:51.6%"
         ],
         "Dripping": [
           "d k",
-          "--x:34%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:67.5%"
+          "--x:34%;--y:44.6%;--dl:clamp(2.7rem,calc(16vw - 10rem),4.2rem);--ml:2.6rem;--mpx:67.5%"
         ],
         "It’s a rental": [
           "d k",
-          "--x:62%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:85%"
+          "--x:62%;--y:44.6%;--dl:clamp(2.7rem,calc(16vw - 10rem),4.2rem);--ml:2.6rem;--mpx:85%"
         ]
       },
       "lead": "282 customers rated Ripley"

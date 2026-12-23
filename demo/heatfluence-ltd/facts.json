@@ -92,8 +92,8 @@
       "sizes": "100vw"
     },
     "pipes": {
-      "file": "e199b228d6.jpg",
-      "alt": "Plumber working on pipework in a wall",
+      "file": "u-U0jpGKtMtWE.jpg",
+      "alt": "Boiler pipework with valves and a pump",
       "sizes": "100vw"
     },
     "ensuite": {
@@ -150,7 +150,7 @@
     "title": "The bit nobody sees, done properly",
     "text": [
       "Tiles and grout look waterproof, but they aren’t what keeps the water in. Before we tile a wet area we line it with waterproof board, then seal it.",
-      "We’re Gas Safe registered, so the heating and the bathroom can be one job with one firm."
+      "We’re Gas Safe registered, so the heating and the bathroom can be one job with one firm. Existing customers can get hold of us 24/7."
     ],
     "facts": [
       [
@@ -169,7 +169,7 @@
   },
   "claims": [
     {
-      "text": "Over 18 years of experience; bathroom and kitchen renovations, full heating installs, plumbing and heating maintenance; detailed quotes, no hidden costs; Gas Safe registered (seen 23 Dec 2026)",
+      "text": "Over 18 years of experience; bathroom and kitchen renovations, full heating installs, plumbing and heating maintenance; detailed quotes, no hidden costs; 24/7 support for existing customers; Gas Safe registered (seen 23 Dec 2026)",
       "source": "https://www.heatfluence.co.uk/"
     },
     {
@@ -217,7 +217,7 @@
           "The towel",
           "radiator",
           "It’d be warmer on a radiator",
-          "We’re Gas Safe registered, so the heating can be part of the same job."
+          "We do heating as well, so a towel radiator can go in with the bathroom."
         ]
       ]
     },
@@ -290,7 +290,7 @@
         ],
         "The basin": [
           "r",
-          "--x:29.6%;--y:64%;--dl:7rem;--ml:5rem;--mpx:27%;--mpy:64.6%"
+          "--x:33%;--y:61.6%;--dl:7rem;--ml:5rem;--mpx:27%;--mpy:64.6%"
         ],
         "The towel": [
           "r",
@@ -299,5 +299,5 @@
       }
     }
   },
-  "built_at": "2026-12-23T04:30:34"
+  "built_at": "2026-12-23T04:52:17"
 }
