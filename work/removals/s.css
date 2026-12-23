@@ -1,0 +1,114 @@
+/* The page is an open cardboard box: the back flap, the things standing inside, then the front with the answer written on it */
+@font-face{font-family:Stencil;src:url(f/stencil.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Marker;src:url(f/marker.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Marker;src:url(f/pound.woff2) format("woff2");unicode-range:U+A3;font-display:swap}   /* the marker's own pound sign reads as a t */
+@font-face{font-family:Barlow;src:url(f/barlow.woff2) format("woff2");font-weight:500;font-display:swap}
+/* --m is one metre. Every piece of furniture is sized in it, so they're all to scale */
+:root{--ink:#46290f;--pen:#1c3568;--side:1.15rem;--m:min(25.2vw,calc((100svh - 27rem)/1.86));--floor:.05}
+*{box-sizing:border-box;margin:0}
+html{background:#b98f63;color:var(--ink);-webkit-text-size-adjust:100%}
+body{font:500 1.0625rem/1.4 Barlow,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+header,main,form{position:relative}
+body::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#4a280a3d,#0000 14%,#0000 86%,#4a280a4d),linear-gradient(#0000 40%,#4a280a38 62%),url(img/card.webp) 50% 0/cover}   /* the inside of the box: darker at the sides and towards the bottom */
+
+header{padding:.8rem var(--side) 0;min-height:4.1rem}
+.name{font:600 1.45rem/1 Stencil,Impact,sans-serif}
+.name span{display:block;font:500 .9375rem/1.2 Barlow,sans-serif;margin-top:.3rem}
+/* a strip of real parcel tape, torn at both ends, always in reach */
+.ring{position:fixed;z-index:9;top:.7rem;right:-.6rem;display:grid;place-items:center;min-height:3rem;padding:0 1.5rem 0 1.2rem;font:600 1.45rem/1 Stencil,Impact,sans-serif;letter-spacing:.01em;color:#2e1705;text-decoration:none;white-space:nowrap;rotate:-1.6deg;filter:drop-shadow(0 2px 2px #3a1c0466);transition:transform .16s cubic-bezier(.22,1,.36,1)}
+.ring::before{content:"";position:absolute;inset:0;z-index:-1;background:url(img/tape.webp) 0 0/170% 100%;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,1.2% 92%,.1% 84%,1.6% 74%,.4% 63%,1.8% 52%,.5% 41%,1.5% 30%,.2% 20%,1.3% 9%)}
+.ring:active{transform:scale(.97)}
+
+main{display:grid;grid-template-rows:auto minmax(calc(1.86*var(--m)),1fr) auto;min-height:calc(100svh - 4.1rem - 3.6rem)}
+h1{grid-row:1;padding:.3rem var(--side) .7rem;font:500 min(16.6vw,17svh)/.92 Stencil,Impact,sans-serif;text-align:center;text-wrap:balance;color:#5a3412;mix-blend-mode:multiply}   /* ink soaks in: the ridges show through it */
+
+/* the things. Each stands on the floor of the box, just behind its front edge */
+.pile{grid-row:2;position:relative;align-self:end;justify-self:center;width:calc(3.8*var(--m));height:0}
+.pile img{position:absolute;bottom:0;left:calc(var(--x)*var(--m));width:calc(var(--w)*var(--m));height:auto;max-width:none;transform:translateY(calc(var(--m)*(var(--floor) - var(--up,0))));transition:transform .62s linear(0,.06 12%,.25 25%,.56 38%,1 51%,.93 58%,.905 64%,.93 71%,1 79%,.985 86%,1)}
+.wardrobe{--x:0;--w:1.71}.bed{--x:.92;--w:2.51}.sofa{--x:1.62;--w:2.26}.boxes{--x:2.18;--w:1.209}.washer{--x:.36;--w:.879}
+main:has(#sofa:checked) .boxes{--up:.36}   /* on the seat if the sofa's there, on the floor if it isn't */
+/* off the page until it's ticked, and lifted straight back out when it isn't */
+.js main:has(#wardrobe:not(:checked)) .wardrobe,.js main:has(#bed:not(:checked)) .bed,.js main:has(#sofa:not(:checked)) .sofa,.js main:has(#boxes:not(:checked)) .boxes,.js main:has(#washer:not(:checked)) .washer{transform:translateY(calc(-100svh - 100%)) rotate(-3deg);visibility:hidden;transition:transform .42s cubic-bezier(.6,0,.9,.5),visibility 0s .42s}
+
+/* the front of the box, with its cut edge on top */
+form{grid-row:3;z-index:2;padding:1.15rem var(--side) 1rem;background:linear-gradient(#fff2 ,#0000 30%),url(img/card.webp) 30% 100%/max(130%,78rem);box-shadow:0 -10px 18px -6px #3a1c0480}
+form::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:8px;background:url(img/edge.webp) 0 0/auto 100%}
+fieldset{border:0;padding:0;min-width:0;display:flex;flex-wrap:wrap;gap:0 1.1rem}
+label{position:relative;display:flex;align-items:center;gap:.5rem;min-height:2.75rem;cursor:pointer;font:500 1.5rem/1 Stencil,Impact,sans-serif;white-space:nowrap;-webkit-user-select:none;user-select:none}
+label input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+label i{position:relative;flex:none;width:1.35rem;height:1.35rem;border:2.5px solid;border-radius:2px}
+/* the tick, in marker, too big for its box */
+label i::after{content:"";position:absolute;left:-.2rem;bottom:-.05rem;width:2.1rem;height:2.1rem;background:var(--pen);-webkit-mask:var(--tick) 0 0/100%;mask:var(--tick) 0 0/100%;clip-path:inset(0 100% 0 0);transition:clip-path .12s}
+:root{--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M5 23c3 2 6 6 8 11C18 22 25 12 36 4' fill='none' stroke='%23000' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+label input:checked+i::after{clip-path:inset(0);transition:clip-path .22s}
+label:has(:focus-visible){outline:3px solid var(--pen);outline-offset:2px}
+.answer{display:grid;grid-template-columns:auto 1fr;gap:0 1.1rem;align-items:center;margin-top:.5rem;color:var(--pen);font:1.55rem/1.08 Marker,cursive;min-height:5.4rem}
+.price{grid-row:1/3}.price b{font-weight:400;font-size:3.9rem;line-height:1;letter-spacing:-.02em;display:inline-block;rotate:-3deg}
+.van{align-self:end;text-wrap:balance}.tip{align-self:start;font:500 1.0625rem/1.3 Barlow,sans-serif;color:var(--ink);margin-top:.25rem}
+.answer.none .price{display:none}.answer.none p{grid-column:1/-1}
+.plain{display:none}
+html:not(.js) :is(fieldset,.answer){display:none}html:not(.js) .plain{display:grid;grid-template-columns:1fr 1fr;gap:.3rem 2rem;font:500 1.4rem/1.3 Stencil,sans-serif}.plain div{display:flex;justify-content:space-between}.plain dd{margin:0}
+footer{position:relative;padding:.9rem var(--side) 1.4rem;font-size:.9375rem;line-height:1.35;background:url(img/card.webp) 60% 40%/78rem;box-shadow:inset 0 1px 0 #fff3,inset 0 2px 5px #3a1c0440}
+
+@media (max-width:22rem){:root{--side:.8rem;--m:min(25vw,calc((100svh - 26.5rem)/1.86))}fieldset{gap:0 .8rem}label{font-size:1.3rem;gap:.4rem}label i{width:1.15rem;height:1.15rem}.name{font-size:1.2rem}.name span{font-size:.875rem}.ring{font-size:1.25rem;padding:0 1.2rem 0 .9rem}.answer{font-size:1.4rem}.price b{font-size:3.3rem}}
+@media (min-width:40rem){
+:root{--side:clamp(1.8rem,3.4vw,3.2rem);--m:min(20.4vw,calc((100svh - 43rem)/1.8))}
+header{padding-top:1.3rem;min-height:4.6rem}.name{font-size:1.9rem}.name span{display:inline;font-size:1.2rem;margin:0 0 0 .7rem}
+.ring{top:1.1rem;font-size:2rem;min-height:3.7rem;padding:0 2.6rem 0 1.8rem}
+main{min-height:calc(100svh - 4.6rem - 2.6rem)}h1{font-size:18.5vw}
+.pile{width:calc(4.75*var(--m))}.bed{--x:1.3}.sofa{--x:2.5}.boxes{--x:3.1}.washer{--x:.95}
+form{padding:1.4rem var(--side) 1.1rem}form::before{height:12px}
+fieldset{gap:0 2.4rem}label{font-size:2rem;min-height:3.2rem;gap:.7rem}label i{width:1.7rem;height:1.7rem;border-width:3px}label i::after{width:2.7rem;height:2.7rem}
+.answer{gap:0 1.8rem;font-size:2.2rem}.price b{font-size:5.6rem}.tip{font-size:1.2rem}footer{font-size:1rem}
+}
+/* wide: the question in one line, the ticks and the answer side by side */
+@media (min-width:64rem){
+:root{--h:min(9.4vw,17svh);--m:min(20vw,calc((100svh - 18.6rem - var(--h))/1.8))}
+h1{font-size:var(--h);font-weight:400;letter-spacing:.005em}
+form{display:grid;grid-template-columns:1.15fr 1fr;gap:3vw;align-items:center}
+fieldset{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:0 1.5rem}
+.answer{margin:0}
+}
+@media (prefers-reduced-motion:reduce){.pile img,.js main .pile img,label i::after,label input:checked+i::after{transition:none!important}}
+
+/* double-size text on a phone */
+@media (max-width:15rem){:root{--m:24vw}.ring{position:relative;top:0;right:0;margin:.5rem .5rem 0}.answer{grid-template-columns:1fr}.price{grid-row:auto}label{font-size:1.15rem}}
+
+/* below: the page carries on as a stack of boxes, each with its own cut edge */
+section{position:relative;padding:3.4rem var(--side) 3.6rem;background:linear-gradient(#fff2,#0000 16rem),url(img/card.webp) var(--px,20%) 40%/78rem}
+section::before{content:"";position:absolute;z-index:2;inset:-6px 0 auto;height:8px;background:url(img/edge.webp) 0 0/auto 100%;box-shadow:0 -8px 14px -4px #3a1c0466}
+section h2{font:500 min(14.5vw,4.4rem)/.92 Stencil,Impact,sans-serif;color:#5a3412;text-wrap:balance}
+section p{font-size:1.2rem;line-height:1.4;margin-top:.8rem;max-width:32rem}
+section ul,section ol{list-style:none;padding:0}
+.allin ul{margin-top:1.3rem}.allin li{position:relative;padding:.32rem 0 .32rem 2.4rem;font:1.6rem/1.1 Marker,cursive;color:var(--pen)}
+.allin li::before{content:"";position:absolute;left:0;top:.2rem;width:1.8rem;height:1.8rem;background:var(--pen);-webkit-mask:var(--tick) 0 0/100%;mask:var(--tick) 0 0/100%}
+h3{margin-top:2.2rem;font:500 1.9rem/1 Stencil,Impact,sans-serif}
+.allin dl{margin-top:.6rem;font-size:1.2rem}.allin dl div{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:2px dashed #46290f66}.allin dd{margin:0;text-align:right;font-weight:600}
+/* white parcel label, stuck on by hand */
+.label{background:#fbf9f3;border-radius:.6rem;box-shadow:0 1px 0 #fff,0 7px 16px -5px #3a1c0499;color:#2e1d0f}
+.inside{padding:0}.inside img{display:block;width:100%;height:auto;min-height:21rem;object-fit:cover}
+.inside .label{position:relative;margin:-5.5rem var(--side) 0;padding:1.4rem 1.3rem 1.5rem;rotate:-1.4deg}.inside{padding-bottom:2.8rem}
+.inside h2{font-size:min(11vw,3.4rem);color:#1c3568}
+.kettle{position:relative;margin:1.6rem calc(var(--side)*-.3) 0;padding:13% 6% 0 31%;aspect-ratio:925/825;background:url(img/last.webp) 50%/100% 100% no-repeat}
+.kettle ul{rotate:-2.5deg}.kettle li{font:min(6.6vw,1.8rem)/1.3 Marker,cursive;color:var(--pen)}
+.day ol{margin-top:1.4rem}.day li{display:grid;grid-template-columns:4.6rem 1fr;align-items:baseline;padding:.75rem 0;font-size:1.25rem;line-height:1.35}.day li b{font:500 2.1rem/1 Stencil,Impact,sans-serif;color:var(--pen)}
+.said{display:grid;gap:1.5rem}.said blockquote{background:#fbf9f3;border-radius:.6rem;box-shadow:0 7px 16px -5px #3a1c0499;padding:1.2rem 1.3rem;color:#2e1d0f;rotate:var(--r,-1.2deg);width:min(100%,26rem)}.said blockquote:nth-of-type(2){--r:1.3deg;justify-self:end}.said blockquote:nth-of-type(3){--r:-.6deg}
+.said blockquote p{margin:0;font:1.7rem/1.15 Marker,cursive;color:var(--pen)}.said cite{display:block;margin-top:.6rem;font-style:normal;font-size:1.05rem}.said .sample{margin:0;font-size:1.05rem}
+.ask h2{margin-bottom:1rem}summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3.4rem;cursor:pointer;list-style:none;font:500 1.7rem/1.05 Stencil,Impact,sans-serif}summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:1.1rem;height:1.1rem;background:linear-gradient(var(--pen) 0 0) 50%/100% 3px no-repeat,linear-gradient(var(--pen) 0 0) 50%/3px 100% no-repeat;transition:rotate .25s cubic-bezier(.22,1,.36,1)}[open]>summary::after{rotate:135deg}
+.ask details{border-bottom:2px dashed #46290f66}.ask details p{margin:0;padding-bottom:1.1rem}
+.send{padding-top:3rem}
+.send .label{position:static;padding:1.5rem 1.3rem 1.6rem;rotate:-.7deg;display:block;box-shadow:0 1px 0 #fff,0 9px 18px -6px #3a1c0499}.send form::before{content:none}
+.send .label label{display:grid;grid-template-columns:6.6rem 1fr;align-items:end;gap:.6rem;margin-top:.5rem;min-height:3.3rem;border-bottom:3px solid #2e1d0f;font-size:1.5rem;white-space:normal;cursor:text}
+.send label input{position:static;opacity:1;width:100%;min-width:0;height:3rem;border:0;border-radius:0;background:none;padding:0;font:1.6rem/1 Marker,cursive;color:var(--pen);cursor:text;text-align:left}.send input::placeholder{color:#6b6257}.send input[type=date]{font-size:1.4rem}
+.send h2{color:#2e1d0f;margin-bottom:.6rem}.send b{color:var(--pen)}.send a{display:inline-block;padding:.6rem .2rem;color:inherit}
+.send button{margin-top:1rem;width:100%;min-height:3.6rem;border:0;border-radius:.5rem;background:var(--pen);color:#fff;font:500 1.7rem/1 Stencil,Impact,sans-serif;cursor:pointer;transition:transform .14s}.send button:active{transform:scale(.97)}.done{font-weight:600}
+@media (min-width:40rem){section{padding-block:5rem}section h2{font-size:min(9vw,8.5rem)}section p,.allin dl,.day li{font-size:1.4rem}.allin li{font-size:2.1rem}.inside h2{font-size:3.6rem}.inside .label{width:34rem;margin:-15rem 0 0 var(--side);padding:2rem 2.2rem}.inside img{height:92svh}.kettle{width:38rem;margin-inline:auto}.kettle li{font-size:2.35rem}.said blockquote{padding:1.6rem 1.8rem;width:30rem}.said blockquote p{font-size:2.2rem}summary{font-size:2.2rem;min-height:4.4rem}.send .label{max-width:46rem;margin-inline:auto;padding:2.6rem 2.8rem}.send h2{font-size:5rem}.send .label label{grid-template-columns:9rem 1fr;font-size:2rem}.send label input,.send input[type=date]{font-size:2rem}}
+@media (min-width:64rem){
+.allin{display:grid;grid-template-columns:1fr 1fr;gap:0 6vw}.allin h2,.allin>p{grid-column:1}.allin ul{grid-column:1}.allin h3{grid-column:2;grid-row:2;margin:0;align-self:end}.allin dl{grid-column:2;grid-row:3;margin-top:1rem}.allin h2{grid-column:1/3}
+.last{display:grid;grid-template-columns:1fr 38rem;grid-template-rows:auto 1fr;gap:0 5vw}.kettle{grid-column:2;grid-row:1/3;margin:0}
+.day ol{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw}.day li{display:block}.day li b{display:block;font-size:3.6rem;margin-bottom:.7rem}
+.said{grid-template-columns:repeat(3,1fr);align-items:start;gap:3vw}.said h2,.said .sample{grid-column:1/4}.said blockquote,.said blockquote:nth-of-type(2){width:auto;justify-self:stretch}.said blockquote:nth-of-type(2){margin-top:2.4rem}
+.ask{display:grid;grid-template-columns:1fr 1.5fr;gap:0 5vw}.ask h2{grid-row:1/6}}
