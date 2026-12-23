@@ -284,6 +284,42 @@
           "--x:53.4%;--y:60%;--dl:8.2rem;--ml:7rem;--mpx:55%;--mpy:59%"
         ]
       }
+    },
+    "job": {
+      "title": "From your photo to a neat finish",
+      "steps": [
+        [
+          "Email Josh a photo",
+          "The wall, the gate or the fuse board."
+        ],
+        [
+          "Agree a price and a day",
+          "One customer said Josh always turned up as planned."
+        ],
+        [
+          "Left neat",
+          "Another had four cameras fitted, and it was all finished off tidily."
+        ]
+      ],
+      "price": [
+        [
+          "How many",
+          "One camera on the drive, or one on every side."
+        ],
+        [
+          "Hiding the cable",
+          "Through the loft can be quick. Through a solid wall isn’t."
+        ],
+        [
+          "The fuse board",
+          "An old one might need work first."
+        ],
+        [
+          "How soon",
+          "An emergency can cost more than a planned visit."
+        ]
+      ]
     }
-  }
+  },
+  "built_at": "2026-12-23T17:58:09"
 }

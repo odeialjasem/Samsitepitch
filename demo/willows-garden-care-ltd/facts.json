@@ -310,6 +310,42 @@
           "--x:34.6%;--y:46.5%;--dl:8rem;--ml:5rem;--mpx:35%;--mpy:47.6%"
         ]
       }
+    },
+    "job": {
+      "title": "How to get your garden back",
+      "steps": [
+        [
+          "Send Will a photo",
+          "For a hedge, get somebody to stand next to it."
+        ],
+        [
+          "Get a free quote",
+          "For one visit, or a fixed fee every month."
+        ],
+        [
+          "We get to work",
+          "One customer said their lawn was a jungle. They were really pleased with it after."
+        ]
+      ],
+      "price": [
+        [
+          "How long it’s been left",
+          "An overgrown garden takes longer than a neat one."
+        ],
+        [
+          "The hedges",
+          "Tall ones take longer, and so do wide ones."
+        ],
+        [
+          "What’s taken away",
+          "It’s extra if the cuttings won’t fit in your green bin."
+        ],
+        [
+          "How often",
+          "Regular care is a fixed monthly fee. Hedges are priced separately."
+        ]
+      ]
     }
-  }
+  },
+  "built_at": "2026-12-23T17:57:36"
 }

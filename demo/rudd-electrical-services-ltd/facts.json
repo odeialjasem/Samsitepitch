@@ -278,7 +278,42 @@
       "ground": "#E7ECEF",
       "on": "#F1F5F7",
       "vars": "--ratio:2.14;--hy:24%;--hs:6.9cqw;--mw:230vw;--mx:47%;--mhx:29.2%;--mhy:13%;--mhs:13.6vw;--wash:linear-gradient(rgb(20 24 28/.35),rgb(20 24 28/.1) 40%);--fade:linear-gradient(transparent,color-mix(in srgb,#1D2830 93%,transparent) 21rem);--mpad:6.8rem;--mfade:5rem;--wall:#38322f;--mwash:.35"
+    },
+    "job": {
+      "title": "From fuse board to driveway",
+      "steps": [
+        [
+          "Tell Jack where you park",
+          "And where your fuse board is. That’s a good start."
+        ],
+        [
+          "Get a free quote",
+          "The detail’s written down, so you know what you’re paying for."
+        ],
+        [
+          "Fitted and tested",
+          "It’s all checked to the wiring rules before you plug in."
+        ]
+      ],
+      "price": [
+        [
+          "The distance",
+          "The further the car is from the fuse board, the more cable it takes."
+        ],
+        [
+          "The fuse board",
+          "An old one might need changing first."
+        ],
+        [
+          "The route",
+          "Digging across a garden takes longer than going along a wall."
+        ],
+        [
+          "The charger",
+          "Some do more than others, and cost more."
+        ]
+      ]
     }
   },
-  "built_at": "2026-12-23T04:08:40"
+  "built_at": "2026-12-23T17:57:44"
 }

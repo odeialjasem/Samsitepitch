@@ -194,7 +194,7 @@
       "source": "https://markrobbinsltd.co.uk/contact.html"
     }
   ],
-  "built_at": "2026-12-23T03:32:49",
+  "built_at": "2026-12-23T17:57:32",
   "summary": "Front doors, windows and conservatories, with a showroom on the High Street in Street, Somerset.",
   "scene": {
     "look": "dark",
@@ -296,6 +296,41 @@
       "ground": "#ECEBE4",
       "on": "#FBF6E6",
       "vars": "--ratio:1.4995;--hy:20.5%;--hs:10.6cqw;--mw:165vw;--mx:10%;--mhx:7.2%;--mhy:19%;--mhs:16vw;--wash:linear-gradient(rgb(28 36 35/.62),rgb(28 36 35/.5) 22%,transparent 40%);--fade:linear-gradient(transparent,color-mix(in srgb,#1F2625 90%,transparent) 17rem);--mpad:5.9rem;--mfade:6rem;--wall:#4a5351;--mwash:.85;--mw1:26%;--mw2:40%"
+    },
+    "job": {
+      "title": "From the showroom to your doorstep",
+      "steps": [
+        [
+          "Come and try some",
+          "Book a time first. Evenings and weekends are fine."
+        ],
+        [
+          "Mark measures up",
+          "Old walls are rarely straight, so he measures yours carefully."
+        ],
+        [
+          "In, and cleaned up",
+          "One customer’s house was left clean and tidy every day."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "An odd size costs more than a common one."
+        ],
+        [
+          "The glass",
+          "Plain, patterned, or a panel down the side."
+        ],
+        [
+          "The old frame",
+          "If it’s rotten, there’s more to put right."
+        ],
+        [
+          "How many",
+          "One door, or all the windows as well."
+        ]
+      ]
     }
   }
 }

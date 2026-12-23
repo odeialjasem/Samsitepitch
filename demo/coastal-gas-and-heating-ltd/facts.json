@@ -291,7 +291,42 @@
           "--x:46.6%;--y:60%;--dl:8rem;--ml:7rem;--mpx:46.6%;--mpy:58%"
         ]
       }
+    },
+    "job": {
+      "title": "From your first call to a warm house",
+      "steps": [
+        [
+          "Tell Dean what it runs on",
+          "Gas, oil, LPG or solid fuel. And which town you’re in."
+        ],
+        [
+          "Get a free quote",
+          "We’ll arrange a time to come and look."
+        ],
+        [
+          "Fitted, and explained",
+          "One customer said Dean explains everything clearly."
+        ]
+      ],
+      "price": [
+        [
+          "The fuel",
+          "An oil boiler usually costs more than a gas one."
+        ],
+        [
+          "Where it goes",
+          "It’s simpler if the new boiler goes where the old one was."
+        ],
+        [
+          "The chimney",
+          "A stove may need a liner before it’s lit."
+        ],
+        [
+          "The bathroom",
+          "Underfloor heating and more tiles both add to it."
+        ]
+      ]
     }
   },
-  "built_at": "2026-12-23T09:38:53"
+  "built_at": "2026-12-23T17:58:05"
 }

@@ -291,7 +291,42 @@
           "--x:74%;--y:28%;--dl:7rem;--ml:4rem;--mpx:66.5%;--mpy:35%"
         ]
       }
+    },
+    "job": {
+      "title": "From old bathroom to new one",
+      "steps": [
+        [
+          "Send Max a photo",
+          "Stand in the doorway, so he can see the whole room."
+        ],
+        [
+          "Agree the dates",
+          "One customer booked months ahead, and we did it on the days we said."
+        ],
+        [
+          "Fitted and cleaned up",
+          "Max tells you what’s going on, right up to the last day."
+        ]
+      ],
+      "price": [
+        [
+          "What’s moving",
+          "New pipes for a toilet cost more than swapping the toilet."
+        ],
+        [
+          "What you’ve bought",
+          "Got the suite already? Then we’ll quote for the fitting."
+        ],
+        [
+          "The tiles",
+          "Up to the ceiling, or only round the bath."
+        ],
+        [
+          "A wet room",
+          "The floor has to slope, and be sealed underneath."
+        ]
+      ]
     }
   },
-  "built_at": "2026-12-23T06:19:03"
+  "built_at": "2026-12-23T17:57:51"
 }

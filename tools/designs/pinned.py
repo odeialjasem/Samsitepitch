@@ -6,6 +6,7 @@ Facts are the same as `scene`, plus scene.open:
   deep, ground, on   words, background, and words over the photo, all from the photo
   front   "img/cut-out.webp", or [clip-path polygon, ...] cut from the main photo to pass in front of the words
   pins    {label: [class, css variables]}, or none
+  (scene.job, optional: {title, steps: [[bold, text]] x3, price: [[bold, text]] x4}, how it goes and what changes the price)
   vars    sizes and positions; number: true shows the phone number large
 """
 from html import escape as e
@@ -50,6 +51,14 @@ def stars(score):
     return f'<i class="st rv-all" aria-hidden="true"><span>{reviews.STAR * 5}</span><span class="rv-on" style="width:{float(score) * 20:.1f}%">{reviews.STAR * 5}</span></i>'
 
 
+def job(j):
+    if not j:
+        return ""
+    steps = "".join(f"<li><h3>{e(a)}</h3><p>{e(b)}</p></li>" for a, b in j["steps"])
+    price = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in j["price"])
+    return f'<section class="job in" id="how"><h2>{e(j["title"])}</h2><ol>{steps}</ol><div class="cost g"><h2>What changes the price</h2><dl>{price}</dl></div></section>'
+
+
 def render(f):
     s, o, k = f["scene"], f["scene"]["open"], f["scene"]["talk"]
     r = s.get("rating") or f["reviews"]
@@ -70,7 +79,7 @@ def render(f):
         elif r["short"] != own.get("short"):
             said = said.replace("</h2>", f'</h2><p class="also">{e(r["score"])} out of 5 from {r["count"]} customers on {e(r["short"])}, run with Trading Standards</p>', 1)
         return real(f, "pinned", FONTS, {**extra, "vars": f'--brand:{s["accent"]};--head:"Fraunces";--text:"Hanken Grotesk";--deep:{o["deep"]};--ground:{o["ground"]};--on:{o.get("on", "var(--deep)")};{o["vars"]}',
-                                         "kind": o["kind"], "glass": " g" if o.get("card") or not o.get("pins") else "", "rest": e(o["rest"]), "stage": stage(f, o, s["tool"]), "tool": tool(f, o, s["tool"]), "score": score, "reviews": said,
+                                         "kind": o["kind"], "glass": " g" if o.get("card") or not o.get("pins") else "", "rest": e(o["rest"]), "stage": stage(f, o, s["tool"]), "tool": tool(f, o, s["tool"]), "score": score, "reviews": said, "job": job(s.get("job")),
                                          "number": f'<a class="bignum" href="tel:{f["phone"]}">{e(f["phone_display"])}</a>' if o.get("number") else "",
                                          "snap": f'<br><a class="or" href="sms:{f["phone"]}">Text a photo</a>' if f.get("mobile") else "",
                                          "talk": f'<section class="talk in" id="ask">{photo(f, k["photo"])}<div><h2>Questions people ask</h2></div><div class="qa">{qa}</div></section>'})

@@ -131,13 +131,13 @@
     "short": "Google",
     "quotes": [
       [
-        "George, Conner and Arun came to reduce a large horse chestnut tree and remove a medium sized cherry tree. They were professional, polite and very hard working. Tidied up beautifully at the end of the day. Would highly recommend.",
-        "Susi R",
+        "George and his team did a great job clearing, tree trimming/pruning and stump grinding and left the site tidy. Third time we have used them and would definitely recommend",
+        "Liz I",
         5
       ],
       [
-        "George and his team did a great job clearing, tree trimming/pruning and stump grinding and left the site tidy. Third time we have used them and would definitely recommend",
-        "Liz I",
+        "George, Conner and Arun came to reduce a large horse chestnut tree and remove a medium sized cherry tree. They were professional, polite and very hard working. Tidied up beautifully at the end of the day. Would highly recommend.",
+        "Susi R",
         5
       ],
       [
@@ -276,7 +276,7 @@
       "lead": "Horsham tree surgeons, 5.0 on Google",
       "deep": "#22301D",
       "ground": "#EBEEE6",
-      "vars": "--iw:min(20vw,26rem);--ratio:1.4995;--hx:7vw;--hy:24.6%;--hs:10.6cqw;--mw:190vw;--mx:44%;--mhx:23.2%;--mhy:22%;--mhs:14.4vw;--mwash:0;--fade:linear-gradient(transparent,color-mix(in srgb,#22301D 90%,transparent) 21rem);--mpad:5.6rem;--mfade:4rem;--wall:#dcdfe2",
+      "vars": "--iw:min(20vw,26rem);--ratio:1.4995;--hx:7vw;--hy:22.2%;--hs:10.6cqw;--mw:190vw;--mx:44%;--mhx:23.2%;--mhy:20.4%;--mhs:14.4vw;--mwash:0;--fade:linear-gradient(transparent,color-mix(in srgb,#22301D 90%,transparent) 21rem);--mpad:5.6rem;--mfade:4rem;--wall:#dcdfe2",
       "front": [
         "polygon(23% 48%,25% 37%,28% 31%,32% 28%,34.5% 25%,38% 23.4%,42% 22.6%,46% 24%,49% 27.5%,51.5% 32%,54% 40%,54% 48%)"
       ],
@@ -298,7 +298,42 @@
           "--x:41%;--y:69.5%;--dl:8.4rem;--ml:6.8rem;--mpx:70.5%;--mpy:63%"
         ]
       }
+    },
+    "job": {
+      "title": "From your photo to a clear garden",
+      "steps": [
+        [
+          "Text George a photo",
+          "Get the house or the fence in it, so we can see the size."
+        ],
+        [
+          "Get a free quote",
+          "There’s no obligation. Ask if it could be made smaller instead."
+        ],
+        [
+          "Cut, then cleared",
+          "One customer said we tidied up beautifully at the end of the day."
+        ]
+      ],
+      "price": [
+        [
+          "The size of it",
+          "How tall it is, and how far it spreads."
+        ],
+        [
+          "What’s underneath",
+          "Over a greenhouse, it has to come down in pieces."
+        ],
+        [
+          "Getting to it",
+          "A narrow side gate makes for a longer day."
+        ],
+        [
+          "The stump",
+          "Leave it in, or have it ground out as well."
+        ]
+      ]
     }
   },
-  "built_at": "2026-12-23T05:06:20"
+  "built_at": "2026-12-23T17:57:40"
 }

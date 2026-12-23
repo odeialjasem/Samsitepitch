@@ -297,7 +297,42 @@
           "--x:62.6%;--y:15%;--dl:8.4rem;--ml:7rem;--mpx:33.4%;--mpy:26%"
         ]
       }
+    },
+    "job": {
+      "title": "From a rough sketch to the real thing",
+      "steps": [
+        [
+          "Send us a sketch",
+          "Rough sizes will do for now, and a photo of the old one."
+        ],
+        [
+          "Settle the details",
+          "The exact sizes, the wood and the price, before anything’s cut."
+        ],
+        [
+          "Made here, arrives ready",
+          "The glass, the paint and the locks go on in our workshop."
+        ]
+      ],
+      "price": [
+        [
+          "The wood",
+          "Oak costs more than softwood."
+        ],
+        [
+          "The shape",
+          "An arch takes longer to make than a straight top."
+        ],
+        [
+          "The glass",
+          "Slim for an old house, or triple for a cold one."
+        ],
+        [
+          "How many",
+          "One door, or every window in the house."
+        ]
+      ]
     }
   },
-  "built_at": "2026-12-23T05:23:45"
+  "built_at": "2026-12-23T17:57:58"
 }

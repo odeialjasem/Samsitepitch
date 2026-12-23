@@ -286,7 +286,42 @@
           "--x:59.6%;--y:29%;--dl:7rem;--ml:5rem;--mpx:59.6%;--mpy:47%"
         ]
       }
+    },
+    "job": {
+      "title": "A bathroom, in the right order",
+      "steps": [
+        [
+          "Say how much you want done",
+          "The whole room, or only the plumbing."
+        ],
+        [
+          "See it all in the quote",
+          "It’s detailed, with no hidden costs."
+        ],
+        [
+          "Board, seal, then tile",
+          "Kye keeps you updated, and cleans up as he goes."
+        ]
+      ],
+      "price": [
+        [
+          "What moves",
+          "It’s cheaper if the toilet stays where it is."
+        ],
+        [
+          "Behind the old tiles",
+          "Any damp or rot has to be put right first."
+        ],
+        [
+          "The tiles",
+          "Small ones and patterns take longer to lay."
+        ],
+        [
+          "Who does what",
+          "You can do some of it yourself, or none of it."
+        ]
+      ]
     }
   },
-  "built_at": "2026-12-23T05:23:34"
+  "built_at": "2026-12-23T17:57:47"
 }

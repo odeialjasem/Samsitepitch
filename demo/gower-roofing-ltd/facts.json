@@ -295,7 +295,42 @@
           "--x:30.6%;--y:55%;--dl:7rem;--ml:5rem;--mpx:30.6%;--mpy:56%"
         ]
       }
+    },
+    "job": {
+      "title": "From a damp patch to a dry roof",
+      "steps": [
+        [
+          "Tell us where it’s wet",
+          "And if it’s worse when the wind’s blowing."
+        ],
+        [
+          "Get a free estimate",
+          "We’ll come and look. There’s no obligation."
+        ],
+        [
+          "We put it right",
+          "One customer said we did everything we said we would."
+        ]
+      ],
+      "price": [
+        [
+          "Mend or replace",
+          "A few slates cost far less than a new roof."
+        ],
+        [
+          "Getting up there",
+          "A high or awkward roof may need scaffolding."
+        ],
+        [
+          "What’s underneath",
+          "Rotten timber has to be changed before the new roof goes on."
+        ],
+        [
+          "The size",
+          "A porch is quicker than a whole house."
+        ]
+      ]
     }
   },
-  "built_at": "2026-12-23T05:23:42"
+  "built_at": "2026-12-23T17:57:54"
 }

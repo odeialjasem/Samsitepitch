@@ -91,8 +91,8 @@
       "sizes": "100vw"
     },
     "moment": {
-      "file": "u-vtRMImxIZPI.jpg",
-      "alt": "Black and white cottages below a Welsh hillside",
+      "file": "u-xDL_zia0q8o.jpg",
+      "alt": "Sun coming through the glass roof of a conservatory with ferns",
       "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "talk": {
@@ -226,7 +226,7 @@
     },
     "moment": [
       "moment",
-      "Too hot, then too cold",
+      "Too cold, then too hot",
       "A glass roof lets the heat out in winter and too much sun in during summer. A solid one can help with both, though it lets in less light."
     ],
     "talk": {
@@ -280,7 +280,42 @@
       "deep": "#1E3A33",
       "ground": "#E6EBE8",
       "vars": "--ratio:1.7778;--hy:23%;--hs:10.4cqw;--mw:215vw;--mx:24%;--mhx:14.6%;--mhy:25%;--mhs:14.6vw;--wash:linear-gradient(rgb(236 241 239/.82),rgb(236 241 239/.66) 30%,transparent 52%);--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 88%,transparent) 18rem);--mpad:4rem;--mfade:5rem;--wall:#dde5e2;--mwash:.85"
+    },
+    "job": {
+      "title": "From a cold room to a warm one",
+      "steps": [
+        [
+          "Tell us which room",
+          "Which way it faces, and when it’s at its coldest."
+        ],
+        [
+          "We come and measure",
+          "A proper survey first, so what’s made fits the opening."
+        ],
+        [
+          "Fitted, and left tidy",
+          "One customer said our team left everywhere spotless."
+        ]
+      ],
+      "price": [
+        [
+          "The roof",
+          "A solid roof is a bigger job than new glass."
+        ],
+        [
+          "How many",
+          "One window, or the whole house."
+        ],
+        [
+          "The opening",
+          "Making a doorway wider is building work too."
+        ],
+        [
+          "Reaching it",
+          "Upstairs windows can need a tower or scaffolding."
+        ]
+      ]
     }
   },
-  "built_at": "2026-12-23T03:32:48"
+  "built_at": "2026-12-23T17:57:29"
 }

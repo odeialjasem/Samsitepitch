@@ -5,7 +5,7 @@
     [
       "Boiler repairs",
       "Breakdowns, leaks and thermostat faults.",
-      "valve",
+      "work1",
       []
     ],
     [
@@ -118,6 +118,11 @@
       "file": "u-l4MSGX319CE.jpg",
       "alt": "Tall cast-iron radiator against a dark wall",
       "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "work1": {
+      "file": "u-kB67fMuSiIs.jpg",
+      "alt": "Heating engineer in a hi-vis jacket working on pipes in a wall",
+      "sizes": "100vw"
     }
   },
   "reviews": {
@@ -292,6 +297,42 @@
           "--x:43%;--y:57%;--dl:8.6rem;--ml:7.4rem;--mpx:9%;--mpy:52%"
         ]
       }
+    },
+    "job": {
+      "title": "When the heating packs up",
+      "steps": [
+        [
+          "Read us the code",
+          "It’s on the boiler’s screen. The make and model help too."
+        ],
+        [
+          "We tell you what’s wrong",
+          "One customer said the engineer explained exactly what he was doing."
+        ],
+        [
+          "Mended there and then",
+          "Where we can. Our engineers carry a lot of parts."
+        ]
+      ],
+      "price": [
+        [
+          "The part",
+          "Some cost more than others, and old ones can be hard to find."
+        ],
+        [
+          "Mend it or change it",
+          "Ask us for both prices. Quotes are free."
+        ],
+        [
+          "Sludge in the pipes",
+          "They need cleaning before a new boiler goes in. Bad ones may need a powerflush."
+        ],
+        [
+          "A care plan",
+          "With one of these, parts and labour are covered for the year."
+        ]
+      ]
     }
-  }
+  },
+  "built_at": "2026-12-23T17:58:02"
 }
