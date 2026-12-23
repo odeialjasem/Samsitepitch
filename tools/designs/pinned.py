@@ -57,7 +57,7 @@ def render(f):
 
     def page(f, _, fonts, extra):
         said, own = extra["reviews"], f["reviews"]
-        said = said.replace("+ reviews", " reviews", 1)
+        said = said.replace("+</b> reviews", "</b> reviews", 1)
         if not own.get("quotes"):
             said = said.replace(f"See them on {e(own['short'])}", f"Read the comments on {e(own['short'])}", 1)
             said = said.replace(f"<b>{e(own['score'])}</b>", f"<b>{e(own['score'])} <span>out of 5</span></b>", 1).replace("out of 5, from", "from", 1)
