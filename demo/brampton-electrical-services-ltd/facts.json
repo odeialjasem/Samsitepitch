@@ -191,7 +191,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=Brampton%20Electrical%20Services%20Ltd&query_place_id=ChIJSzSzkCAPd0gRYzN-JWa3R6I"
     }
   ],
-  "built_at": "2026-12-22T21:29:01",
+  "built_at": "2026-12-23T03:24:09",
   "summary": "Fuse boards, faults, rewires, lights and sockets around Brixworth and Northampton.",
   "scene": {
     "look": "light",
@@ -209,7 +209,7 @@
           "Unplug everything, switch it back on, then plug things in one at a time. The one that trips it is the clue."
         ],
         [
-          "No sockets",
+          "Need a socket",
           "sockets",
           "No more extension leads",
           "Added or moved. Do it before you decorate if you can."

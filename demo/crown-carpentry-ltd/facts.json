@@ -129,7 +129,7 @@
   "about": {
     "title": "A carpenter in Waltham Chase",
     "text": [
-      "Crown Carpentry is based in Waltham Chase. In his Google comments, customers call him Chris.",
+      "Crown Carpentry is based in Waltham Chase.",
       "Trading Standards approves Crown through its Buy With Confidence scheme, where 24 reviews average 4.94 out of 5."
     ],
     "facts": [
@@ -261,5 +261,5 @@
       "vars": "--ratio:1.3333;--hy:21.5%;--hs:10.6cqw;--mw:165vw;--mx:50%;--mhx:22.4%;--mhy:23.5%;--mhs:12.6vw;--wash:linear-gradient(rgb(36 22 14/.66),rgb(36 22 14/.56) 24%,transparent 38%);--fade:linear-gradient(transparent,color-mix(in srgb,#33221A 93%,transparent) 21rem);--mpad:3.4rem;--mfade:4rem;--wall:#5b483b;--mwash:.85;--mw1:26%;--mw2:40%"
     }
   },
-  "built_at": "2026-12-22T21:29:31"
+  "built_at": "2026-12-23T03:24:09"
 }

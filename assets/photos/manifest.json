@@ -555,7 +555,6 @@
       "c-and-j-plumbing-and-heating-limited",
       "devine-plumbing-and-heating-services-ltd",
       "trust-boiler-care-limited",
-      "ripley-plumbing-and-heating-ltd",
       "grays-plumbing-services-limited"
     ]
   },
@@ -944,8 +943,7 @@
     "used_in": [
       "hartshill-pvcu-ltd",
       "errington-locksmiths-and-security-ltd",
-      "m-and-g-windows-ynys-mon-ltd",
-      "mark-robbins-improvements-ltd"
+      "m-and-g-windows-ynys-mon-ltd"
     ]
   },
   {
@@ -1145,8 +1143,7 @@
       "ashton-roofing-and-building-construction-ltd",
       "hartshill-pvcu-ltd",
       "neil-billington-upvc-ltd",
-      "l-goodes-roofing-ltd",
-      "andrew-park-and-sons-ltd"
+      "l-goodes-roofing-ltd"
     ]
   },
   {
@@ -2915,6 +2912,48 @@
     "credit": "Juli Kosolapova",
     "used_in": [
       "errington-locksmiths-and-security-ltd"
+    ]
+  },
+  {
+    "file": "u-uLFLi2fjhQk.jpg",
+    "alt": "White plastic soffit, gutter and downpipe",
+    "tags": [
+      "roof"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "uLFLi2fjhQk",
+    "credit": "Lubomirkin",
+    "used_in": [
+      "andrew-park-and-sons-ltd"
+    ]
+  },
+  {
+    "file": "u-7KV_RNLorTk.jpg",
+    "alt": "Black front door beside a white window on a brick house",
+    "tags": [
+      "door"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "7KV_RNLorTk",
+    "credit": "Dan Burton",
+    "used_in": [
+      "mark-robbins-improvements-ltd"
+    ]
+  },
+  {
+    "file": "u-iQprhuG2ALk.jpg",
+    "alt": "Pressure gauge and valves on heating pipework",
+    "tags": [
+      "heating"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "iQprhuG2ALk",
+    "credit": "Anton Savinov",
+    "used_in": [
+      "ripley-plumbing-and-heating-ltd"
     ]
   }
 ]
