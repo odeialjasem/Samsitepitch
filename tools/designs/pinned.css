@@ -151,3 +151,5 @@ footer{align-items:baseline}
 @media (min-width:60.01rem){.roof .tool.g{top:auto;bottom:calc(var(--dock) + 1.4rem);left:auto;width:25rem;padding:1.5rem 1.7rem 1.6rem}.roof .tool.g h2{font-size:1.9rem}.roof .first:has(.tool.g) .words .intro{max-width:var(--iw,min(24vw,26rem))}}
 @media (max-width:33.99rem){.roof:has(.tool.g) .stage{margin-bottom:min(0px,calc(max(100svh,37rem) - var(--dock) - 10.6rem - 3.5rem - (var(--mpad,0rem) - 4rem) - var(--mw)/var(--ratio)))}.roof .first:has(.tool.g){position:relative;background:var(--ground)}}
 @media (max-width:60rem){.roof .tool.g{order:-1;padding:1.4rem 1.3rem}.roof .tool.g h2{font-family:var(--head);font-weight:400;font-size:1.9rem;letter-spacing:-.015em}}
+/* Very large text: the menu, the line over the headline and the photo labels go by screen width, so no word is split or cut off */
+@media (max-width:17em){.tabs a{padding:0 2.4vw;font-size:4.1vw;min-height:11vw;white-space:nowrap}.stage h1 em{font-size:4.2vw}.pin{font-size:3.7vw}.pin.l,.pin.r{--l:calc(var(--ml)*.56)}}
