@@ -21,6 +21,6 @@ const io=new IntersectionObserver(es=>{es.forEach(x=>x.target.seen=x.isIntersect
 addEventListener('resize',()=>{for(const b of[N,chips]){const c=b&&b.querySelector('[aria-current],[aria-pressed=true]');if(c){b.querySelector('.glide').at=null;glide(b,c)}}});
 document.fonts.ready.then(()=>dispatchEvent(new Event('resize')));
 // The big number at the end takes over from the small one
-new IntersectionObserver(([x])=>$('.dock').classList.toggle('off',x.isIntersecting)).observe($('.end .no'));
+{const seen=new Set,o=new IntersectionObserver(es=>{es.forEach(x=>seen[x.isIntersecting?'add':'delete'](x.target));$('.dock').classList.toggle('off',seen.size>0)});document.querySelectorAll('.end .no,.end .quote').forEach(x=>o.observe(x))}  // never sit on top of the form
 new IntersectionObserver(([x])=>$('.dock').classList.toggle('under',x.isIntersecting),{rootMargin:'-85% 0px 0px'}).observe($('.end .no'))
 addEventListener('scroll',()=>document.documentElement.classList.toggle('scrolled',scrollY>8),{passive:true})}

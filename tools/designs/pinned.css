@@ -140,3 +140,7 @@ footer .small{max-width:none;padding-right:max(0px,100% - 66ch)}
 @media (max-width:800px){.work,.who,.talk{padding-block:4.5rem}}
 footer{align-items:baseline}
 @media (min-width:801px){.mos{grid-auto-flow:row dense}.wide figure:nth-child(3):not(.bare):nth-child(n){margin-top:0}.pair figure:nth-child(1) figcaption{padding-right:5rem}}
+.score .st{width:max-content}.score .st span{gap:1px}.score .st>span:first-child svg{fill:color-mix(in srgb,currentColor 32%,transparent)}
+.dock::before{content:none}.dock .badge,.dock .no{background:rgb(255 255 255/.88);box-shadow:0 1px 10px rgb(0 0 0/.16)}.dock.off :is(.badge,.callbar){opacity:0;visibility:hidden;pointer-events:none}
+@media (max-width:60rem){.dock{background:linear-gradient(172deg,color-mix(in srgb,var(--deep) 90%,#fff),var(--deep) 60%);box-shadow:inset 0 1px rgb(255 255 255/.22)}.dock .badge,.dock .no{background:none;box-shadow:none;color:#fff}.dock .no{padding:0}.dock .badge{padding:.3rem 0}.dock.off{background:none;box-shadow:none}}
+@media (min-width:60.01rem) and (max-height:50rem){html:not(.scrolled) .page:has(.roof) .dock{justify-content:flex-end}}

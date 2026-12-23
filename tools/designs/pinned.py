@@ -45,14 +45,19 @@ def tool(f, o, t):
     return f'{head}<div class="ans" aria-live="polite"><h3>{e(first[2])}</h3><p>{e(first[3])}</p></div><p class="go">{call}{text}</p>'
 
 
+def stars(score):
+    """Filled to the real score, so 4.66 never looks like five out of five."""
+    return f'<i class="st rv-all" aria-hidden="true"><span>{reviews.STAR * 5}</span><span class="rv-on" style="width:{float(score) * 20:.1f}%">{reviews.STAR * 5}</span></i>'
+
+
 def render(f):
     s, o, k = f["scene"], f["scene"]["open"], f["scene"]["talk"]
     r = s.get("rating") or f["reviews"]
     qa = "".join(f'<details{" open" if i == 0 else ""}><summary>{e(q)}</summary><p>{e(a)}</p></details>' for i, (q, a) in enumerate(k["more"]))
     link = "Read the comments" if f["reviews"].get("quotes") else "See the reviews"
-    score = (f'<a class="score" href="#reviews"><b>{e(r["score"])}</b><span><i class="st" aria-hidden="true">{reviews.STAR * 5}</i>out of 5, from {r["count"]} customers<br>on {e(r["short"])} (Trading Standards)<br><u>{link}</u></span></a>')
+    score = (f'<a class="score" href="#reviews"><b>{e(r["score"])}</b><span>{stars(r["score"])}out of 5, from {r["count"]} customers<br>on {e(r["short"])} (Trading Standards)<br><u>{link}</u></span></a>')
     if o["kind"] == "rail":
-        score = f'<a class="score" href="#reviews"><span><i class="st" aria-hidden="true">{reviews.STAR * 5}</i>on {e(r["short"])}, run with Trading Standards<br><u>{link}</u></span></a>'
+        score = f'<a class="score" href="#reviews"><span>{stars(r["score"])}on {e(r["short"])}, run with Trading Standards<br><u>{link}</u></span></a>'
     real = pages.page
 
     def page(f, _, fonts, extra):
