@@ -1,0 +1,284 @@
+{
+  "slug": "rudd-electrical-services-ltd",
+  "trade": "Electricians",
+  "services": [
+    [
+      "Car chargers",
+      "Fitted at home, so you can plug in on your own drive.",
+      "car",
+      []
+    ],
+    [
+      "Fuse boards",
+      "An old board swapped for a new one.",
+      "board",
+      []
+    ],
+    [
+      "Garden power",
+      "Lights outside, sockets, and power to a shed or outbuilding.",
+      "garden",
+      []
+    ],
+    [
+      "Rewires",
+      "Part of the house or all of it.",
+      "cable",
+      []
+    ],
+    [
+      "Landlord checks",
+      "The electrical safety report you need for a rental.",
+      "testing",
+      [
+        "Also called an EICR"
+      ]
+    ],
+    [
+      "Cameras and alarms",
+      "CCTV, smoke detectors and security systems.",
+      "camera",
+      []
+    ]
+  ],
+  "topics": [
+    "Car charger",
+    "Fuse board",
+    "Garden lights or power",
+    "A rewire",
+    "A landlord report",
+    "Something’s stopped working",
+    "Something else"
+  ],
+  "form_hint": "Where in the house, and anything else we should know?",
+  "ask_title": "Tell Jack about the job",
+  "ask_text": "What you need, and where the fuse board is.",
+  "design": "pinned",
+  "name": "Rudd Electrical Services",
+  "legal_name": "Rudd Electrical Services Ltd",
+  "first_name": "Jack",
+  "phone": "01553920718",
+  "phone_display": "01553 920718",
+  "mobile": false,
+  "email": "info@reskl.co.uk",
+  "base": "King’s Lynn, Norfolk",
+  "headline": "Plug in at home. Electrician in King’s Lynn.",
+  "intro": "Electricians in King’s Lynn. Tap what you’re after and see what to have ready.",
+  "areas": [
+    "King’s Lynn",
+    "Downham Market",
+    "Swaffham",
+    "Wisbech",
+    "Fakenham"
+  ],
+  "area_note": "We cover the rest of Norfolk too. Ring if you're not sure.",
+  "company_number": "16617487",
+  "photos": {
+    "hero": {
+      "file": "u-yQvRPljh1nQ.jpg",
+      "alt": "A car charger on a dark wooden wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "car": {
+      "file": "u-DqkqZkS3wdc.jpg",
+      "alt": "A car plugged in on a drive",
+      "sizes": "100vw"
+    },
+    "board": {
+      "file": "u-oj1zW_PNI4k.jpg",
+      "alt": "Breakers and wiring inside an open fuse board",
+      "sizes": "100vw"
+    },
+    "garden": {
+      "file": "u-I2EpGVnGzlU.jpg",
+      "alt": "A black lamp on a brick wall",
+      "sizes": "100vw"
+    },
+    "cable": {
+      "file": "u-zmZR_8trbE0.jpg",
+      "alt": "Cables coming out of a plaster wall, ready to connect",
+      "sizes": "100vw"
+    },
+    "testing": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a fuse board",
+      "sizes": "100vw"
+    },
+    "camera": {
+      "file": "u-1LWUKBjcRKI.jpg",
+      "alt": "A small security camera on a white wall",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-rgm9hT413S8.jpg",
+      "alt": "A small garden building with a light by the door",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a fuse board",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-DqkqZkS3wdc.jpg",
+      "alt": "A car plugged in on a drive",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 38,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Rudd%20Electrical%20Services%20Ltd&query_place_id=ChIJE7ltCBKL10cRCXf8zVTslDI",
+    "short": "Google",
+    "quotes": [
+      [
+        "Jack fitted an EV charger for me via a national provider. I then asked him for a quote to update our consumer unit which I was happy with. He then did the work in about half a day. Overall, a fair price, no fuss, friendly, and delivered what was promised. I couldn't ask for more.",
+        "Sunil G",
+        5
+      ],
+      [
+        "Jack installed an EV charger for me at my property. He was quick to get round to look at the job and quote. Brilliant communication and overall very professional and friendly. Thanks!",
+        "Luke N",
+        5
+      ],
+      [
+        "Jack was very helpful and efficient and came very promptly when we booked him. He carried out a full electrical test on the bungalow and issued an EIRC report. He also fixed a faulty switch. His work was of an excellent standard and was competitively priced. We would recommend him.",
+        "Paul R",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "More than 16 years in the trade",
+    "text": [
+      "We’re registered with NAPIT and fully insured, and we work to BS 7671, the wiring rules.",
+      "Quotes are free, and they’re detailed, so you know what you’re paying for."
+    ],
+    "facts": [
+      [
+        "7am to 10pm",
+        "Every day of the week"
+      ],
+      [
+        "NAPIT registered",
+        "Full scope"
+      ],
+      [
+        "Free quotes",
+        "With the detail written down"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Services: rewires, EV charger installation, fuse board upgrade, garden power and lighting, EICR landlord certification, CCTV, smoke detectors, security systems; full scope NAPIT registered; fully insured; free detailed quotes; BS7671; open Mon to Sun 7am to 10pm; covers King's Lynn, Downham Market, Swaffham, Wisbech, Fakenham and Norfolk (seen 23 Dec 2026)",
+      "source": "https://www.reskl.co.uk/"
+    },
+    {
+      "text": "More than 16 years of experience (seen 23 Dec 2026)",
+      "source": "https://www.reskl.co.uk/about-us/"
+    },
+    {
+      "text": "Google: 5 from 38 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Rudd%20Electrical%20Services%20Ltd&query_place_id=ChIJE7ltCBKL10cRCXf8zVTslDI"
+    },
+    {
+      "text": "Active company 16617487",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16617487"
+    }
+  ],
+  "summary": "Car chargers, fuse boards, rewires, garden power and landlord checks around King’s Lynn.",
+  "scene": {
+    "look": "dark",
+    "accent": "#4FA3D1",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What are you after?",
+      "kind": "pick",
+      "options": [
+        [
+          "Car charger",
+          "car",
+          "Where will the car sit?",
+          "Before you ring, pace out how far it is from your fuse board to where you park."
+        ],
+        [
+          "Fuse board",
+          "board",
+          "Is it an old one?",
+          "Fuses with wire in them mean it’s an old one. Tell us what you can see."
+        ],
+        [
+          "Garden power",
+          "garden",
+          "Lights, or a socket?",
+          "Think about where you’d want the switch. It’s easier to plan now."
+        ],
+        [
+          "Landlord check",
+          "testing",
+          "You’ll get a report",
+          "Tell us how many bedrooms it has, and when someone can let us in."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one socket to a full rewire",
+      "lead": "At home, or for a business."
+    },
+    "moment": [
+      "moment",
+      "Power at the end of the garden",
+      "Lights, outdoor sockets, or a supply to the shed."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "I’m getting an electric car.",
+          "Where do you park, and where’s the fuse board?"
+        ],
+        [
+          "Drive’s at the front. Board’s in the hall.",
+          "Good, that helps with the quote."
+        ]
+      ],
+      "more": [
+        [
+          "Is a quote free?",
+          "Yes. It’s detailed too, so you know what to expect."
+        ],
+        [
+          "Will I need a new fuse board for a charger?",
+          "Sometimes. It depends on the one you’ve got, so tell us what yours looks like."
+        ],
+        [
+          "What’s an EICR?",
+          "A report on how safe the wiring is. Landlords in England need one at least every five years."
+        ],
+        [
+          "Are you registered?",
+          "Yes, with NAPIT, full scope. We’re fully insured too."
+        ],
+        [
+          "When can I ring?",
+          "Any day of the week, 7am to 10pm."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Plug in\nat home.",
+      "rest": "Jack fits the charger.",
+      "kind": "side",
+      "deep": "#1D2830",
+      "ground": "#E7ECEF",
+      "on": "#F1F5F7",
+      "vars": "--ratio:2.14;--hy:24%;--hs:6.9cqw;--mw:230vw;--mx:47%;--mhx:29.2%;--mhy:13%;--mhs:13.6vw;--wash:linear-gradient(rgb(20 24 28/.35),rgb(20 24 28/.1) 40%);--fade:linear-gradient(transparent,color-mix(in srgb,#1D2830 93%,transparent) 21rem);--mpad:6.8rem;--mfade:5rem;--wall:#38322f;--mwash:.35"
+    }
+  },
+  "built_at": "2026-12-23T04:08:40"
+}

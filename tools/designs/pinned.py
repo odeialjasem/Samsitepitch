@@ -55,7 +55,8 @@ def render(f):
     r = s.get("rating") or f["reviews"]
     qa = "".join(f'<details{" open" if i == 0 else ""}><summary>{e(q)}</summary><p>{e(a)}</p></details>' for i, (q, a) in enumerate(k["more"]))
     link = "Read the comments" if f["reviews"].get("quotes") else "See the reviews"
-    score = (f'<a class="score" href="#reviews"><b>{e(r["score"])}</b><span>{stars(r["score"])}out of 5, from {r["count"]} customers<br>on {e(r["short"])} <span class="nw">(Trading Standards)</span><br><u>{link}</u></span></a>')
+    by = ' <span class="nw">(Trading Standards)</span>' if r["short"] == "Buy With Confidence" else ""
+    score = (f'<a class="score" href="#reviews"><b>{e(r["score"])}</b><span>{stars(r["score"])}out of 5, from {r["count"]} customers<br>on {e(r["short"])}{by}<br><u>{link}</u></span></a>')
     if o["kind"] == "rail":
         score = f'<a class="score" href="#reviews"><span>{stars(r["score"])}on {e(r["short"])}, run with Trading Standards<br><u>{link}</u></span></a>'
     real = pages.page
@@ -69,7 +70,7 @@ def render(f):
         elif r["short"] != own.get("short"):
             said = said.replace("</h2>", f'</h2><p class="also">{e(r["score"])} out of 5 from {r["count"]} customers on {e(r["short"])}, run with Trading Standards</p>', 1)
         return real(f, "pinned", FONTS, {**extra, "vars": f'--brand:{s["accent"]};--head:"Fraunces";--text:"Hanken Grotesk";--deep:{o["deep"]};--ground:{o["ground"]};--on:{o.get("on", "var(--deep)")};{o["vars"]}',
-                                         "kind": o["kind"], "glass": "" if o.get("pins") else " g", "rest": e(o["rest"]), "stage": stage(f, o, s["tool"]), "tool": tool(f, o, s["tool"]), "score": score, "reviews": said,
+                                         "kind": o["kind"], "glass": " g" if o.get("card") or not o.get("pins") else "", "rest": e(o["rest"]), "stage": stage(f, o, s["tool"]), "tool": tool(f, o, s["tool"]), "score": score, "reviews": said,
                                          "number": f'<a class="bignum" href="tel:{f["phone"]}">{e(f["phone_display"])}</a>' if o.get("number") else "",
                                          "talk": f'<section class="talk in" id="ask">{photo(f, k["photo"])}<div><h2>Questions people ask</h2></div><div class="qa">{qa}</div></section>'})
     scene.pages = type("P", (), {"page": staticmethod(page)})

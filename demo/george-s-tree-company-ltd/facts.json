@@ -1,0 +1,304 @@
+{
+  "slug": "george-s-tree-company-ltd",
+  "trade": "Tree surgeons",
+  "services": [
+    [
+      "Tree removal",
+      "Taken down in one go, or piece by piece where there isn’t the room.",
+      "climb",
+      [
+        "Insured for it"
+      ]
+    ],
+    [
+      "Pruning and reducing",
+      "Smaller and lighter, and still a good-looking tree.",
+      "branches",
+      []
+    ],
+    [
+      "Stumps",
+      "Ground out, so you get the space back.",
+      "stump",
+      []
+    ],
+    [
+      "Hedges",
+      "Cut back, then kept that way through the year.",
+      "hedge",
+      []
+    ],
+    [
+      "Overgrown gardens",
+      "Cleared, with the site left tidy.",
+      "roof",
+      [
+        "Fencing too"
+      ]
+    ],
+    [
+      "Planting",
+      "New trees, and looking after woodland.",
+      "garden",
+      []
+    ]
+  ],
+  "topics": [
+    "A tree to come down",
+    "A tree to trim",
+    "A stump",
+    "Hedges",
+    "An overgrown garden",
+    "Something else"
+  ],
+  "form_hint": "How tall is it, and what’s it near?",
+  "ask_title": "Tell George about the tree",
+  "ask_text": "How big it is, and what’s underneath.",
+  "design": "pinned",
+  "name": "George’s Tree Company",
+  "legal_name": "George's Tree Company Ltd",
+  "first_name": "George",
+  "phone": "07730461109",
+  "phone_display": "07730 461109",
+  "mobile": true,
+  "email": "georgestreecompany@gmail.com",
+  "base": "Horsham, West Sussex",
+  "headline": "Too big now? Tree surgeons in Horsham.",
+  "intro": "Tree surgeons in Horsham. Text a photo and George can tell you what’s next.",
+  "areas": [
+    "Horsham",
+    "West Sussex"
+  ],
+  "area_note": "Based in Horsham. Ring if you're not sure we reach you.",
+  "company_number": "15075888",
+  "photos": {
+    "hero": {
+      "file": "u-1uhpg8wq-po.jpg",
+      "alt": "A brick cottage beside a lawn and tall trees",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "climb": {
+      "file": "u-ChgvIm7GtzU.jpg",
+      "alt": "A tree surgeon on ropes beside a brick house",
+      "sizes": "100vw"
+    },
+    "branches": {
+      "file": "u-IT5LnGO4PCU.jpg",
+      "alt": "Bare branches above a thick hedge",
+      "sizes": "100vw"
+    },
+    "stump": {
+      "file": "u-w54MZIcFb5o.jpg",
+      "alt": "The cut face of a tree stump among ivy",
+      "sizes": "100vw"
+    },
+    "hedge": {
+      "file": "u-rBY5Ek86oOI.jpg",
+      "alt": "A hedge trimmer cutting the side of a hedge",
+      "sizes": "100vw"
+    },
+    "roof": {
+      "file": "u-sNt9xYxAd5o.jpg",
+      "alt": "Tall trees over the roof of a house",
+      "sizes": "100vw"
+    },
+    "garden": {
+      "file": "u-dvjWB4uN25c.jpg",
+      "alt": "A cottage garden with trees and a hedge",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-LHT0kvj188w.jpg",
+      "alt": "A tall stump at the edge of a lawn",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-sNt9xYxAd5o.jpg",
+      "alt": "Tall trees over the roof of a house",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-dvjWB4uN25c.jpg",
+      "alt": "A cottage garden with trees and a hedge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 62,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Georges%20Tree%20Company%20LTD&query_place_id=ChIJN2YrObhdQq0RmxZKDy6L-Os",
+    "short": "Google",
+    "quotes": [
+      [
+        "George, Conner and Arun came to reduce a large horse chestnut tree and remove a medium sized cherry tree. They were professional, polite and very hard working. Tidied up beautifully at the end of the day. Would highly recommend.",
+        "Susi R",
+        5
+      ],
+      [
+        "George and his team did a great job clearing, tree trimming/pruning and stump grinding and left the site tidy. Third time we have used them and would definitely recommend",
+        "Liz I",
+        5
+      ],
+      [
+        "The company replied quickly to my messages, even over the weekend, which was impressive. They arrived on time, completed the work efficiently, and left everything clean and tidy. The service was reasonably priced, and I am very happy with the result. I would not hesitate to recommend them.",
+        "Mark O",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "Local tree surgeons, qualified and insured",
+    "text": [
+      "We’ve worked with trees for more than eight years. We hold NPTC certificates, and we prune to the British standard for tree work, BS 3998.",
+      "We’re covered by public and employers’ liability insurance. Quotes are free, and there’s no obligation."
+    ],
+    "facts": [
+      [
+        "Over 8 years",
+        "Working with trees"
+      ],
+      [
+        "Free quotes",
+        "And no obligation"
+      ],
+      [
+        "Ring or text",
+        "The same number does both"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Services: tree removal and sectional dismantling, pruning and crown reduction, stump grinding, hedge cutting, garden and site clearance, planting and woodland management, fencing; free no-obligation quotes; sites left clean and tidy; fully insured (seen 23 Dec 2026)",
+      "source": "https://georgestreecompany.com/"
+    },
+    {
+      "text": "Over 8 years of experience; NPTC certificates; public liability and employers liability insurance; follow BS3998 pruning standards (seen 23 Dec 2026)",
+      "source": "https://georgestreecompany.com/about-us"
+    },
+    {
+      "text": "Google: 5 from 62 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Georges%20Tree%20Company%20LTD&query_place_id=ChIJN2YrObhdQq0RmxZKDy6L-Os"
+    },
+    {
+      "text": "Active company 15075888",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/15075888"
+    }
+  ],
+  "summary": "Tree removal, pruning, stump grinding and hedges in Horsham and across West Sussex.",
+  "scene": {
+    "look": "dark",
+    "accent": "#D9652B",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Tap the problem.",
+      "kind": "pick",
+      "options": [
+        [
+          "It’s too big",
+          "hero",
+          "It might not have to go",
+          "A tree can often be made smaller instead. Text a photo with the whole of it in."
+        ],
+        [
+          "Close to the house",
+          "roof",
+          "Taken down in pieces",
+          "Where there’s no room to fell it, we lower it bit by bit."
+        ],
+        [
+          "A tall hedge",
+          "hedge",
+          "Cut back, and kept back",
+          "Tell us how long it is, and whether we can get to both sides."
+        ],
+        [
+          "Overgrown",
+          "garden",
+          "Cleared, and left tidy",
+          "Brambles, old shrubs, the odd small tree. We clear up after ourselves."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one branch to the whole tree",
+      "lead": "Trees, stumps and hedges, for homes and businesses."
+    },
+    "moment": [
+      "moment",
+      "Check before you cut",
+      "Some trees are protected. Your council can tell you if yours is one of them."
+    ],
+    "talk": {
+      "title": "How a text might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "The oak’s nearly touching the roof.",
+          "Can you send a photo with the house in it?"
+        ],
+        [
+          "Just sent it.",
+          "Thanks. That shows me how close it is."
+        ]
+      ],
+      "more": [
+        [
+          "Do I need permission to cut a tree?",
+          "You might. Ask the council if it has a preservation order on it, or if you live in a conservation area."
+        ],
+        [
+          "Is a quote free?",
+          "Yes, and there’s no obligation."
+        ],
+        [
+          "Does the whole tree have to come down?",
+          "Not always. Taking some of the height and width off is sometimes enough."
+        ],
+        [
+          "Are you insured?",
+          "Yes, for public and employers’ liability. We hold NPTC certificates too."
+        ],
+        [
+          "Can you take the stump out as well?",
+          "Yes. We grind it down, so you can use the space again."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Too big now?",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Horsham tree surgeons, 5.0 on Google",
+      "deep": "#22301D",
+      "ground": "#EBEEE6",
+      "vars": "--ratio:1.4995;--hx:7vw;--hy:24.6%;--hs:10.6cqw;--mw:190vw;--mx:44%;--mhx:23.2%;--mhy:22%;--mhs:14.4vw;--mwash:0;--fade:linear-gradient(transparent,color-mix(in srgb,#22301D 90%,transparent) 21rem);--mpad:5.6rem;--mfade:4rem;--wall:#dcdfe2",
+      "front": [
+        "polygon(23% 48%,25% 37%,28% 31%,32% 28%,34.5% 25%,38% 23.4%,42% 22.6%,46% 24%,49% 27.5%,51.5% 32%,54% 40%,54% 48%)"
+      ],
+      "pins": {
+        "It’s too big": [
+          "l",
+          "--x:36%;--y:42%;--dl:9rem;--ml:6.4rem;--mpx:39%;--mpy:39%"
+        ],
+        "Close to the house": [
+          "l",
+          "--x:57%;--y:45.6%;--dl:11.6rem;--ml:9.6rem;--mpx:58%;--mpy:47.5%"
+        ],
+        "A tall hedge": [
+          "r",
+          "--x:5%;--y:41%;--dl:8rem;--ml:7rem;--mpx:25%;--mpy:56%"
+        ],
+        "Overgrown": [
+          "l",
+          "--x:41%;--y:69.5%;--dl:8.4rem;--ml:6.8rem;--mpx:70.5%;--mpy:63%"
+        ]
+      }
+    }
+  },
+  "built_at": "2026-12-23T04:08:36"
+}

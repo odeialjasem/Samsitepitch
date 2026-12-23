@@ -19,7 +19,7 @@ RISKY = re.compile(r"gas safe|24[- ]?(?:hour|hr|/7)|\d+(?:\.\d)? from \d+|(?:\d+
 
 OPT_OUT = re.compile(r"leave you be|won't bother you|left you alone")  # n8n's Lint Gate uses the same list
 ROBOTIC = re.compile(r"(?:reply|text)(?: with)? \W?(?:stop|no thanks)|unsubscribe")
-FOUND = {"which? trusted traders": "which.co.uk", "buy with confidence": "buywithconfidence"}  # what we say -> what a source URL must contain
+FOUND = {"google": "google.com/maps", "which? trusted traders": "which.co.uk", "buy with confidence": "buywithconfidence"}  # what we say -> what a source URL must contain
 PRIVACY = "samsitepitch.co.uk/#privacy"  # UK GDPR: tell people how their details are used
 MAX_GRADE = 5  # Flesch-Kincaid grade; reading age is about grade + 5, so 5 is roughly age 10
 
