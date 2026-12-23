@@ -60,11 +60,13 @@ header a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
 section{padding:clamp(4rem,8vw,7rem) 0}
 .whole{background:var(--mist)}
 .whole p{margin-top:1rem;font-size:1.2rem;color:var(--stone)}
-.whole ul{display:grid;gap:2.5rem;margin-top:2.5rem;padding:0;list-style:none}
+.whole ul{display:grid;grid-template-columns:1fr 1fr;gap:2rem 1rem;margin-top:1.75rem;padding:0;list-style:none}
+.whole h3{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.02em;margin-top:clamp(3rem,6vw,5rem)}.whole h3+p{margin-top:.4rem}
 .whole a{display:block;text-decoration:none}
-.whole img{border:3px solid var(--ink);border-radius:.7rem}
-.whole b{display:block;margin-top:1rem;font-weight:800;font-size:1.5rem;line-height:1.2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.whole span{color:var(--stone)}
+.whole img{border-radius:1.1rem;box-shadow:0 1px 2px #16181d1f,0 14px 34px -14px #16181d59;transition:transform .35s cubic-bezier(.22,1,.36,1)}.whole a:active img{transform:scale(.985)}
+.whole b{display:block;margin-top:1rem;font-weight:600;font-size:1.25rem;line-height:1.25;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.whole span{display:block;color:var(--stone);font-size:1.05rem;line-height:1.45;margin-top:.2rem}
+.shop{margin-top:clamp(3rem,6vw,5rem)}.shop b{margin:0 0 .3rem;color:var(--ink);font-size:1.6rem}.shop span{margin-top:1.2rem;font-size:1.15rem}
 .steps{display:grid;gap:2.5rem;margin-top:2.5rem;padding:0;list-style:none;counter-reset:s}
 .steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:1.25rem}
 .steps li::before{content:counter(s);display:block;font-weight:800;font-size:3.5rem;line-height:1;color:#c8401b;margin-bottom:.75rem}
@@ -93,18 +95,18 @@ details p{padding:0 0 1.5rem;max-width:42rem}
 .privacy dt{font-size:1.125rem}
 .remove{margin-top:2.5rem;padding:1.5rem;background:var(--mist);max-width:46rem}
 footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
-@media (hover:hover){.btn:hover{background:#fff;color:var(--ink)}.close .btn:hover{background:var(--tomato);border-color:var(--tomato);color:var(--ink)}}
+@media (hover:hover){.whole a:hover img{transform:translateY(-4px)}.btn:hover{background:#fff;color:var(--ink)}.close .btn:hover{background:var(--tomato);border-color:var(--tomato);color:var(--ink)}}
 @media (min-width:900px){
 .hero{grid-template-columns:5fr 6fr;gap:4rem;align-items:center;padding-block:3.5rem 6rem}
-.whole ul{grid-template-columns:1fr 1fr;gap:3.5rem 2.5rem}
+.whole ul{gap:3rem 2.5rem}.whole .trades{grid-template-columns:repeat(6,1fr);gap:3rem 1.5rem}.shop{display:grid!important;grid-template-columns:2fr 1fr;gap:3rem;align-items:center}
 .steps{grid-template-columns:repeat(3,1fr);gap:3rem}
 .gets .wrap{grid-template-columns:1fr 1fr;gap:5rem}
 .ask .wrap{grid-template-columns:1fr 2fr;gap:5rem}
 .privacy dl{grid-template-columns:1fr 1fr}
 }
-@media (max-width:480px){header .mail{display:none}}
+@media (max-width:480px){header .mail,header .blog{display:none}}
 @media (min-width:481px){header .tel{display:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.whole img{transition:none}}
 </style>
 </head>
 <body>
@@ -112,7 +114,7 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
 <div class="top">
 <header><div class="wrap">
   <a class="logo" href="/">Sam Site Pitch</a>
-  <nav aria-label="Main"><a href="/blog/">Blog</a> <a class="mail" href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a> <a class="tel" href="tel:+447539399418">Ring Sam</a></nav>
+  <nav aria-label="Main"><a href="#whole">Examples</a> <a class="blog" href="/blog/">Blog</a> <a class="mail" href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a> <a class="tel" href="tel:+447539399418">Ring Sam</a></nav>
 </div></header>
 <section class="hero wrap" aria-label="Introduction">
   <div>
@@ -125,16 +127,21 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
     <div class="shot paint"><img class="wide" src="/assets/examples/paint.webp" width="1600" height="1000" loading="lazy" alt="A website for a made-up decorator. A living room wall is painted sage green, with a row of colours to try."><img class="phone" src="/assets/examples/paint-phone.webp" width="624" height="1248" loading="lazy" alt="The same decorating site on a phone"></div>
     <div class="shot roof"><img class="wide" src="/assets/examples/roof.webp" width="1600" height="1000" alt="A website for a made-up roofline firm. The headline says Which bit is leaking? Tap it, beside a photo of a house with buttons on the gutter, window and door."><img class="phone" src="/assets/examples/roof-phone.webp" width="624" height="1248" alt="The same roofline site on a phone"></div>
     <div class="shot door"><img class="wide" src="/assets/examples/door.webp" width="1600" height="1000" loading="lazy" alt="A website for a made-up door firm. A blue front door, with five colours to try."><img class="phone" src="/assets/examples/door-phone.webp" width="624" height="1248" loading="lazy" alt="The same door site on a phone"></div>
-    <small>These three firms are made up. Real previews only go to the firm they're for. <a href="#whole">See four whole sites you can click round</a>.</small>
+    <small>These three firms are made up. Real previews only go to the firm they're for. <a href="#whole">See eleven whole sites you can click round</a>.</small>
   </fieldset>
 </section>
 </div>
 
 <main id="main">
 <section class="whole" id="whole"><div class="wrap">
-  <h2>Four whole sites to click round</h2>
-  <p>The firms are made up. The sites are real, so tap one and have a go.</p>
-  <ul><li><a href="/demo/example-extension/"><img src="/assets/examples/whole-extension.webp" width="1000" height="625" loading="lazy" alt="A builder&#39;s site. The headline says From bare blocks to Sunday lunch, beside a red-brick house."><b>Builder</b><span>One extension, from bare blocks to Sunday lunch.</span></a></li><li><a href="/demo/example-stoves/"><img src="/assets/examples/whole-stoves.webp" width="1000" height="625" loading="lazy" alt="A stove fitter&#39;s site. The headline sits in a blue sky beside smoke from a snowy chimney."><b>Stove fitter</b><span>A winter evening, told by the clock.</span></a></li><li><a href="/demo/example-bathroom/"><img src="/assets/examples/whole-bathroom.webp" width="1000" height="625" loading="lazy" alt="A bathroom fitter&#39;s site. The headline says Ten days, then a bath, above a ten-day calendar."><b>Bathroom fitter</b><span>Ten working days on a calendar.</span></a></li><li><a href="/demo/example-garden/"><img src="/assets/examples/whole-garden.webp" width="1000" height="625" loading="lazy" alt="A landscaper&#39;s site. The headline says Worth looking at in January, over a frosty garden path."><b>Landscaper</b><span>A garden worth looking at in the frost.</span></a></li></ul>
+  <h2>Have a look round</h2>
+  <p>Eleven example sites I’ve made. The firms are made up. The sites work, so tap one and have a go.</p>
+  <h3>One plumber, four ways</h3>
+  <p>Same firm, same prices. Which one would you ring?</p>
+  <ul class="four"><li><a href="/work/plumber-warm/"><picture><source media="(max-width:700px)" srcset="/assets/examples/work/plumber-warm-phone.webp" width="468" height="797"><img src="/assets/examples/work/plumber-warm.webp" width="1100" height="688" loading="lazy" alt="A plumber&#39;s site with a photo of a plumber at work. The headline says Ring about a leak before 2pm and we&#39;ll be at your door today."></picture><b>Friendly</b><span>Who’s coming, and the bill as it adds up.</span></a></li><li><a href="/work/plumber-pipe/"><picture><source media="(max-width:700px)" srcset="/assets/examples/work/plumber-pipe-phone.webp" width="468" height="797"><img src="/assets/examples/work/plumber-pipe.webp" width="1100" height="688" loading="lazy" alt="A plumber&#39;s site with a copper pipe and a brass stopcock. The headline says Turn this first. Then ring us."></picture><b>Hands-on</b><span>A copper pipe runs down the page. Turn this first, then ring.</span></a></li><li><a href="/work/plumber-dark/"><picture><source media="(max-width:700px)" srcset="/assets/examples/work/plumber-dark-phone.webp" width="468" height="797"><img src="/assets/examples/work/plumber-dark.webp" width="1100" height="688" loading="lazy" alt="A dark plumber&#39;s site with one lit valve. The headline says What&#39;s gone wrong?"></picture><b>Dramatic</b><span>Pick what’s gone wrong and the light finds it.</span></a></li><li><a href="/work/plumber-calm/"><picture><source media="(max-width:700px)" srcset="/assets/examples/work/plumber-calm-phone.webp" width="468" height="797"><img src="/assets/examples/work/plumber-calm.webp" width="1100" height="688" loading="lazy" alt="A white plumber&#39;s site with a table of eight days, showing when the toilet, basin and shower work."></picture><b>Calm</b><span>A new bathroom, and which nights you’ll have a toilet.</span></a></li></ul>
+  <a class="shop" href="/work/pottery/"><picture><source media="(max-width:700px)" srcset="/assets/examples/work/pottery-phone.webp" width="468" height="797"><img src="/assets/examples/work/pottery.webp" width="1100" height="688" loading="lazy" alt="A pottery shop&#39;s site. A blue-green jug stands in front of the name Skerrow."></picture><span><b>A shop, too</b>Its own pages for each pot, a basket, and a glaze that changes the colour of the whole site.</span></a>
+  <h3>Six more trades, as they look on a phone</h3>
+  <ul class="trades"><li><a href="/work/decorator/"><img src="/assets/examples/work/decorator-phone.webp" width="468" height="797" loading="lazy" alt=""><b>Decorator</b><span>Go right up to the paintwork.</span></a></li><li><a href="/work/joiner/"><img src="/assets/examples/work/joiner-phone.webp" width="468" height="797" loading="lazy" alt=""><b>Joiner</b><span>Slide from the drawing to the stairs.</span></a></li><li><a href="/work/fencing/"><img src="/assets/examples/work/fencing-phone.webp" width="468" height="797" loading="lazy" alt=""><b>Fencing</b><span>Set the length, see the panels.</span></a></li><li><a href="/work/handyman/"><img src="/assets/examples/work/handyman-phone.webp" width="468" height="797" loading="lazy" alt=""><b>Handyman</b><span>Small jobs, one visit.</span></a></li><li><a href="/work/garden-builder/"><img src="/assets/examples/work/garden-builder-phone.webp" width="468" height="797" loading="lazy" alt=""><b>Garden builder</b><span>One garden, start to finish.</span></a></li><li><a href="/work/stoves/"><img src="/assets/examples/work/stoves-phone.webp" width="468" height="797" loading="lazy" alt=""><b>Stove shop</b><span>A room lit by the fire.</span></a></li></ul>
 </div></section>
 
 <section><div class="wrap">
@@ -197,7 +204,7 @@ footer{padding:2rem 0 3rem;border-top:2px solid var(--rule)}
 </div></section>
 </main>
 
-<footer><div class="wrap">Sam Site Pitch · <a href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a> · <a href="tel:+447539399418">07539 399418</a> · <a href="#privacy">Privacy</a></div></footer>
+<footer><div class="wrap">Sam Site Pitch · <a href="mailto:Sam@samsitepitch.co.uk">Sam@samsitepitch.co.uk</a> · <a href="tel:+447539399418">07539 399418</a> · <a href="/blog/">Blog</a> · <a href="#privacy">Privacy</a></div></footer>
 <script>
 // The visit counter on preview pages checks this setting. It stays in this browser and is never sent anywhere.
 {
