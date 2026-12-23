@@ -25,10 +25,11 @@ def stage(f, o, t):
     front = o.get("front") or []
     over = f'<img src="{front}" alt="">' if isinstance(front, str) else "".join(hero(style=p) for p in front)
     small = f'<small>{e(o["rest"])}</small>' if o["kind"] == "strip" else ""
-    pins = "".join(f'<button type="button" class="pin {o["pins"][x[0]][0]}" style="{o["pins"][x[0]][1]}" data-h="{e(x[2])}" data-p="{e(x[3])}" aria-pressed="{str(i == 0).lower()}"><u></u><i></i><span>{e(x[0])}</span></button>'
+    lead = f'<em>{e(o["lead"])}</em>' if o.get("lead") else ""
+    pins = "".join(f'<button type="button" class="pin {o["pins"][x[0]][0]}" style="{o["pins"][x[0]][1]}" data-h="{e(x[2])}" data-p="{e(x[3])}" aria-pressed="{str(i == 0).lower()}"><u></u><i></i><span><b>{e(x[0])}</b></span></button>'
                    for i, x in enumerate(t["options"]) if x[0] in o.get("pins", {}))
     group = f'<div role="group" aria-label="{e(t["title"])}">{pins}</div>' if pins else ""
-    return f'{hero(True)}<div class="wash"></div><h1><span class="sr">{e(f["headline"])}</span><span aria-hidden="true">{e(o["big"])}{small}</span></h1>{over}<div class="fade"></div>{group}'
+    return f'{hero(True)}<div class="wash"></div><h1><span class="sr">{e(f["headline"])}</span><span aria-hidden="true">{lead}{e(o["big"])}{small}</span></h1>{over}<div class="fade"></div>{group}'
 
 
 def tool(f, o, t):
@@ -56,7 +57,9 @@ def render(f):
 
     def page(f, _, fonts, extra):
         said, own = extra["reviews"], f["reviews"]
+        said = said.replace("+ reviews", " reviews", 1)
         if not own.get("quotes"):
+            said = said.replace(f"See them on {e(own['short'])}", f"Read the comments on {e(own['short'])}", 1)
             said = said.replace(f"<b>{e(own['score'])}</b>", f"<b>{e(own['score'])} <span>out of 5</span></b>", 1).replace("out of 5, from", "from", 1)
         elif r["short"] != own.get("short"):
             said = said.replace("</h2>", f'</h2><p class="also">{e(r["score"])} out of 5 from {r["count"]} customers on {e(r["short"])}, run with Trading Standards</p>', 1)

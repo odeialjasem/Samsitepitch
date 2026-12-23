@@ -171,7 +171,7 @@
       "source": "https://www.ripleyph.co.uk/"
     }
   ],
-  "built_at": "2026-12-23T00:00:26",
+  "built_at": "2026-12-23T00:29:09",
   "summary": "Boilers, servicing, bathrooms and plumbing around Eastbourne, from Gas Safe registered engineers.",
   "scene": {
     "look": "light",
@@ -215,7 +215,7 @@
     "moment": [
       "moment",
       "Boilers are the speciality",
-      "Fitted, serviced and repaired around Eastbourne by Gas Safe registered engineers."
+      "Fitted and serviced around Eastbourne by Gas Safe registered engineers."
     ],
     "talk": {
       "title": "How a call might go",
@@ -256,16 +256,16 @@
       "kind": "rail",
       "deep": "#33261F",
       "ground": "#E3E2DE",
-      "vars": "--ratio:1.3333;--tall:61vw;--hy:23.1%;--hs:14.2cqw;--mw:140vw;--mx:90%;--mhx:28.8%;--mhy:24.6%;--mhs:13.4vw;--wall:#aca094;--fade:linear-gradient(transparent,var(--ground) 11rem);--mpad:4.5rem;--mfade:5rem;--wall:#aca095",
+      "vars": "--ratio:1.3333;--tall:61vw;--hy:23.1%;--hs:14.2cqw;--mw:140vw;--mx:90%;--mhx:31.4%;--mhy:22.6%;--mhs:13.4vw;--wall:#aca094;--fade:linear-gradient(transparent,var(--ground) 11rem);--mpad:6.7rem;--mfade:6rem;--wall:#aca095",
       "front": "img/cat-front.webp",
       "pins": {
         "All warm": [
           "d k",
-          "--x:8%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:35%"
+          "--x:8%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:36%"
         ],
         "Stone cold": [
           "d k",
-          "--x:21%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:51%"
+          "--x:21%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:51.6%"
         ],
         "Dripping": [
           "d k",
@@ -275,7 +275,8 @@
           "d k",
           "--x:62%;--y:44.6%;--dl:4.2rem;--ml:2.6rem;--mpx:85%"
         ]
-      }
+      },
+      "lead": "282 customers rated Ripley"
     }
   }
 }

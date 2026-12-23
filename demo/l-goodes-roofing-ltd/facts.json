@@ -167,7 +167,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=L%20Goodes%20Roofing%20Limited&query_place_id=ChIJoWbkg907dEgREzCsRUJ7KEc"
     }
   ],
-  "built_at": "2026-12-23T00:00:28",
+  "built_at": "2026-12-23T00:29:08",
   "summary": "Roof repairs, chimneys, gutters and new roofs in and around Alton.",
   "scene": {
     "look": "dark",
@@ -259,7 +259,7 @@
       "kind": "roof",
       "deep": "#0B2F3B",
       "ground": "#DCE9EC",
-      "vars": "--ratio:1.3245;--tall:62vw;--hy:23.7%;--hs:12.8cqw;--mw:195vw;--mx:58%;--mhx:30.8%;--mhy:26.5%;--mhs:15.6vw;--fade:linear-gradient(transparent,color-mix(in srgb,#0B2F3B 90%,transparent) 21rem);--mpad:1.6rem;--mfade:3rem;--wall:#abcfdf",
+      "vars": "--ratio:1.3245;--tall:62vw;--hy:23.7%;--hs:12.8cqw;--mw:195vw;--mx:58%;--mhx:30.8%;--mhy:24.9%;--mhs:15.6vw;--fade:linear-gradient(transparent,color-mix(in srgb,#0B2F3B 90%,transparent) 21rem);--mpad:2.2rem;--mfade:3rem;--wall:#abcfdf",
       "front": [
         "polygon(28.9% 25.6%,30.2% 24.4%,30.4% 22.8%,33.2% 22.8%,33.2% 24.6%,38.1% 24.8%,38.5% 27.5%,38.3% 36.6%,29.8% 36.6%,29.2% 30%)",
         "polygon(55.3% 26%,56.5% 24.9%,57.8% 26%,57.4% 33.2%,62.2% 34%,62.4% 38%,61.6% 59%,53.6% 57.6%,53.1% 34.6%,55.2% 33%)"

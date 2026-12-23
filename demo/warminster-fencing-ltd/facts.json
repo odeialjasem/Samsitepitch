@@ -49,8 +49,8 @@
       "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "panel": {
-      "file": "u-zL1sJUhNeww.jpg",
-      "alt": "A close-boarded fence under a blue sky",
+      "file": "u-wHvrpU8hs4U.jpg",
+      "alt": "Overlapping timber fence panels",
       "sizes": "100vw"
     },
     "rail": {
@@ -215,7 +215,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=Warminster%20Fencing%20Limited&query_place_id=ChIJTXh5fizSc0gRQDBkm_89RSU"
     }
   ],
-  "built_at": "2026-12-23T00:00:45",
+  "built_at": "2026-12-23T00:29:30",
   "summary": "Close board, panels, gates, trellis and rail fencing around Warminster.",
   "scene": {
     "look": "dark",
@@ -295,8 +295,8 @@
           "Yes. We’ve got local customers who’ll tell you how we did."
         ],
         [
-          "Is the quote free?",
-          "There’s no obligation. Ring and ask."
+          "How do I get a quote?",
+          "Ring Craig with the length and the height. There’s no obligation."
         ]
       ]
     },
@@ -314,7 +314,7 @@
       "deep": "#3A2314",
       "ground": "#F1E8DE",
       "on": "#FFF4E4",
-      "vars": "--ratio:1.4652;--hy:26%;--hs:11cqw;--mw:165vw;--mx:0%;--mhx:3.2%;--mhy:43%;--mhs:16vw;--wash:linear-gradient(90deg,rgb(44 24 10/.52),rgb(44 24 10/.3) 60%,rgb(44 24 10/.12));--fade:linear-gradient(transparent,color-mix(in srgb,#2C1A0E 86%,transparent) 21rem);--mpad:1rem;--mfade:3rem;--wall:#5d3d24;--mwash:.85"
+      "vars": "--ratio:1.4652;--hy:26%;--hs:11cqw;--mw:165vw;--mx:0%;--mhx:3.2%;--mhy:43%;--mhs:16vw;--wash:linear-gradient(90deg,rgb(44 24 10/.62),rgb(44 24 10/.36) 60%,rgb(44 24 10/.12));--fade:linear-gradient(transparent,color-mix(in srgb,#2C1A0E 86%,transparent) 21rem);--mpad:1rem;--mfade:3rem;--wall:#5d3d24;--mwash:.85"
     }
   }
 }

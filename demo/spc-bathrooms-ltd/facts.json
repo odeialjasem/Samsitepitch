@@ -152,7 +152,7 @@
       "source": "https://find-and-update.company-information.service.gov.uk/company/09380345"
     }
   ],
-  "built_at": "2026-12-23T00:00:36",
+  "built_at": "2026-12-23T00:29:19",
   "summary": "New bathrooms, showers and tiling around Chandler’s Ford and Eastleigh.",
   "scene": {
     "look": "light",
@@ -222,7 +222,7 @@
           "Ask when you ring. If you’ve got one in mind, have the name handy."
         ],
         [
-          "Can you make it easier to get in and out of?",
+          "Can you make the shower easier to get in and out of?",
           "Ask about a walk-in shower instead of the bath. It’s a common change."
         ],
         [
@@ -237,7 +237,7 @@
       "kind": "strip",
       "deep": "#3B2C22",
       "ground": "#EEEAE6",
-      "vars": "--ratio:1.4995;--hy:21%;--hs:6.7cqw;--mw:185vw;--mx:14%;--mhx:9.2%;--mhy:7%;--mhs:16vw;--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 95%,transparent) 14rem);--mpad:9.3rem;--mfade:8rem;--wall:#cac6c0",
+      "vars": "--ratio:1.4995;--hy:21%;--hs:min(6.7cqw,6.6vw);--mw:185vw;--mx:14%;--mhx:9.2%;--mhy:7%;--mhs:16vw;--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 95%,transparent) 14rem);--mpad:9.3rem;--mfade:8rem;--wall:#cac6c0",
       "pins": {}
     }
   }

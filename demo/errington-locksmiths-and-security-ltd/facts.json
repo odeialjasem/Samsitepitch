@@ -20,8 +20,8 @@
       "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "upvc": {
-      "file": "u-Vl0QaoLmHNE.jpg",
-      "alt": "A brick cottage with white windows and a white front door",
+      "file": "u-xi07bzpidWM.jpg",
+      "alt": "White front door on a modern house",
       "sizes": "100vw"
     },
     "keys": {
@@ -32,11 +32,6 @@
     "old": {
       "file": "u-Q4UcaP7tR4s.jpg",
       "alt": "A panelled front door with brass fittings",
-      "sizes": "100vw"
-    },
-    "alarm": {
-      "file": "u-KNt4zd8HPb0.jpg",
-      "alt": "A white security camera on a rendered wall",
       "sizes": "100vw"
     },
     "grille": {
@@ -80,7 +75,7 @@
     [
       "Alarms",
       "Intruder alarms for homes and businesses.",
-      "alarm",
+      null,
       [
         "Free site survey first"
       ]
@@ -200,7 +195,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=Errington%20Locksmiths%20and%20Security%20LTD&query_place_id=ChIJXyB9RshUdkgRZKIn5cmUAAE"
     }
   ],
-  "built_at": "2026-12-23T00:00:42",
+  "built_at": "2026-12-23T00:29:24",
   "summary": "Lockouts, door repairs, new locks and alarms in Milton Keynes, 24 hours a day.",
   "scene": {
     "look": "dark",

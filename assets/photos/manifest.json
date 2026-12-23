@@ -736,8 +736,7 @@
     "unsplash_id": "KNt4zd8HPb0",
     "credit": "Alan J. Hendry",
     "used_in": [
-      "m-a-w-electrical-ltd",
-      "errington-locksmiths-and-security-ltd"
+      "m-a-w-electrical-ltd"
     ]
   },
   {
@@ -803,8 +802,8 @@
       "bailey-mk-ltd",
       "ashton-roofing-and-building-construction-ltd",
       "thomas-roofing-ltd",
-      "andrew-park-and-sons-ltd",
-      "l-goodes-roofing-ltd"
+      "l-goodes-roofing-ltd",
+      "andrew-park-and-sons-ltd"
     ]
   },
   {
@@ -860,8 +859,8 @@
       "ashton-roofing-and-building-construction-ltd",
       "hartshill-pvcu-ltd",
       "thomas-roofing-ltd",
-      "andrew-park-and-sons-ltd",
-      "l-goodes-roofing-ltd"
+      "l-goodes-roofing-ltd",
+      "andrew-park-and-sons-ltd"
     ]
   },
   {
@@ -880,8 +879,8 @@
       "hartshill-pvcu-ltd",
       "thomas-roofing-ltd",
       "doors-and-windows-limited",
-      "andrew-park-and-sons-ltd",
-      "l-goodes-roofing-ltd"
+      "l-goodes-roofing-ltd",
+      "andrew-park-and-sons-ltd"
     ]
   },
   {
@@ -1114,8 +1113,7 @@
       "a-m-decorating-ltd",
       "neil-billington-upvc-ltd",
       "icknield-home-improvements-ltd",
-      "doors-and-windows-limited",
-      "errington-locksmiths-and-security-ltd"
+      "doors-and-windows-limited"
     ]
   },
   {
@@ -1147,8 +1145,8 @@
       "ashton-roofing-and-building-construction-ltd",
       "hartshill-pvcu-ltd",
       "neil-billington-upvc-ltd",
-      "andrew-park-and-sons-ltd",
-      "l-goodes-roofing-ltd"
+      "l-goodes-roofing-ltd",
+      "andrew-park-and-sons-ltd"
     ]
   },
   {
@@ -1663,8 +1661,7 @@
     "unsplash_id": "zL1sJUhNeww",
     "credit": "Victor Awesome Photography",
     "used_in": [
-      "dorking-paving-and-landscapes-ltd",
-      "warminster-fencing-ltd"
+      "dorking-paving-and-landscapes-ltd"
     ]
   },
   {
@@ -2201,8 +2198,8 @@
       "a-stewart-plumber-and-heating",
       "ace-plumbing-and-heating",
       "mark-robbins-improvements-ltd",
-      "warminster-fencing-ltd",
-      "crown-carpentry-ltd"
+      "crown-carpentry-ltd",
+      "warminster-fencing-ltd"
     ]
   },
   {
@@ -2891,6 +2888,34 @@
     "credit": "Gennifer Miller",
     "used_in": [
       "l-goodes-roofing-ltd"
+    ]
+  },
+  {
+    "file": "u-wHvrpU8hs4U.jpg",
+    "alt": "Overlapping timber fence panels",
+    "tags": [
+      "fence"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "wHvrpU8hs4U",
+    "credit": "Viktor Forgacs",
+    "used_in": [
+      "warminster-fencing-ltd"
+    ]
+  },
+  {
+    "file": "u-xi07bzpidWM.jpg",
+    "alt": "White front door on a modern house",
+    "tags": [
+      "door"
+    ],
+    "source": "Unsplash",
+    "licence": "Unsplash License",
+    "unsplash_id": "xi07bzpidWM",
+    "credit": "Juli Kosolapova",
+    "used_in": [
+      "errington-locksmiths-and-security-ltd"
     ]
   }
 ]
