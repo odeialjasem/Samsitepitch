@@ -1,77 +1,184 @@
 {
   "slug": "ace-plumbing-and-heating",
-  "design": "hearth",
-  "name": "Ace Plumbing & Heating",
-  "legal_name": "Ace Plumbing & Heating (B/W) Limited",
-  "company_number": "12054730",
-  "first_name": "Wesley",
   "trade": "Heating and plumbing contractor",
-  "phone": "07863111412",
-  "phone_display": "07863 111412",
-  "mobile": true,
-  "email": "wesley@aceplumbingandheating.com",
-  "base": "Bridgwater",
-  "areas": [
-    "Bridgwater"
-  ],
-  "area_note": "Not sure if you're too far out? Ring with your postcode and ask.",
-  "headline": "Warm house. Hot water. Sorted.",
-  "intro": "Boilers, underfloor heating, gas fires and full bathrooms, from a Bridgwater firm that's been going for over 21 years.",
   "services": [
     [
+      "Bathrooms",
+      "The whole room, from start to finish.",
+      "bath",
+      []
+    ],
+    [
       "Boilers",
-      "Upgrades and regular servicing.",
-      "boiler",
-      [
-        "New boilers in place of tired ones"
-      ]
+      "Serviced every year, or swapped for a new one.",
+      "stat",
+      []
     ],
     [
       "Underfloor heating",
-      "Warm floors, with no radiators taking up the walls.",
-      "floor",
+      "Warm floors, and nothing on the walls.",
+      "manifold",
       [
         "Good in kitchens and bathrooms"
       ]
     ],
     [
-      "Central heating",
-      "New systems, and upgrades to the one you have.",
-      "heat",
-      [
-        "Radiators, pipes and controls"
-      ]
+      "Gas fires",
+      "The fire and the surround.",
+      "fire",
+      []
     ],
     [
-      "Gas fires",
-      "Fires and fire surrounds fitted.",
-      "fire",
-      [
-        "The fire and the surround together"
-      ]
+      "Central heating",
+      "New systems, or upgrades to the one you have.",
+      "copper",
+      []
     ],
     [
       "Landlord gas checks",
-      "Gas safety inspections for rented homes.",
+      "For homes you rent out.",
       "rent",
-      [
-        "Ring before the old certificate runs out"
-      ]
-    ],
-    [
-      "Bathrooms",
-      "Full refurbishments, from start to finish.",
-      "bath",
-      [
-        "Plumbing and heating done by the same firm"
-      ]
+      []
     ]
   ],
-  "reviews": null,
+  "topics": [
+    "Boiler",
+    "Underfloor heating",
+    "Central heating",
+    "Gas fire or surround",
+    "Bathroom",
+    "Landlord gas check",
+    "Something else"
+  ],
+  "form_hint": "Which room is it, and what’s there now?",
+  "ask_title": "Tell Wesley what you need",
+  "ask_text": "A photo of the room or the boiler helps. You can text it.",
+  "design": "pinned",
+  "name": "Ace Plumbing & Heating",
+  "legal_name": "Ace Plumbing & Heating (B/W) Limited",
+  "first_name": "Wesley",
+  "phone": "07863111412",
+  "phone_display": "07863 111412",
+  "mobile": true,
+  "email": "wesley@aceplumbingandheating.com",
+  "base": "Bridgwater, Somerset",
+  "headline": "Warm all over. Heating and plumbing in Bridgwater.",
+  "intro": "Heating and plumbing in Bridgwater, for over 21 years.",
+  "areas": [
+    "Bridgwater"
+  ],
+  "area_note": "Not sure if you’re too far out? Ring with your postcode and ask.",
+  "company_number": "12054730",
+  "photos": {
+    "hero": {
+      "file": "u-TPzXRLb64XM.jpg",
+      "alt": "A white fire surround in a sitting room with shelves",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "stat": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
+    },
+    "manifold": {
+      "file": "u-kB67fMuSiIs.jpg",
+      "alt": "Heating engineer in a hi-vis jacket working on an underfloor heating manifold",
+      "sizes": "100vw"
+    },
+    "bath": {
+      "file": "u-ODU4mXpF-5I.jpg",
+      "alt": "A long grey bathroom with a white bath under the window",
+      "sizes": "100vw"
+    },
+    "fire": {
+      "file": "u-eygR_ULXxb8.jpg",
+      "alt": "A long gas fire set into a wall in a white room",
+      "sizes": "100vw"
+    },
+    "copper": {
+      "file": "u-Uwq_F5G4yOo.jpg",
+      "alt": "Coil of copper pipe",
+      "sizes": "100vw"
+    },
+    "rent": {
+      "file": "u-3-O7XTJo9qk.jpg",
+      "alt": "A row of stone cottages with slate roofs",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-N6KVqGA44ZI.jpg",
+      "alt": "A white radiator under a window with a floor lamp beside it",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-ODU4mXpF-5I.jpg",
+      "alt": "A long grey bathroom with a white bath under the window",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-eygR_ULXxb8.jpg",
+      "alt": "A long gas fire set into a wall in a white room",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 24,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Ace%20Plumbing%20And%20Heating&query_place_id=ChIJA-aTDXsIckgRoVS9uZ6TBpg",
+    "short": "Google",
+    "quotes": [
+      [
+        "… I wanted a completely new Bath/Shower Room. So the whole works. Wes arranged everything from new shower to toilet, wash basin, towel rail etc. Even fitted new flooring. He project managed the whole thing. …",
+        "Stuart S",
+        5
+      ],
+      [
+        "… Then I found Wesley at Ace Plumbing and Heating, he came, took the measurements and next day I had a quote ready. Good on price, very professional and surprisingly fast considering the size of the job and him being alone. …",
+        "Andrei A",
+        5
+      ],
+      [
+        "Excellent service every time! Always punctual, reliable and professional. Keeps our boiler serviced and is always available if we have any problems. …",
+        "Natasha K",
+        5
+      ],
+      [
+        "… It took only a few days for Wes to be able to squeeze us in but we were really pleased he was able to! …",
+        "Rachel B",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "Over 30 years in the trade",
+    "text": [
+      "Ace has looked after homes in Bridgwater for more than 21 years.",
+      "The boiler, the floor and the bathroom above it can all be one firm’s job. Ring and ask for Wesley."
+    ],
+    "facts": [
+      [
+        "Over 21 years",
+        "In business"
+      ],
+      [
+        "Over 30 years",
+        "Of experience"
+      ],
+      [
+        "Bridgwater",
+        "Based here"
+      ]
+    ]
+  },
   "claims": [
     {
-      "text": "Established over 21 years; over 30 years of experience; services; based in Bridgwater",
+      "text": "Established over 21 years; over 30 years of experience; boilers, underfloor heating, central heating, gas fires and surrounds, landlord gas safety inspections, full bathroom refurbishments; based in Bridgwater",
       "source": "https://www.aceplumbingandheating.com/"
+    },
+    {
+      "text": "Google: 4.9 from 24 reviews, comments copied word for word; one describes a central heating quote ready the day after measuring (seen 23 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Ace%20Plumbing%20And%20Heating&query_place_id=ChIJA-aTDXsIckgRoVS9uZ6TBpg"
     },
     {
       "text": "Active private limited company 12054730, director first name Wesley",
@@ -82,139 +189,117 @@
       "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
     }
   ],
-  "built_at": "2026-12-22T03:03:27",
-  "logo": "Ace Plumbing & Heating",
-  "topline": [
-    "Over 21 years in Bridgwater",
-    "Heating, plumbing and bathrooms"
-  ],
-  "photos": {
-    "hero": {
-      "file": "u-QdECiEXGCBU.jpg",
-      "alt": "A blue gas flame burning in the dark"
+  "summary": "Boilers, underfloor heating, gas fires and bathrooms in Bridgwater, from a firm that’s been going for over 21 years.",
+  "scene": {
+    "look": "dark",
+    "accent": "#E08A45",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What needs doing?",
+      "kind": "pick",
+      "options": [
+        [
+          "The fire",
+          "fire",
+          "The surround as well",
+          "Wesley can fit both. Text a photo of the wall it’s going on."
+        ],
+        [
+          "The boiler",
+          "stat",
+          "When was it last serviced?",
+          "Once a year is about right. If you can’t remember, it’s due."
+        ],
+        [
+          "No radiators",
+          "manifold",
+          "Heat the floor instead",
+          "No radiators to work around. Tell Wesley what the floor is now."
+        ],
+        [
+          "The room above",
+          "bath",
+          "A whole new bathroom?",
+          "One firm can do the lot, from the shower to the floor."
+        ]
+      ]
     },
-    "boiler": {
-      "file": "u-7cNw5DZAVkc.jpg",
-      "alt": "Heating pipework, valves and a gas meter"
+    "work": {
+      "title": "One firm for the whole house",
+      "lead": "The boiler, the floor, and the bathroom above it."
     },
-    "heat": {
-      "file": "u-l4VElKnNckI.jpg",
-      "alt": "A white radiator in a small sitting room"
+    "moment": [
+      "moment",
+      "Quoted the next day",
+      "That’s how it went for one customer’s new central heating."
+    ],
+    "talk": {
+      "title": "How a text might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "We want underfloor heating in the kitchen.",
+          "What’s the floor now?"
+        ],
+        [
+          "Old tiles.",
+          "Text me a photo and the rough size."
+        ]
+      ],
+      "more": [
+        [
+          "Can you do the whole bathroom?",
+          "Yes, from start to finish."
+        ],
+        [
+          "Can you put underfloor heating in?",
+          "Yes. Text a photo of the room and roughly how big it is."
+        ],
+        [
+          "Do you fit the fire surround too?",
+          "Yes, gas fires and fire surrounds."
+        ],
+        [
+          "I’m a landlord. Can you do the gas check?",
+          "Yes. Ring before the old certificate runs out."
+        ],
+        [
+          "I can smell gas. What do I do?",
+          "Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It’s free, day or night."
+        ]
+      ]
     },
-    "floor": {
-      "file": "u-wEcXRsOd0HE.jpg",
-      "alt": "A bright attic room with bare floorboards and no radiators"
-    },
-    "fire": {
-      "file": "u-Uwq_F5G4yOo.jpg",
-      "alt": "A coil of copper pipe"
-    },
-    "bath": {
-      "file": "u-ckdoA-tv9uw.jpg",
-      "alt": "A brown stone bathroom with a walk-in shower and two basins"
-    },
-    "rent": {
-      "file": "u-SYdhFwICWJU.jpg",
-      "alt": "A gas meter on a white wall"
-    },
-    "explain": {
-      "file": "u-gPu0ZXk6O5w.jpg",
-      "alt": "The valve on the end of a radiator"
-    },
-    "street": {
-      "file": "u-4XV2hztTNxE.jpg",
-      "alt": "A wide village street with a timber-framed house"
+    "open": {
+      "big": "Warm all over.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Bridgwater heating, 4.9 on Google",
+      "deep": "#38322C",
+      "ground": "#EEECE8",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.4995;--hx:21vw;--hy:18.4%;--hs:6.7cqw;--mw:190vw;--mx:59%;--mhx:30.6%;--mhy:19%;--mhs:12.2vw;--mwash:0;--wash:radial-gradient(44rem 30rem at 0 82%,rgb(56 50 44/.88),rgb(56 50 44/.6) 45%,transparent);--fade:linear-gradient(transparent,color-mix(in srgb,#38322C 92%,transparent) 20rem);--mpad:6.4rem;--mfade:4rem;--wall:#d3d3d5",
+      "front": [],
+      "pins": {
+        "The room above": [
+          "l",
+          "--x:77.5%;--y:14%;--dl:9.4rem;--ml:7.4rem;--mpx:78%;--mpy:28%"
+        ],
+        "No radiators": [
+          "l",
+          "--x:44.6%;--y:33%;--dl:7rem;--ml:5.6rem;--mpx:45.6%;--mpy:41%"
+        ],
+        "The boiler": [
+          "l",
+          "--x:37%;--y:62%;--dl:7rem;--ml:5.4rem;--mpx:42%;--mpy:60%"
+        ],
+        "The fire": [
+          "l",
+          "--x:52.6%;--y:65%;--dl:5.6rem;--ml:4.6rem;--mpx:55%;--mpy:62%"
+        ]
+      }
     }
   },
-  "members": [
-    [
-      "Over 21 years",
-      "In business"
-    ],
-    [
-      "Over 30 years",
-      "Of experience"
-    ],
-    [
-      "Bridgwater",
-      "Based"
-    ],
-    [
-      "Landlords",
-      "Gas checks done"
-    ]
-  ],
-  "work_title": "What Wesley does",
-  "work_text": "One firm for the boiler, the floor and the bathroom above it.",
-  "explain": {
-    "title": "Boiler gone quiet?",
-    "text": "Have a quick look at these before you ring.",
-    "items": [
-      [
-        "Is the pressure low?",
-        "Most boilers like the needle between 1 and 2 when they're cold. Below that, your manual will show you how to top it up."
-      ],
-      [
-        "Is the timer right?",
-        "A power cut or the clocks changing can knock it out. Turn the thermostat right up and see if it fires."
-      ],
-      [
-        "One radiator cold?",
-        "Check its valve is open, then bleed it with a radiator key. If the whole house is cold, ring Wesley."
-      ]
-    ]
-  },
-  "about": {
-    "title": "Over 30 years in the trade",
-    "text": [
-      "Ace has been a Bridgwater heating and plumbing contractor for more than 21 years, with over 30 years of experience behind it.",
-      "Ring and you'll be talking to a local firm that does boilers, floors, fires and full bathrooms."
-    ],
-    "facts": [
-      "Established over 21 years",
-      "Over 30 years' experience",
-      "Based in Bridgwater",
-      "Heating, plumbing and bathrooms"
-    ]
-  },
-  "advice": "Can't see yours? Ring Wesley, or text him a photo.",
-  "faqs": [
-    [
-      "Do you service boilers as well as fit them?",
-      "Yes. Regular servicing, and an upgrade when yours is past its best."
-    ],
-    [
-      "Can you put underfloor heating in?",
-      "Yes. Text a photo of the room and roughly how big it is, and we can talk it through."
-    ],
-    [
-      "Do you fit the fire surround too?",
-      "Yes, gas fires and fire surrounds."
-    ],
-    [
-      "Can you do the whole bathroom?",
-      "Yes, full refurbishments from start to finish."
-    ],
-    [
-      "I'm a landlord. Can you do the gas check?",
-      "Yes, gas safety inspections for rented homes."
-    ],
-    [
-      "I can smell gas. What do I do?",
-      "Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It's free, day or night."
-    ]
-  ],
-  "ask_title": "Tell Wesley what you need",
-  "ask_text": "A photo of the boiler or the room helps. You can text it.",
-  "area_title": "Based in Bridgwater",
-  "topics": [
-    "Boiler",
-    "Underfloor heating",
-    "Central heating",
-    "Gas fire or surround",
-    "Bathroom",
-    "Landlord gas check",
-    "Something else"
-  ],
-  "form_hint": "What are you after?"
+  "built_at": "2026-12-23T05:42:37"
 }

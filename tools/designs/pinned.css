@@ -153,3 +153,5 @@ footer{align-items:baseline}
 @media (max-width:60rem){.roof .tool.g{order:-1;padding:1.4rem 1.3rem}.roof .tool.g h2{font-family:var(--head);font-weight:400;font-size:1.9rem;letter-spacing:-.015em}}
 /* Very large text: the menu, the line over the headline and the photo labels go by screen width, so no word is split or cut off */
 @media (max-width:17em){.tabs a{padding:0 2.4vw;font-size:4.1vw;min-height:11vw;white-space:nowrap}.stage h1 em{font-size:4.2vw}.pin{font-size:3.7vw}.pin.l,.pin.r{--l:calc(var(--ml)*.56)}}
+/* A long name wraps beside the menu on a tablet */
+@media (min-width:60.01rem) and (max-width:75rem){header b{max-width:14.5rem}}

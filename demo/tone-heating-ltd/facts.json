@@ -1,249 +1,46 @@
 {
   "slug": "tone-heating-ltd",
-  "design": "signpost",
-  "name": "Tone Heating",
-  "legal_name": "Tone Heating Ltd",
-  "company_number": "12875373",
-  "first_name": "Tone Heating",
   "trade": "Heating engineers",
-  "phone": "07399991403",
-  "phone_display": "07399 991403",
-  "mobile": true,
-  "email": "info@toneheating.co.uk",
-  "base": "Taunton",
-  "areas": [
-    "Taunton",
-    "Somerset",
-    "Surrounding areas"
-  ],
-  "area_note": "Based in Taunton, covering Somerset.",
-  "headline": "No heat in Taunton? That's us.",
-  "intro": "Breakdowns, new boilers and full heating systems, on mains gas or LPG, anywhere in Somerset.",
   "services": [
     [
-      "Breakdowns and repairs",
-      "Boiler or heating stopped? Ring and tell us what it's doing.",
-      "fix",
+      "Full heating systems",
+      "The boiler, the pipes and the radiators.",
+      "radiator",
       [
-        "Text a photo of the display"
+        "Hot water too"
       ]
     ],
     [
-      "Boiler replacements",
-      "When the old one's past its best, we'll fit a new one.",
-      "swap",
-      [
-        "Upgrades as well"
-      ]
+      "Breakdowns",
+      "Tell us what it’s doing, or text the code on the screen.",
+      "stat",
+      []
     ],
     [
-      "Full central heating",
-      "Complete systems for your home.",
-      "full",
-      [
-        "Boiler, pipes and radiators"
-      ]
+      "New boilers",
+      "A new one, when the old one’s past its best.",
+      "vase",
+      []
     ],
     [
-      "Gas and LPG",
-      "Mains gas in town or LPG in the villages.",
-      "gas",
-      [
-        "Service work on both"
-      ]
+      "Mains gas and LPG",
+      "Fitted and serviced, in town or out in the villages.",
+      "village",
+      []
     ],
     [
       "Power flushing",
-      "Clears the sludge out so your radiators heat up properly.",
-      "flush",
-      [
-        "Worth asking about if they're cold at the bottom"
-      ]
-    ],
-    [
-      "Hot water",
-      "Unvented systems for mains-pressure hot water.",
-      "water",
-      [
-        "No tank needed in the loft"
-      ]
+      "Clears the sludge out, so radiators heat all the way down.",
+      "column",
+      []
     ],
     [
       "Landlord checks",
-      "Heating checks for rented homes.",
-      "rent",
-      [
-        "One house or several"
-      ]
-    ],
-    [
-      "Plumbing",
-      "Jobs around the home, as well as heating.",
-      "plumb",
-      [
-        "Leaks, taps and toilets"
-      ]
+      "And general plumbing, for homes you rent out.",
+      "terrace",
+      []
     ]
   ],
-  "reviews": null,
-  "claims": [
-    {
-      "text": "Taunton based heating experts",
-      "source": "https://www.toneheating.co.uk/"
-    },
-    {
-      "text": "Covers Somerset and surrounding areas",
-      "source": "https://www.toneheating.co.uk/"
-    },
-    {
-      "text": "All types of heating work: upgrades, service work, breakdowns, power flushing, landlord checks, unvented systems",
-      "source": "https://www.toneheating.co.uk/"
-    },
-    {
-      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
-      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
-    }
-  ],
-  "built_at": "2026-12-22T02:50:48",
-  "colours": {
-    "--route": "#0b4a8f",
-    "--brand": "#0b4a8f",
-    "--yellow": "#ffffff",
-    "--dark": "#0a2c55",
-    "--kerb": "#eaf0f6",
-    "--ink": "#0c2038",
-    "--focus": "#0c2038"
-  },
-  "topline": [
-    "Mains gas and LPG",
-    "Heating engineers in Taunton"
-  ],
-  "photos": {
-    "hero": {
-      "file": "u-OL84QWu3Ong.jpg",
-      "alt": "A white van parked by a red-brick building"
-    },
-    "gas": {
-      "file": "u-7cNw5DZAVkc.jpg",
-      "alt": "Heating pipework, valves and a gas meter"
-    },
-    "swap": {
-      "file": "u-3_nf1qKJGf4.jpg",
-      "alt": "A hand setting a heating control on the wall"
-    },
-    "full": {
-      "file": "197f54b800.jpg",
-      "alt": "A white radiator under a window"
-    },
-    "fix": {
-      "file": "u-kB67fMuSiIs.jpg",
-      "alt": "An engineer checking a heating cabinet"
-    },
-    "flush": {
-      "file": "u-gPu0ZXk6O5w.jpg",
-      "alt": "The valve on the end of a radiator"
-    },
-    "rent": {
-      "file": "f3b1df8e8b.jpg",
-      "alt": "A gas meter on a white wall"
-    },
-    "water": {
-      "file": "6868f8d5f9.jpg",
-      "alt": "Two copper pipes running up a wall"
-    },
-    "plumb": {
-      "file": "u-kxuz4YrLxSc.jpg",
-      "alt": "A plumber tightening the pipes under a sink"
-    },
-    "explain": {
-      "file": "u-l4MSGX319CE.jpg",
-      "alt": "A tall dark radiator with copper edges"
-    },
-    "street": {
-      "file": "u-uWEiopM2nKs.jpg",
-      "alt": "A white radiator beside a blue armchair"
-    }
-  },
-  "members": [
-    [
-      "Natural gas",
-      "And LPG"
-    ],
-    [
-      "Taunton",
-      "Based"
-    ],
-    [
-      "Somerset",
-      "Covered"
-    ],
-    [
-      "Landlords",
-      "Checks done"
-    ]
-  ],
-  "work_title": "All types of heating work",
-  "work_text": "And the plumbing that goes with it.",
-  "explain": {
-    "title": "Three checks before you ring",
-    "text": "It might be a two-minute fix.",
-    "items": [
-      [
-        "Is the pressure low?",
-        "Most boilers like the needle between 1 and 2 when they're cold. Below that, your manual will show you how to top it up."
-      ],
-      [
-        "Is the timer right?",
-        "A power cut or the clocks changing can knock it out. Turn the thermostat right up and see if it fires."
-      ],
-      [
-        "Is there a code on the screen?",
-        "Text us a photo. It tells us a lot before we set off."
-      ]
-    ]
-  },
-  "about": {
-    "title": "Heating experts, based in Taunton",
-    "text": [
-      "Tone Heating looks after boilers and heating systems across Somerset and the surrounding areas.",
-      "That means mains gas in town, LPG out in the villages, and everything from a yearly service to a whole new system."
-    ],
-    "facts": [
-      "Mains gas and LPG",
-      "Breakdowns and repairs",
-      "New boilers and full systems",
-      "Landlord checks"
-    ]
-  },
-  "advice": "Yours not here? Ring or text and we'll tell you.",
-  "faqs": [
-    [
-      "Do you work on LPG?",
-      "Yes. Mains gas and LPG."
-    ],
-    [
-      "Do you cover my village?",
-      "We cover Somerset and the surrounding areas. Ring with your postcode."
-    ],
-    [
-      "Why is my radiator cold at the bottom?",
-      "It's usually sludge that's settled inside. A power flush clears it out."
-    ],
-    [
-      "And cold at the top?",
-      "That's normally trapped air. Bleeding it with a radiator key often sorts it."
-    ],
-    [
-      "What's an unvented system?",
-      "It feeds your hot water at mains pressure, so there's no tank in the loft."
-    ],
-    [
-      "I can smell gas. What do I do?",
-      "Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It's free, day or night."
-    ]
-  ],
-  "ask_title": "Tell us what it's doing",
-  "ask_text": "Or not doing. We'll come back to you.",
   "topics": [
     "Boiler not working",
     "Boiler service",
@@ -253,5 +50,262 @@
     "Landlord check",
     "Something else"
   ],
-  "form_hint": "What's it doing?"
+  "form_hint": "What’s it doing, or not doing?",
+  "ask_title": "Tell us what it’s doing",
+  "ask_text": "Or not doing. A photo of the screen helps.",
+  "design": "pinned",
+  "name": "Tone Heating",
+  "legal_name": "Tone Heating Ltd",
+  "first_name": "us",
+  "phone": "07399991403",
+  "phone_display": "07399 991403",
+  "mobile": true,
+  "email": "info@toneheating.co.uk",
+  "base": "Taunton, Somerset",
+  "headline": "Gone cold? Heating engineers in Taunton.",
+  "intro": "Heating engineers in Taunton. Mains gas and LPG, all over Somerset.",
+  "areas": [
+    "Taunton",
+    "Somerset"
+  ],
+  "area_note": "Based in Taunton, covering Somerset and the surrounding areas.",
+  "company_number": "12875373",
+  "photos": {
+    "hero": {
+      "file": "u-gPu0ZXk6O5w.jpg",
+      "alt": "Thermostatic valve on a radiator",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "vase": {
+      "file": "u--_JBOJJVw34.jpg",
+      "alt": "A vase of flowers on top of a white radiator",
+      "sizes": "100vw"
+    },
+    "stat": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
+    },
+    "radiator": {
+      "file": "u-N6KVqGA44ZI.jpg",
+      "alt": "A white radiator under a window with a floor lamp beside it",
+      "sizes": "100vw"
+    },
+    "village": {
+      "file": "u-vgrUU9YUPi8.jpg",
+      "alt": "A brick cottage with a neat lawn, a clipped hedge and gravel paths",
+      "sizes": "100vw"
+    },
+    "column": {
+      "file": "u-l4MSGX319CE.jpg",
+      "alt": "Tall cast-iron radiator against a dark wall",
+      "sizes": "100vw"
+    },
+    "terrace": {
+      "file": "u-3-O7XTJo9qk.jpg",
+      "alt": "A row of stone cottages with slate roofs",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-NqeB4q6KOFg.jpg",
+      "alt": "A white thatched cottage on a country lane",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-N6KVqGA44ZI.jpg",
+      "alt": "A white radiator under a window with a floor lamp beside it",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-N6KVqGA44ZI.jpg",
+      "alt": "A white radiator under a window with a floor lamp beside it",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 47,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Tone%20Heating%20Ltd&query_place_id=ChIJV0k4U_IJckgRQcMCPgnACw0",
+    "short": "Google",
+    "quotes": [
+      [
+        "James installed our LPG central heating system a few years ago and has serviced the boiler annually ever since. He did a marvellous job at a very reasonable price. We would not hesitate to recommend him.",
+        "Nick P",
+        5
+      ],
+      [
+        "I have just used Tone Heating for my Landlord gas boiler Safety Check and am impressed with their service. James was punctual, efficient and thorough and explained everything clearly.",
+        "Alida Investments",
+        5
+      ],
+      [
+        "James has done a very neat job doing a retrospective improvement in our heating system. … We will definitely be using him again for routine servicing and any further work.",
+        "Kate A",
+        5
+      ],
+      [
+        "James services our boiler each year and does other plumbing jobs where necessary. He is reliable, friendly and helpful. Would recommend his plumbing services highly.",
+        "Liz D",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "Based in Taunton, out in the villages",
+    "text": [
+      "We look after boilers and heating across Somerset and the surrounding areas.",
+      "That’s mains gas or LPG, and anything from a yearly service to a whole new system."
+    ],
+    "facts": [
+      [
+        "Mains gas",
+        "And LPG"
+      ],
+      [
+        "All of Somerset",
+        "From Taunton"
+      ],
+      [
+        "Landlords",
+        "Checks done"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Taunton based heating experts; covers Somerset and surrounding areas",
+      "source": "https://www.toneheating.co.uk/"
+    },
+    {
+      "text": "All types of heating work: natural gas and LPG, upgrades, service work, breakdowns, power flushing, landlord checks, unvented systems, plumbing",
+      "source": "https://www.toneheating.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 47 reviews, comments copied word for word, gaps shown with …; one describes LPG central heating fitted a few years ago and serviced every year since (seen 23 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Tone%20Heating%20Ltd&query_place_id=ChIJV0k4U_IJckgRQcMCPgnACw0"
+    },
+    {
+      "text": "Active private limited company 12875373",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/12875373"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
+    }
+  ],
+  "summary": "Boilers, breakdowns, power flushing and full heating systems in Taunton and across Somerset, on mains gas or LPG.",
+  "scene": {
+    "look": "dark",
+    "accent": "#D98A4E",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Which bit’s cold?",
+      "kind": "pick",
+      "options": [
+        [
+          "The valve",
+          "stat",
+          "Is it turned down?",
+          "Open it right up and give it a while. Still cold? The valve may be stuck. Ring us."
+        ],
+        [
+          "Cold at the top",
+          "column",
+          "That’s usually trapped air",
+          "Let it out with a radiator key. If it keeps coming back, ring us."
+        ],
+        [
+          "Cold at the bottom",
+          "radiator",
+          "That’s usually sludge",
+          "It settles inside the radiator. A power flush clears it out."
+        ],
+        [
+          "It’s dripping",
+          "stat",
+          "Put a bowl under it",
+          "Then text us a photo of where it’s wet."
+        ]
+      ]
+    },
+    "work": {
+      "title": "All types of heating work",
+      "lead": "And the plumbing that goes with it."
+    },
+    "moment": [
+      "moment",
+      "Fitted, then looked after",
+      "One customer’s LPG heating has been serviced every year since we put it in."
+    ],
+    "talk": {
+      "title": "How a text might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "The boiler’s stopped.",
+          "Is there a code on the screen?"
+        ],
+        [
+          "Yes, it’s flashing.",
+          "Text us a photo of it. That tells us a lot."
+        ]
+      ],
+      "more": [
+        [
+          "The boiler’s stopped. What can I check?",
+          "Look at the pressure first. Most sit between 1 and 2 when they’re cold. Then check the timer, and text us any code on the screen."
+        ],
+        [
+          "Do you work on LPG?",
+          "Yes. Mains gas and LPG."
+        ],
+        [
+          "Do you cover my village?",
+          "We cover Somerset and the surrounding areas. Ring with your postcode."
+        ],
+        [
+          "Do you do landlord checks?",
+          "Yes, for one house or several."
+        ],
+        [
+          "I can smell gas. What do I do?",
+          "Ring the National Gas Emergency Service on 0800 111 999 before anyone else. It’s free, day or night."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Gone cold?",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Taunton heating, 5.0 on Google",
+      "deep": "#2B2C2F",
+      "ground": "#ECECEB",
+      "on": "#E6E3DE",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.5005;--hx:4.2vw;--hy:23%;--hs:8.8cqw;--mw:190vw;--mx:29.5%;--mhx:16.6%;--mhy:21%;--mhs:11.4vw;--mwash:0;--fade:linear-gradient(transparent,color-mix(in srgb,#2B2C2F 94%,transparent) 20rem);--mpad:5.6rem;--mfade:4rem;--wall:#3a3b3e",
+      "front": [],
+      "pins": {
+        "The valve": [
+          "l",
+          "--x:26%;--y:41%;--dl:6.6rem;--ml:5rem;--mpx:26%;--mpy:41%"
+        ],
+        "Cold at the top": [
+          "l",
+          "--x:62%;--y:23%;--dl:9rem;--ml:7.2rem;--mpx:62%;--mpy:25%"
+        ],
+        "It’s dripping": [
+          "l",
+          "--x:46%;--y:44%;--dl:7.4rem;--ml:6rem;--mpx:46%;--mpy:44%"
+        ],
+        "Cold at the bottom": [
+          "l",
+          "--x:53%;--y:64%;--dl:10.6rem;--ml:9rem;--mpx:55%;--mpy:66%"
+        ]
+      }
+    }
+  },
+  "built_at": "2026-12-23T05:42:33"
 }
