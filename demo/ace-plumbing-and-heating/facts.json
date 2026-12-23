@@ -9,29 +9,23 @@
       []
     ],
     [
-      "Boilers",
+      "Boilers and central heating",
       "Serviced every year, or swapped for a new one.",
       "stat",
-      []
+      [
+        "New systems too"
+      ]
     ],
     [
       "Underfloor heating",
       "Warm floors, and nothing on the walls.",
       "manifold",
-      [
-        "Good in kitchens and bathrooms"
-      ]
+      []
     ],
     [
       "Gas fires",
       "The fire and the surround.",
       "fire",
-      []
-    ],
-    [
-      "Central heating",
-      "New systems, or upgrades to the one you have.",
-      "copper",
       []
     ],
     [
@@ -81,8 +75,8 @@
       "sizes": "100vw"
     },
     "manifold": {
-      "file": "u-kB67fMuSiIs.jpg",
-      "alt": "Heating engineer in a hi-vis jacket working on an underfloor heating manifold",
+      "file": "u-HVjcYmo40nQ.jpg",
+      "alt": "A new wooden floor in an empty white room",
       "sizes": "100vw"
     },
     "bath": {
@@ -95,14 +89,9 @@
       "alt": "A long gas fire set into a wall in a white room",
       "sizes": "100vw"
     },
-    "copper": {
-      "file": "u-Uwq_F5G4yOo.jpg",
-      "alt": "Coil of copper pipe",
-      "sizes": "100vw"
-    },
     "rent": {
-      "file": "u-3-O7XTJo9qk.jpg",
-      "alt": "A row of stone cottages with slate roofs",
+      "file": "u-Ohac9uCXB8g.jpg",
+      "alt": "Brick cottages with climbing plants",
       "sizes": "100vw"
     },
     "moment": {
@@ -153,7 +142,7 @@
   "about": {
     "title": "Over 30 years in the trade",
     "text": [
-      "Ace has looked after homes in Bridgwater for more than 21 years.",
+      "Ace has been going for more than 21 years, and it’s based in Bridgwater.",
       "The boiler, the floor and the bathroom above it can all be one firm’s job. Ring and ask for Wesley."
     ],
     "facts": [
@@ -301,5 +290,5 @@
       }
     }
   },
-  "built_at": "2026-12-23T05:42:37"
+  "built_at": "2026-12-23T05:49:34"
 }

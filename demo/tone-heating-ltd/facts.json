@@ -3,8 +3,8 @@
   "trade": "Heating engineers",
   "services": [
     [
-      "Full heating systems",
-      "The boiler, the pipes and the radiators.",
+      "Boilers and full systems",
+      "New boilers, pipes and radiators.",
       "radiator",
       [
         "Hot water too"
@@ -17,12 +17,6 @@
       []
     ],
     [
-      "New boilers",
-      "A new one, when the old one’s past its best.",
-      "vase",
-      []
-    ],
-    [
       "Mains gas and LPG",
       "Fitted and serviced, in town or out in the villages.",
       "village",
@@ -30,7 +24,7 @@
     ],
     [
       "Power flushing",
-      "Clears the sludge out, so radiators heat all the way down.",
+      "Shifts the sludge that keeps radiators cold at the bottom.",
       "column",
       []
     ],
@@ -75,11 +69,6 @@
       "file": "u-gPu0ZXk6O5w.jpg",
       "alt": "Thermostatic valve on a radiator",
       "sizes": "(max-width:60rem) 170vw, 100vw"
-    },
-    "vase": {
-      "file": "u--_JBOJJVw34.jpg",
-      "alt": "A vase of flowers on top of a white radiator",
-      "sizes": "100vw"
     },
     "stat": {
       "file": "u-3_nf1qKJGf4.jpg",
@@ -201,7 +190,7 @@
     "fonts": "hanken",
     "order": "wide",
     "tool": {
-      "title": "Which bit’s cold?",
+      "title": "What’s it doing?",
       "kind": "pick",
       "options": [
         [
@@ -214,13 +203,13 @@
           "Cold at the top",
           "column",
           "That’s usually trapped air",
-          "Let it out with a radiator key. If it keeps coming back, ring us."
+          "Turn the heating off and let it cool, then let the air out with a radiator key. Check the boiler pressure after."
         ],
         [
           "Cold at the bottom",
           "radiator",
           "That’s usually sludge",
-          "It settles inside the radiator. A power flush clears it out."
+          "It settles inside the radiator. A power flush often shifts it."
         ],
         [
           "It’s dripping",
@@ -256,7 +245,7 @@
       "more": [
         [
           "The boiler’s stopped. What can I check?",
-          "Look at the pressure first. Most sit between 1 and 2 when they’re cold. Then check the timer, and text us any code on the screen."
+          "Look at the pressure first. Most sit between 1 and 2 bar when they’re cold. If yours is lower, the boiler’s manual shows how to top it up. Then check the timer, and text us any code on the screen."
         ],
         [
           "Do you work on LPG?",
@@ -268,7 +257,7 @@
         ],
         [
           "Do you do landlord checks?",
-          "Yes, for one house or several."
+          "Yes, for homes you rent out."
         ],
         [
           "I can smell gas. What do I do?",
@@ -307,5 +296,5 @@
       }
     }
   },
-  "built_at": "2026-12-23T05:42:33"
+  "built_at": "2026-12-23T05:49:29"
 }

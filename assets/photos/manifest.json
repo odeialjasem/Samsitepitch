@@ -302,9 +302,7 @@
     "licence": "Unsplash License",
     "unsplash_id": "Uwq_F5G4yOo",
     "credit": "Ra Dragon",
-    "used_in": [
-      "ace-plumbing-and-heating"
-    ]
+    "used_in": []
   },
   {
     "file": "u-BrezDFrGvfU.jpg",
@@ -359,8 +357,7 @@
     "used_in": [
       "bolton-plumbing-and-heating-ltd",
       "st-johns-plumbing-heating-and-bathrooms-ltd",
-      "grays-plumbing-services-limited",
-      "a-stewart-plumber-and-heating"
+      "grays-plumbing-services-limited"
     ]
   },
   {
@@ -520,8 +517,7 @@
     "credit": "Marc Zeman",
     "used_in": [
       "devine-plumbing-and-heating-services-ltd",
-      "trust-boiler-care-limited",
-      "ace-plumbing-and-heating"
+      "trust-boiler-care-limited"
     ]
   },
   {
@@ -1449,7 +1445,8 @@
       "example-extension",
       "n-t-building-and-maintenance-limited",
       "crown-carpentry-ltd",
-      "michael-hall-carpentry-services-ltd"
+      "michael-hall-carpentry-services-ltd",
+      "ace-plumbing-and-heating"
     ]
   },
   {
@@ -2056,8 +2053,7 @@
     "used_in": [
       "st-johns-plumbing-heating-and-bathrooms-ltd",
       "andrew-park-and-sons-ltd",
-      "tone-heating-ltd",
-      "ace-plumbing-and-heating"
+      "tone-heating-ltd"
     ]
   },
   {
@@ -2134,7 +2130,8 @@
     "used_in": [
       "dorking-paving-and-landscapes-ltd",
       "crown-carpentry-ltd",
-      "mark-robbins-improvements-ltd"
+      "mark-robbins-improvements-ltd",
+      "ace-plumbing-and-heating"
     ]
   },
   {
@@ -3377,8 +3374,7 @@
     "unsplash_id": "-_JBOJJVw34",
     "credit": "Marc Pell",
     "used_in": [
-      "mgd-bathrooms-heating-ltd",
-      "tone-heating-ltd"
+      "mgd-bathrooms-heating-ltd"
     ]
   },
   {
@@ -3448,7 +3444,8 @@
     "unsplash_id": "x1cPojx3CNs",
     "credit": "Franco Debartolo",
     "used_in": [
-      "mgd-bathrooms-heating-ltd"
+      "mgd-bathrooms-heating-ltd",
+      "a-stewart-plumber-and-heating"
     ]
   },
   {

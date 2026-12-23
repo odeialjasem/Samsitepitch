@@ -60,7 +60,7 @@ def apply(slug, browser):
     page = re.sub(r'<meta name="theme-color"[^>]*>\n?', "", page)
     (d / "index.html").write_text(page)
     (d / "favicon.svg").write_text(favicon(monogram(facts["name"])))
-    pg = browser.new_page(viewport={"width": 1200, "height": 630})
+    pg = browser.new_page(viewport={"width": 1440, "height": 756}, device_scale_factor=1200 / 1440)
     pg.emulate_media(reduced_motion="reduce")
     pg.goto((d / "index.html").as_uri())
     pg.add_style_tag(content=".badge,#sp-badge,.callbar,#callbar{display:none!important}")

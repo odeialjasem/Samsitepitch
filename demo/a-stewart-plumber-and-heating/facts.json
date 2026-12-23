@@ -116,8 +116,8 @@
       "sizes": "100vw"
     },
     "moment": {
-      "file": "u-x5poguT0ra0.jpg",
-      "alt": "Hand under a running copper tap",
+      "file": "u-x1cPojx3CNs.jpg",
+      "alt": "A black kitchen tap over a white sink",
       "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "talk": {
@@ -228,14 +228,14 @@
         [
           "The bathroom",
           "sink",
-          "Dripping? That’s fine",
-          "No job’s too small. Text a photo of the tap."
+          "Dripping, or not flushing?",
+          "No job’s too small. Text Ashley a photo of it."
         ],
         [
           "A radiator",
           "radiator",
           "Is it only one?",
-          "Check its valve is open. If the whole house is cold, ring Ashley."
+          "Check its valve is open. If it’s still cold, or the whole house is, text Ashley."
         ]
       ]
     },
@@ -245,7 +245,7 @@
     },
     "moment": [
       "moment",
-      "A dripping tap is fine",
+      "Even a dripping tap",
       "No job’s too small for Ashley."
     ],
     "talk": {
@@ -315,5 +315,5 @@
       }
     }
   },
-  "built_at": "2026-12-23T05:42:29"
+  "built_at": "2026-12-23T05:49:25"
 }

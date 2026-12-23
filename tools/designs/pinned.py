@@ -72,6 +72,7 @@ def render(f):
         return real(f, "pinned", FONTS, {**extra, "vars": f'--brand:{s["accent"]};--head:"Fraunces";--text:"Hanken Grotesk";--deep:{o["deep"]};--ground:{o["ground"]};--on:{o.get("on", "var(--deep)")};{o["vars"]}',
                                          "kind": o["kind"], "glass": " g" if o.get("card") or not o.get("pins") else "", "rest": e(o["rest"]), "stage": stage(f, o, s["tool"]), "tool": tool(f, o, s["tool"]), "score": score, "reviews": said,
                                          "number": f'<a class="bignum" href="tel:{f["phone"]}">{e(f["phone_display"])}</a>' if o.get("number") else "",
+                                         "snap": f'<br><a class="or" href="sms:{f["phone"]}">Text a photo</a>' if f.get("mobile") else "",
                                          "talk": f'<section class="talk in" id="ask">{photo(f, k["photo"])}<div><h2>Questions people ask</h2></div><div class="qa">{qa}</div></section>'})
     scene.pages = type("P", (), {"page": staticmethod(page)})
     try:
