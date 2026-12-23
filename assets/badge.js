@@ -1,3 +1,5 @@
+// No blue box when something is tapped. Every page already shows its own press.
+document.documentElement.style.setProperty('-webkit-tap-highlight-color', 'transparent');
 // Preview badge and the footer's "Cookies and visits" button both open the card. The choice is kept in this browser only.
 {
   const b = document.querySelector('.badge'), c = document.getElementById('pv');
