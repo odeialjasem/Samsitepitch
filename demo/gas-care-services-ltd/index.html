@@ -223,7 +223,7 @@ html{scroll-padding:5.2rem 0 6rem}#form{scroll-margin-top:-3rem}
 .quote .btn{color:var(--deep)}.talk::after{background:linear-gradient(90deg,color-mix(in srgb,var(--dark) 92%,transparent),color-mix(in srgb,var(--dark) 72%,transparent))}
 @media (max-width:60rem){
  .hero{--h:auto;min-height:0;color:var(--deep)}header b{font-size:1.2rem;max-width:11rem}.hero .topcall{background:var(--deep);color:#fff}header{color:var(--on)}
- .tabs{top:4.3rem;padding:.2rem}.tabs a{padding:0 1.05rem;font-size:1rem}.scrolled .tabs{top:.6rem}
+ .page{display:flow-root}.tabs{--th:3.15rem;position:sticky;top:.6rem;left:auto;translate:none;width:max-content;height:var(--th);margin:4.3rem auto calc(-4.3rem - var(--th));padding:.2rem}.tabs a{padding:0 1.05rem;font-size:1rem}
  .stage{position:relative;width:var(--mw);left:var(--mx);translate:calc(var(--mx)*-1) 0;margin-top:calc(var(--mpad,0rem) - 4rem)}.stage>img:not([src*=front]){-webkit-mask:linear-gradient(transparent,#000 var(--mfade,0rem));mask:linear-gradient(transparent,#000 var(--mfade,0rem))}.hero{background:linear-gradient(var(--wall,var(--ground)) 24rem,var(--ground) 0)}.stage h1 small{display:none}.wash{background:linear-gradient(var(--wall),color-mix(in srgb,var(--wall) 82%,transparent) var(--mw1,48%),transparent var(--mw2,78%));opacity:var(--mwash,.35)}.stage h1{left:var(--mhx);top:var(--mhy);font-size:var(--mhs);font-weight:300;color:var(--on)}.fade{display:none}
  .pin{font-size:1rem;left:var(--mpx,var(--x));top:var(--mpy,var(--y));--l:var(--ml)}
  .pin.d b{padding-inline:.3rem} .first{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:1.5rem var(--gut) 1.6rem}.words .rest{font-weight:400;font-size:2.2rem}.tool.g{padding:1.1rem}.tool h2{font-size:1.2rem}.tool:not(.g){order:-1}.tool:not(.g) h2{font-family:var(--head);font-weight:400;font-size:2.1rem;letter-spacing:-.015em}.ans,.roof .ans{min-height:7rem}
@@ -252,7 +252,7 @@ footer{align-items:baseline}
 @media (max-width:33.99rem){.roof:has(.tool.g) .stage{margin-bottom:min(0px,calc(max(100svh,37rem) - var(--dock) - 10.6rem - 3.5rem - (var(--mpad,0rem) - 4rem) - var(--mw)/var(--ratio)))}.roof .first:has(.tool.g){position:relative;background:var(--ground)}}
 @media (max-width:60rem){.roof .tool.g{order:-1;padding:1.4rem 1.3rem}.roof .tool.g h2{font-family:var(--head);font-weight:400;font-size:1.9rem;letter-spacing:-.015em}}
 /* Very large text: the menu, the line over the headline and the photo labels go by screen width, so no word is split or cut off */
-@media (max-width:17em){.tabs a{padding:0 2.4vw;font-size:4.1vw;min-height:11vw;white-space:nowrap}.stage h1 em{font-size:4.2vw}.pin{font-size:3.7vw}.pin.l,.pin.r{--l:calc(var(--ml)*.56)}}
+@media (max-width:17em){.tabs{--th:calc(11vw + .4rem)}.tabs a{padding:0 2.4vw;font-size:4.1vw;min-height:11vw;white-space:nowrap}.stage h1 em{font-size:4.2vw}.pin{font-size:3.7vw}.pin.l,.pin.r{--l:calc(var(--ml)*.56)}}
 /* A long name wraps beside the menu on a tablet */
 @media (min-width:60.01rem) and (max-width:75rem){header b{max-width:14.5rem}}
 /* Below the first screen: no boxes. Photos have soft shapes and run off the page, dark parts melt in, and the price panel hangs over the next photo */
@@ -388,9 +388,11 @@ new IntersectionObserver(([x])=>{seen=x.isIntersecting;seen?wake():clearTimeout(
 <script>
 {const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],A=$('.ans'),calm=matchMedia('(prefers-reduced-motion:reduce)');
 // The highlight stretches: its front edge sets off first, the back edge catches up, and two faint copies trail behind
-function glide(box,to){const g=box.querySelector('.glide'),was=g.at,L=to.offsetLeft,W=to.offsetWidth,T=to.offsetTop,H=to.offsetHeight,all=[g,...box.querySelectorAll('.ghost')];g.at={L,W,T};
+function glide(box,to){const g=box.querySelector('.glide'),busy=g.getAnimations().length,now=getComputedStyle(g),[nx,ny]=now.translate.split(' ').map(parseFloat),was=g.at&&(busy?{L:nx||0,T:ny||0,W:parseFloat(now.width)}:g.at),L=to.offsetLeft,W=to.offsetWidth,T=to.offsetTop,H=to.offsetHeight,all=[g,...box.querySelectorAll('.ghost')];g.at={L,W,T};all.forEach(x=>x.getAnimations().forEach(a=>a.cancel()));
   const end={translate:`${L}px ${T}px`,width:W+'px',height:H+'px'};all.forEach(x=>Object.assign(x.style,end));g.style.opacity=1;
-  if(!was||calm.matches||was.L===L&&was.T===T)return;const l=Math.min(was.L,L),r=Math.max(was.L+was.W,L+W),row=was.T===T,mid=row?{translate:`${l+(L>was.L?(L-was.L)*.35:0)}px ${T}px`,width:(r-l)*.8+'px'}:{translate:`${(was.L+L)/2}px ${(was.T+T)/2}px`,width:W+'px'};
+  if(!was||calm.matches||was.L===L&&was.T===T&&was.W===W)return;
+  // Tapped again before it arrived: go straight there from wherever it is, with no stretch or trail
+  if(busy){g.animate([{translate:`${was.L}px ${was.T}px`,width:was.W+'px'},{translate:end.translate,width:end.width}],{duration:260,easing:'cubic-bezier(.22,1,.36,1)'});return}const l=Math.min(was.L,L),r=Math.max(was.L+was.W,L+W),row=was.T===T,mid=row?{translate:`${l+(L>was.L?(L-was.L)*.35:0)}px ${T}px`,width:(r-l)*.8+'px'}:{translate:`${(was.L+L)/2}px ${(was.T+T)/2}px`,width:W+'px'};
   all.forEach((x,i)=>x.animate([{translate:`${was.L}px ${was.T}px`,width:was.W+'px',opacity:i?.5/i:1,easing:'cubic-bezier(.45,0,.7,1)'},{...mid,offset:.45,opacity:i?.5/i:1,easing:'cubic-bezier(.2,.7,.2,1)'},{translate:end.translate,width:end.width,opacity:i?0:1}],{duration:400+i*90}))}
 const P=$$('.pin,.chips button'),chips=$('.chips'),pics=$$('.inset img');
 if(chips){chips.classList.add('js');glide(chips,chips.querySelector('button'))}
@@ -403,9 +405,12 @@ const T=$$('.tick input'),S=$('.said'),G=$('#send'),hint=S&&S.textContent;
 T.forEach(t=>t.onchange=()=>{const on=T.filter(x=>x.checked).map(x=>x.value),m='Hi, I’ve got a list: '+(on.length>1?on.slice(0,-1).join(', ')+' and '+on.at(-1):on[0])+'. Can you help?';
   S.textContent=on.length?'“'+m+'”':hint;if(G)G.href=on.length?G.href.split(/[?&]/)[0]+'?&body='+encodeURIComponent(m):G.href.split('?')[0];if(G)G.lastChild.textContent=on.length?`, ${on.length} job${on.length>1?'s':''}`:''});
 // The top bar follows you down the page
-const N=$('.tabs'),L=[...N.querySelectorAll('a')],S2=L.map(x=>$(x.getAttribute('href')));let on;
+const N=$('.tabs'),L=[...N.querySelectorAll('a')],S2=L.map(x=>$(x.getAttribute('href')));let on,held;
 const mark=x=>{if(x===on)return;on=x;L.forEach(y=>y.toggleAttribute('aria-current',y===x));if(x)glide(N,x);else{N.querySelector('.glide').style.opacity=0;N.querySelector('.glide').at=null}};
-const io=new IntersectionObserver(es=>{es.forEach(x=>x.target.seen=x.isIntersecting);mark(L[S2.findIndex(s=>s.seen)])},{rootMargin:'-45% 0px -50% 0px'});S2.forEach(s=>io.observe(s));
+// A tap wins: sections passed on the way don't take the highlight. It follows the page again once that has stopped
+const free=ms=>{clearTimeout(held);held=setTimeout(()=>{held=0;mark(L[S2.findIndex(s=>s.seen)])},ms)};// The browser loses the last of several quick link jumps, so scroll there ourselves, and move the keyboard's place too
+L.forEach((x,i)=>{S2[i].tabIndex=-1;S2[i].style.outline='none';x.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();mark(x);free(500);S2[i].focus({preventScroll:true});S2[i].scrollIntoView()})});addEventListener('scroll',()=>held&&free(180),{passive:true});
+const io=new IntersectionObserver(es=>{es.forEach(x=>x.target.seen=x.isIntersecting);if(!held)mark(L[S2.findIndex(s=>s.seen)])},{rootMargin:'-45% 0px -50% 0px'});S2.forEach(s=>io.observe(s));
 addEventListener('resize',()=>{for(const b of[N,chips]){const c=b&&b.querySelector('[aria-current],[aria-pressed=true]');if(c){b.querySelector('.glide').at=null;glide(b,c)}}});
 document.fonts.ready.then(()=>dispatchEvent(new Event('resize')));
 // The big number at the end takes over from the small one

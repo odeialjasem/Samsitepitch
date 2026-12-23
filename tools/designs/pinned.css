@@ -123,7 +123,7 @@ html{scroll-padding:5.2rem 0 6rem}#form{scroll-margin-top:-3rem}
 .quote .btn{color:var(--deep)}.talk::after{background:linear-gradient(90deg,color-mix(in srgb,var(--dark) 92%,transparent),color-mix(in srgb,var(--dark) 72%,transparent))}
 @media (max-width:60rem){
  .hero{--h:auto;min-height:0;color:var(--deep)}header b{font-size:1.2rem;max-width:11rem}.hero .topcall{background:var(--deep);color:#fff}header{color:var(--on)}
- .tabs{top:4.3rem;padding:.2rem}.tabs a{padding:0 1.05rem;font-size:1rem}.scrolled .tabs{top:.6rem}
+ .page{display:flow-root}.tabs{--th:3.15rem;position:sticky;top:.6rem;left:auto;translate:none;width:max-content;height:var(--th);margin:4.3rem auto calc(-4.3rem - var(--th));padding:.2rem}.tabs a{padding:0 1.05rem;font-size:1rem}
  .stage{position:relative;width:var(--mw);left:var(--mx);translate:calc(var(--mx)*-1) 0;margin-top:calc(var(--mpad,0rem) - 4rem)}.stage>img:not([src*=front]){-webkit-mask:linear-gradient(transparent,#000 var(--mfade,0rem));mask:linear-gradient(transparent,#000 var(--mfade,0rem))}.hero{background:linear-gradient(var(--wall,var(--ground)) 24rem,var(--ground) 0)}.stage h1 small{display:none}.wash{background:linear-gradient(var(--wall),color-mix(in srgb,var(--wall) 82%,transparent) var(--mw1,48%),transparent var(--mw2,78%));opacity:var(--mwash,.35)}.stage h1{left:var(--mhx);top:var(--mhy);font-size:var(--mhs);font-weight:300;color:var(--on)}.fade{display:none}
  .pin{font-size:1rem;left:var(--mpx,var(--x));top:var(--mpy,var(--y));--l:var(--ml)}
  .pin.d b{padding-inline:.3rem} .first{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:1.5rem var(--gut) 1.6rem}.words .rest{font-weight:400;font-size:2.2rem}.tool.g{padding:1.1rem}.tool h2{font-size:1.2rem}.tool:not(.g){order:-1}.tool:not(.g) h2{font-family:var(--head);font-weight:400;font-size:2.1rem;letter-spacing:-.015em}.ans,.roof .ans{min-height:7rem}
@@ -152,7 +152,7 @@ footer{align-items:baseline}
 @media (max-width:33.99rem){.roof:has(.tool.g) .stage{margin-bottom:min(0px,calc(max(100svh,37rem) - var(--dock) - 10.6rem - 3.5rem - (var(--mpad,0rem) - 4rem) - var(--mw)/var(--ratio)))}.roof .first:has(.tool.g){position:relative;background:var(--ground)}}
 @media (max-width:60rem){.roof .tool.g{order:-1;padding:1.4rem 1.3rem}.roof .tool.g h2{font-family:var(--head);font-weight:400;font-size:1.9rem;letter-spacing:-.015em}}
 /* Very large text: the menu, the line over the headline and the photo labels go by screen width, so no word is split or cut off */
-@media (max-width:17em){.tabs a{padding:0 2.4vw;font-size:4.1vw;min-height:11vw;white-space:nowrap}.stage h1 em{font-size:4.2vw}.pin{font-size:3.7vw}.pin.l,.pin.r{--l:calc(var(--ml)*.56)}}
+@media (max-width:17em){.tabs{--th:calc(11vw + .4rem)}.tabs a{padding:0 2.4vw;font-size:4.1vw;min-height:11vw;white-space:nowrap}.stage h1 em{font-size:4.2vw}.pin{font-size:3.7vw}.pin.l,.pin.r{--l:calc(var(--ml)*.56)}}
 /* A long name wraps beside the menu on a tablet */
 @media (min-width:60.01rem) and (max-width:75rem){header b{max-width:14.5rem}}
 /* Below the first screen: no boxes. Photos have soft shapes and run off the page, dark parts melt in, and the price panel hangs over the next photo */
