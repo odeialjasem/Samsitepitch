@@ -167,7 +167,7 @@ footer{display:flex;flex-wrap:wrap;gap:.4rem 3rem;padding-block:2.2rem calc(var(
  .tool{padding:1.1rem 1.1rem 1.2rem}.tool:has(:checked) #send{position:sticky;z-index:2;bottom:calc(var(--dock) + .7rem);box-shadow:0 0 0 .5rem #37332F}.go .call{display:none}.ans{min-height:8.6rem;margin-top:1rem}.ans h3{font-size:1.75rem}
  .work{padding-block:4.5rem}.lead{grid-template-columns:minmax(0,1fr);margin-bottom:2rem}.mos{gap:2.75rem 0}.mos figure:nth-child(n),.mos .bare:nth-child(n){grid-column:1/-1;margin-top:0}.solo:not(.bare){grid-template-columns:minmax(0,1fr)}.mos .im,.wide figure:nth-child(1) .im{height:17rem}.mos figure:nth-child(even) .im{margin-left:3rem}
  .moment{height:32rem}.moment p{padding-bottom:2.2rem;font-size:1.2rem}.who{grid-template-columns:minmax(0,1fr);padding-block:4.5rem}.who ul{grid-template-columns:minmax(0,1fr)}.who li{padding:.9rem 0}.who li+li{border-top:1px solid rgb(0 0 0/.14)}
- .talk{grid-template-columns:minmax(0,1fr);padding-block:4.5rem}.talk::after{background:rgb(24 25 27/.8)}.chat p{font-size:1.1rem}.more{justify-content:flex-start}.end{grid-template-columns:minmax(0,1fr);padding-block:12rem 2.5rem}.end::after{background:linear-gradient(rgb(24 25 27/.12),rgb(24 25 27/.86) 42%)}form.quote{padding:1.2rem}
+ .talk{grid-template-columns:minmax(0,1fr);padding-block:4.5rem}.talk::after{background:rgb(24 25 27/.8)}.chat p{font-size:1.1rem}.more{justify-content:flex-start}.end{grid-template-columns:minmax(0,1fr);padding-block:12rem 2.5rem}.end::after{background:linear-gradient(rgb(24 25 27/.3),rgb(24 25 27/.62) 14%,rgb(24 25 27/.86) 42%)}form.quote{padding:1.2rem}
  .dock{padding-inline:1.2rem}.dock::before{inset:-2.4rem 0 0;background:linear-gradient(transparent,rgb(255 255 255/.9) 62%)}.dock .badge{font-size:.8rem;line-height:1.15;white-space:normal;width:6.6rem;padding:0;text-align:left}.dock .no{font-size:clamp(1.4rem,7vw,1.85rem)}
 }
 @media (max-height:27rem) and (min-width:34rem) and (max-width:60rem){
@@ -264,7 +264,9 @@ $$('.chips button').forEach(b=>b.onclick=()=>{
   $$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   const pic=$(`.shots [data-k="${b.dataset.k}"]`),show=()=>b.getAttribute('aria-pressed')==='true'&&$$('.shots img').forEach(x=>x.classList.toggle('on',x===pic));
   pic.loading='eager';pic.decode().then(show,show);
-  A.classList.remove('new');A.firstChild.textContent=b.dataset.h;A.lastChild.textContent=b.dataset.p;requestAnimationFrame(()=>requestAnimationFrame(()=>A.classList.add('new')))});
+  A.classList.remove('new');A.firstChild.textContent=b.dataset.h;A.lastChild.textContent=b.dataset.p;requestAnimationFrame(()=>requestAnimationFrame(()=>A.classList.add('new')));
+  // On a phone the answer can land behind the bottom bar
+  const t=$('.tool');if(t.getBoundingClientRect().bottom>$('.dock').getBoundingClientRect().top)t.scrollIntoView({block:'end'})});
 const T=$$('.tick input'),S=$('.said'),G=$('#send'),hint=S&&S.textContent;
 T.forEach(t=>t.onchange=()=>{const on=T.filter(x=>x.checked).map(x=>x.value),m='Hi, I’ve got a list: '+(on.length>1?on.slice(0,-1).join(', ')+' and '+on.at(-1):on[0])+'. Can you help?';
   S.textContent=on.length?'“'+m+'”':hint;if(G)G.href=on.length?G.href.split(/[?&]/)[0]+'?&body='+encodeURIComponent(m):G.href.split('?')[0];if(G)G.lastChild.textContent=on.length?`, ${on.length} job${on.length>1?'s':''}`:''});
