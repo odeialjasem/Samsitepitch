@@ -1,247 +1,45 @@
 {
   "slug": "genies-plumbing-and-heating-experts-limited",
-  "design": "signpost",
-  "name": "Genie's Plumbing & Heating",
-  "legal_name": "Genie's Plumbing & Heating Experts Limited",
-  "first_name": "Jay",
   "trade": "Plumber and heating engineer",
-  "phone": "07833606982",
-  "phone_display": "07833 606982",
-  "mobile": true,
-  "email": "geniesplumbingandheating@gmail.com",
-  "base": "Heald Green, Cheadle",
-  "areas": [
-    "Heald Green",
-    "Cheadle",
-    "Stockport",
-    "Altrincham",
-    "Hale",
-    "Macclesfield"
-  ],
-  "area_note": "Based in Heald Green, covering Cheshire and Greater Manchester.",
-  "headline": "No heating? Call Jay, day or night.",
-  "intro": "24-hour emergency call-outs from Heald Green. Gas Safe registered, with a no-obligation quote before the work starts.",
   "services": [
     [
-      "Boilers",
+      "Boilers and heating",
       "New boilers, breakdowns and yearly services.",
-      "boiler",
+      "radiator",
       [
-        "Ask for a reminder when next year's service is due"
+        "Gas Safe registered"
       ]
     ],
     [
-      "Heating and radiators",
-      "Repairs, upgrades, power flushing and underfloor heating.",
-      "rads",
-      [
-        "Radiators moved as well as replaced"
-      ]
+      "Toilets, taps and drains",
+      "A tap that drips, a toilet that won’t flush, a drain that’s backing up.",
+      "toilet",
+      []
     ],
     [
-      "Landlord gas certificates",
-      "Gas safety checks for landlords and homeowners.",
-      "cert",
+      "Bathrooms",
+      "Showers, baths and wet rooms.",
+      "shower",
       [
-        "Certificate when it's done"
-      ]
-    ],
-    [
-      "Drains, toilets and taps",
-      "Blockages, drips and everyday plumbing.",
-      "drains",
-      [
-        "Nothing's too small"
+        "Unvented hot water cylinders too"
       ]
     ],
     [
       "Gas cookers",
-      "Fitted by a Gas Safe registered engineer.",
-      "cooker",
-      [
-        "Gas safety testing as well"
-      ]
+      "Moving in, or changing over? Jay can connect it.",
+      "kitchen",
+      []
     ],
     [
-      "Bathrooms and hot water",
-      "Bathrooms, wet rooms, unvented cylinders and water softeners.",
-      "bath",
-      [
-        "Old tanks taken out and taken away"
-      ]
+      "Landlord gas certificates",
+      "Gas safety checks for homes you rent out, or live in.",
+      "rent",
+      []
     ]
   ],
-  "reviews": {
-    "source": "Which? Trusted Traders",
-    "url": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/",
-    "quotes": [
-      [
-        "He was polite and helpful and said he could come that day; he came when he said he would, diagnosed the problem, explained what was wrong.",
-        "Customer in Greater Manchester, December 2023. Which? Trusted Traders"
-      ],
-      [
-        "Trader kindly returned the following day as a fault was identified with the sink unit. No additional charge was made for the extra trip.",
-        "Which? Trusted Traders customer, December 2023"
-      ],
-      [
-        "Timely and high quality job - definitely recommend!",
-        "Which? Trusted Traders customer, December 2023"
-      ]
-    ],
-    "score": "4.9",
-    "count": 6,
-    "short": "Which?"
-  },
-  "claims": [
-    {
-      "text": "Gas Safe registered; no-obligation quotes; Which? Trusted Trader; services; review quotes",
-      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
-    },
-    {
-      "text": "24-hour emergency call-out",
-      "source": "https://www.trustatrader.com/traders/genies-plumbing-heating-experts-limited-24-hour-emergency-services-stockport-west"
-    },
-    {
-      "text": "Active private limited company 14269204",
-      "source": "https://find-and-update.company-information.service.gov.uk/company/14269204"
-    },
-    {
-      "text": "Open 24 hours every day; WRAS approved; 100% recommended; underfloor heating, water softeners; 4.9 from 6 reviews; full review texts (radiators moved, megaflow in garage, returned next day free)",
-      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
-    },
-    {
-      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
-      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
-    }
-  ],
-  "company_number": "14269204",
-  "built_at": "2026-12-22T02:50:31",
-  "topline": [
-    "Open 24 hours, every day",
-    "Plumbing and heating from Heald Green"
-  ],
-  "photos": {
-    "hero": {
-      "file": "u-b6fns2kOFsk.jpg",
-      "alt": "A white van driving fast along a country road"
-    },
-    "boiler": {
-      "file": "u-7cNw5DZAVkc.jpg",
-      "alt": "Heating pipework, valves and a gas meter"
-    },
-    "rads": {
-      "file": "u-l4VElKnNckI.jpg",
-      "alt": "A white radiator in a living room"
-    },
-    "cert": {
-      "file": "f3b1df8e8b.jpg",
-      "alt": "A gas meter on a white wall"
-    },
-    "drains": {
-      "file": "6fa5dc58e2.jpg",
-      "alt": "A plumber fixing the waste pipe under a sink"
-    },
-    "cooker": {
-      "file": "u-QdECiEXGCBU.jpg",
-      "alt": "A blue gas flame on a hob"
-    },
-    "bath": {
-      "file": "u-d5yfKfMSk9o.jpg",
-      "alt": "A bright bathroom with two basins"
-    },
-    "explain": {
-      "file": "u-l4MSGX319CE.jpg",
-      "alt": "A tall dark radiator with copper edges"
-    },
-    "street": {
-      "file": "u-wRzjSUICo6E.jpg",
-      "alt": "A yellow van parked on a cobbled street"
-    }
-  },
-  "members": [
-    [
-      "Gas Safe",
-      "Registered"
-    ],
-    [
-      "WRAS",
-      "Approved"
-    ],
-    [
-      "Which? Trusted Trader",
-      "Recommended by 100%"
-    ],
-    [
-      "24 hours",
-      "Every day of the week"
-    ]
-  ],
-  "work_title": "What Jay can sort out",
-  "work_text": "All plumbing jobs, however big or small.",
-  "explain": {
-    "title": "While you're waiting for Jay",
-    "text": "A few things that help, whatever time it is.",
-    "items": [
-      [
-        "Water where it shouldn't be?",
-        "Turn it off at the stopcock. It's often under the kitchen sink. Turn it clockwise."
-      ],
-      [
-        "Boiler flashing or gurgling?",
-        "Leave it off and take a photo of the lights or the code. One customer's flashing blue light turned out to be a blocked heat exchanger."
-      ],
-      [
-        "Smell gas?",
-        "Don't ring Jay first. Ring the National Gas Emergency Service on 0800 111 999. It's free, day or night."
-      ]
-    ]
-  },
-  "about": {
-    "title": "Small jobs, big jobs, 3am jobs",
-    "text": [
-      "Genie's is a plumbing and heating firm in Heald Green. Jay and his team look after boilers and central heating, but they'll come out for a dripping tap too.",
-      "You'll get a no-obligation quote before any work starts."
-    ],
-    "facts": [
-      "Gas Safe registered",
-      "WRAS approved",
-      "No-obligation quotes",
-      "Open 24 hours, seven days a week"
-    ]
-  },
-  "advice": "It's never too late in the day to ring.",
-  "faqs": [
-    [
-      "Are you really open all night?",
-      "Yes. The line's open 24 hours, every day of the week."
-    ],
-    [
-      "Can you come today?",
-      "Ring and ask. If Jay can get to you the same day, he will."
-    ],
-    [
-      "Do I have to go ahead once I've had a quote?",
-      "No. There's no obligation. Get the quote, then decide."
-    ],
-    [
-      "Can you move a radiator?",
-      "Yes. They've moved radiators, swapped old tanks and even put a new cylinder in a garage."
-    ],
-    [
-      "Do you do landlord certificates?",
-      "Yes. Gas safety checks and certificates for rented homes."
-    ],
-    [
-      "Will you come out for a small job?",
-      "Yes. Blocked toilets and dripping taps are all part of it."
-    ]
-  ],
-  "ask_title": "What's gone wrong?",
-  "ask_text": "If it can't wait, ring. If it can, write it down here.",
-  "hours": "Open 24 hours, seven days a week.",
   "topics": [
     "No heating or hot water",
-    "Leak",
+    "A leak",
     "Blocked drain or toilet",
     "Boiler service",
     "New boiler",
@@ -249,5 +47,262 @@
     "Bathroom",
     "Something else"
   ],
-  "form_hint": "What's happened?"
+  "form_hint": "What’s happened, and since when?",
+  "ask_title": "Tell Jay what’s happened",
+  "ask_text": "If it’s urgent, ring. If it can wait, write.",
+  "design": "pinned",
+  "name": "Genie’s Plumbing & Heating",
+  "legal_name": "Genie's Plumbing & Heating Experts Limited",
+  "first_name": "Jay",
+  "phone": "07833606982",
+  "phone_display": "07833 606982",
+  "mobile": true,
+  "email": "geniesplumbingandheating@gmail.com",
+  "base": "Heald Green, Cheadle",
+  "headline": "Plumber, 24/7. Plumbing and heating in Heald Green.",
+  "intro": "Plumbing and heating in Heald Green. Ring Jay any time, any day.",
+  "areas": [
+    "Heald Green",
+    "Cheadle",
+    "Stockport"
+  ],
+  "area_note": "Based in Heald Green, near Cheadle.",
+  "company_number": "14269204",
+  "photos": {
+    "hero": {
+      "file": "u-I9C_ZBNeC8s-m.jpg",
+      "alt": "Red brick semi-detached houses with bay windows and a hedge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "radiator": {
+      "file": "u-N6KVqGA44ZI.jpg",
+      "alt": "A white radiator under a window with a floor lamp beside it",
+      "sizes": "100vw"
+    },
+    "toilet": {
+      "file": "u-clEunYaIhNg.jpg",
+      "alt": "A cloakroom with a round basin and a toilet",
+      "sizes": "100vw"
+    },
+    "shower": {
+      "file": "u-3utObo8pdZ8.jpg",
+      "alt": "A shower room with a dark tiled floor",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-rJe9rkOvBWY.jpg",
+      "alt": "A small white kitchen with a gas hob and a washing machine",
+      "sizes": "100vw"
+    },
+    "rent": {
+      "file": "u-Vl0QaoLmHNE.jpg",
+      "alt": "A brick cottage with white windows and a white front door",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-l4MSGX319CE.jpg",
+      "alt": "Tall cast-iron radiator against a dark wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-4kgJW92pVTk.jpg",
+      "alt": "A tool bag open on a floor beside a skirting board",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-c314Gh8dXAo.jpg",
+      "alt": "A plumber fixing the waste pipe under a sink",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 61,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Genie%27s%20Plumbing%20%26%20Heating%20Experts&query_place_id=ChIJMYrCbQD1nyARhbeLOE2FrZA",
+    "short": "Google",
+    "quotes": [
+      [
+        "This team was great. They came out very quickly and provided me with a no obligation quote. Then spent the day working on draining my heating system and replacing 4 large radiators, including the valves. They were efficient, professional and very polite. …",
+        "Mahdi",
+        5
+      ],
+      [
+        "Wanted to get the boiler moved from the upstairs condenser room to the garage. Gave a very competitive price with good availability and did the job in 2 days. Also gave suggestions to get more out of the boiler. …",
+        "Waseem B",
+        5
+      ],
+      [
+        "Have used Genies plumbing and heating for the past few years. Jay fitted a full new heating system and has done multiple other jobs for me. Very knowledgeable, sensibly priced and genuine advice provided when needed.",
+        "Zak Z",
+        5
+      ],
+      [
+        "I highly recommend Genie's Plumbing & Heating having had various pieces of work carried out by them, including replacing my boiler, capping of old gas pipes and more. Jay and his team very professional, tidy and hard working, whilst keeping the prices low. …",
+        "Matthew M",
+        5
+      ]
+    ]
+  },
+  "about": {
+    "title": "Small jobs and big ones",
+    "text": [
+      "Jay and his team look after boilers and heating from Heald Green, and they’ll come out for a dripping tap too.",
+      "Quotes come with no obligation."
+    ],
+    "facts": [
+      [
+        "Gas Safe",
+        "Registered"
+      ],
+      [
+        "24 hours",
+        "Every day of the week"
+      ],
+      [
+        "Quotes",
+        "No obligation"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Gas Safe registered; no-obligation quotes; open 24 hours every day; boilers, power flushing, drains, toilets, taps, gas cookers, bathrooms, wet rooms, unvented cylinders, landlord and homeowner gas certificates (saved 21 Dec 2026)",
+      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
+    },
+    {
+      "text": "Which? Trusted Trader, 4.9 from 6 reviews; one says he could come that day, and came when he said he would (saved 21 Dec 2026)",
+      "source": "https://trustedtraders.which.co.uk/businesses/genie-s-plumbing-heating-experts-limited/"
+    },
+    {
+      "text": "24-hour emergency call-out",
+      "source": "https://www.trustatrader.com/traders/genies-plumbing-heating-experts-limited-24-hour-emergency-services-stockport-west"
+    },
+    {
+      "text": "Google: 4.9 from 61 reviews, comments copied word for word, cuts shown with …; one describes four large radiators and valves replaced in a day (seen 23 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Genie%27s%20Plumbing%20%26%20Heating%20Experts&query_place_id=ChIJMYrCbQD1nyARhbeLOE2FrZA"
+    },
+    {
+      "text": "Active private limited company 14269204",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14269204"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
+    }
+  ],
+  "summary": "24-hour plumbing and heating in Heald Green, Cheadle and Stockport. Gas Safe registered, with a no-obligation quote first.",
+  "scene": {
+    "look": "dark",
+    "accent": "#D9694A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s happened?",
+      "kind": "pick",
+      "options": [
+        [
+          "No heating",
+          "radiator",
+          "Is the whole house cold?",
+          "Check the timer first. If there’s a code on the boiler, text Jay a photo of it."
+        ],
+        [
+          "The boiler",
+          "kitchen",
+          "Flashing or gurgling?",
+          "Don’t keep resetting it. Text Jay a photo of the lights or the code."
+        ],
+        [
+          "The bathroom",
+          "shower",
+          "Tap dripping, or toilet blocked?",
+          "Small jobs count too. Ring Jay, or send a photo."
+        ],
+        [
+          "A leak",
+          "toilet",
+          "Water where it shouldn’t be?",
+          "Turn it off at the stopcock, often under the kitchen sink. Then ring Jay, whatever the time."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From a drip to a new boiler",
+      "lead": "Whatever it is, you speak to Jay."
+    },
+    "moment": [
+      "moment",
+      "Four radiators in a day",
+      "Drained, swapped and fitted with new valves, for one customer."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question to carry on.",
+      "photo": "talk",
+      "open": [
+        [
+          "The boiler’s flashing blue.",
+          "Is it still running?"
+        ],
+        [
+          "No, it’s gone off.",
+          "Don’t keep resetting it. Text me a photo of the lights."
+        ]
+      ],
+      "more": [
+        [
+          "Can I send a photo first?",
+          "Yes. Text it to Jay on 07833 606982. It helps to see the lights, the code or the leak."
+        ],
+        [
+          "Do I have to go ahead once I’ve had a quote?",
+          "No. There’s no obligation. Get the quote, then decide."
+        ],
+        [
+          "Will you come out for a small job?",
+          "Yes. Blocked toilets and dripping taps are all part of it."
+        ],
+        [
+          "Do you do landlord certificates?",
+          "Yes. Gas safety checks and certificates for rented homes."
+        ],
+        [
+          "I can smell gas. What do I do?",
+          "Don’t touch switches or light anything. Open the windows and doors, get outside, then ring the National Gas Emergency Service on 0800 111 999 before anyone else. It’s free, day or night."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Plumber, 24/7.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "number": true,
+      "lead": "Heald Green, 4.9 on Google",
+      "deep": "#2D352C",
+      "ground": "#ECEDE8",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.4995;--hx:4.2vw;--hy:25%;--hs:6.6cqw;--mw:190vw;--mx:25%;--mhx:14.6%;--mhy:22.5%;--mhs:9.6vw;--mwash:0;--wash:radial-gradient(44rem 32rem at 0 84%,rgb(45 53 44/.88),rgb(45 53 44/.6) 45%,transparent);--fade:linear-gradient(transparent,color-mix(in srgb,#2D352C 92%,transparent) 20rem);--mpad:5.6rem;--mfade:4rem;--wall:#f3f4f5",
+      "front": [],
+      "pins": {
+        "The boiler": [
+          "l",
+          "--x:30%;--y:38%;--dl:7rem;--ml:5.6rem;--mpx:30%;--mpy:39%"
+        ],
+        "No heating": [
+          "l",
+          "--x:37.2%;--y:46.4%;--dl:5.7rem;--ml:6rem;--mpx:35%;--mpy:51%"
+        ],
+        "The bathroom": [
+          "r",
+          "--x:45.4%;--y:49%;--dl:8.4rem;--ml:7.4rem;--mpx:45.4%;--mpy:45%"
+        ],
+        "A leak": [
+          "r",
+          "--x:45.4%;--y:61.5%;--dl:6.4rem;--ml:5.4rem;--mpx:45.4%;--mpy:61.5%"
+        ]
+      }
+    }
+  },
+  "built_at": "2026-12-23T06:09:00"
 }
