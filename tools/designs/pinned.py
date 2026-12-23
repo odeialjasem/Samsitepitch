@@ -37,7 +37,7 @@ def tool(f, o, t):
     if t["kind"] == "list":
         return scene.tool_html(f, t)
     first, own = t["options"][0], not o.get("pins")
-    text = f'<a class="or" href="sms:{f["phone"]}">{"Not sure? Text a photo" if o["kind"] == "roof" else "Text a photo"}</a>' if f.get("mobile") else ""
+    text = f'<a class="or" href="sms:{f["phone"]}">{"Not sure? Text a photo" if o["kind"] == "roof" else "Text a photo"}</a>' if f.get("mobile") else f'<a class="or" href="mailto:{e(f["email"])}">Email a photo</a>' if "photo" in str(t["options"]) and f.get("email") else ""
     seen = {x[1]: f["photos"][x[1]] for x in t["options"]}
     pics = "".join(photo(f, k, "26rem", cls="on" if k == first[1] else "").replace("<img ", f'<img data-k="{k}" ') for k in seen)
     chips = "".join(f'<button type="button" data-k="{x[1]}" data-h="{e(x[2])}" data-p="{e(x[3])}" aria-pressed="{str(i == 0).lower()}">{e(x[0])}</button>' for i, x in enumerate(t["options"]))

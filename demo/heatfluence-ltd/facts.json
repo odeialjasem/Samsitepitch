@@ -18,17 +18,11 @@
     ],
     [
       "Heating",
-      "Full heating systems, from the boiler to the radiators.",
+      "Boilers serviced and repaired, and full systems fitted.",
       "radiator",
       [
         "Gas Safe registered"
       ]
-    ],
-    [
-      "Boilers",
-      "Serviced, and repaired when they stop.",
-      "pipes",
-      []
     ],
     [
       "Shower rooms",
@@ -89,11 +83,6 @@
     "radiator": {
       "file": "u-wQkIGp6uK0A.jpg",
       "alt": "A tall black radiator beside a bath",
-      "sizes": "100vw"
-    },
-    "pipes": {
-      "file": "u-U0jpGKtMtWE.jpg",
-      "alt": "Boiler pipework with valves and a pump",
       "sizes": "100vw"
     },
     "ensuite": {
@@ -299,5 +288,5 @@
       }
     }
   },
-  "built_at": "2026-12-23T04:52:17"
+  "built_at": "2026-12-23T05:23:34"
 }
