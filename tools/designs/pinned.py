@@ -55,7 +55,7 @@ def render(f):
     r = s.get("rating") or f["reviews"]
     qa = "".join(f'<details{" open" if i == 0 else ""}><summary>{e(q)}</summary><p>{e(a)}</p></details>' for i, (q, a) in enumerate(k["more"]))
     link = "Read the comments" if f["reviews"].get("quotes") else "See the reviews"
-    score = (f'<a class="score" href="#reviews"><b>{e(r["score"])}</b><span>{stars(r["score"])}out of 5, from {r["count"]} customers<br>on {e(r["short"])} (Trading Standards)<br><u>{link}</u></span></a>')
+    score = (f'<a class="score" href="#reviews"><b>{e(r["score"])}</b><span>{stars(r["score"])}out of 5, from {r["count"]} customers<br>on {e(r["short"])} <span class="nw">(Trading Standards)</span><br><u>{link}</u></span></a>')
     if o["kind"] == "rail":
         score = f'<a class="score" href="#reviews"><span>{stars(r["score"])}on {e(r["short"])}, run with Trading Standards<br><u>{link}</u></span></a>'
     real = pages.page

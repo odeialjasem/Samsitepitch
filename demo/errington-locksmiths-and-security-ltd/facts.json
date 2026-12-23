@@ -195,7 +195,7 @@
       "source": "https://www.google.com/maps/search/?api=1&query=Errington%20Locksmiths%20and%20Security%20LTD&query_place_id=ChIJXyB9RshUdkgRZKIn5cmUAAE"
     }
   ],
-  "built_at": "2026-12-22T21:29:05",
+  "built_at": "2026-12-23T03:32:37",
   "summary": "Lockouts, door repairs, new locks and alarms in Milton Keynes, 24 hours a day.",
   "scene": {
     "look": "dark",
@@ -288,7 +288,7 @@
       "number": true,
       "deep": "#2A2422",
       "ground": "#E4E2E1",
-      "vars": "--ratio:1.4995;--hy:21%;--hs:10.2cqw;--mw:165vw;--mx:58%;--mhx:26%;--mhy:26%;--mhs:14.4vw;--wash:linear-gradient(90deg,rgb(228 226 225/.5),transparent 55%);--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 92%,transparent) 19rem);--mpad:4rem;--mfade:5rem;--wall:#a39f9f"
+      "vars": "--ratio:1.4995;--hy:21%;--hs:10.2cqw;--mw:165vw;--mx:58%;--mhx:26%;--mhy:37%;--mhs:14.4vw;--wash:linear-gradient(90deg,rgb(228 226 225/.5),transparent 55%);--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 92%,transparent) 19rem);--mpad:1rem;--mfade:5rem;--wall:#a39f9f"
     }
   }
 }
