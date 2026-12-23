@@ -11,7 +11,7 @@
   "form_hint": "What does it do, or not do?",
   "ask_title": "Tell us about your door",
   "ask_text": "Or your windows. Rough sizes are fine for a first chat.",
-  "design": "scene",
+  "design": "pinned",
   "name": "Mark Robbins Improvements",
   "legal_name": "Mark Robbins Improvements Limited",
   "first_name": "Mark",
@@ -194,7 +194,7 @@
       "source": "https://markrobbinsltd.co.uk/contact.html"
     }
   ],
-  "built_at": "2026-12-22T21:37:53",
+  "built_at": "2026-12-23T00:43:19",
   "summary": "Front doors, windows and conservatories, with a showroom on the High Street in Street, Somerset.",
   "scene": {
     "look": "dark",
@@ -205,12 +205,6 @@
       "title": "Go and open your front door. Does it…",
       "kind": "pick",
       "options": [
-        [
-          "Catch",
-          "hero",
-          "Look at the gap round it",
-          "If it’s wider at one end, the door may have dropped. Sometimes the hinges just need adjusting."
-        ],
         [
           "Lock stiffly",
           "lock",
@@ -228,6 +222,12 @@
           "colour",
           "Take a photo from the road",
           "Get the whole house in. It’s easier to choose a colour next to your own brick."
+        ],
+        [
+          "Catch",
+          "hero",
+          "Look at the gap round it",
+          "If it’s wider at one end, the door may have dropped. Sometimes the hinges just need adjusting."
         ]
       ]
     },
@@ -237,8 +237,8 @@
     },
     "moment": [
       "moment",
-      "157a",
-      "High Street, Street. Ring to book a time, evenings and weekends too. Bring a photo of your house and try a few handles."
+      "The showroom’s at 157a High Street",
+      "That’s in Street. Ring to book a time, evenings and weekends too. Bring a photo of your house and try a few handles."
     ],
     "talk": {
       "title": "Before you come in",
@@ -287,6 +287,15 @@
       "source": "Buy With Confidence",
       "url": "https://www.buywithconfidence.gov.uk/profile/mark-robbins-improvements-ltd/10327/",
       "short": "Buy With Confidence"
+    },
+    "open": {
+      "big": "Try the door",
+      "rest": "before you buy it",
+      "kind": "side",
+      "deep": "#2A3230",
+      "ground": "#ECEBE4",
+      "on": "#FBF6E6",
+      "vars": "--ratio:1.4995;--hy:20.5%;--hs:10.6cqw;--mw:165vw;--mx:10%;--mhx:7.2%;--mhy:19%;--mhs:16vw;--wash:linear-gradient(rgb(28 36 35/.62),rgb(28 36 35/.5) 22%,transparent 40%);--fade:linear-gradient(transparent,color-mix(in srgb,#1F2625 90%,transparent) 17rem);--mpad:5.9rem;--mfade:6rem;--wall:#4a5351;--mwash:.85;--mw1:26%;--mw2:40%"
     }
   }
 }

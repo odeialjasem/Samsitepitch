@@ -11,7 +11,7 @@
   "form_hint": "Draughts, mist, a freezing conservatory?",
   "ask_title": "Which room is cold?",
   "ask_text": "Say how many windows or doors, and roughly how big.",
-  "design": "scene",
+  "design": "pinned",
   "name": "M&G Windows",
   "legal_name": "M & G Windows (Ynys Mon) Limited",
   "first_name": "M&G",
@@ -19,7 +19,7 @@
   "phone_display": "0800 074 8831",
   "email": "contact@mgwindows.com",
   "base": "Gaerwen, Anglesey",
-  "headline": "Stop heating the garden.",
+  "headline": "Cold in here? It could just be the roof.",
   "intro": "Windows, doors and conservatories on Anglesey and across North Wales. Tap the room that’s cold.",
   "services": [
     [
@@ -66,8 +66,8 @@
   "company_number": "02838609",
   "photos": {
     "hero": {
-      "file": "u-3-O7XTJo9qk.jpg",
-      "alt": "A row of stone cottages with slate roofs and a green door",
+      "file": "u-ljX2si20Vek.jpg",
+      "alt": "A sunroom with a glass roof and wicker chairs",
       "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "conserv": {
@@ -91,13 +91,13 @@
       "sizes": "100vw"
     },
     "moment": {
-      "file": "u-ljX2si20Vek.jpg",
-      "alt": "A sunroom with a glass roof and wicker chairs",
+      "file": "u-vtRMImxIZPI.jpg",
+      "alt": "Black and white cottages below a Welsh hillside",
       "sizes": "(max-width:60rem) 170vw, 100vw"
     },
     "talk": {
-      "file": "u-vtRMImxIZPI.jpg",
-      "alt": "Black and white cottages below a Welsh hillside",
+      "file": "u-NwW0XgGjDks.jpg",
+      "alt": "Wide glass doors opening onto a garden",
       "sizes": "100vw"
     },
     "end": {
@@ -195,12 +195,6 @@
       "kind": "pick",
       "options": [
         [
-          "By the windows",
-          "hero",
-          "Hold your hand to the frame",
-          "Moving air can mean a worn seal. Mist between the panes means the glass unit has failed."
-        ],
-        [
           "The conservatory",
           "conserv",
           "Start with the roof",
@@ -217,6 +211,12 @@
           "patio",
           "Try the slide",
           "If they’re heavy to move, they may not be shutting tight."
+        ],
+        [
+          "By the windows",
+          "windows",
+          "Hold your hand to the frame",
+          "Moving air can mean a worn seal. Mist between the panes means the glass unit has failed."
         ]
       ]
     },
@@ -272,7 +272,15 @@
       "source": "Buy With Confidence",
       "url": "https://www.buywithconfidence.gov.uk/profile/m-g-windows-ynys-mon-ltd/8723/",
       "short": "Buy With Confidence"
+    },
+    "open": {
+      "big": "Cold in here?",
+      "rest": "It could just be the roof.",
+      "kind": "strip",
+      "deep": "#1E3A33",
+      "ground": "#E6EBE8",
+      "vars": "--ratio:1.7778;--hy:23%;--hs:10.4cqw;--mw:215vw;--mx:24%;--mhx:14.6%;--mhy:25%;--mhs:14.6vw;--wash:linear-gradient(rgb(236 241 239/.82),rgb(236 241 239/.66) 30%,transparent 52%);--fade:linear-gradient(transparent,color-mix(in srgb,var(--ground) 88%,transparent) 18rem);--mpad:4rem;--mfade:5rem;--wall:#dde5e2;--mwash:.85"
     }
   },
-  "built_at": "2026-12-22T21:37:49"
+  "built_at": "2026-12-23T00:43:19"
 }
