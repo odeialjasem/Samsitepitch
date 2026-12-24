@@ -1,0 +1,311 @@
+{
+  "slug": "the-bath-garden-company-ltd",
+  "design": "pinned",
+  "email": "info@thebathgardencompany.co.uk",
+  "company_number": "11602818",
+  "mobile": false,
+  "trade": "Landscapers",
+  "name": "The Bath Garden Company",
+  "legal_name": "The Bath Garden Company Ltd",
+  "first_name": "John",
+  "phone": "01225318849",
+  "phone_display": "01225 318849",
+  "base": "Bath, Somerset",
+  "headline": "Awkward garden? Landscapers in Bath.",
+  "intro": "Landscapers in Bath. Steep, small or hard to get into, John will come and look for free.",
+  "summary": "Garden design and landscaping in Bath, for gardens that slope, squeeze or won’t grow grass.",
+  "areas": [
+    "Bath",
+    "Bristol",
+    "Wiltshire",
+    "Somerset",
+    "Gloucestershire"
+  ],
+  "area_note": "Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "Steps and terraces",
+      "Flat places to sit, on ground that isn’t.",
+      "steps",
+      []
+    ],
+    [
+      "Design and drawings",
+      "To scale, with the materials and every plant marked on.",
+      "plant",
+      []
+    ],
+    [
+      "Decks and patios",
+      "A level floor for a table and chairs, even on a hill.",
+      "deck",
+      [
+        "Fencing too"
+      ]
+    ],
+    [
+      "Wildlife and planting",
+      "A pond, a gravel path and plants for the bees.",
+      "wild",
+      []
+    ]
+  ],
+  "topics": [
+    "A sloping garden",
+    "A small garden",
+    "A deck or patio",
+    "Planting and design",
+    "A lawn",
+    "The whole garden",
+    "Something else"
+  ],
+  "form_hint": "What makes it awkward?",
+  "ask_title": "Tell John what’s awkward about it",
+  "ask_text": "The first visit’s free, whatever you decide.",
+  "about": {
+    "title": "John walks round it with you first",
+    "text": [
+      "He’s been in gardening and landscaping for 30 years. He’ll look at the soil, the levels and the view, and ask what you’d like.",
+      "You’ll be living there while we work, so we check in every week. We plan round school runs and getting to work."
+    ],
+    "facts": [
+      [
+        "30 years",
+        "In gardens and landscaping"
+      ],
+      [
+        "Every week",
+        "We catch up with you"
+      ],
+      [
+        "Free",
+        "First visit and advice"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#2C78AE",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What makes it tricky?",
+      "kind": "pick",
+      "options": [
+        [
+          "It slopes",
+          "steps",
+          "Go with it, or build over it",
+          "John put a deck over sloping ground at Poets Corner, so there’d be one big level place to sit."
+        ],
+        [
+          "No side gate",
+          "plant",
+          "Then it all goes through the house",
+          "Katie’s had no rear access at all. We still made two outside areas there."
+        ],
+        [
+          "It’s tiny",
+          "deck",
+          "Pick one thing to do well",
+          "Somewhere to sit usually comes first. John will tell you what fits, and what won’t."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What an awkward garden can be",
+      "lead": "From one small job to starting again from bare earth."
+    },
+    "moment": [
+      "moment",
+      "No way in from the back",
+      "Katie’s garden was a tight space, with a tight brief to match. Now it’s two outside areas, and “it’s transformed the way we live”."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s on a hill.",
+          "Up or down from the house?"
+        ]
+      ],
+      "more": [
+        [
+          "Can you do anything with a steep garden?",
+          "Yes. Steps, a deck or a few level terraces. It depends on the soil, and where the sun falls."
+        ],
+        [
+          "Should a sunny corner be raised up?",
+          "Not always. For one Bath garden John went down instead, with a few steps to a lower patio. It’s more sheltered that way."
+        ],
+        [
+          "Grass won’t grow there. What can I do?",
+          "Try something else. In Bathwick the lawn was on top of an underground car park, so we laid artificial grass."
+        ],
+        [
+          "Do I get a drawing?",
+          "Yes. It’s to scale, with the materials and the planting on it. We go through it together before anything’s dug."
+        ],
+        [
+          "Can we live there while you work?",
+          "Most people do. We talk every week, and plan round school runs and work."
+        ],
+        [
+          "Is the first visit free?",
+          "Yes. John will walk round with you and talk through what’s possible."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Awkward garden?",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Bath landscapers, 5.0 on Google",
+      "deep": "#26382B",
+      "ground": "#EFF2EB",
+      "vars": "--iw:max(21vw,15rem);--ratio:1.4995;--hx:4.2vw;--hy:19.6%;--hs:8cqw;--mw:190vw;--mx:27%;--mhx:15.6%;--mhy:12%;--mhs:12.4vw;--mwash:.92;--mw1:8%;--mw2:26%;--wash:linear-gradient(rgb(239 242 238/.86),rgb(239 242 238/.72) 16%,transparent 29%),radial-gradient(40rem 25rem at 0 72%,rgb(30 46 34/.92),rgb(30 46 34/.72) 45%,transparent);--fade:linear-gradient(transparent 12rem,rgb(30 46 34/.42) 28rem);--mpad:7.6rem;--mfade:3rem;--wall:#e9ebeb",
+      "front": [],
+      "pins": {
+        "It slopes": [
+          "l",
+          "--x:60%;--y:73%;--dl:6.4rem;--ml:5.6rem;--mpx:58%;--mpy:77%"
+        ],
+        "No side gate": [
+          "l",
+          "--x:39%;--y:61.6%;--dl:7.6rem;--ml:6.8rem;--mpx:39%;--mpy:51%"
+        ],
+        "It’s tiny": [
+          "l",
+          "--x:59.5%;--y:58%;--dl:5rem;--ml:5rem;--mpx:51%;--mpy:43%"
+        ]
+      }
+    },
+    "job": {
+      "title": "Talk, draw, build",
+      "steps": [
+        [
+          "Talk",
+          "John walks round with you and listens to what you like, and what you can’t stand."
+        ],
+        [
+          "Draw",
+          "You see it to scale, plants and all, and change what you want to."
+        ],
+        [
+          "Build",
+          "Once you’ve said yes to the drawing. We check in every week."
+        ]
+      ],
+      "price": [
+        [
+          "The slope",
+          "Moving earth and holding it back takes time."
+        ],
+        [
+          "The way in",
+          "By barrow through a hallway is slower than by digger."
+        ],
+        [
+          "What it’s made of",
+          "Stone, timber and gravel all cost different amounts."
+        ],
+        [
+          "The planting",
+          "Small plants cost less, if you can wait for them to grow."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-xZwEP9NQCa0.jpg",
+      "alt": "A sloping lawn below a row of old houses",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "steps": {
+      "file": "u-efbMfLNEmEw.jpg",
+      "alt": "Grass steps cut into a sunny slope",
+      "sizes": "100vw"
+    },
+    "plant": {
+      "file": "u-Q6idntPxHdE.jpg",
+      "alt": "A honey-coloured stone house behind a garden wall and gate",
+      "sizes": "100vw"
+    },
+    "deck": {
+      "file": "u-JN8FtdhdSJ8.jpg",
+      "alt": "Stone steps up to a raised deck among trees",
+      "sizes": "100vw"
+    },
+    "wild": {
+      "file": "u-F7aue2ipBPI.jpg",
+      "alt": "A garden path between two banks of lavender",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-cJoVbvvdRq4.jpg",
+      "alt": "Old cottages behind a full flower garden",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-yKm8TSrq-m8.jpg",
+      "alt": "Curving stone steps up a slope",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-y264Zs2_70k.jpg",
+      "alt": "A path through tall planting to a small garden room",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 16,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Bath%20Garden%20Company&query_place_id=ChIJFWTLHWWBcUgReVBHZxPR6_E",
+    "short": "Google",
+    "quotes": [
+      [
+        "John and his team were exceptional. We gave them a tight brief in a tight space (with no rear access) and they did an incredible job. We now have two outside areas that are beautiful, it’s transformed the way we live. Their attention to detail was second to none and no job was too much. We would highly recommend John and his team to all.",
+        "Katie A",
+        5
+      ],
+      [
+        "John and team were brilliant from start to finish and have completely transformed our garden. They were professional, considerate and great at communication throughout.  I wouldn't hesitate to recommend them for being brilliant in all aspects, friendly and courteous and left everything immaculate.",
+        "Samantha R",
+        5
+      ],
+      [
+        "John had been excellent in working with me to create the garden that I wanted. He is very professional and the quality is extremely high. I would definitely recommend.",
+        "Patrick M",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "John, the proprietor, arranges a free consultation; 30 years working in the garden and landscaping industry; Consult, Design, Create; Bath, Bristol, Wiltshire, Somerset, Gloucestershire (seen 24 Dec 2026)",
+      "source": "https://thebathgardencompany.co.uk/"
+    },
+    {
+      "text": "First visit: walk round the site discussing soil, aspects, levels and views; scaled drawings with materials and detailed planting schemes; a further meeting to go through the design; weekly liaison so school runs and getting to work are not affected; paving, fencing, decking, patios, turfing, water features; small jobs to complete renovations (seen 24 Dec 2026)",
+      "source": "https://thebathgardencompany.co.uk/services"
+    },
+    {
+      "text": "Projects: wildlife garden with natural pond and gravel path for a beekeeper, Bloomfield Park; artificial grass above an underground car park where grass would not grow, Bathwick; deck giving a level area on sloping land, Poets Corner; lower patio reached by new steps in a suntrap instead of raising it (seen 24 Dec 2026)",
+      "source": "https://thebathgardencompany.co.uk/bath-garden-company-projects"
+    },
+    {
+      "text": "Google: 5.0 from 16 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=The%20Bath%20Garden%20Company&query_place_id=ChIJFWTLHWWBcUgReVBHZxPR6_E"
+    },
+    {
+      "text": "Active company 11602818",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/11602818"
+    }
+  ],
+  "built_at": "2026-12-24T00:49:18"
+}

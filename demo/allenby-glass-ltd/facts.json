@@ -1,0 +1,306 @@
+{
+  "slug": "allenby-glass-ltd",
+  "design": "pinned",
+  "email": "sales@allenbyglass.com",
+  "company_number": "03441959",
+  "mobile": false,
+  "trade": "Glass cut to size",
+  "name": "Allenby Glass",
+  "legal_name": "Allenby Glass Ltd",
+  "first_name": "us",
+  "phone": "01522539719",
+  "phone_display": "01522 539719",
+  "base": "Lincoln",
+  "headline": "Glass, cut while you wait. Lincoln glass workshop.",
+  "intro": "Bring the size, or bring the old piece. Weekdays, 9 to 3.",
+  "summary": "Glass cut to size, mirrors, greenhouse panes and double-glazed units, from our workshop in Lincoln.",
+  "areas": [
+    "Lincoln"
+  ],
+  "area_note": "We’re at 22 Deacon Road, Lincoln, LN2 4JB. Open Monday to Friday, 9am to 3pm.",
+  "services": [
+    [
+      "Glass cut to size",
+      "One pane or a stack of them.",
+      "old",
+      [
+        "Cut while you wait"
+      ]
+    ],
+    [
+      "Greenhouse glass",
+      "John’s had two sets from us, for two projects.",
+      "green",
+      []
+    ],
+    [
+      "Double-glazed units",
+      "Odd sizes and shapes, made on site.",
+      "misty",
+      []
+    ],
+    [
+      "Mirrors and shelves",
+      "Cut to fit the wall you’ve got.",
+      "mirror",
+      []
+    ],
+    [
+      "Splashbacks",
+      "In 24 colours and textures.",
+      "splash",
+      []
+    ]
+  ],
+  "topics": [
+    "Glass cut to size",
+    "Greenhouse glass",
+    "A misty window",
+    "A mirror or shelf",
+    "A splashback",
+    "Something else"
+  ],
+  "form_hint": "The size, and what it’s for",
+  "ask_title": "Send us the size",
+  "ask_text": "Width by height, in millimetres. A photo helps too.",
+  "about": {
+    "title": "Three people in 1997. Thirteen now.",
+    "text": [
+      "We’re a family business, and we started on Allenby Industrial Estate. In 2012 we moved into our own workshop on Deacon Road.",
+      "Aj has had several units made here, to odd sizes. He says we’re flexible and the prices are reasonable."
+    ],
+    "facts": [
+      [
+        "Since 1997",
+        "In Lincoln"
+      ],
+      [
+        "Weekdays",
+        "9am to 3pm"
+      ],
+      [
+        "5.0 on Google",
+        "From 18 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-xDL_zia0q8o.jpg",
+      "alt": "Sun coming through the glass roof of a conservatory with ferns",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "old": {
+      "file": "u-LYdXESrw4dY.jpg",
+      "alt": "A glazed front door with a wreath, set in red brick",
+      "sizes": "100vw"
+    },
+    "misty": {
+      "file": "u-NwW0XgGjDks.jpg",
+      "alt": "Wide glass doors opening onto a garden",
+      "sizes": "100vw"
+    },
+    "green": {
+      "file": "u-ljX2si20Vek.jpg",
+      "alt": "A glass-roofed sunroom with wicker sofas",
+      "sizes": "100vw"
+    },
+    "mirror": {
+      "file": "u-d5yfKfMSk9o.jpg",
+      "alt": "Two basins with brushed taps and arched mirrors",
+      "sizes": "100vw"
+    },
+    "splash": {
+      "file": "u-8OvuBRDLN4U.jpg",
+      "alt": "A dark green panelled kitchen with a brass tap",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-Vl0QaoLmHNE.jpg",
+      "alt": "A brick cottage with white windows and a white front door",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-2X9H1lD_k2Q.jpg",
+      "alt": "A bathroom with two oval mirrors, an oak unit and a bath",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-KquWQRu_-fI.jpg",
+      "alt": "Green wooden garden gate",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#9CC7B4",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s broken or missing?",
+      "kind": "pick",
+      "options": [
+        [
+          "An old pane",
+          "old",
+          "Bring a piece of it",
+          "Even a corner helps us match a pattern. Wrap it in a towel and mind your hands."
+        ],
+        [
+          "Greenhouse glass",
+          "green",
+          "Measure the gap, not the bits",
+          "Write down the width and the height, and how many you need."
+        ],
+        [
+          "A misty window",
+          "misty",
+          "The frame can often stay",
+          "If it’s cloudy between the panes, the sealed unit has gone. We make new ones here."
+        ],
+        [
+          "A mirror",
+          "mirror",
+          "Any size you like",
+          "Tell us the size, and where it’s going."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Made here, collected by you",
+      "lead": "For homes and for trade."
+    },
+    "moment": [
+      "moment",
+      "He called in on the off chance",
+      "Mark’s glass must have been 30 years old, he says. The man at the counter knew it straight away."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "I’ve only got one small pane to replace.",
+          "That’s fine. Have you got the size?"
+        ]
+      ],
+      "more": [
+        [
+          "Do you do just one pane?",
+          "Yes. Mark’s was one, and it cost him less than a fiver. Ring for a price on yours."
+        ],
+        [
+          "How do I measure for greenhouse glass?",
+          "Measure the gap the pane sits in, width then height. Ring us if you’re not sure and we’ll talk you through it."
+        ],
+        [
+          "My window’s misty inside. Is it a new window?",
+          "Usually it’s only the glass unit, not the frame. Tell us the size and we’ll price one."
+        ],
+        [
+          "Do I need safety glass?",
+          "In doors, beside doors and low down, yes. Tell us where it’s going and we’ll say."
+        ],
+        [
+          "Can you match an old pattern?",
+          "Bring a piece in and we’ll have a look."
+        ],
+        [
+          "Are you open on Saturday?",
+          "No. Monday to Friday, 9am to 3pm."
+        ]
+      ]
+    },
+    "job": {
+      "title": "In and out with your glass",
+      "steps": [
+        [
+          "Measure it twice",
+          "In millimetres. Or bring the old piece with you."
+        ],
+        [
+          "Ring, or call in",
+          "Weekdays, 9am to 3pm. Tell us what it’s for, because some places need safety glass."
+        ],
+        [
+          "Take it home",
+          "We cut a lot of it while you wait. Units and toughened glass take longer."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "Bigger costs more."
+        ],
+        [
+          "The thickness",
+          "A shelf needs thicker glass than a picture frame."
+        ],
+        [
+          "The type",
+          "Toughened, patterned and coloured glass cost more than plain."
+        ],
+        [
+          "The edges",
+          "Polished, if people will touch them."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Glass, cut while\nyou wait.",
+      "lead": "Lincoln, weekdays 9 to 3",
+      "deep": "#1F2E2A",
+      "ground": "#EDF1EE",
+      "on": "#F6FBF4",
+      "vars": "--ratio:1.7778;--iw:min(23vw,25rem);--hx:15vw;--hy:21.5%;--hs:6.2cqw;--mw:196vw;--mx:62%;--mhx:34%;--mhy:24%;--mhs:11.6vw;--wash:linear-gradient(rgb(31 46 42/.62),rgb(31 46 42/.2) 40%,transparent 56%),radial-gradient(38rem 26rem at 0 94%,rgb(31 46 42/.95),rgb(31 46 42/.68) 48%,transparent);--mpad:5rem;--wall:#2b3a35;--fade:linear-gradient(transparent,color-mix(in srgb,#1F2E2A 90%,transparent) 21rem);--mfade:4rem;--mwash:.6;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 18,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Allenby%20Glass%20Ltd&query_place_id=ChIJrev1hmdbeEgRoyhrrAOhkek",
+    "short": "Google",
+    "quotes": [
+      [
+        "I just called in on the off chance, I was met by a really helpful man, he was very knowledgeable and knew the glass I wanted immediately, this glass must be 30 years old,  they cut the glass and it was less than a fiver. Brilliant service . Thanks guys.",
+        "Mark F",
+        5
+      ],
+      [
+        "An excellent company who have provided me with two sets of perfectly cut greenhouse glass for two projects I have been involved with.  Excellent customer service and a great product.",
+        "John L",
+        5
+      ],
+      [
+        "I've had several double glazing units made to order to custom sizes and configurations. The company is flexible and accommodating and the prices are very reasonable.",
+        "Aj L",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Glass cut to size while you wait; double-glazed units made on site; greenhouse glass, mirrors, shelves, toughened glass, splashbacks in 24 colours and textures; Monday to Friday 9am to 3pm; 22 Deacon Road, Lincoln, LN2 4JB; public and trade (seen 24 Dec 2026)",
+      "source": "https://www.allenbyglass.com/"
+    },
+    {
+      "text": "Started 1997 on Allenby Industrial Estate with three people, now thirteen; purpose-built factory since January 2012; family business (seen 24 Dec 2026)",
+      "source": "https://www.allenbyglass.com/about"
+    },
+    {
+      "text": "Google: 5.0 from 18 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Allenby%20Glass%20Ltd&query_place_id=ChIJrev1hmdbeEgRoyhrrAOhkek"
+    },
+    {
+      "text": "Active company 03441959, incorporated 30 September 1997",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03441959"
+    }
+  ],
+  "built_at": "2026-12-24T00:40:45"
+}

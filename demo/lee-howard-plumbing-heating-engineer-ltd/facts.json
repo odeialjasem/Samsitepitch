@@ -1,0 +1,316 @@
+{
+  "slug": "lee-howard-plumbing-heating-engineer-ltd",
+  "design": "pinned",
+  "email": "lee@lhplumbingservice.co.uk",
+  "company_number": "17113935",
+  "mobile": true,
+  "trade": "Heating engineers",
+  "name": "Lee Howard Plumbing & Heating",
+  "legal_name": "Lee Howard Plumbing & Heating Engineer Ltd",
+  "first_name": "Lee",
+  "phone": "07599701355",
+  "phone_display": "07599 701355",
+  "base": "Scarborough, North Yorkshire",
+  "headline": "Warm house, warm towels. Heating and bathrooms in Scarborough.",
+  "intro": "Lee fits boilers, radiators and bathrooms in Scarborough and along the coast. You get a detailed quote first.",
+  "summary": "Boilers, radiators and bathrooms in Scarborough and along the Yorkshire coast.",
+  "areas": [
+    "Scarborough",
+    "Yorkshire coast"
+  ],
+  "area_note": "Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "Radiators and heating",
+      "One new radiator, or the whole house.",
+      "rad",
+      [
+        "Power flushing too"
+      ]
+    ],
+    [
+      "Bathrooms",
+      "A new shower room, or the full bathroom.",
+      "bath",
+      []
+    ],
+    [
+      "Easier bathrooms",
+      "Walk-in showers, baths with easy access, rails and non-slip floors.",
+      "walkin",
+      []
+    ],
+    [
+      "Boilers",
+      "Fitted, serviced and mended. New ones come with a warranty of 5 to 12 years.",
+      "work",
+      [
+        "Gas Safe registered"
+      ]
+    ],
+    [
+      "Hot water",
+      "Cylinders, electric showers, and small heaters for under the sink.",
+      "hot",
+      []
+    ]
+  ],
+  "topics": [
+    "Radiators or heating",
+    "Boiler repair or service",
+    "A new boiler",
+    "A bathroom or shower room",
+    "An easier bathroom",
+    "Landlord gas certificate",
+    "Something else"
+  ],
+  "form_hint": "What’s it doing, and how old is it?",
+  "ask_title": "Tell Lee what’s up",
+  "ask_text": "The make of the boiler helps, if it’s about the boiler.",
+  "about": {
+    "title": "Customers have Lee back",
+    "text": [
+      "Lee’s been a plumber and heating engineer for over 20 years, and he’s Gas Safe registered and fully insured.",
+      "Graham’s had him back for several jobs, including a new boiler and a shower room."
+    ],
+    "facts": [
+      [
+        "Over 20 years",
+        "Lee’s experience"
+      ],
+      [
+        "Gas Safe",
+        "Registered"
+      ],
+      [
+        "Fully insured",
+        "And qualified"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#A8527F",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What needs doing?",
+      "kind": "pick",
+      "options": [
+        [
+          "Cold radiators",
+          "rad",
+          "One room, or all of them?",
+          "One may only need the air letting out. If they’re all cold, tell Lee what the boiler’s doing."
+        ],
+        [
+          "The boiler",
+          "work",
+          "What make is it?",
+          "Text Lee a photo of the front. If there’s a code on the screen, get that in too."
+        ],
+        [
+          "A shower room",
+          "bath",
+          "Start with the size",
+          "Rough measurements will do. Graham had a whole room converted, and a boiler changed as well."
+        ],
+        [
+          "An easier bathroom",
+          "walkin",
+          "Who’s it for?",
+          "Tell Lee what’s hard now, like the step or the bath side. He can fit rails, a walk-in shower or a bath that’s easier to get into."
+        ]
+      ]
+    },
+    "work": {
+      "title": "The heating, and the rooms it runs to",
+      "lead": "One radiator or a whole new system. One tap or a whole new bathroom."
+    },
+    "moment": [
+      "moment",
+      "New radiators in a listed house",
+      "Karen’s, in fact. We tested the whole system before we left, and answered every question."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The bedroom radiator’s cold.",
+          "Just the one?"
+        ]
+      ],
+      "more": [
+        [
+          "My radiators are cold at the bottom. Why?",
+          "Often it’s sludge that’s settled inside. A power flush can clear it. Tell Lee if it’s one radiator or all of them."
+        ],
+        [
+          "Can I swap my old tank for a combi boiler?",
+          "Often, yes. Lee did just that for Martin. He’ll look at your house first, and tell you if a combi suits it."
+        ],
+        [
+          "How long is a new boiler covered for?",
+          "5 to 12 years, depending on the one you pick."
+        ],
+        [
+          "Our house is listed. Is that a problem?",
+          "We’ve changed radiators in one. Check with the council before anything original gets altered."
+        ],
+        [
+          "How do I know you’re Gas Safe?",
+          "Ask to see Lee’s card. You can look any engineer up on the Gas Safe Register too."
+        ],
+        [
+          "I can smell gas. What do I do?",
+          "Open the windows, turn the gas off at the meter if you can get to it, and don’t touch any switches. Go outside, then ring 0800 111 999. It’s free, day or night."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Warm house,\nwarm towels.",
+      "rest": "",
+      "kind": "strip",
+      "lead": "Scarborough heating, 5.0 on Google",
+      "deep": "#46322B",
+      "ground": "#F3EDE6",
+      "vars": "--ratio:1.5285;--hx:5vw;--hy:18.5%;--hs:7.6cqw;--mw:150vw;--mx:26%;--mhx:12%;--mhy:21%;--mhs:12.4vw;--mwash:0;--fade:linear-gradient(transparent 8rem,color-mix(in srgb,#46322B 45%,transparent) 28rem);--mpad:7rem;--mfade:3rem;--wall:#f6f3ef",
+      "front": []
+    },
+    "job": {
+      "title": "No surprises on the day",
+      "steps": [
+        [
+          "Tell Lee what’s wrong",
+          "Ring, or text a photo of it."
+        ],
+        [
+          "Get a detailed quote",
+          "Martin and Karen both mention theirs."
+        ],
+        [
+          "Fitted, tested, tidied",
+          "The system’s checked before we leave."
+        ]
+      ],
+      "price": [
+        [
+          "The size of the house",
+          "More rooms, more radiators, a bigger boiler."
+        ],
+        [
+          "What’s there now",
+          "Swapping like for like is quicker than moving pipes."
+        ],
+        [
+          "The state of the pipes",
+          "Old systems may need flushing before a new boiler goes in."
+        ],
+        [
+          "What you pick",
+          "Boilers, showers and tiles all come at different prices."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-fRZTgGnGuN0.jpg",
+      "alt": "A towel on a white heated rail beside a bath",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "rad": {
+      "file": "u-I-ETHBuiSgg.jpg",
+      "alt": "Flowers on a sunny windowsill above a radiator",
+      "sizes": "100vw"
+    },
+    "bath": {
+      "file": "u-5IS9bHXGbvk.jpg",
+      "alt": "A bathroom with a heated towel rail, a glass shower and plants",
+      "sizes": "100vw"
+    },
+    "walkin": {
+      "file": "407934f873.jpg",
+      "alt": "A walk-in shower with stone walls",
+      "sizes": "100vw"
+    },
+    "work": {
+      "file": "u-kB67fMuSiIs.jpg",
+      "alt": "Heating engineer in a hi-vis jacket working on pipes in a wall",
+      "sizes": "100vw"
+    },
+    "hot": {
+      "file": "u-C-oYJoIfgCs.jpg",
+      "alt": "A hand tightening a pipe on a hot water cylinder",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-crpGIXfVgd8.jpg",
+      "alt": "A street of painted houses in a seaside town",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-Uwq_F5G4yOo.jpg",
+      "alt": "Coil of copper pipe",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-s0jAgTBk3HM.jpg",
+      "alt": "A long sandy bay below green cliffs",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 39,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Lee%20Howard%20-%20Plumbing%20%26%20Heating%20Engineer&query_place_id=ChIJeT8bd244f0gRA4mjjwQsNGs",
+    "short": "Google",
+    "quotes": [
+      [
+        "Lee provided a detailed quote for replacing radiators in my listed property. The team arrived promptly and were very efficient, polite and friendly. Excellent communication about what they were doing. Thoroughly tested the system before leaving and answered any questions I had about the new radiators. Happy to recommend their services.",
+        "Karen C",
+        5
+      ],
+      [
+        "Lee replaced a conventional heating system with a combi boiler for us. He was quick to respond, gave great advise and provided a very reasonable and detailed quote. The work was carried to a very high standard and everything was tidied up and left clean on completion. I would definitely use Lee again.",
+        "Martin K",
+        5
+      ],
+      [
+        "Lee has done several jobs at my home including a full shower room conversion and a boiler replacement. He prices his work competitively but most of all he's reliable, professional, knowledgeable and courteous. Definitely a 10/10 service.",
+        "Graham B",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Scarborough and the Yorkshire Coast; over 20 years of experience; Gas Safe registered; boiler installation, servicing and repairs, warranties from 5 to 12 years; central heating and radiators; power flushing; landlord gas safety certificates; vented and unvented hot water, electric showers, under-sink heaters; bathrooms and shower rooms (seen 24 Dec 2026)",
+      "source": "https://leehowardplumbing.co.uk/"
+    },
+    {
+      "text": "Walk-in showers, easy-access baths, rails and handles, non-slip flooring; ACS, BPEC and City and Guilds; fully insured and qualified (seen 24 Dec 2026)",
+      "source": "https://leehowardplumbing.co.uk/mobility-bathrooms"
+    },
+    {
+      "text": "Kitchen plumbing: sinks, dishwashers and washing machines (seen 24 Dec 2026)",
+      "source": "https://leehowardplumbing.co.uk/kitchen-plumbing"
+    },
+    {
+      "text": "National Gas Emergency Service number 0800 111 999, free, 24 hours (seen 24 Dec 2026)",
+      "source": "https://www.nationalgas.com/safety-and-emergencies/emergencies-and-safety-advice"
+    },
+    {
+      "text": "Google: 5.0 from 39 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Lee%20Howard%20-%20Plumbing%20%26%20Heating%20Engineer&query_place_id=ChIJeT8bd244f0gRA4mjjwQsNGs"
+    },
+    {
+      "text": "Active company 17113935",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/17113935"
+    }
+  ],
+  "built_at": "2026-12-24T00:26:31"
+}

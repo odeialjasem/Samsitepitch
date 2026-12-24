@@ -1,0 +1,309 @@
+{
+  "slug": "ns-elec-ltd",
+  "design": "pinned",
+  "email": "nick@nselec.co.uk",
+  "company_number": "14444101",
+  "mobile": true,
+  "trade": "Electricians",
+  "name": "NS Elec",
+  "legal_name": "NS Elec Ltd",
+  "first_name": "Nick",
+  "phone": "07770189639",
+  "phone_display": "07770 189639",
+  "base": "Lancaster",
+  "headline": "No wires showing. Electrician in Lancaster.",
+  "intro": "Nick’s an electrician in Lancaster. Internet cable, cameras and lights, put in so you don’t see the wires.",
+  "summary": "An electrician for Lancaster, Morecambe and Preston.",
+  "areas": [
+    "Lancaster",
+    "Morecambe",
+    "Preston",
+    "Blackpool",
+    "Cumbria"
+  ],
+  "area_note": "Nick takes on work for businesses across the UK as well.",
+  "services": [
+    [
+      "Internet cables",
+      "From the router to the rooms where the wifi won’t reach.",
+      "net",
+      []
+    ],
+    [
+      "Cameras",
+      "Fitted neatly, set up and explained.",
+      "cam",
+      []
+    ],
+    [
+      "Lights",
+      "Yours or ones you’ve seen. Inside and out.",
+      "light",
+      []
+    ],
+    [
+      "Fuse boards and rewires",
+      "And safety reports for landlords and buyers.",
+      "board",
+      []
+    ],
+    [
+      "Sockets and faults",
+      "An extra socket, or one that’s stopped working.",
+      "socket",
+      []
+    ],
+    [
+      "Caravan parks and workshops",
+      "Three-phase, control panels and fire alarms.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "Internet cables",
+    "Cameras",
+    "Lights",
+    "Fuse board or rewire",
+    "A fault",
+    "A business job"
+  ],
+  "form_hint": "What’s the job, and which room?",
+  "ask_title": "Tell Nick about the job",
+  "ask_text": "A photo saves a lot of explaining.",
+  "about": {
+    "title": "You ring Nick, you get Nick",
+    "text": [
+      "There’s no call centre. Nick answers, prices the job and does it himself.",
+      "He’s got over 20 years behind him, from living rooms to caravan parks."
+    ],
+    "facts": [
+      [
+        "Over 20 years",
+        "As an electrician"
+      ],
+      [
+        "Insured",
+        "Public liability"
+      ],
+      [
+        "5.0 on Google",
+        "From 41 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-KNt4zd8HPb0.jpg",
+      "alt": "A white security camera on a rendered wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "net": {
+      "file": "u-ShL1XI5cxcc.jpg",
+      "alt": "Plug sockets on an office desk",
+      "sizes": "100vw"
+    },
+    "cam": {
+      "file": "u-1LWUKBjcRKI.jpg",
+      "alt": "A small security camera on a white wall",
+      "sizes": "100vw"
+    },
+    "light": {
+      "file": "u-c318EdSUtK4.jpg",
+      "alt": "Glass pendant lights over a kitchen island",
+      "sizes": "100vw"
+    },
+    "board": {
+      "file": "u-oj1zW_PNI4k.jpg",
+      "alt": "Breakers and wiring inside an open fuse board",
+      "sizes": "100vw"
+    },
+    "socket": {
+      "file": "u-39Npb2siceI.jpg",
+      "alt": "Electrician fitting a wall switch",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-zmZR_8trbE0.jpg",
+      "alt": "Cables coming out of a plaster wall, ready to connect",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-_2AlIm-F6pw.jpg",
+      "alt": "An electrician wiring a socket on a wall",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-I2EpGVnGzlU.jpg",
+      "alt": "A black lamp on a brick wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#3D7EA6",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What’s the job?",
+      "kind": "pick",
+      "options": [
+        [
+          "Poor wifi",
+          "net",
+          "Run a cable instead",
+          "Nick took network cables right across Andy’s house from the router. Tell him which rooms drop out."
+        ],
+        [
+          "Cameras",
+          "cam",
+          "Fitted, then explained",
+          "He puts them up, sets them up, and shows you how it all works."
+        ],
+        [
+          "Lights",
+          "light",
+          "Bought them already?",
+          "That’s fine. Text Nick a photo of the light, and the ceiling it’s going on."
+        ],
+        [
+          "It keeps tripping",
+          "board",
+          "Leave it off and ring",
+          "Tell Nick what was switched on at the time. It helps him find the fault."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Cables, cameras, lights",
+      "lead": "And the fuse board they all run from."
+    },
+    "moment": [
+      "moment",
+      "Neat before the lid goes on",
+      "Arpita says there were no visible cables, and Nick made sure they were happy before he left."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The wifi’s useless upstairs.",
+          "Where’s the router, and which room?"
+        ]
+      ],
+      "more": [
+        [
+          "Will I see the cables?",
+          "Nick hides them wherever he can. Arpita had cameras fitted with no visible cables."
+        ],
+        [
+          "Can you fit lights I’ve bought?",
+          "Yes. He’ll tell you if something’s wrong with them, too. He spotted a design fault in one of Ingrid’s."
+        ],
+        [
+          "Do I speak to you or an office?",
+          "You speak to Nick, and he does the job."
+        ],
+        [
+          "Something’s sparking. What now?",
+          "Turn it off at the fuse board if it’s safe to reach, keep away from it, and ring. If there’s a fire, get out and ring 999."
+        ],
+        [
+          "Are you insured?",
+          "Yes, with full public liability insurance."
+        ],
+        [
+          "Do you do landlord reports?",
+          "Yes. Tell Nick how many bedrooms and he’ll give you a price."
+        ]
+      ]
+    },
+    "job": {
+      "title": "You speak to Nick, and Nick turns up",
+      "steps": [
+        [
+          "Text or ring Nick",
+          "Send a photo of where it’s going."
+        ],
+        [
+          "He gives you a price",
+          "Andy called his a fair one."
+        ],
+        [
+          "He fits it and explains it",
+          "You’ll know how it works before he goes."
+        ]
+      ],
+      "price": [
+        [
+          "How far it runs",
+          "Two floors take longer than one room."
+        ],
+        [
+          "The walls",
+          "Stone and solid brick are slower to get through."
+        ],
+        [
+          "What you’ve got",
+          "An old fuse board may need changing first."
+        ],
+        [
+          "Who buys the kit",
+          "Get your own lights or cameras, or ask Nick to."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "No wires\nshowing.",
+      "lead": "Lancaster electrician, 5.0 on Google",
+      "deep": "#24323C",
+      "ground": "#EBEEF0",
+      "vars": "--ratio:1.4995;--iw:min(21vw,24rem);--hx:4.4vw;--hy:21.6%;--hs:8.6cqw;--mw:180vw;--mx:50%;--mhx:25%;--mhy:23.5%;--mhs:13.4vw;--wash:radial-gradient(44rem 30rem at 0 92%,rgb(36 50 60/.92),rgb(36 50 60/.62) 45%,transparent);--mpad:5rem;--wall:#d8d8d6;--fade:linear-gradient(transparent,color-mix(in srgb,#24323C 90%,transparent) 21rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 41,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=NS%20Elec%20LTD&query_place_id=ChIJUbEVNVlje0gRmO5dkCjVNvI",
+    "short": "Google",
+    "quotes": [
+      [
+        "Nick did a great job helping me get ethernet cables across my house from the router. Gave a fair price, turned up on time, gave great advice, worked very neatly and is a nice bloke. Highly recommend. Cheers Nick.",
+        "Andy C",
+        5
+      ],
+      [
+        "Nick did a great job installing our CCTV cameras. Everything was fitted neatly with no visible cables or messy wiring. He set the system up, explained how it all worked, and made sure we were happy before leaving. He also worked around our schedule, which we really appreciated. Professional, tidy, and highly recommended.",
+        "Arpita P",
+        5
+      ],
+      [
+        "So professional and very patient.  One of the lights being fitted had a design fault.  I’m sending it back to the manufacturer.  Nick did a great job on the other lights I needed fitting.  Couldn’t fault the service and Nick was very friendly and also a careful and tidy worker.  No hesitation in recommending.  Very professional.  Thank you Nick.",
+        "Ingrid C",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "You speak directly to Nick, the expert handling your job; over 20 years; full public liability insurance; Lancaster, Morecambe, Preston, Blackpool, Cumbria, business contracts across the UK; fuse boards, rewires, fault finding, safety reports, 3-phase, control panels, caravan parks, fire alarms, lighting, data cabling (seen 24 Dec 2026)",
+      "source": "https://home.nselec.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 41 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=NS%20Elec%20LTD&query_place_id=ChIJUbEVNVlje0gRmO5dkCjVNvI"
+    },
+    {
+      "text": "Active company 14444101, incorporated 26 October 2022",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14444101"
+    }
+  ],
+  "built_at": "2026-12-24T00:31:20"
+}

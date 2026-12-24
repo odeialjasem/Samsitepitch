@@ -1,0 +1,317 @@
+{
+  "slug": "js-decorating-ltd",
+  "design": "pinned",
+  "email": "jay-swift@jsdecorating.co.uk",
+  "company_number": "08840708",
+  "mobile": true,
+  "trade": "Decorators",
+  "name": "JS Decorating",
+  "legal_name": "JS Decorating Ltd",
+  "first_name": "Jay",
+  "phone": "07947736701",
+  "phone_display": "07947 736701",
+  "base": "Cheltenham, Gloucestershire",
+  "headline": "Keep the kitchen, change the colour. Decorators in Cheltenham.",
+  "intro": "Decorators in Cheltenham. Jay takes the cupboard doors off, sprays them and fits them again.",
+  "summary": "Kitchens resprayed, rooms painted and front doors brought back, in Cheltenham and the Cotswolds.",
+  "areas": [
+    "Cheltenham",
+    "Gloucester",
+    "Tewkesbury",
+    "Cirencester",
+    "Evesham",
+    "Stow"
+  ],
+  "area_note": "And the rest of the Cotswolds. Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "Kitchens",
+      "Doors and drawer fronts off, sprayed and back on.",
+      "kitchen",
+      [
+        "New handles and worktops too"
+      ]
+    ],
+    [
+      "Rooms and hallways",
+      "Walls, ceilings and woodwork. One room, or the whole house.",
+      "room",
+      []
+    ],
+    [
+      "Front doors",
+      "Rubbed down, then painted right into the corners.",
+      "door",
+      []
+    ],
+    [
+      "Radiators, wardrobes and furniture",
+      "If you like the shape but not the colour, it can be sprayed.",
+      "wardrobe",
+      []
+    ]
+  ],
+  "topics": [
+    "Kitchen doors",
+    "A room or hallway",
+    "A front door",
+    "Wardrobes or furniture",
+    "Radiators",
+    "A shop or office",
+    "Something else"
+  ],
+  "form_hint": "What is it, and what don’t you like about it?",
+  "ask_title": "Tell Jay what you’re tired of",
+  "ask_text": "You’ll hear back within 24 hours. A photo helps.",
+  "about": {
+    "title": "Jay and his team, from Cheltenham",
+    "text": [
+      "Steven had several rooms done at once, and it wasn’t an easy job. The review thanks Jay and the team for their patience.",
+      "We work in houses, shops and offices. We’ll move the furniture if you need a hand."
+    ],
+    "facts": [
+      [
+        "Since 2014",
+        "As a company"
+      ],
+      [
+        "24 hours",
+        "To hear back from us"
+      ],
+      [
+        "Free",
+        "First chat about the job"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#C99243",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What would you change?",
+      "kind": "pick",
+      "options": [
+        [
+          "The doors",
+          "kitchen",
+          "Off, sprayed, back on",
+          "The units stay where they are, and you can have new handles too. Text Jay a photo of the doors."
+        ],
+        [
+          "The worktop",
+          "hero",
+          "Worn out as well?",
+          "We can replace that too, so the old one doesn’t let the new colour down."
+        ],
+        [
+          "The walls",
+          "room",
+          "Done in the same visit",
+          "Ask Jay to price the walls and ceiling along with the doors."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What’s worth painting",
+      "lead": "Good doors and old furniture don’t need throwing out."
+    },
+    "moment": [
+      "moment",
+      "A front door, “almost brand new”",
+      "That’s how Miranda put it. Jay took his time with the preparation, and with the edges around the panels."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "I can’t stand my kitchen.",
+          "The layout, or the colour?"
+        ]
+      ],
+      "more": [
+        [
+          "Can my kitchen doors be sprayed?",
+          "Text Jay a photo. He’ll tell you if they’ll take the paint well, or if you’re better off with something else."
+        ],
+        [
+          "Is it cheaper than a new kitchen?",
+          "It should be. You’re paying for the doors to be painted, not for new units."
+        ],
+        [
+          "What colours can I have?",
+          "A wide range, including the old heritage shades. Look at a sample in your own kitchen before you decide."
+        ],
+        [
+          "Will you move the furniture?",
+          "Yes. We moved Pam’s, and it’s in the review on our own website."
+        ],
+        [
+          "Do you tidy up each day?",
+          "Angela, who’s used us twice, says we left things neat and tidy at the end of the day."
+        ],
+        [
+          "Will the price change?",
+          "Pam changed the paint part way, and says we still kept to the estimate."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Keep the kitchen,\nchange the colour.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Cheltenham decorators, 5.0 on Google",
+      "deep": "#2E3529",
+      "ground": "#EFEEE6",
+      "on": "#F4EFDF",
+      "vars": "--iw:max(21vw,15rem);--ratio:1.4995;--hx:42.5vw;--hy:18.6%;--hs:6cqw;--mw:178vw;--mx:92%;--mhx:44%;--mhy:14.4%;--mhs:11.2vw;--mwash:0;--wash:radial-gradient(38rem 28rem at 0 86%,rgb(34 38 28/.9),rgb(34 38 28/.7) 45%,transparent);--fade:linear-gradient(transparent 8rem,color-mix(in srgb,#2E3529 80%,transparent) 27rem);--mpad:7.4rem;--mfade:3rem;--wall:#454b3f",
+      "front": [],
+      "pins": {
+        "The doors": [
+          "l",
+          "--x:82%;--y:34.2%;--dl:7rem;--ml:6rem;--mpx:86%;--mpy:35.5%"
+        ],
+        "The worktop": [
+          "l",
+          "--x:62%;--y:78%;--dl:8rem;--ml:7rem;--mpx:66%;--mpy:79%"
+        ],
+        "The walls": [
+          "l",
+          "--x:48%;--y:49%;--dl:6.6rem;--ml:6rem;--mpx:62%;--mpy:44%"
+        ]
+      }
+    },
+    "job": {
+      "title": "From tired to finished",
+      "steps": [
+        [
+          "Text Jay a photo",
+          "Of the doors, the room, or whatever it is."
+        ],
+        [
+          "He comes to see it",
+          "The first chat’s free. You’ll get a price for the work."
+        ],
+        [
+          "Prepared, then painted",
+          "The filling and rubbing down come first. That’s what makes it last."
+        ]
+      ],
+      "price": [
+        [
+          "How many doors",
+          "Count the doors and drawers before you ring."
+        ],
+        [
+          "The state of them",
+          "Chips and peeling need more work first."
+        ],
+        [
+          "The extras",
+          "Handles, a worktop, or the walls as well."
+        ],
+        [
+          "How it’s lived in",
+          "An empty room is quicker than a full one."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-8OvuBRDLN4U.jpg",
+      "alt": "A dark green panelled kitchen with a brass tap",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "kitchen": {
+      "file": "u-WRy3gg0qAW4.jpg",
+      "alt": "A kitchen with grey-green painted cupboards and a round table",
+      "sizes": "100vw"
+    },
+    "room": {
+      "file": "u-cQeZDBoQrgs.jpg",
+      "alt": "A sitting room lit by a fire and a lamp",
+      "sizes": "100vw"
+    },
+    "door": {
+      "file": "u-Q4UcaP7tR4s.jpg",
+      "alt": "A panelled front door with brass fittings",
+      "sizes": "100vw"
+    },
+    "wardrobe": {
+      "file": "u-l4MSGX319CE.jpg",
+      "alt": "Tall cast-iron radiator against a dark wall",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-TxLy7xHiBSo.jpg",
+      "alt": "A black front door in a white stone surround on a brick house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-jo4CWjIw4Wc.jpg",
+      "alt": "A roller in a tray of white paint",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-e_J73qui2bo.jpg",
+      "alt": "Green painted kitchen cupboards under a window",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 24,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=JS%20Decorating%20Cheltenham&query_place_id=ChIJ61vspEUrEIIR7RsLKLvUkJs",
+    "short": "Google",
+    "quotes": [
+      [
+        "Jay did an excellent job painting our front door and made it look almost brand new again. He took his time with the preparation and paid attention to all the small details around the panels and edges. The colour looks lovely and the finish is very professional. I would definitely use JS Decorating Cheltenham again.",
+        "Miranda T",
+        5
+      ],
+      [
+        "Jay and the JD team did a fabulous job decorating our Living Room, Kitchen, Hallways and Bathroom. The new coving downstairs looks particularly great. The work was carried out quickly with great attention to detail. I cannot recommend them more highly!!!",
+        "Alex B",
+        5
+      ],
+      [
+        "JS Decorating provided a superb service and excellent support to a difficult multi-room project. The finished job was extremely good and we are very pleased. Our thanks to Jay and his team for their patience and diligence in providing a great finish to all the rooms.",
+        "Steven F",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Kitchen resprays, furniture, wardrobe and fitted unit resprays, radiator resprays, bathroom decorating, wall and ceiling painting, commercial decorating; airless spraying; free consultation; Cotswolds, Tewkesbury, Cirencester, Evesham, Gloucester, Stow; Pam L: moved furniture, estimate kept to despite a change of paint; Angela B: left things neat and tidy at the end of the day (seen 24 Dec 2026)",
+      "source": "https://jsdecoratingcheltenham.co.uk/"
+    },
+    {
+      "text": "Cabinet doors and drawer fronts removed, sprayed and refitted; heritage shades and commercial paint ranges; new handles and replacement worktops; without the price tag of a full renovation (seen 24 Dec 2026)",
+      "source": "https://jsdecoratingcheltenham.co.uk/services/kitchen-respraying-cheltenham"
+    },
+    {
+      "text": "Replies within 24 hours; 15 Imjin Road, Cheltenham (seen 24 Dec 2026)",
+      "source": "https://jsdecoratingcheltenham.co.uk/contact"
+    },
+    {
+      "text": "Incorporated 10 January 2014 (seen 24 Dec 2026)",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/08840708"
+    },
+    {
+      "text": "Google: 5.0 from 24 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=JS%20Decorating%20Cheltenham&query_place_id=ChIJ61vspEUrEIIR7RsLKLvUkJs"
+    },
+    {
+      "text": "Active company 08840708",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/08840708"
+    }
+  ],
+  "built_at": "2026-12-24T00:50:04"
+}

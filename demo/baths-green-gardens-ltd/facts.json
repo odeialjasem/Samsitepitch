@@ -1,0 +1,301 @@
+{
+  "slug": "baths-green-gardens-ltd",
+  "design": "pinned",
+  "email": "info@bathsgreengardens.co.uk",
+  "company_number": "10396293",
+  "mobile": true,
+  "trade": "Garden builders",
+  "name": "Bath’s Green Gardens",
+  "legal_name": "Baths Green Gardens Ltd",
+  "first_name": "Luke",
+  "phone": "07716011339",
+  "phone_display": "07716 011339",
+  "base": "Bath",
+  "headline": "New deck for old. Garden builders in Bath.",
+  "intro": "Sally loved her old deck. Luke took it away and built her the same one again.",
+  "summary": "Decks, fences, gates, patios and drives in Bath and Bristol.",
+  "areas": [
+    "Bath",
+    "Bristol"
+  ],
+  "area_note": "And the places around them. Ring to check yours.",
+  "services": [
+    [
+      "Decking",
+      "A new one, or the old one again.",
+      "deck",
+      []
+    ],
+    [
+      "Fences",
+      "Put up straight and left tidy.",
+      "fence",
+      []
+    ],
+    [
+      "Gates and pagodas",
+      "In red cedar or oak.",
+      "gate",
+      []
+    ],
+    [
+      "Patios and drives",
+      "New ones, and changes to what’s there.",
+      "patio",
+      []
+    ],
+    [
+      "Lawns and upkeep",
+      "Real turf, artificial grass and garden maintenance.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "A deck",
+    "A fence",
+    "A gate or pagoda",
+    "A patio",
+    "A drive",
+    "Something else"
+  ],
+  "form_hint": "What’s there now, and roughly how big?",
+  "ask_title": "Show Luke the garden",
+  "ask_text": "One photo of the whole thing, and one of the worst bit.",
+  "about": {
+    "title": "Luke and the team",
+    "text": [
+      "Customers all seem to say the same things: friendly, early, and hard at it.",
+      "We’ll build you something new, or put back what you had."
+    ],
+    "facts": [
+      [
+        "Free visit",
+        "Advice and a price"
+      ],
+      [
+        "Within a week",
+        "For your quote"
+      ],
+      [
+        "5.0 on Google",
+        "From 37 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-XetPrcHCzZg-m.jpg",
+      "alt": "A new wooden deck beside a stone wall and planting",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "deck": {
+      "file": "u-WSjAqAe46hI.jpg",
+      "alt": "Oiled wooden decking along the side of a red house",
+      "sizes": "100vw"
+    },
+    "fence": {
+      "file": "u-SgNvZ0NowoY.jpg",
+      "alt": "A tall timber fence, new and evenly spaced",
+      "sizes": "100vw"
+    },
+    "gate": {
+      "file": "u-KquWQRu_-fI.jpg",
+      "alt": "Green wooden garden gate",
+      "sizes": "100vw"
+    },
+    "drive": {
+      "file": "u-RBsD3Lm887g.jpg",
+      "alt": "Tall wooden gates across a paved drive",
+      "sizes": "100vw"
+    },
+    "patio": {
+      "file": "u-95qt6si3oTc.jpg",
+      "alt": "A sandstone patio with wooden seats",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-bYRy1Jjuk_Y.jpg",
+      "alt": "A terraced garden with a pale path and low walls behind a house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-JN8FtdhdSJ8.jpg",
+      "alt": "Stone steps up to a wooden fence among trees",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-emuRuzUB6qs.jpg",
+      "alt": "Climbing roses and shrubs against an old brick house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E39A55",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What’s falling down?",
+      "kind": "pick",
+      "options": [
+        [
+          "The deck",
+          "deck",
+          "Check the frame too",
+          "Press a screwdriver into the wood underneath. If it sinks in, new boards alone won’t save it."
+        ],
+        [
+          "A fence",
+          "fence",
+          "Strong and sturdy",
+          "That’s what Tony says about his. Send Luke a photo and count your steps along it."
+        ],
+        [
+          "The gate",
+          "gate",
+          "Made to fit your gap",
+          "Canadian red cedar is one choice. Measure between the posts, top and bottom."
+        ],
+        [
+          "The drive",
+          "drive",
+          "Small changes too",
+          "Matt only needed a minor one. We were happy to fit it in."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Wood first, then the rest",
+      "lead": "Built for the garden you’ve got."
+    },
+    "moment": [
+      "moment",
+      "The same deck again, please",
+      "Sally asked for an exact copy. Luke’s team came early every day and finished on time."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The deck’s gone soft in one corner.",
+          "Can you send me a photo of it?"
+        ]
+      ],
+      "more": [
+        [
+          "Is my job too small?",
+          "Ask. Matt’s was a small job on his drive, and we were happy to fit him in."
+        ],
+        [
+          "Can you copy what I’ve got?",
+          "Yes, that’s what Sally had done. Photos of the old one help."
+        ],
+        [
+          "Do I need permission for a deck?",
+          "Often not, if it’s low. Higher than 30cm off the ground, or if the house is listed, ask the council first."
+        ],
+        [
+          "How soon will I get a price?",
+          "Within a week of talking it through."
+        ],
+        [
+          "Can you work in winter?",
+          "A lot of it, yes. Very wet or frozen ground can hold up the digging."
+        ],
+        [
+          "Do you work for businesses?",
+          "Yes, and councils too."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From falling down to finished",
+      "steps": [
+        [
+          "Luke comes to look",
+          "He’ll measure up and talk it through. It’s free."
+        ],
+        [
+          "A quote within a week",
+          "Of that first chat."
+        ],
+        [
+          "We build it",
+          "Tony says his place was left spotlessly tidy."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "Measured when Luke comes round."
+        ],
+        [
+          "The wood",
+          "Softwood costs less than cedar or oak."
+        ],
+        [
+          "The old one",
+          "Taking it apart and away."
+        ],
+        [
+          "The ground",
+          "Slopes, steps and poor access add time."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "New deck\nfor old.",
+      "lead": "Bath garden builders, 5.0 on Google",
+      "deep": "#2C2A1C",
+      "ground": "#F1F0E8",
+      "on": "#FFFAEC",
+      "vars": "--ratio:1.9465;--iw:min(23vw,25rem);--hx:4.4vw;--hy:28%;--hs:7.6cqw;--mw:206vw;--mx:92%;--mhx:49.4%;--mhy:17%;--mhs:13.4vw;--wash:linear-gradient(105deg,rgb(30 34 18/.72),rgb(30 34 18/.3) 40%,transparent 62%),radial-gradient(38rem 26rem at 0 94%,rgb(44 42 28/.94),rgb(44 42 28/.66) 48%,transparent);--mpad:7.6rem;--wall:#2f3a1e;--fade:linear-gradient(transparent 11rem,color-mix(in srgb,#2C2A1C 88%,transparent) 25rem);--mfade:4rem;--mwash:.5;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 37,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Baths%20Green%20Gardens%20ltd&query_place_id=ChIJxV2Pa72BcUgR6ciA-6g6ADg",
+    "short": "Google",
+    "quotes": [
+      [
+        "I asked Luke to replace my brilliant falling down old deck with an exact copy, so I had a brilliant new deck. He did this exactly as I asked with a great team who arrived early each day, worked quickly and finished the job on time. Would whole heartedly recommend him.",
+        "Sally J",
+        5
+      ],
+      [
+        "Luke and the team helped us with a minor driveway modification, a small job for them but they were happy to fit us in. We are really pleased with the finish and the whole team were very friendly and hard working. I would happily recommend them to anyone wanting to sort out their driveway!",
+        "Matt S",
+        5
+      ],
+      [
+        "Luke and his colleague were brilliant. They arrived promptly and worked very diligently and efficiently to build us a new strong and sturdy fence. The quality of the workmanship and materials used were great. They left the place spotlessly tidy and clean afterwards. Very impressed and would definitely recommend to anyone else needing a garden/landscape project to be completed. Thanks again Luke!",
+        "Tony H",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Luke and the team; artificial grass, lawns, garden maintenance, fencing, decking, patios, driveways, gates, pagodas; free advice and a price visit; quotes within one week of initial discussions; Canadian red cedar gates, English and Canadian oak pagodas; Bath, Bristol and surrounding areas; homes, businesses and councils (seen 24 Dec 2026)",
+      "source": "https://www.bathsgreengardens.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 37 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Baths%20Green%20Gardens%20ltd&query_place_id=ChIJxV2Pa72BcUgR6ciA-6g6ADg"
+    },
+    {
+      "text": "Active company 10396293, incorporated 27 September 2016",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/10396293"
+    }
+  ],
+  "built_at": "2026-12-24T00:41:56"
+}

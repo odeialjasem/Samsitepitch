@@ -1,0 +1,318 @@
+{
+  "slug": "tree-marshalls-ltd",
+  "design": "pinned",
+  "email": "info@treemarshalls.co.uk",
+  "company_number": "13874299",
+  "mobile": false,
+  "trade": "Tree surgeons",
+  "name": "Tree Marshalls",
+  "legal_name": "Tree Marshalls Ltd",
+  "first_name": "Dillon",
+  "phone": "07551525136",
+  "phone_display": "07551 525136",
+  "base": "Kingsfold, Horsham",
+  "headline": "We take it all away. Tree surgeons near Horsham.",
+  "intro": "Tree surgeons in Kingsfold, just outside Horsham. Dillon comes out to look, and the visit’s free.",
+  "summary": "Tree surgeons near Horsham. Trees, stumps and hedges cut, and everything taken away.",
+  "areas": [
+    "Horsham",
+    "Broadbridge Heath",
+    "Southwater",
+    "Rusper",
+    "West Chiltington",
+    "Pulborough",
+    "Cranleigh"
+  ],
+  "area_note": "We also work across East Sussex, Surrey and South West London.",
+  "services": [
+    [
+      "Trimming and thinning",
+      "A lighter tree, a better shape and more daylight.",
+      "climb",
+      [
+        "A medium-sized tree often takes half a day"
+      ]
+    ],
+    [
+      "Taking trees down",
+      "In pieces if it has to be. We’ve got a cherry picker for the awkward ones.",
+      "picker",
+      []
+    ],
+    [
+      "Stumps",
+      "Ground down below the soil and left level, so you can turf or plant.",
+      "stump",
+      []
+    ],
+    [
+      "Hedges",
+      "Kept neat, taken out, or planted new.",
+      "hedge",
+      []
+    ],
+    [
+      "Land and big gardens",
+      "Cleared for a builder, or just so you can see the far end again.",
+      "logs",
+      []
+    ]
+  ],
+  "topics": [
+    "A tree to trim",
+    "A tree to come down",
+    "A stump",
+    "A hedge",
+    "A big clear-up",
+    "Something else"
+  ],
+  "form_hint": "What needs doing, and how do we get to it?",
+  "ask_title": "Ask Dillon to come and look",
+  "ask_text": "A visit’s free. Tell us where the tree is and what it’s doing.",
+  "about": {
+    "title": "Dillon looks, Adam climbs, Oliver’s on the ground",
+    "text": [
+      "Dillon started out on his own in 2013 and runs the firm. He does the site visits and the quotes, so you meet him first.",
+      "Adam’s our lead climber. Oliver gave up teaching to join us. Alexandra’s in the office."
+    ],
+    "facts": [
+      [
+        "Insured",
+        "Ask to see the paperwork"
+      ],
+      [
+        "NPTC qualified",
+        "All our tree surgeons"
+      ],
+      [
+        "Recycled",
+        "Every bit of green waste"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#8E6BA8",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What needs doing?",
+      "kind": "pick",
+      "options": [
+        [
+          "A trim",
+          "climb",
+          "Lighter, not butchered",
+          "Dillon looks at the tree first, then tells you what it needs. That might be less than you think."
+        ],
+        [
+          "Take it down",
+          "picker",
+          "Bit by bit, if it’s tight",
+          "Over a greenhouse or a roof, it comes down in pieces. Then the pieces go too."
+        ],
+        [
+          "A stump",
+          "stump",
+          "Ground out, left level",
+          "We go below the soil, so you can lay turf or plant something new."
+        ],
+        [
+          "A hedge",
+          "hedge",
+          "Neat, or gone",
+          "We trim them, take them out and plant new ones."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Trees, stumps and hedges",
+      "lead": "For gardens, landlords, schools and building sites."
+    },
+    "moment": [
+      "moment",
+      "We don’t guess from a photo",
+      "What’s underneath the tree matters as much as the tree. So Dillon comes to see it, usually within 48 hours."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The ash tree’s leaning.",
+          "Which way, and what’s under it?"
+        ]
+      ],
+      "more": [
+        [
+          "Do you clear up afterwards?",
+          "Always. The branches are chipped or taken away, and we leave the garden as we found it."
+        ],
+        [
+          "Do I need permission?",
+          "Not for most garden trees. You will if it has a preservation order, and you may need to tell the council first in a conservation area. We can check for you."
+        ],
+        [
+          "How long will it take?",
+          "About half a day to trim a medium-sized tree. A big one coming down can take a full day."
+        ],
+        [
+          "Is the visit free?",
+          "Yes. Dillon comes out, then you get a price in writing."
+        ],
+        [
+          "Could the price change on the day?",
+          "If something’s different once we’re there, we tell you before we carry on."
+        ],
+        [
+          "Can I see your insurance?",
+          "Yes. Ask for the paperwork before any work begins."
+        ]
+      ]
+    },
+    "open": {
+      "big": "We take it all away.",
+      "rest": "",
+      "kind": "strip",
+      "lead": "Horsham tree surgeons, 4.9 on Google",
+      "deep": "#38283A",
+      "ground": "#EFECEE",
+      "vars": "--ratio:1.4953;--hx:37.6vw;--hy:17.4%;--hs:7.1cqw;--wash:radial-gradient(38rem 11rem at 0 0,rgb(239 236 238/.95),rgb(239 236 238/.8) 40%,transparent);--mw:200vw;--mx:66%;--mhx:36%;--mhy:19%;--mhs:11.8vw;--mwash:0;--fade:linear-gradient(transparent 6rem,color-mix(in srgb,#38283A 62%,transparent) 27rem);--mpad:6.6rem;--mfade:3rem;--wall:#e6e4e6",
+      "front": []
+    },
+    "job": {
+      "title": "From the first call to a clear lawn",
+      "steps": [
+        [
+          "Dillon comes to look",
+          "It’s free. Show him the tree, and how we’d get in."
+        ],
+        [
+          "You get it in writing",
+          "What we’ll do and what it costs."
+        ],
+        [
+          "We cut it and clear it",
+          "One customer said we left everything spotless."
+        ]
+      ],
+      "price": [
+        [
+          "Height and spread",
+          "A bigger tree means more climbing."
+        ],
+        [
+          "What it’s near",
+          "A roof, a fence or a power line slows it down."
+        ],
+        [
+          "The way in",
+          "Can we get a machine through, or is it all by hand?"
+        ],
+        [
+          "The stump",
+          "Leave it, or have it ground out while we’re there."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-SG1-tJUm3BU.jpg",
+      "alt": "A tidy lawn between flower borders and a clipped hedge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "climb": {
+      "file": "u-2D7ywn_iBv0.jpg",
+      "alt": "A tree surgeon in a helmet roped into a bare tree",
+      "sizes": "100vw"
+    },
+    "picker": {
+      "file": "u-jmDOAIgSMSY.jpg",
+      "alt": "A cherry picker reaching into tall greenery",
+      "sizes": "100vw"
+    },
+    "stump": {
+      "file": "u-Whc7yVd45wA.jpg",
+      "alt": "Gloved hands cutting a stump low with a chainsaw",
+      "sizes": "100vw"
+    },
+    "hedge": {
+      "file": "u-C-PafdYaaWc.jpg",
+      "alt": "A man trimming the top of a tall hedge under a blue sky",
+      "sizes": "100vw"
+    },
+    "logs": {
+      "file": "u-cWIu6fYY1l8.jpg",
+      "alt": "A trunk being cut into logs",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-ZXglwy3lTBs.jpg",
+      "alt": "A brick house behind a dark lawn and shrubs",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-GSCoe7Uk8A8.jpg",
+      "alt": "A stack of split logs",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-emuRuzUB6qs.jpg",
+      "alt": "Climbing roses and shrubs against an old brick house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 78,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Tree%20Marshalls%20Ltd&query_place_id=ChIJ_YF0iOTvdUgREt6W4klgZVY",
+    "short": "Google",
+    "quotes": [
+      [
+        "Thank you for reshaping my Laurel tree. The guys did a very nice clean job and cleared away the debris. They were decent and polite and a pleasure to provide tea and biscuits for. Would highly recommend to anyone whose trees need attention.",
+        "Debbie B",
+        5
+      ],
+      [
+        "I had to have some trees and shrubs. Three young  men arrived at 8.15 and started work . They cut down everything  agreed upon and tidied up exceptionally well afterwards. I would definitely recommend this company and am  prepared to give them a personal reference if asked",
+        "Deanna S",
+        5
+      ],
+      [
+        "We recently used Tree Marshalls to have a tree trimmed and a large area completely cleaned up, and we were extremely happy with the service. The team was very professional, hardworking, and efficient throughout the whole job. They paid great attention to detail and left everything spotless afterwards, which we really appreciated. Reliable, respectful, and clearly very experienced. Highly recommended.",
+        "Simona S",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Tree surgery, removal and felling, stump grinding, hedge maintenance, removal and planting, site and land clearance; Sussex, Surrey and South West London; fully insured; areas list; cherry picker used to dismantle a wind-blown tree at Holmbury (seen 24 Dec 2026)",
+      "source": "https://treemarshalls.co.uk/"
+    },
+    {
+      "text": "Dillon Marshall, managing director, started as a sole trader in 2013, carries out all site visits and quotations; Oliver Bryan, grounds crew, joined in 2021 after teaching; Adam Cronk, lead climber; Alexandra Tomlinson, head administrator; all green waste is responsibly recycled; free quote (seen 24 Dec 2026)",
+      "source": "https://treemarshalls.co.uk/about-us/"
+    },
+    {
+      "text": "Works out of Kingsfold on the edge of Horsham; does not price work from photos, a quote starts with a visit; free site visit, usually within 48 hours; written quote; will say before proceeding if anything changes on the day; can check preservation orders and conservation areas; a crown reduction on a medium tree typically takes half a day, larger removals a full day; arisings chipped or removed, garden left as found; public liability insurance, all tree surgeons hold NPTC qualifications, documents can be seen before work begins (seen 24 Dec 2026)",
+      "source": "https://treemarshalls.co.uk/tree-surgery-in-horsham/"
+    },
+    {
+      "text": "Stump ground below ground level and the area left level and tidy, ready for replanting or turfing (seen 24 Dec 2026)",
+      "source": "https://treemarshalls.co.uk/tree-removal-stump-grinding/"
+    },
+    {
+      "text": "Google: 4.9 from 78 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Tree%20Marshalls%20Ltd&query_place_id=ChIJ_YF0iOTvdUgREt6W4klgZVY"
+    },
+    {
+      "text": "Active company 13874299",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/13874299"
+    }
+  ],
+  "built_at": "2026-12-24T00:23:37"
+}

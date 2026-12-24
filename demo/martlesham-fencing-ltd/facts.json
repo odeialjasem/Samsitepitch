@@ -1,0 +1,295 @@
+{
+  "slug": "martlesham-fencing-ltd",
+  "design": "pinned",
+  "email": "martleshamfencing@gmail.com",
+  "company_number": "14389592",
+  "mobile": true,
+  "trade": "Fencing",
+  "name": "Martlesham Fencing",
+  "legal_name": "Martlesham Fencing Ltd",
+  "first_name": "Kevin",
+  "phone": "07943853860",
+  "phone_display": "07943 853860",
+  "base": "Martlesham, Ipswich",
+  "headline": "Mend it or replace it? Fencing in Martlesham.",
+  "intro": "Kevin and Kerne quote it, and Kevin and Kerne put it up. Quick, and left tidy.",
+  "summary": "New fences and repairs around Martlesham, Kesgrave and Woodbridge.",
+  "areas": [
+    "Martlesham",
+    "Kesgrave",
+    "Woodbridge"
+  ],
+  "area_note": "Not far away? Ring and ask.",
+  "services": [
+    [
+      "New fences",
+      "Along one side, or right round the garden.",
+      "run",
+      []
+    ],
+    [
+      "Repairs",
+      "A panel, a post, or the bit the wind took.",
+      "panel",
+      []
+    ],
+    [
+      "Painting and treating",
+      "For a fence that’s sound but looks its age.",
+      "tired",
+      []
+    ],
+    [
+      "Garden clearance",
+      "And runs to the tip. We’re a registered waste carrier.",
+      "clear",
+      []
+    ]
+  ],
+  "topics": [
+    "A new fence",
+    "A repair",
+    "Painting or treating",
+    "Garden clearance",
+    "Something else"
+  ],
+  "form_hint": "Roughly how long, and what’s there now?",
+  "ask_title": "Show Kevin the fence",
+  "ask_text": "A photo of the worst bit is a good start.",
+  "about": {
+    "title": "Kevin and Kerne, on every job",
+    "text": [
+      "It’s a family business run by Kevin Rayner and Kerne Soar. Whoever quotes your fence is one of the two who build it.",
+      "Steve had a new one in Kesgrave and says he’d use us again."
+    ],
+    "facts": [
+      [
+        "Free quotes",
+        "From Kevin or Kerne"
+      ],
+      [
+        "Waste carrier",
+        "Registered"
+      ],
+      [
+        "5.0 on Google",
+        "From 164 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-zL1sJUhNeww.jpg",
+      "alt": "A close-boarded fence under a blue sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "panel": {
+      "file": "u-wHvrpU8hs4U.jpg",
+      "alt": "Overlapping timber fence panels",
+      "sizes": "100vw"
+    },
+    "post": {
+      "file": "u-K5j6ougg7Jg.jpg",
+      "alt": "A dark wooden gatepost in the sun",
+      "sizes": "100vw"
+    },
+    "run": {
+      "file": "u-SgNvZ0NowoY.jpg",
+      "alt": "A tall timber fence, new and evenly spaced",
+      "sizes": "100vw"
+    },
+    "tired": {
+      "file": "u-EE2R5Mh9Dro.jpg",
+      "alt": "Wooden garden fence with trellis along the top",
+      "sizes": "100vw"
+    },
+    "clear": {
+      "file": "u-hMnON34Y-yo.jpg",
+      "alt": "A small paved garden with a shed, fence and seats",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-8VEOVHzcSkY.jpg",
+      "alt": "A row of tall wooden pales against the sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-RXbHwJJR1Tk.jpg",
+      "alt": "Yellow flowers spilling over a wooden fence",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-pRqefviqxHQ.jpg",
+      "alt": "Climbing plants covering a wooden fence",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E0B060",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s wrong with it?",
+      "kind": "pick",
+      "options": [
+        [
+          "One panel’s down",
+          "panel",
+          "Just the panel, maybe",
+          "Check the posts each side. If they’re firm, you may only need a new panel. Text Kevin a photo."
+        ],
+        [
+          "It’s leaning",
+          "post",
+          "Look at the bottom of the post",
+          "If it’s soft where it meets the soil, that post needs changing. The rest might be fine."
+        ],
+        [
+          "It’s all had it",
+          "run",
+          "Pace it out",
+          "Count your steps along the fence. That’s enough for a rough idea before we measure."
+        ],
+        [
+          "It looks tired",
+          "tired",
+          "Paint it, don’t replace it",
+          "If it’s still solid, we can paint or treat it."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Fences, and what’s round them",
+      "lead": "Repairs as well as new ones."
+    },
+    "moment": [
+      "moment",
+      "They quote it. They build it.",
+      "Kevin or Kerne comes to price your fence, and the same two do the work."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Half my fence is in next door’s garden.",
+          "Are the posts still standing?"
+        ]
+      ],
+      "more": [
+        [
+          "Is it worth mending?",
+          "If the posts are sound, often. We’ll tell you if it isn’t."
+        ],
+        [
+          "Whose fence is it?",
+          "Check your deeds, and have a word with next door before anything comes down."
+        ],
+        [
+          "How high can I go?",
+          "Usually up to two metres at the back without planning permission, and one metre beside a road. Check with the council if you’re not sure."
+        ],
+        [
+          "Will you take the old one away?",
+          "We can. We’re a registered waste carrier."
+        ],
+        [
+          "Who’ll be in my garden?",
+          "Kevin and Kerne. Ian’s fence had Charlie helping too."
+        ],
+        [
+          "Do you want a cup of tea?",
+          "Ashley says we’re very grateful for hot drinks."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a photo to a straight fence",
+      "steps": [
+        [
+          "Text a photo",
+          "Or ring, and tell us roughly how long it is."
+        ],
+        [
+          "Kevin or Kerne comes out",
+          "The quote’s free."
+        ],
+        [
+          "They put it up",
+          "Ashley says they’re very quick workers and left it all tidy."
+        ]
+      ],
+      "price": [
+        [
+          "How long it is",
+          "More posts, more panels."
+        ],
+        [
+          "The height",
+          "Taller needs stronger posts."
+        ],
+        [
+          "The old one",
+          "Is there one to take down and get rid of?"
+        ],
+        [
+          "The ground",
+          "Roots, slopes and old concrete slow the digging."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Mend it, or\nreplace it?",
+      "lead": "Martlesham fencing, 5.0 on Google",
+      "deep": "#17324F",
+      "ground": "#EDF1F5",
+      "on": "#FFFFFF",
+      "vars": "--ratio:1.3333;--iw:min(22vw,25rem);--hx:4.4vw;--hy:20.4%;--hs:7.4cqw;--mw:150vw;--mx:30%;--mhx:14%;--mhy:23%;--mhs:12.6vw;--wash:linear-gradient(rgb(23 50 79/.34),transparent 34%),radial-gradient(42rem 26rem at 0 96%,rgb(52 28 12/.9),rgb(52 28 12/.6) 45%,transparent);--mpad:5rem;--wall:#2f6fb0;--fade:linear-gradient(transparent,rgb(52 28 12/.82) 21rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 164,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Martlesham%20Fencing&query_place_id=ChIJSWrquqyFtmoRV1t7tQFCEsk",
+    "short": "Google",
+    "quotes": [
+      [
+        "Can strongly recommend to anyone - Kevin and Kerne were reliable, polite and very competitively priced. Good communication throughout the process. They are very quick workers and were respectful of our property leaving everything tidy with minimal disruption. They are also very grateful for hot drinks......",
+        "Ashley G",
+        5
+      ],
+      [
+        "Kevin and Kerne did a brilliant job of putting in a new fence for me in Kesgrave. They are polite very professional,  and I would thoroughly recommend them, plus their prices are very fair. Thanks again Martlesham Fencing, I would definitely use your services again.",
+        "Steve C",
+        5
+      ],
+      [
+        "Fantastic work from a friendly team, Kevin, Kerne & Charlie. Would definitely recommend these guys for your fencing and gardening requirements.",
+        "Ian F",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Family business run by Kevin Rayner and Kerne Soar; all work quoted for by Kevin or Kerne personally and completed by them personally; new fences, repairs, fence painting and treating, garden clearance and dump runs; Registered Waste Carrier; free quotes; Martlesham Heath, Kesgrave, Woodbridge (seen 24 Dec 2026)",
+      "source": "https://www.martleshamfencing.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 164 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Martlesham%20Fencing&query_place_id=ChIJSWrquqyFtmoRV1t7tQFCEsk"
+    },
+    {
+      "text": "Active company 14389592, incorporated 30 September 2022",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14389592"
+    }
+  ],
+  "built_at": "2026-12-24T00:31:16"
+}

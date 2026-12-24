@@ -1,0 +1,300 @@
+{
+  "slug": "l-scobie-joiners-and-contractors-ltd",
+  "design": "pinned",
+  "email": "enquiries@lscobiejoiners.co.uk",
+  "company_number": "SC793696",
+  "mobile": true,
+  "trade": "Builders",
+  "name": "L Scobie",
+  "legal_name": "L Scobie Joiners And Contractors Ltd",
+  "first_name": "Lee",
+  "phone": "07940162400",
+  "phone_display": "07940 162400",
+  "base": "Perth",
+  "headline": "Build up, not out. Builders in Perth.",
+  "intro": "Simon only had one storey. Lee built the next one on top of it.",
+  "summary": "Extensions, renovations and new builds across Perth and Perthshire.",
+  "areas": [
+    "Perth",
+    "Perthshire"
+  ],
+  "area_note": "Our unit’s at 14 Dunkeld Road, Perth, PH1 5RW.",
+  "services": [
+    [
+      "Extensions",
+      "On top, on the side or out the back.",
+      "out",
+      []
+    ],
+    [
+      "Renovations",
+      "Old cottages too, even when it’s awkward to get to.",
+      "inside",
+      []
+    ],
+    [
+      "New builds",
+      "From the ground up, with your architect.",
+      "up",
+      []
+    ],
+    [
+      "Kitchens",
+      "Taken out, changed round and fitted.",
+      "",
+      []
+    ],
+    [
+      "Bathrooms",
+      "As part of a bigger job, or alone.",
+      "bath",
+      []
+    ]
+  ],
+  "topics": [
+    "Building up",
+    "An extension",
+    "A renovation",
+    "A new build",
+    "A kitchen or bathroom",
+    "Something else"
+  ],
+  "form_hint": "What do you need more room for?",
+  "ask_title": "Tell Lee what you’re short of",
+  "ask_text": "A bedroom, a bigger kitchen, somewhere to work.",
+  "about": {
+    "title": "Lee and Ian Scobie",
+    "text": [
+      "We’re brothers, and we’ve been building in Perth since 2014. Between us we’ve had over 36 years in the trade.",
+      "Margaret says our prices were reasonable, and that she’s delighted with it."
+    ],
+    "facts": [
+      [
+        "Since 2014",
+        "In Perth"
+      ],
+      [
+        "Over 36 years",
+        "Between two brothers"
+      ],
+      [
+        "5.0 on Google",
+        "From 17 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-jEP4vsHrSM8.jpg",
+      "alt": "A brick house with an upper storey being built behind scaffolding",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "up": {
+      "file": "u-pE9fOOJy5rA.jpg",
+      "alt": "Scaffolding boards round a new block wall",
+      "sizes": "100vw"
+    },
+    "out": {
+      "file": "u-SV_9qWNh0Es.jpg",
+      "alt": "A white extension with a flat roof behind a house",
+      "sizes": "100vw"
+    },
+    "inside": {
+      "file": "u-e_J73qui2bo.jpg",
+      "alt": "Green painted kitchen cupboards under a window",
+      "sizes": "100vw"
+    },
+    "odd": {
+      "file": "u-efVBT6n2_yc.jpg",
+      "alt": "Red double doors in a brick building",
+      "sizes": "100vw"
+    },
+    "bath": {
+      "file": "u-2X9H1lD_k2Q.jpg",
+      "alt": "A bathroom with two oval mirrors, an oak unit and a bath",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-GipYim2Usjs.jpg",
+      "alt": "A worker on scaffolding at roof height",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-wsY_cS4k-ko.jpg",
+      "alt": "Scaffolding along the edge of a slate roof",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-MnggHtsB2TE.jpg",
+      "alt": "A long white house with a slate roof",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D9A05B",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Which way are you building?",
+      "kind": "pick",
+      "options": [
+        [
+          "Up",
+          "up",
+          "Can the walls take it?",
+          "An engineer checks that first. Simon’s wasn’t a standard build either, and it’s finished now."
+        ],
+        [
+          "Out",
+          "out",
+          "Pace it out on the grass",
+          "Mark the size with string and leave it a week. You’ll soon know if it’s enough."
+        ],
+        [
+          "Inside",
+          "inside",
+          "Move the walls you’ve got",
+          "A kitchen, a bathroom, or the whole ground floor."
+        ],
+        [
+          "Something odd",
+          "odd",
+          "Tell us about it",
+          "We’ve turned an old bank into a golf lounge and bar, in four months."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Built by two brothers",
+      "lead": "And a team Valerie calls polite and hardworking."
+    },
+    "moment": [
+      "moment",
+      "A new storey, on top of the old one",
+      "What set Lee apart, Simon says, was how well he kept in touch and his attention to detail."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "There’s no garden left to build on.",
+          "What’s above the kitchen?"
+        ]
+      ],
+      "more": [
+        [
+          "Can you build on top of what’s there?",
+          "Often. An engineer has to check the walls and foundations before anyone can say yes."
+        ],
+        [
+          "What’s a building warrant?",
+          "It’s the council’s permission to build, and you’ll need it before work starts. Planning permission is separate, and you may need both."
+        ],
+        [
+          "Do I need an architect?",
+          "For most extensions you’ll want drawings. We’re used to working with architects and designers."
+        ],
+        [
+          "Can we live in the house?",
+          "Usually, for some of it. Ask Lee which weeks will be the worst."
+        ],
+        [
+          "Do you work on old houses?",
+          "Yes. We’ve done an old cottage in a conservation area. Ask the council what you can change."
+        ],
+        [
+          "Who do I speak to?",
+          "Lee or Ian. Margaret says communication was excellent."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From an idea to a set of keys",
+      "steps": [
+        [
+          "Lee or Ian comes to see it",
+          "Tell them what you’d like, even if it’s only a sketch."
+        ],
+        [
+          "Drawings and the warrant",
+          "We’ll work with your architect or designer. Most extensions need a building warrant."
+        ],
+        [
+          "We build it and finish it",
+          "Valerie called hers flawless, from the first meeting to the end."
+        ]
+      ],
+      "price": [
+        [
+          "What’s holding it up",
+          "Going up may need stronger walls or new steel."
+        ],
+        [
+          "The finish",
+          "Kitchens and bathrooms cost more than bedrooms."
+        ],
+        [
+          "Getting to the house",
+          "Tight streets and steep drives add time."
+        ],
+        [
+          "Living there",
+          "It’s often slower if you stay while we work."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Go up, not out?",
+      "lead": "Perth builders, 5.0 on Google",
+      "deep": "#2C343B",
+      "ground": "#EEF0F1",
+      "vars": "--ratio:1.3333;--iw:min(23vw,25rem);--hx:4.4vw;--hy:19%;--hs:5.6cqw;--mw:160vw;--mx:44%;--mhx:21%;--mhy:10%;--mhs:11.6vw;--wash:radial-gradient(38rem 26rem at 0 94%,rgb(44 52 59/.95),rgb(44 52 59/.7) 48%,transparent);--mpad:8rem;--wall:#e4e3e6;--fade:linear-gradient(transparent,color-mix(in srgb,#2C343B 90%,transparent) 21rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 17,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=L%20Scobie%20Joiners%20%26%20Contractors%20Ltd&query_place_id=ChIJA2nLxyI9hkgRhLVhdncmo3Q",
+    "short": "Google",
+    "quotes": [
+      [
+        "Lee built an extension for us on top of an exisiting 1-story floor. It wasn't a standard build but he completed to the highest of standards. We've had other jobs done in the past and what set Lee apart was his excellent communication and attention to detail. We'd thoroughly recommend him and his team, they were exceptional.",
+        "Simon S",
+        5
+      ],
+      [
+        "Lee, Ian and the team were fabulous throughout our building project. Their professionalism, expertise and skilled workmanship enhanced the end result. Communication was excellent. Prices were reasonable. We are delighted with the work they carried out.  Very happy customers!",
+        "Margaret T",
+        5
+      ],
+      [
+        "It was flawless from first meeting to completion. Lee was very accommodating, the guys who work for him are a credit to him. So polite and hardworking. I do not hesitate to recommend.",
+        "Valerie F",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Brothers Lee and Ian Scobie; established since 2014; over 36 years of experience between them; Perth and Perthshire; new builds, extensions, renovations, kitchens, bathrooms; works with architects and designers; old bank turned into a golf lounge and bar in four months; old cottage in a conservation area with awkward access; Unit 2, 14 Dunkeld Road, Perth, PH1 5RW (seen 24 Dec 2026)",
+      "source": "https://lscobiejoiners.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 17 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=L%20Scobie%20Joiners%20%26%20Contractors%20Ltd&query_place_id=ChIJA2nLxyI9hkgRhLVhdncmo3Q"
+    },
+    {
+      "text": "Active company SC793696, incorporated 1 January 2024",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/SC793696"
+    }
+  ],
+  "built_at": "2026-12-24T00:39:35"
+}

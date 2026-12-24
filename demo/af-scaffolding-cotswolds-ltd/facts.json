@@ -1,0 +1,319 @@
+{
+  "slug": "af-scaffolding-cotswolds-ltd",
+  "design": "pinned",
+  "email": "info@af-scaffolding.co.uk",
+  "company_number": "13427166",
+  "mobile": true,
+  "trade": "Scaffolders",
+  "name": "AF Scaffolding Cotswolds",
+  "legal_name": "AF Scaffolding Cotswolds Ltd",
+  "first_name": "Sam",
+  "phone": "07360588197",
+  "phone_display": "07360 588197",
+  "base": "Cheltenham, Gloucestershire",
+  "headline": "Scaffolding, no deposit. Scaffolders in Cheltenham.",
+  "intro": "Cheltenham scaffolders, for homeowners and the trade. We send you a photo as soon as it’s safe to use.",
+  "summary": "Scaffolding for homes, roofers, decorators and builders in Cheltenham and the Cotswolds. No deposit.",
+  "areas": [
+    "Cheltenham",
+    "Gloucester",
+    "Tewkesbury",
+    "Stroud",
+    "The Cotswolds"
+  ],
+  "area_note": "And the rest of Gloucestershire. Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "Roofs and chimneys",
+      "A few slates, a new pot, or the whole roof.",
+      "chimney",
+      []
+    ],
+    [
+      "Painting",
+      "Round the gable, up to the eaves, moved along when you need it.",
+      "gable",
+      []
+    ],
+    [
+      "For builders and trades",
+      "Extensions, new walls, and the changes nobody planned for.",
+      "build",
+      []
+    ],
+    [
+      "Bigger jobs",
+      "Several storeys, shops and offices, and church repairs.",
+      "crew",
+      [
+        "Paperwork for commercial sites"
+      ]
+    ],
+    [
+      "Windows",
+      "Old sash windows, dormers, and anything over a conservatory.",
+      "window",
+      []
+    ]
+  ],
+  "topics": [
+    "A roof",
+    "A chimney",
+    "Painting",
+    "Windows",
+    "An extension",
+    "A commercial job",
+    "Something else"
+  ],
+  "form_hint": "How high, how long for, and when?",
+  "ask_title": "Tell Sam what it’s for",
+  "ask_text": "You’ll hear back within 24 hours. A photo of the front helps.",
+  "about": {
+    "title": "Sam and his crew, from Cheltenham",
+    "text": [
+      "We’ve put up scaffolding on more than 1,000 jobs. Between us, we’ve got over 30 years’ experience.",
+      "Decorators, roofers and builders come back to us. Homeowners who’ve never hired one are just as welcome."
+    ],
+    "facts": [
+      [
+        "No deposit",
+        "On any job"
+      ],
+      [
+        "Fully insured",
+        "Every scaffolder"
+      ],
+      [
+        "CISRS trained",
+        "All of the team"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D8A23A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s it for?",
+      "kind": "pick",
+      "options": [
+        [
+          "Windows",
+          "window",
+          "Never hired one before?",
+          "Nor had Ian, who had dormer windows to fix and “felt very safe using it”."
+        ],
+        [
+          "A chimney",
+          "chimney",
+          "How many floors up?",
+          "Text Sam a photo from the road, with the whole house in it."
+        ],
+        [
+          "The roof",
+          "roof",
+          "One side, or all of it?",
+          "Graham’s whole roof was replaced from ours. Ask your roofer which sides they need."
+        ],
+        [
+          "Painting",
+          "gable",
+          "It can move with you",
+          "Paul’s paint job was four storeys. We changed the set-up part way to help."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one window to a whole church",
+      "lead": "For homeowners, and for the trades who work on their houses."
+    },
+    "moment": [
+      "moment",
+      "You get a photo when it’s safe",
+      "Until then, nobody climbs it. Sam’s message tells you, or your builder, that it’s ready."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "I need one for the chimney.",
+          "How many floors is the house?"
+        ]
+      ],
+      "more": [
+        [
+          "Do I pay a deposit?",
+          "No. You get a clear price first, and there’s no deposit."
+        ],
+        [
+          "How long can I keep it?",
+          "Tell us how long your builder needs. Ask what an extra week costs too, in case the job runs over."
+        ],
+        [
+          "Can it be moved once it’s up?",
+          "Yes. We moved Ian’s when it was needed somewhere else."
+        ],
+        [
+          "What if it has to stand on the pavement?",
+          "It’ll need a licence from the council. Tell us early, because that can take time."
+        ],
+        [
+          "Will it wreck the garden?",
+          "We take care. Ian said we were careful not to damage it."
+        ],
+        [
+          "What about next door?",
+          "If it has to stand on their side, ask them before we come. Tell us as well, so we can plan round it."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Scaffolding,\nno deposit.",
+      "rest": "",
+      "kind": "side",
+      "lead": "Cheltenham scaffolders, 5.0 on Google",
+      "deep": "#1D3937",
+      "ground": "#E9EEEA",
+      "on": "#F6F5EC",
+      "vars": "--ratio:1.7778;--hy:25%;--hs:7.6cqw;--mw:200vw;--mx:22%;--mhx:13.4%;--mhy:24%;--mhs:14vw;--wash:linear-gradient(90deg,rgb(18 40 40/.62),rgb(18 40 40/.48) 30%,transparent 56%),linear-gradient(rgb(18 40 40/.34),transparent 24%);--fade:linear-gradient(transparent,color-mix(in srgb,#1D3937 50%,transparent) 26rem);--mpad:5.7rem;--mfade:3rem;--wall:#29474a;--mwash:.85;--mw1:30%;--mw2:58%",
+      "front": []
+    },
+    "job": {
+      "title": "Up, checked, down again",
+      "steps": [
+        [
+          "Say what it’s for",
+          "We’ll come and look if it’s an awkward one."
+        ],
+        [
+          "Get a clear price",
+          "And no deposit to pay."
+        ],
+        [
+          "Up, then gone",
+          "You get a photo when it’s safe. Once you’ve finished, we take it away."
+        ]
+      ],
+      "price": [
+        [
+          "Height and length",
+          "One gable end, or all the way round."
+        ],
+        [
+          "How long you need it",
+          "Ask your builder before you ring."
+        ],
+        [
+          "What’s underneath",
+          "A conservatory or a steep garden takes longer to get round."
+        ],
+        [
+          "Changes part way",
+          "Moving it is extra work, so say early if you think you’ll need to."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-wsY_cS4k-ko.jpg",
+      "alt": "Scaffold boards along the side of a white cottage, looking over green hills",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "roof": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs behind a stone wall",
+      "sizes": "100vw"
+    },
+    "gable": {
+      "file": "u-w18sGYiRJnk.jpg",
+      "alt": "A white painted house with a chimney",
+      "sizes": "100vw"
+    },
+    "build": {
+      "file": "u-pE9fOOJy5rA.jpg",
+      "alt": "Scaffolding boards round a new block wall",
+      "sizes": "100vw"
+    },
+    "crew": {
+      "file": "u-zZza888FSKg.jpg",
+      "alt": "A scaffolder in an orange vest and helmet among the poles",
+      "sizes": "100vw"
+    },
+    "window": {
+      "file": "u-Xd3emCNvkSw.jpg",
+      "alt": "Two old wooden windows in a pink stone wall",
+      "sizes": "100vw"
+    },
+    "chimney": {
+      "file": "u-I5Hpq6cL2yc.jpg",
+      "alt": "A gull on a brick chimney above a town",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-Mb_r0CIDFh8.jpg",
+      "alt": "House with scaffolding all round it",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-9PPRYHTkpTw.jpg",
+      "alt": "A scaffold tower with someone on it",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-K4kSMF4aljk.jpg",
+      "alt": "Honey-coloured stone houses along a village street",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 39,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=AF%20Scaffolding%20(Cotswolds)&query_place_id=ChIJ3cVCbkIdcUgRK-0kisWxhUw",
+    "short": "Google",
+    "quotes": [
+      [
+        "Great service. Needed scaffolding to renovate front and rear dorma windows. Hadn't hired scaffolding before. Sam and team were very prompt in setting it up, relocating it when I needed and removing it. They were careful to avoid any damage to the garden. I felt very safe using it. The cost was very reasonable too. Wouldn't hesitate to use AF scaffolding again.",
+        "Ian T",
+        5
+      ],
+      [
+        "Sam and his crew were incredible!! The only trade in the project that were 100% reliable and flexible in tweaking the set up to help me manage the project (4 story external painting job) Super reliable, professional, competitive and friendly. A breath of fresh air in dealing with trades. Don’t think twice - book Sam and his crew! Can’t thank you enough Sam!",
+        "Paul P",
+        5
+      ],
+      [
+        "It was a pleasure working with Sam, he was always co-operative and excellent with communications. His team were efficient and pleasant and they provided scaffolding for a total re-roofing of our house. I would highly recommend them.",
+        "Graham B",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Residential: roofing, extensions, chimney repairs, sash window restoration; temporary roofs; commercial from small maintenance to multi-storey; CISRS-trained scaffolders; free quote; reply within 24 hours; recent jobs include chimney repairs in Winchcombe, church restoration in Ross-on-Wye and painting in Cheltenham; a customer describes a tricky job spanning a conservatory (seen 24 Dec 2026)",
+      "source": "https://af-scaffolding.co.uk/"
+    },
+    {
+      "text": "More than 1,000 projects; over 30 years of combined experience; every scaffolder fully trained and fully insured; no deposit required; completion message and photo as soon as the scaffold is safe and secure; fast removal; RAMS for commercial projects; Cheltenham, Gloucester, Tewkesbury, Cotswolds, wider Gloucestershire; testimonials from a decorating company in Cheltenham and a roofer in Stroud (seen 24 Dec 2026)",
+      "source": "https://af-scaffolding.co.uk/about-us"
+    },
+    {
+      "text": "Scaffolding on a public pavement or road needs a licence from the council (seen 24 Dec 2026)",
+      "source": "https://www.gov.uk/scaffolding-rules"
+    },
+    {
+      "text": "Google: 5.0 from 39 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=AF%20Scaffolding%20(Cotswolds)&query_place_id=ChIJ3cVCbkIdcUgRK-0kisWxhUw"
+    },
+    {
+      "text": "Active company 13427166",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/13427166"
+    }
+  ],
+  "built_at": "2026-12-24T00:29:37"
+}

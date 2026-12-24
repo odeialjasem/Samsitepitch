@@ -1,0 +1,329 @@
+{
+  "slug": "d-knight-landscapes-ltd",
+  "design": "pinned",
+  "email": "dknightlandscapes@gmail.com",
+  "company_number": "16829409",
+  "mobile": false,
+  "trade": "Landscapers",
+  "name": "D. Knight Landscapes",
+  "legal_name": "D Knight Landscapes Ltd",
+  "first_name": "Richard",
+  "phone": "01206729889",
+  "phone_display": "01206 729889",
+  "base": "Fingringhoe, Colchester",
+  "headline": "Same family since 1978. Landscapers near Colchester.",
+  "intro": "Landscapers in Fingringhoe, near Colchester. Derek started it, and his son Richard runs it now.",
+  "summary": "A family landscaping business near Colchester since 1978. Drives, patios, walls and whole gardens.",
+  "areas": [
+    "Colchester",
+    "West Mersea",
+    "Wivenhoe",
+    "Dedham",
+    "Tiptree",
+    "Coggeshall",
+    "Halstead",
+    "Sudbury",
+    "Witham"
+  ],
+  "area_note": "We also go to Braintree, Dunmow, Haverhill, Saffron Walden and Hadleigh. Ring if you’re not sure.",
+  "services": [
+    [
+      "Driveways",
+      "Block paving, resin, or tar and stone.",
+      "drive",
+      []
+    ],
+    [
+      "Patios",
+      "Porcelain or Indian sandstone, with a path to get you there.",
+      "patio",
+      [
+        "We clean old ones too"
+      ]
+    ],
+    [
+      "Walls and brickwork",
+      "A new front wall, or one to hold back a slope.",
+      "wall",
+      []
+    ],
+    [
+      "Gates, fences and pergolas",
+      "Porches and patio covers as well.",
+      "gate",
+      []
+    ],
+    [
+      "Ponds and lawns",
+      "Laid turf, sown seed, artificial grass, or a pond in the middle of it.",
+      "pond",
+      []
+    ],
+    [
+      "Looking after it",
+      "Once it’s built, we can come back and keep it tidy.",
+      "rake",
+      []
+    ]
+  ],
+  "topics": [
+    "A driveway",
+    "A patio or path",
+    "A wall",
+    "Fencing, gates or a pergola",
+    "A lawn or pond",
+    "The whole garden",
+    "Something else"
+  ],
+  "form_hint": "Front or back, and what’s there now?",
+  "ask_title": "Tell Richard what you’d like",
+  "ask_text": "Quotes are free, however big or small the job is.",
+  "about": {
+    "title": "Derek taught Richard. Now it’s his turn",
+    "text": [
+      "Derek Knight set the business up in 1978. Richard worked with him for 15 years, studied garden design at Otley College, and took over in 2020.",
+      "Both parents are still part of it. Out in the garden you’ll meet Richard, Alfie and Leyton, who joined as an apprentice."
+    ],
+    "facts": [
+      [
+        "1978",
+        "When Derek started"
+      ],
+      [
+        "2020",
+        "When Richard took over"
+      ],
+      [
+        "Free",
+        "Quotes, big job or small"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#7A4FA3",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Front or back?",
+      "kind": "pick",
+      "options": [
+        [
+          "Front: the drive",
+          "drive",
+          "Room to park, somewhere to drain",
+          "Tell Richard how many cars. Email a photo from the road if you can."
+        ],
+        [
+          "Front: a wall",
+          "wall",
+          "New, or built to match",
+          "David had a drive, a brick wall and a lawn done together."
+        ],
+        [
+          "Back: a patio",
+          "patio",
+          "Slate look, without the slate",
+          "Mervyn swapped a tired patio for porcelain, with a smaller one at the end of the garden."
+        ],
+        [
+          "Back: the lot",
+          "pond",
+          "Not sure where to start?",
+          "Richard studied garden design. Miranda says he had great ideas for the patio."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From the front gate to the far fence",
+      "lead": "We design it, build it, and look after it if you’d like."
+    },
+    "moment": [
+      "moment",
+      "Drive, wall and lawn, one after the other",
+      "David had the whole front of the house done. Each stage was planned before we started it."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The drive’s breaking up.",
+          "How many cars do you park?"
+        ]
+      ],
+      "more": [
+        [
+          "Who’ll be working here?",
+          "Richard, usually with Alfie and Leyton. All three get thanked by name in the reviews."
+        ],
+        [
+          "Is a quote free?",
+          "Yes. Richard comes out to see it, and there’s no charge for that."
+        ],
+        [
+          "Can you help me decide what to do?",
+          "Yes. Richard studied garden design, so ask him for ideas as well as a price."
+        ],
+        [
+          "How much mess will there be?",
+          "Some, while we’re digging. Miranda says there was minimal mess or upheaval."
+        ],
+        [
+          "What if it rains?",
+          "Some jobs have to wait for dry ground. David says the team stayed cheerful through some unreliable weather."
+        ],
+        [
+          "Will you look after it once it’s done?",
+          "Yes, if you’d like us to. Ask about garden care when you ring."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Same family\nsince 1978.",
+      "rest": "",
+      "kind": "side",
+      "lead": "Colchester landscapers, 4.8 on Google",
+      "deep": "#262C4A",
+      "ground": "#ECEEF3",
+      "on": "#F7F6F2",
+      "vars": "--ratio:1.3333;--hx:4.2vw;--hy:16.8%;--hs:6.7cqw;--mw:165vw;--mx:14%;--mhx:8.8%;--mhy:13%;--mhs:14vw;--mwash:.86;--mw1:14%;--mw2:36%;--wash:linear-gradient(rgb(30 36 66/.56),rgb(30 36 66/.36) 24%,transparent 38%),radial-gradient(50rem 25rem at 0 60%,rgb(30 36 66/.94),rgb(30 36 66/.86) 55%,transparent);--fade:linear-gradient(transparent 12rem,rgb(30 36 66/.4) 28rem);--mpad:8.2rem;--mfade:3rem;--wall:#39426b",
+      "front": []
+    },
+    "job": {
+      "title": "One stage at a time",
+      "steps": [
+        [
+          "Richard comes to see it",
+          "It’s free. Tell him your ideas, or ask for his."
+        ],
+        [
+          "You get a quote",
+          "With what goes where, and what it’s made of."
+        ],
+        [
+          "Dug, built, finished",
+          "Heavy work first. Planting and turf go in last."
+        ]
+      ],
+      "price": [
+        [
+          "The surface",
+          "Porcelain, sandstone, block and resin are all priced differently."
+        ],
+        [
+          "The size",
+          "And how much has to be dug out and taken away."
+        ],
+        [
+          "The ground",
+          "A slope needs steps, or a wall to hold it."
+        ],
+        [
+          "Doing it together",
+          "A drive and a wall at once can save a second visit."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-Slr9BmQRhDw.jpg",
+      "alt": "A yellow brick house behind a wide block-paved drive",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "drive": {
+      "file": "u-3kDj0zpGpyg.jpg",
+      "alt": "A block-paved drive curving between tall hedges",
+      "sizes": "100vw"
+    },
+    "patio": {
+      "file": "u-95qt6si3oTc.jpg",
+      "alt": "A sandstone patio with wooden seats",
+      "sizes": "100vw"
+    },
+    "wall": {
+      "file": "u-i6V6diaf71A.jpg",
+      "alt": "Hands laying a block onto fresh mortar",
+      "sizes": "100vw"
+    },
+    "gate": {
+      "file": "u-KquWQRu_-fI.jpg",
+      "alt": "Green wooden garden gate",
+      "sizes": "100vw"
+    },
+    "pond": {
+      "file": "u-K4AtyEl5imA.jpg",
+      "alt": "A garden path curving past flower beds and a lawn",
+      "sizes": "100vw"
+    },
+    "rake": {
+      "file": "u-xsAj4IwTYik.jpg",
+      "alt": "A red rake pulling yellow leaves into a pile",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-pDz-sTDOdp0.jpg",
+      "alt": "Someone laying a long paving stone",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-YHsQqcyhePg.jpg",
+      "alt": "A red brick wall close up",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-Le38CDsGaY4.jpg",
+      "alt": "A garden path between spring blossom and new leaves",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.8",
+    "count": 26,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=D%20Knight%20Landscapes&query_place_id=ChIJN7zx6zYb2UcR67fP2zrAeDs",
+    "short": "Google",
+    "quotes": [
+      [
+        "Richard and his hard working colleagues Leighton and Alfie have completely transformed the frontage of our home with a new driveway, brick wall and lawn. Each stage of the work was well planned and efficiently carried out. The team were always cheerful despite the unreliable weather and guided us with their experience and advice throughout the process. We would thoroughly recommend them from our own experience.",
+        "David P",
+        5
+      ],
+      [
+        "We used D Knight landscapes over the last couple  of weeks to replace our old/tired patio with a porcelain (rustic slate) new one....and a smaller patio at the end of garden & pathway along side of house. Really pleased with the professional job done by Richard,  Alfie and Leighton...all very pleasant/hard working guys. Would absolutely use their services  again and would recommend for similar work 👍",
+        "Mervyn C",
+        5
+      ],
+      [
+        "Would highly recommend this company. Richard had some great ideas for the redesign of our patio, the price was competitive and the work was efficient with minimal mess or upheaval. Our patio looks great, thank you.",
+        "Miranda L",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Family run business based in Colchester, transforming gardens since 1978, founded by Derek Knight who is still involved; son Richard took over in 2020; block paving, resin, tar and stone drives, sandstone and porcelain patios, decking, ponds, brickwork, turf, seed and artificial grass, fencing, gates, pergolas, porches, patio cleaning; design, build and maintain; free quotation; areas; Colne View Cottages, Fingringhoe (seen 24 Dec 2026)",
+      "source": "https://www.dknightlandscapes.com/"
+    },
+    {
+      "text": "Established 1978 by Derek Knight; Richard worked for his father for 15 years, took over in 2020, studied landscape garden design at Otley College; parents still part of the business; Leyton started as an apprentice (seen 24 Dec 2026)",
+      "source": "https://www.dknightlandscapes.com/about-us"
+    },
+    {
+      "text": "The limited company dates from 3 November 2025; the family business from 1978, so the page says family, never company, since 1978 (seen 24 Dec 2026)",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16829409"
+    },
+    {
+      "text": "Google: 4.8 from 26 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=D%20Knight%20Landscapes&query_place_id=ChIJN7zx6zYb2UcR67fP2zrAeDs"
+    },
+    {
+      "text": "Active company 16829409",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16829409"
+    }
+  ],
+  "built_at": "2026-12-24T00:49:13"
+}

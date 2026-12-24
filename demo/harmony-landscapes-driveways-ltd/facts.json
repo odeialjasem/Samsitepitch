@@ -1,0 +1,322 @@
+{
+  "slug": "harmony-landscapes-driveways-ltd",
+  "design": "pinned",
+  "email": "victor@harmonylandscapesltd.co.uk",
+  "company_number": "15484626",
+  "mobile": true,
+  "trade": "Landscapers",
+  "name": "Harmony Landscapes",
+  "legal_name": "Harmony Landscapes & Driveways Ltd",
+  "first_name": "Victor",
+  "phone": "07710414727",
+  "phone_display": "07710 414727",
+  "base": "Stanway, Colchester",
+  "headline": "A lovely place to sit. Landscapers in Colchester.",
+  "intro": "Landscapers in Colchester. Patios, drives, lawns and water features, from Victor and his team.",
+  "summary": "Patios, driveways, lawns and water features in Colchester, from Victor and his team.",
+  "areas": [
+    "Colchester",
+    "Stanway",
+    "Essex"
+  ],
+  "area_note": "Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "Patios and paths",
+      "Porcelain, resin or block. Old one up, new one down.",
+      "patio",
+      []
+    ],
+    [
+      "Water",
+      "A small feature by the back door, a waterfall, or a whole pond.",
+      "water",
+      [
+        "Drainage too"
+      ]
+    ],
+    [
+      "Driveways",
+      "Resin or block paving, with somewhere for the rain to go.",
+      "drive",
+      []
+    ],
+    [
+      "Lawns",
+      "Real turf, or artificial grass if you’d rather not mow.",
+      "lawn",
+      []
+    ],
+    [
+      "Decking, fences and planting",
+      "The parts that make it feel finished.",
+      "deck",
+      [
+        "Pergolas and sleepers too"
+      ]
+    ]
+  ],
+  "topics": [
+    "A patio or path",
+    "A driveway",
+    "A water feature or pond",
+    "A lawn",
+    "Decking or a fence",
+    "The whole garden",
+    "Something else"
+  ],
+  "form_hint": "What’s out there now, and what would you like?",
+  "ask_title": "Tell Victor about the garden",
+  "ask_text": "A photo from the back door is a good start.",
+  "about": {
+    "title": "Victor and his team, from Stanway",
+    "text": [
+      "We’ve been building gardens for over 15 years. We’ll work from your own drawing if you’ve got one.",
+      "You don’t have to stay in while we work. We just need to get to the garden."
+    ],
+    "facts": [
+      [
+        "Fully insured",
+        "On every job"
+      ],
+      [
+        "Guaranteed",
+        "Our work, on every installation"
+      ],
+      [
+        "Free",
+        "First visit and advice"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D8702F",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s letting it down?",
+      "kind": "pick",
+      "options": [
+        [
+          "A tired patio",
+          "patio",
+          "Up with the old one",
+          "Ian had the patio and the path relaid. Text Victor a photo, and roughly how big it is."
+        ],
+        [
+          "An empty corner",
+          "water",
+          "What about water?",
+          "Mick had a water feature put in. A small one needs a level spot, and power nearby for the pump."
+        ],
+        [
+          "An old fence",
+          "deck",
+          "It frames everything else",
+          "We put up new fences, and we can clad a wall you’re fed up of looking at."
+        ]
+      ]
+    },
+    "work": {
+      "title": "The whole garden, or one corner",
+      "lead": "Start with the part you look at most."
+    },
+    "moment": [
+      "moment",
+      "“Just need some decent weather now!”",
+      "That was Bev, once the garden was done."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The patio’s cracked.",
+          "How big is it?"
+        ]
+      ],
+      "more": [
+        [
+          "How long will it take?",
+          "It depends on the size and the ground. Victor gives you a timeframe when he visits."
+        ],
+        [
+          "Is the first visit free?",
+          "Yes. After that you get a detailed proposal."
+        ],
+        [
+          "Do I need planning permission?",
+          "Not for most gardens. A front drive might need it if the rain runs off into the road. If it soaks through or drains to a flower bed, you’re usually fine."
+        ],
+        [
+          "Do I have to be at home?",
+          "Not all day. We just need to be able to get in."
+        ],
+        [
+          "Is the work guaranteed?",
+          "Yes, on everything we install. The paving, decking and so on may have the maker’s own guarantee as well."
+        ],
+        [
+          "Real grass or artificial?",
+          "Real is softer and better for wildlife. Artificial never needs mowing. We lay both."
+        ]
+      ]
+    },
+    "open": {
+      "big": "A lovely place\nto sit.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Colchester landscapers, 5.0 on Google",
+      "deep": "#3B3F42",
+      "ground": "#EFF0EC",
+      "vars": "--iw:max(21vw,15rem);--ratio:1.4995;--hx:58.5vw;--hy:17%;--hs:6.1cqw;--mw:185vw;--mx:68%;--mhx:34.8%;--mhy:5%;--mhs:13vw;--mwash:.92;--mw1:7%;--mw2:27%;--wash:radial-gradient(46rem 9rem at 0 0,rgb(239 240 236/.96),rgb(239 240 236/.84) 45%,transparent),radial-gradient(40rem 27rem at 0 72%,rgb(46 50 50/.92),rgb(46 50 50/.7) 45%,transparent);--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#3B3F42 62%,transparent) 27rem);--mpad:10.3rem;--mfade:3rem;--wall:#eef0f2",
+      "front": [],
+      "pins": {
+        "A tired patio": [
+          "l",
+          "--x:45%;--y:78%;--dl:8.4rem;--ml:7.4rem;--mpx:58%;--mpy:86%"
+        ],
+        "An empty corner": [
+          "l",
+          "--x:55.4%;--y:54.5%;--dl:9rem;--ml:8.4rem;--mpx:55.4%;--mpy:47%"
+        ],
+        "An old fence": [
+          "l",
+          "--x:62.6%;--y:36.5%;--dl:7.6rem;--ml:6.8rem;--mpx:78%;--mpy:38%"
+        ]
+      }
+    },
+    "job": {
+      "title": "From a muddy corner to a chair in the sun",
+      "steps": [
+        [
+          "Victor comes to look",
+          "The first visit’s free. Show him your ideas, even rough ones."
+        ],
+        [
+          "You get it all set out",
+          "What we’ll build, what it costs and how long it’ll take."
+        ],
+        [
+          "We build it",
+          "You don’t have to be in. We’ll keep you posted as it goes."
+        ]
+      ],
+      "price": [
+        [
+          "What you walk on",
+          "Block, resin and porcelain are all priced differently."
+        ],
+        [
+          "What’s underneath",
+          "Soft or sloping ground needs more digging and a better base."
+        ],
+        [
+          "The way in",
+          "Through a side gate is quicker than through the house."
+        ],
+        [
+          "Water and power",
+          "Drains, pumps and outdoor lights add to it."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-hMnON34Y-yo.jpg",
+      "alt": "A small paved garden with a shed, fence and seats",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "patio": {
+      "file": "u-ebrpvrJQu-0.jpg",
+      "alt": "A clean stone patio behind a brick house",
+      "sizes": "100vw"
+    },
+    "water": {
+      "file": "u-cwL7afYCV7Y.jpg",
+      "alt": "A pond beside a deck with sun loungers",
+      "sizes": "100vw"
+    },
+    "drive": {
+      "file": "u-HbbpKDkmDKY.jpg",
+      "alt": "A block-paved drive curving between hedges",
+      "sizes": "100vw"
+    },
+    "lawn": {
+      "file": "u-zfwyrIA6bFw.jpg",
+      "alt": "A mower on a cut lawn",
+      "sizes": "100vw"
+    },
+    "deck": {
+      "file": "u-JN8FtdhdSJ8.jpg",
+      "alt": "Stone steps up to a wooden fence among trees",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-6KTPm7R_mLM.jpg",
+      "alt": "A wooden chair on a small patio among plants",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-zoLBzThs4cE.jpg",
+      "alt": "Grey stone paving",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-L3hyEbDk194.jpg",
+      "alt": "Stepping stones winding through a flower border",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 93,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Harmony%20Landscapes%20%26%20Driveways%20LTD&query_place_id=ChIJQREIt3kD2UcReIeY2qqTXVA",
+    "short": "Google",
+    "quotes": [
+      [
+        "Vic and team have just finished relaying the patio and path in our back garden. It now looks a lovely place to sit and relax. The team worked hard and the communication was excellent. We will definitely use them again in the future. Highly recommended by us.",
+        "Ian P",
+        5
+      ],
+      [
+        "Such a lovely team Victor has. They did an absolutely smashing job transforming my garden and I'm delighted. Just need some decent weather now! Thank you so much. Attaching photos of before and after (last 3 are before, clearly!)",
+        "Bev S",
+        5
+      ],
+      [
+        "This is the first time we have used Harmony Landscapes and Drives. Victor was very accommodating and completed the installation of our new water feature to a very high standard. Victor and the team are very professional and polite and we will definitely use the Harmony again. Mick",
+        "Mick G",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Water features, waterfalls, ponds, drainage; porcelain and resin patios, resin and block paving, concrete; decking, fencing, pergolas, sleepers, wall cladding, planting; turf and artificial grass; over 15 years of experience; fully insured; workmanship guarantees on all installations; can work from existing drawings; need not be present all day; planning guidance; 16 Otter Place, Stanway; company number 15484626 (seen 24 Dec 2026)",
+      "source": "https://harmonylandscapesltd.co.uk/"
+    },
+    {
+      "text": "First consultation is free; a detailed proposal follows; timeframe given at the consultation; warranty details shared during the consultation (seen 24 Dec 2026)",
+      "source": "https://harmonylandscapesltd.co.uk/faqs"
+    },
+    {
+      "text": "Paving a front garden: no planning permission needed for permeable surfaces or if the water drains to a lawn or border; needed for more than five square metres of surface that sends rain to the road (seen 24 Dec 2026)",
+      "source": "https://www.planningportal.co.uk/permission/common-projects/paving-your-front-garden"
+    },
+    {
+      "text": "Google: 5.0 from 93 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Harmony%20Landscapes%20%26%20Driveways%20LTD&query_place_id=ChIJQREIt3kD2UcReIeY2qqTXVA"
+    },
+    {
+      "text": "Active company 15484626",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/15484626"
+    }
+  ],
+  "built_at": "2026-12-24T00:49:59"
+}

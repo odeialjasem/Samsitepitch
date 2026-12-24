@@ -1,0 +1,312 @@
+{
+  "slug": "roger-hughes-co-ltd",
+  "design": "pinned",
+  "email": "info@rogerhughes.co",
+  "company_number": "14448905",
+  "mobile": true,
+  "trade": "Builders",
+  "name": "Roger Hughes & Co",
+  "legal_name": "Roger Hughes & Co Ltd",
+  "first_name": "Roger",
+  "phone": "07818559557",
+  "phone_display": "07818 559557",
+  "base": "Kendal, Cumbria",
+  "headline": "Change the house, keep its character. Builders in Kendal.",
+  "intro": "A Victorian ground floor that works for a wheelchair, and still looks Victorian.",
+  "summary": "Old houses changed, extended and put right, from Kendal to Keswick.",
+  "areas": [
+    "Kendal",
+    "Keswick",
+    "Coniston",
+    "Windermere",
+    "Kirkby Lonsdale"
+  ],
+  "area_note": "And the villages and valleys in between.",
+  "services": [
+    [
+      "Renovations",
+      "Vicky’s flat had a full refit before the baby came.",
+      "empty",
+      []
+    ],
+    [
+      "Extensions",
+      "Built to sit well beside the old part.",
+      "room",
+      []
+    ],
+    [
+      "Conversions",
+      "A new use for a building that’s standing there.",
+      "down",
+      []
+    ],
+    [
+      "Stonework and repairs",
+      "Put right in a way that suits the house.",
+      "stone",
+      []
+    ],
+    [
+      "Gardens and garden rooms",
+      "Landscaping, groundwork, even organic pools.",
+      "garden",
+      []
+    ]
+  ],
+  "topics": [
+    "Living downstairs",
+    "An extension",
+    "A renovation",
+    "Damp",
+    "A conversion",
+    "Something else"
+  ],
+  "form_hint": "What does the house need to do that it can’t now?",
+  "ask_title": "Tell Roger about the house",
+  "ask_text": "Roughly how old it is, and what’s not working.",
+  "about": {
+    "title": "Roger grew up in the trade",
+    "text": [
+      "He’s had over 25 years in house building, starting in the family business. He studied building management and has run sites on old Lakeland buildings.",
+      "He’s been a contractor in his own right since 2022."
+    ],
+    "facts": [
+      [
+        "Over 25 years",
+        "In house building"
+      ],
+      [
+        "Free visit",
+        "And a quote"
+      ],
+      [
+        "5.0 on Google",
+        "From 10 people"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-4Xy0pi7uoNo.jpg",
+      "alt": "A slate-roofed white house below a fell",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "down": {
+      "file": "u-cKZrChL0G5A.jpg",
+      "alt": "Glazed doors opening into a dining room",
+      "sizes": "100vw"
+    },
+    "room": {
+      "file": "u-SV_9qWNh0Es.jpg",
+      "alt": "A white extension with a flat roof behind a house",
+      "sizes": "100vw"
+    },
+    "damp": {
+      "file": "u-Re1O5byZ8bY.jpg",
+      "alt": "Hands spreading plaster with a wide knife",
+      "sizes": "100vw"
+    },
+    "empty": {
+      "file": "u-MnggHtsB2TE.jpg",
+      "alt": "A long white house with a slate roof",
+      "sizes": "100vw"
+    },
+    "garden": {
+      "file": "u-bYRy1Jjuk_Y.jpg",
+      "alt": "A terraced garden with a pale path and low walls behind a house",
+      "sizes": "100vw"
+    },
+    "stone": {
+      "file": "u-3-O7XTJo9qk.jpg",
+      "alt": "A row of stone cottages with slate roofs",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-WRy3gg0qAW4.jpg",
+      "alt": "A kitchen with grey-green painted cupboards and a round table",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-e_J73qui2bo.jpg",
+      "alt": "Green painted kitchen cupboards under a window",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-OqAK43_YXIQ.jpg",
+      "alt": "Stone chimneys on a slate roof above a valley",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#C98A5E",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What has to change?",
+      "kind": "pick",
+      "options": [
+        [
+          "Live downstairs",
+          "down",
+          "Start with the doorways",
+          "Measure them, and the wheelchair if there is one. Roger will look at the bathroom, the floor levels and the way in."
+        ],
+        [
+          "More room",
+          "room",
+          "Out, up, or inside",
+          "Sometimes moving a wall is enough. Roger will come and look before you pay for drawings."
+        ],
+        [
+          "It’s damp",
+          "damp",
+          "Find out why first",
+          "New plaster over a wet wall won’t last. Bonnie had other builders unsure, and Roger explained the cause."
+        ],
+        [
+          "It’s empty",
+          "empty",
+          "See what’s sound",
+          "The roof and walls come first. Then you can decide what it could be."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Old walls and new ones",
+      "lead": "One firm for the whole job."
+    },
+    "moment": [
+      "moment",
+      "Downstairs, all in one place",
+      "John’s ground floor was made self-contained and wheelchair friendly. It’s still in keeping with the old house."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Mum can’t manage the stairs any more.",
+          "Is there room for a bathroom downstairs?"
+        ]
+      ],
+      "more": [
+        [
+          "Can you make a house work for a wheelchair?",
+          "Yes. We’ve done a whole ground floor. Speak to an occupational therapist too, because they know what the person will need."
+        ],
+        [
+          "Is there help with the cost?",
+          "There can be. Ask your council about a Disabled Facilities Grant before any work starts."
+        ],
+        [
+          "Will it spoil the old features?",
+          "It needn’t. John wanted the new work to blend in with the Victorian parts, and says it does."
+        ],
+        [
+          "Do I need planning permission?",
+          "It depends where you are. Ask the council, or the national park if you’re inside it."
+        ],
+        [
+          "Will the other trades turn up?",
+          "Ross has plastered for Roger for almost 10 years. He says there’s always a good team on site."
+        ],
+        [
+          "Do you do small repairs?",
+          "Yes, repairs as well as big jobs."
+        ]
+      ]
+    },
+    "job": {
+      "title": "How a big job starts",
+      "steps": [
+        [
+          "Roger comes to see it",
+          "The visit and the quote are free."
+        ],
+        [
+          "Plans and permissions",
+          "You’ll know what needs a yes from the council or the national park."
+        ],
+        [
+          "We get building",
+          "Ross, who plasters for us, says our jobs are well organised and ready when he arrives."
+        ]
+      ],
+      "price": [
+        [
+          "What’s behind the walls",
+          "Old houses hide things."
+        ],
+        [
+          "Moving pipes and drains",
+          "A new bathroom downstairs often needs both."
+        ],
+        [
+          "The materials",
+          "Local stone and slate cost more than block and tile."
+        ],
+        [
+          "Getting to it",
+          "Narrow lanes and small yards slow things down."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Old house,\nnew plans?",
+      "lead": "Kendal builders, 5.0 on Google",
+      "deep": "#2F2A28",
+      "ground": "#F1EEEA",
+      "vars": "--ratio:1.4925;--iw:min(23vw,25rem);--hx:4.4vw;--hy:19.5%;--hs:7cqw;--mw:176vw;--mx:88%;--mhx:41%;--mhy:14%;--mhs:12.6vw;--wash:radial-gradient(38rem 26rem at 0 94%,rgb(47 42 40/.94),rgb(47 42 40/.66) 48%,transparent);--mpad:7rem;--wall:#e6dcd2;--fade:linear-gradient(transparent,color-mix(in srgb,#2F2A28 90%,transparent) 21rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 10,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Roger%20Hughes%20%2B%20Co.&query_place_id=ChIJj-8AlJQXZaYRM1eJzQlLOEA",
+    "short": "Google",
+    "quotes": [
+      [
+        "We appointed Roger and Co. to reconfigure the ground floor of our house to be self contained and wheelchair friendly. We wanted to be sympathetic to the Victorian features and for the new work to blend in with the old. The finished job is good quality, functional and in keeping with the old house.  James, kendal",
+        "John B",
+        5
+      ],
+      [
+        "We’ve have been Roger’s plastering and rendering contractor for almost 10 years. The jobs are well organised and ready to go when we arrive. There’s always a good team onsite that work well together and he pays on time!  Ross, RCP",
+        "Ross C",
+        5
+      ],
+      [
+        "We bought a flat in town which I wanted to give a full refit before we moved in with our new baby. The timescale I gave to work to was hopeful. However the team were great and the job went pretty smoothly for a city centre project. It’s made us a lovely home where we can relax and forget the city outside.  Vicky in Manchester",
+        "Vicky",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Over 25 years in residential building through the family business; studied building management; site-managed old Lakeland buildings; contractor since 2022; renovations, conversions, extensions, new builds, groundwork, stonework, repairs, garden rooms, landscaping, organic pools (seen 24 Dec 2026)",
+      "source": "https://rogerhughes.co/about"
+    },
+    {
+      "text": "Kendal to Keswick, Coniston to Kirkby Lonsdale; free on-site consultation and quote; Bonnie in Windermere: cause of damp explained when other builders were unclear (seen 24 Dec 2026)",
+      "source": "https://rogerhughes.co/"
+    },
+    {
+      "text": "Google: 5.0 from 10 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Roger%20Hughes%20%2B%20Co.&query_place_id=ChIJj-8AlJQXZaYRM1eJzQlLOEA"
+    },
+    {
+      "text": "Active company 14448905, incorporated 28 October 2022",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14448905"
+    }
+  ],
+  "built_at": "2026-12-24T00:39:26"
+}

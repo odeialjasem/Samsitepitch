@@ -1,0 +1,328 @@
+{
+  "slug": "the-harrogate-decorator-ltd",
+  "design": "pinned",
+  "legal_name": "The Harrogate Decorator Ltd",
+  "phone": "07932049350",
+  "email": "enquiries@theharrogatedecorator.co.uk",
+  "company_number": "11497908",
+  "trade": "Painter and decorator",
+  "name": "The Harrogate Decorator",
+  "first_name": "Lee",
+  "phone_display": "07932 049350",
+  "mobile": true,
+  "base": "Harrogate, North Yorkshire",
+  "headline": "Lee knows paint. Painter and decorator in Harrogate.",
+  "intro": "Painter and decorator in Harrogate. Fifteen years at Dulux, then a firm of his own in 2018.",
+  "areas": [
+    "Harrogate",
+    "Knaresborough",
+    "Wetherby",
+    "Boroughbridge",
+    "Ripon"
+  ],
+  "area_note": "Harrogate and the towns round it. Ring if you’re not sure Lee reaches you.",
+  "services": [
+    [
+      "Wallpaper",
+      "A feature wall or the whole room. Lee works out how many rolls you need.",
+      "paper",
+      []
+    ],
+    [
+      "Doors and woodwork",
+      "Front doors, banisters, fireplaces and gates, including tired old ones.",
+      "door",
+      []
+    ],
+    [
+      "Kitchen units",
+      "Painted, so the kitchen looks new and the cupboards stay.",
+      "kitchen",
+      []
+    ],
+    [
+      "Empty houses",
+      "A new build, an extension or a rental between tenants.",
+      "empty",
+      [
+        "Fresh plaster can be sprayed"
+      ]
+    ]
+  ],
+  "topics": [
+    "One room",
+    "A few rooms, or the whole house",
+    "Hall, stairs and landing",
+    "Wallpaper",
+    "Doors or woodwork",
+    "Kitchen units",
+    "A shop or office",
+    "Something else"
+  ],
+  "form_hint": "Which rooms, and when you’d like it done",
+  "ask_title": "Tell Lee about the room",
+  "ask_text": "Rough sizes and a photo are a good start.",
+  "summary": "Painting, wallpaper and spraying in Harrogate, Knaresborough, Wetherby, Boroughbridge and Ripon.",
+  "about": {
+    "title": "Behind the paint counter first",
+    "text": [
+      "Lee was an assistant manager at Dulux for 15 years, helping decorators and customers pick paint. In 2018 he started painting for himself.",
+      "So ask him about the paint as well as the painting. He uses paint from Dulux, Farrow & Ball, Lick and Little Greene."
+    ],
+    "facts": [
+      [
+        "15 years",
+        "At Dulux, before this"
+      ],
+      [
+        "Since 2018",
+        "As The Harrogate Decorator"
+      ],
+      [
+        "Homes and shops",
+        "Offices too"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Lee set up in 2018; Assistant Manager at Dulux for 15 years, advising decorators and customers; works with Dulux, Farrow & Ball, Lick and Little Greene; satin, matte and mould resistant finishes; fully itemised bill with no hidden costs (seen 24 Dec 2026)",
+      "source": "https://www.theharrogatedecorator.co.uk/about"
+    },
+    {
+      "text": "Harrogate, Knaresborough, Wetherby, Boroughbridge and Ripon; bookings taken 3 to 6 months ahead; airless spraying of doors, windows, new builds, new plaster, furniture; vacuum sanding of walls, woodwork and ceilings to keep dust down; works out how much wallpaper is needed; door restoration, fireplaces, banister rails, gates; kitchen units; end-of-tenancy; new build; offices and retail units; free no-obligation quotation (seen 24 Dec 2026)",
+      "source": "https://www.theharrogatedecorator.co.uk/services"
+    },
+    {
+      "text": "Phone 07932 049350; free consultation (seen 24 Dec 2026)",
+      "source": "https://www.theharrogatedecorator.co.uk/contact"
+    },
+    {
+      "text": "Google: 5 from 30 reviews, comments copied word for word; one customer had him there for a week while working from home, and says he cleared up every day (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=The%20Harrogate%20Decorator&query_place_id=ChIJddOEOXVTeUgROqLm4HjHGz8"
+    },
+    {
+      "text": "Active company 11497908, incorporated 2 August 2018",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/11497908"
+    }
+  ],
+  "scene": {
+    "look": "dark",
+    "accent": "#D9A24A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Tap part of the room.",
+      "kind": "pick",
+      "options": [
+        [
+          "The walls",
+          "hero",
+          "Sanded first, then painted",
+          "Lee’s sander sucks up its own dust, so there’s much less of it on your things."
+        ],
+        [
+          "The woodwork",
+          "door",
+          "A brush, or a sprayer?",
+          "Lee does both. Tell him if the old paint’s chipped or peeling."
+        ],
+        [
+          "The ceiling",
+          "empty",
+          "That gets done first",
+          "Then the walls, then the woodwork. Any drips get painted over on the way down."
+        ],
+        [
+          "Your furniture",
+          "tin",
+          "You can stay put",
+          "One family worked from home all week while Lee painted. He cleared up every day."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What Lee paints",
+      "lead": "He hangs wallpaper and sprays, too."
+    },
+    "moment": [
+      "moment",
+      "Not sure what colour?",
+      "Ask Lee. One customer thanked him for saying which walls should have which."
+    ],
+    "talk": {
+      "title": "Questions",
+      "lead": "",
+      "photo": "talk",
+      "open": [
+        [
+          "x",
+          "y"
+        ]
+      ],
+      "more": [
+        [
+          "Can I stay at home while it’s done?",
+          "Yes. Jane’s family worked from home for the whole week, and her review’s on this page."
+        ],
+        [
+          "How far ahead do I need to book?",
+          "Lee usually takes bookings three to six months ahead. Ring early if you’ve a date in mind."
+        ],
+        [
+          "Will there be dust everywhere?",
+          "A lot less than you’d think. Lee sands with a vacuum attached, on walls, ceilings and woodwork."
+        ],
+        [
+          "Which paint do you use?",
+          "Dulux, Farrow & Ball, Lick or Little Greene, to name four. For a steamy bathroom, ask about mould resistant paint."
+        ],
+        [
+          "How do I know what it’ll cost?",
+          "The quote’s free, and there’s no obligation. The bill lists everything, with no hidden costs."
+        ],
+        [
+          "Do you do shops and offices?",
+          "Yes. Lee can work round your opening times and your deadline."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From first look to last coat",
+      "steps": [
+        [
+          "Show Lee the room",
+          "He’ll talk through colours and finishes with you. That chat’s free."
+        ],
+        [
+          "Agree the price and the dates",
+          "Three to six months ahead is usual, so ask early."
+        ],
+        [
+          "Sand, paint, clear up",
+          "Ceiling, walls, then woodwork. He tidies as he goes."
+        ]
+      ],
+      "price": [
+        [
+          "The state of the walls",
+          "Filling cracks and stripping old paper can take longer than the painting."
+        ],
+        [
+          "Woodwork",
+          "Doors, skirting and banisters are slow, careful work."
+        ],
+        [
+          "The paint",
+          "Some brands cost a lot more. Lee can tell you if it’s worth it."
+        ],
+        [
+          "Height",
+          "A stairwell needs more setting up than a bedroom."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Lee knows paint.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Harrogate decorator, 5.0 on Google",
+      "deep": "#173640",
+      "ground": "#EDEBE5",
+      "on": "#F6F1E8",
+      "vars": "--iw:min(20vw,26rem);--ratio:1.4995;--hx:4.2vw;--hy:17%;--hs:6.6cqw;--mw:190vw;--mx:30%;--mhx:16.4%;--mhy:15.4%;--mhs:11.6vw;--mwash:0;--wash:linear-gradient(160deg,rgb(18 48 58/.8),rgb(18 48 58/.38) 24%,transparent 40%),radial-gradient(44rem 30rem at 0 84%,rgb(18 48 58/.9),rgb(18 48 58/.55) 45%,transparent);--fade:linear-gradient(transparent,color-mix(in srgb,#173640 92%,transparent) 21rem);--mpad:8.7rem;--mfade:4rem;--wall:#1f4a58",
+      "front": [],
+      "pins": {
+        "The walls": [
+          "r",
+          "--x:36.5%;--y:34%;--dl:7rem;--ml:6rem;--mpx:36.5%;--mpy:34%"
+        ],
+        "The woodwork": [
+          "r",
+          "--x:49.8%;--y:41%;--dl:8.6rem;--ml:6.7rem;--mpx:49.8%;--mpy:44%"
+        ],
+        "The ceiling": [
+          "r",
+          "--x:66%;--y:7%;--dl:7.6rem;--ml:5.6rem;--mpx:53.4%;--mpy:3.4%"
+        ],
+        "Your furniture": [
+          "l",
+          "--x:56%;--y:61%;--dl:9rem;--ml:8rem;--mpx:55%;--mpy:55%"
+        ]
+      }
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-bkRFra3gCEg-m.jpg",
+      "alt": "A teal sitting room with white woodwork and a bay window",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "door": {
+      "file": "u-Q4UcaP7tR4s.jpg",
+      "alt": "A panelled front door with brass fittings",
+      "sizes": "100vw"
+    },
+    "paper": {
+      "file": "u-Fr9IC5Svy6s.jpg",
+      "alt": "Red patterned wallpaper beside a painted window seat",
+      "sizes": "100vw"
+    },
+    "tin": {
+      "file": "u-712YAykhAD8.jpg",
+      "alt": "An open tin of green paint on a dust sheet",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-XMsD_vbUrX0.jpg",
+      "alt": "A range cooker in a pale green kitchen",
+      "sizes": "100vw"
+    },
+    "empty": {
+      "file": "u-_UZddLgqz5M.jpg",
+      "alt": "A freshly finished room with a wooden floor",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-712YAykhAD8.jpg",
+      "alt": "An open tin of green paint on a dust sheet",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-rMVjOX8nm2U.jpg",
+      "alt": "A roller covering a bare wall",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-fHYztTcPZvU.jpg",
+      "alt": "A brick house with pale blue windows and front door",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 30,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Harrogate%20Decorator&query_place_id=ChIJddOEOXVTeUgROqLm4HjHGz8",
+    "short": "Google",
+    "quotes": [
+      [
+        "Lee recently painted our en-suite and hung wallpaper in our nursery. Both jobs were completed to the highest standard. Lee was very efficient and professional and we are delighted with the work. Thanks a lot Lee!",
+        "Hannah S",
+        5
+      ],
+      [
+        "Lee did a brilliant job with my dining room and kitchen. Very high standard of work, very professional and can highly recommend him.",
+        "Sue S",
+        5
+      ],
+      [
+        "Lee was very professional from quote to finish, giving us advice on colour and which walls to have which colours, fitting in extra little bits and clearing up every day. He was with is for a week with no disruption to our working from home. Plus, the finished room is perfect! We love it! Thank you!",
+        "Jane H",
+        5
+      ]
+    ]
+  },
+  "built_at": "2026-12-24T00:44:41"
+}

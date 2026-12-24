@@ -1,0 +1,324 @@
+{
+  "slug": "supreme-plumbing-and-heating-services-ltd",
+  "design": "pinned",
+  "email": "hello@supremeplumbingandheating.co.uk",
+  "company_number": "13266712",
+  "mobile": false,
+  "trade": "Bathroom fitters",
+  "name": "Supreme Plumbing & Heating",
+  "legal_name": "Supreme Plumbing And Heating Services Ltd",
+  "first_name": "Mark",
+  "phone": "01723643009",
+  "phone_display": "01723 643009",
+  "base": "Scarborough, North Yorkshire",
+  "headline": "New bathroom, fixed price. Bathroom fitters in Scarborough.",
+  "intro": "Bathroom fitters and plumbers in Scarborough. You know the price and the dates before we start.",
+  "summary": "New bathrooms at a fixed price, plus boilers and plumbing, in Scarborough and along the coast.",
+  "areas": [
+    "Scarborough",
+    "Pickering",
+    "Whitby",
+    "Filey",
+    "Malton",
+    "Bridlington"
+  ],
+  "area_note": "And the villages in between. Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "New bathrooms",
+      "Plumbing, tiling, plastering and electrics, all from one team.",
+      "vanity",
+      []
+    ],
+    [
+      "Easier bathrooms",
+      "Bath getting hard to climb into? Ask us what could change.",
+      "walkin",
+      []
+    ],
+    [
+      "Plumbing repairs",
+      "Leaks, taps and frozen pipes. You get a price first, and we don’t charge by the hour.",
+      "sink",
+      []
+    ],
+    [
+      "Boilers and heating",
+      "Worcester boilers, with a warranty of 10 to 12 years, depending on the model. Cold radiators too.",
+      "gauge",
+      [
+        "Gas Safe registered"
+      ]
+    ]
+  ],
+  "topics": [
+    "A new bathroom",
+    "An easier bathroom",
+    "A repair",
+    "A new boiler",
+    "Heating",
+    "Something else"
+  ],
+  "form_hint": "What’s in there now, and what would you like?",
+  "ask_title": "Tell Mark about your bathroom",
+  "ask_text": "A rough idea is plenty. If it’s a leak, ring instead.",
+  "about": {
+    "title": "Mark and his team, from Scarborough",
+    "text": [
+      "We’ve been fitting bathrooms and mending pipes for over 20 years, and finished more than 1,000 jobs.",
+      "You’ll know us by the vans and the uniforms. We bring dust sheets and overshoes, and we hoover up before we go."
+    ],
+    "facts": [
+      [
+        "Fixed price",
+        "The quote doesn’t creep up"
+      ],
+      [
+        "Over 20 years",
+        "In the trade"
+      ],
+      [
+        "Guaranteed",
+        "Explained before we start"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#3E9A98",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What would you change?",
+      "kind": "pick",
+      "options": [
+        [
+          "The tiles",
+          "tiles",
+          "Pick them at home",
+          "We bring samples of tiles, flooring and colours to you. Most people never need a showroom."
+        ],
+        [
+          "The taps",
+          "sink",
+          "One team does it all",
+          "Plumbing, tiling, plastering and electrics. You don’t have to find four different people."
+        ],
+        [
+          "The bath",
+          "walkin",
+          "Hard to climb into?",
+          "Tell Mark. He’s changed a bathroom to make it easier to use. Email a photo of yours if it helps."
+        ]
+      ]
+    },
+    "work": {
+      "title": "The whole bathroom, and the pipes behind it",
+      "lead": "From a dripping tap to a room stripped back to the walls."
+    },
+    "moment": [
+      "moment",
+      "Done while they were on holiday",
+      "One Scarborough couple went away and left Mark to it. The room was made easier to use as well."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "We’d like a new bathroom.",
+          "What’s in there now?"
+        ]
+      ],
+      "more": [
+        [
+          "Can I change my mind part way?",
+          "Ask us. One customer wanted a couple of changes to the original plans, and Mark was happy to make them."
+        ],
+        [
+          "Who’ll be in my house?",
+          "Mark and his team. Two of our customers mention Julian by name as well. We wear uniforms, so you know who’s who."
+        ],
+        [
+          "How long does a bathroom take?",
+          "Days or weeks, depending on the size of the room and what you pick. You get the dates with your quote."
+        ],
+        [
+          "Will the price go up?",
+          "No. The quote is a fixed figure, so the price you see is the price you pay."
+        ],
+        [
+          "Do I have to be in?",
+          "Not always. One customer gave Mark a key, and one couple went on holiday."
+        ],
+        [
+          "Water’s coming through. What do I do?",
+          "Turn off the stopcock, which is usually under the kitchen sink. Keep clear of anything electrical that’s wet, then ring us."
+        ]
+      ]
+    },
+    "open": {
+      "big": "New bathroom,\nfixed price.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Scarborough fitters, 5.0 on Google",
+      "deep": "#27343A",
+      "ground": "#E8ECEC",
+      "vars": "--iw:max(21vw,15rem);--ratio:1.4995;--hx:4.2vw;--hy:20%;--hs:8.2cqw;--mw:142vw;--mx:62%;--mhx:21.6%;--mhy:18%;--mhs:12.4vw;--mwash:0;--wash:radial-gradient(34rem 26rem at 0 84%,rgb(39 52 58/.9),rgb(39 52 58/.66) 45%,transparent);--fade:linear-gradient(transparent 12rem,color-mix(in srgb,#27343A 80%,transparent) 28rem);--mpad:8rem;--mfade:4rem;--wall:#c9cccc",
+      "front": [],
+      "pins": {
+        "The tiles": [
+          "r",
+          "--x:72%;--y:30%;--dl:7rem;--ml:6rem;--mpx:64%;--mpy:38%"
+        ],
+        "The taps": [
+          "l",
+          "--x:55%;--y:58%;--dl:7rem;--ml:6rem;--mpx:55.4%;--mpy:58%"
+        ],
+        "The bath": [
+          "l",
+          "--x:40%;--y:73.5%;--dl:7rem;--ml:5rem;--mpx:46%;--mpy:72.6%"
+        ]
+      }
+    },
+    "job": {
+      "title": "From a chat to a new bathroom",
+      "steps": [
+        [
+          "We come and look",
+          "With tiles, flooring and colours for you to pick from."
+        ],
+        [
+          "You get a price and dates",
+          "One fixed figure, and how long it’ll take."
+        ],
+        [
+          "We fit it and clear up",
+          "The old bathroom goes with us, and we hoover before we leave."
+        ]
+      ],
+      "price": [
+        [
+          "The size of the room",
+          "More wall means more tiles."
+        ],
+        [
+          "What you pick",
+          "Tiles and taps vary a lot. Tell us your budget early."
+        ],
+        [
+          "Moving things about",
+          "A new spot for the toilet means new pipework."
+        ],
+        [
+          "What’s behind the tiles",
+          "Old walls can need plastering first."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-UtLUJqLN-5k.jpg",
+      "alt": "A white bath against a plain tiled wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "tiles": {
+      "file": "u-7cm9oKHLFHY.jpg",
+      "alt": "Small square tiles in orange, green and blue",
+      "sizes": "100vw"
+    },
+    "vanity": {
+      "file": "u-Ks7telPjAGk.jpg",
+      "alt": "A bathroom with a bath, a glass screen and folded towels",
+      "sizes": "100vw"
+    },
+    "walkin": {
+      "file": "u-8RXUZg5h_QA.jpg",
+      "alt": "A walk-in shower tiled in pale stone",
+      "sizes": "100vw"
+    },
+    "sink": {
+      "file": "48801b2b83.jpg",
+      "alt": "Plumber at work on the pipes in a modern bathroom",
+      "sizes": "100vw"
+    },
+    "gauge": {
+      "file": "u-iQprhuG2ALk.jpg",
+      "alt": "Pressure gauge and valves on heating pipework",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-wQkIGp6uK0A.jpg",
+      "alt": "A tall black radiator beside a bath",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-K681pLrE1Is.jpg",
+      "alt": "A wall of small pale green tiles",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-Omz4pLzWHfg.jpg",
+      "alt": "A towel on hooks beside a tiled shower",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 49,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Supreme%20Plumbing%20%26%20Heating&query_place_id=ChIJidAuHnk5f0gRdhRtt43otWk",
+    "short": "Google",
+    "quotes": [
+      [
+        "Mark installed a complete new bathroom for us and did a great job. He kept us informed at all times, and was happy to make a couple of alterations to our original plans when we asked. He and all his team were very efficient, friendly and courteous.",
+        "J M",
+        5
+      ],
+      [
+        "I couldn’t be more pleased with my new bathroom. Always a worry working with people you don’t know, but going forward I wouldn’t use anyone else. Mark was so patient with my decision making, I’m hopeless 😂 The whole quality of workmanship and fittings are brilliant. They were so tidy and turned up on time, every day.  Julian was a pleasure to have around too. Thanks Mark & Julian",
+        "Denise T",
+        5
+      ],
+      [
+        "Needed our bathroom renovated and came across supreme plumbing and heating. Mark came and gave us plenty of ideas and a quote. Mark and Julian did a first rate renovation on our bathroom it was totally transformed. Both Julian and mark are fabulous guys and nothing is to much trouble. Can’t recommend them enough.",
+        "Nicola G",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Everything is fixed and scheduled; over two decades of experience; 1,000+ projects; covering Scarborough, Pickering, Whitby, Filey, Malton and Bridlington; central heating upgrades; customers’ words: Mark renovated a bathroom while the couple were on holiday (seen 24 Dec 2026)",
+      "source": "https://supremeplumbingandheating.co.uk/"
+    },
+    {
+      "text": "Bathrooms: fixed figure not subject to delays, inflations or hidden fees; timeframe given with the quote; samples of tiles, flooring and colours and brochures brought to the home, on 95% of occasions no need for a showroom; tiling, plastering, plumbing and electrical experts on the team; branded vans, uniforms, overshoes, dust sheets; days or weeks depending on size; waste removed and own vacuum used; full guarantee explained before anything is started (seen 24 Dec 2026)",
+      "source": "https://supremeplumbingandheating.co.uk/bathroom-installation/"
+    },
+    {
+      "text": "Plumbing: frozen pipes, leaky taps, faulty heating; quote before starting, no prices per hour; Worcester accredited and Gas Safe registered; turn off the stopcock for a leak, usually under the kitchen sink (seen 24 Dec 2026)",
+      "source": "https://supremeplumbingandheating.co.uk/plumbing/"
+    },
+    {
+      "text": "Boilers: 10 to 12 year warranty depending on the model, Worcester accredited, Gas Safe registered (seen 24 Dec 2026)",
+      "source": "https://supremeplumbingandheating.co.uk/boiler-installation/"
+    },
+    {
+      "text": "Customers’ words: bathroom renovated with adaptations to make it more accessible while they were on holiday; another gave Mark a key so the work could be done while they were out (seen 24 Dec 2026)",
+      "source": "https://supremeplumbingandheating.co.uk/reviews/"
+    },
+    {
+      "text": "Google: 5.0 from 49 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Supreme%20Plumbing%20%26%20Heating&query_place_id=ChIJidAuHnk5f0gRdhRtt43otWk"
+    },
+    {
+      "text": "Active company 13266712",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/13266712"
+    }
+  ],
+  "built_at": "2026-12-24T00:20:06"
+}

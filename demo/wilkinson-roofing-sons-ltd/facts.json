@@ -1,0 +1,312 @@
+{
+  "slug": "wilkinson-roofing-sons-ltd",
+  "design": "pinned",
+  "email": "info@wilkinsonroofingandsons.co.uk",
+  "company_number": "17340754",
+  "mobile": true,
+  "trade": "Roofers",
+  "name": "Wilkinson Roofing & Sons",
+  "legal_name": "Wilkinson Roofing & Sons Ltd",
+  "first_name": "Carl",
+  "phone": "07595893816",
+  "phone_display": "07595 893816",
+  "base": "Consett, County Durham",
+  "headline": "Every line straight. Roofers in Consett.",
+  "intro": "A retired site manager had his roof done by us. He says it’s one of the best he’s seen.",
+  "summary": "Slate, tile and flat roofs across County Durham and the North East.",
+  "areas": [
+    "Consett",
+    "County Durham",
+    "The North East"
+  ],
+  "area_note": "Our unit’s at Number One Industrial Estate in Consett.",
+  "services": [
+    [
+      "Slate and tile roofs",
+      "New roofs, and repairs to the one you’ve got.",
+      "slate",
+      [
+        "TrustMark registered"
+      ]
+    ],
+    [
+      "Flat roofs",
+      "Garages, dormers and extensions.",
+      "flat",
+      []
+    ],
+    [
+      "Roof windows",
+      "More daylight upstairs.",
+      "window",
+      [
+        "VELUX certified"
+      ]
+    ],
+    [
+      "Warm conservatory roofs",
+      "Swap the glass for a solid roof.",
+      "cons",
+      [
+        "Guardian certified"
+      ]
+    ],
+    [
+      "Chimneys and lead",
+      "Where a lot of leaks start.",
+      "lead",
+      []
+    ]
+  ],
+  "topics": [
+    "A leak",
+    "A new roof",
+    "A flat roof",
+    "A roof window",
+    "A conservatory roof",
+    "Something else"
+  ],
+  "form_hint": "What’s it doing, and which part of the house?",
+  "ask_title": "Tell Carl about the roof",
+  "ask_text": "A photo from the ground is plenty. Please don’t climb up.",
+  "about": {
+    "title": "Carl and the lads, from Consett",
+    "text": [
+      "We’re a family firm with over 20 years in the trade. Carl’s the one who answers, and he’ll come out to see it.",
+      "Michelle says she felt completely looked after. Hers was only a garage roof."
+    ],
+    "facts": [
+      [
+        "Over 20 years",
+        "In the trade"
+      ],
+      [
+        "TrustMark",
+        "Registered"
+      ],
+      [
+        "5.0 on Google",
+        "From 19 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-dVwW8RunvUk.jpg",
+      "alt": "A brick house with tiled roofs and tall chimneys",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "slate": {
+      "file": "u-t7XtmgozucU.jpg",
+      "alt": "Grey slates on a pitched roof",
+      "sizes": "100vw"
+    },
+    "lead": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots",
+      "sizes": "100vw"
+    },
+    "flat": {
+      "file": "u-nTzln3Hf4Fw.jpg",
+      "alt": "A flat-roofed garage with a timber door",
+      "sizes": "100vw"
+    },
+    "window": {
+      "file": "u-wEcXRsOd0HE.jpg",
+      "alt": "A bright loft room with a window in the roof",
+      "sizes": "100vw"
+    },
+    "cons": {
+      "file": "u-xDL_zia0q8o.jpg",
+      "alt": "Sun coming through the glass roof of a conservatory with ferns",
+      "sizes": "100vw"
+    },
+    "gutter": {
+      "file": "u-kBc9SXXjezA.jpg",
+      "alt": "A gutter running along the edge of a tiled roof",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-Yp3tEw_vu2I.jpg",
+      "alt": "A row of brick chimneys on terraced roofs under a cloudy sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-OnwxQNEbPco.jpg",
+      "alt": "Two roofers passing tiles on a half-finished roof",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-OqAK43_YXIQ.jpg",
+      "alt": "Stone chimneys on a slate roof above a valley",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D07A4E",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What does good look like?",
+      "kind": "pick",
+      "options": [
+        [
+          "Slates",
+          "slate",
+          "Level, all the way across",
+          "Stand back and look along the rows. If they wander, ask why."
+        ],
+        [
+          "Lead",
+          "lead",
+          "Neat round the chimney",
+          "It should sit flat and be tucked into the brick. David checked ours: lead finished correctly."
+        ],
+        [
+          "A flat roof",
+          "flat",
+          "No puddles",
+          "Water should run off, not sit there. Michelle’s garage roof is one of ours."
+        ],
+        [
+          "A conservatory",
+          "cons",
+          "A roof you can sit under",
+          "A solid Guardian roof makes it warmer in winter and cooler in summer."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Slate, tile, flat and glass",
+      "lead": "On houses, garages and conservatories."
+    },
+    "moment": [
+      "moment",
+      "Checked by someone who knows",
+      "David spent his working life managing building sites. He says it’s all in line, and the lead’s right."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "How do I know it’s been done right?",
+          "Ask us for photos from up there."
+        ]
+      ],
+      "more": [
+        [
+          "Is the work guaranteed?",
+          "Yes. We offer insurance-backed guarantees through HomePro. Ask Carl what yours covers."
+        ],
+        [
+          "How quickly can you come?",
+          "We offer same-day visits when we can. Ring early."
+        ],
+        [
+          "How long will it take?",
+          "Charles’s roof was done within 48 hours. A whole new roof takes longer, and Carl will tell you."
+        ],
+        [
+          "Are you insured?",
+          "Yes, fully."
+        ],
+        [
+          "When do you work?",
+          "Monday to Friday 7.30am to 5pm, and Saturday mornings until 12."
+        ],
+        [
+          "Water’s coming in now. What do I do?",
+          "Put a bucket under it, keep away from wet lights and sockets, and ring. Please don’t go up on the roof."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From your call to a dry roof",
+      "steps": [
+        [
+          "Carl rings you back",
+          "Charles says he did it straight away."
+        ],
+        [
+          "You get a written price",
+          "After Carl’s been to see it."
+        ],
+        [
+          "We do it and clear up",
+          "David says we left it clean and tidy."
+        ]
+      ],
+      "price": [
+        [
+          "The size and slope",
+          "Steep roofs are slower to work on."
+        ],
+        [
+          "Slate or tile",
+          "They cost different amounts."
+        ],
+        [
+          "What’s underneath",
+          "Rotten wood shows up once the old roof’s off."
+        ],
+        [
+          "Getting up there",
+          "Most roofs need scaffolding."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Every line straight.",
+      "lead": "Consett roofers, 5.0 on Google",
+      "deep": "#20354A",
+      "ground": "#ECF0F3",
+      "vars": "--ratio:1.3333;--iw:min(23vw,26rem);--hx:33vw;--hy:16.5%;--hs:6.4cqw;--mw:172vw;--mx:34%;--mhx:17%;--mhy:20.5%;--mhs:10.8vw;--wash:radial-gradient(42rem 26rem at 0 96%,rgb(32 53 74/.95),rgb(32 53 74/.7) 45%,transparent);--mpad:5rem;--wall:#bccbd6;--fade:linear-gradient(transparent,color-mix(in srgb,#20354A 90%,transparent) 21rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 19,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Wilkinson%20Roofing%20%26%20Sons%20Ltd&query_place_id=ChIJVyc9RcQobUwRoNVdku74f1k",
+    "short": "Google",
+    "quotes": [
+      [
+        "I’m a retired site manager, the lads have done a cracking job every thing in line, lead finished correctly,probably one of the best Roofs I’ve seen, I can highly recommend them. Also cleaned up & left the place clean & tidy Ps. Didn’t eat many biscuits & drink much tea",
+        "David B",
+        5
+      ],
+      [
+        "Carl has been great from start to finish. Always responsive to my emails and any questions I had. I have felt completely looked after, which is just what you want! The job was my garage roof and it looks spot on. They’ve done exactly what they said and I wouldn’t hesitate to recommend them. Thank you!",
+        "Michelle T",
+        5
+      ],
+      [
+        "Carl returned ou call straigh away. He completed the work to our roof within 48 hours, very professional and avery reasonable price. Would not hesitate to use them again.",
+        "Charles C",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Family-run, County Durham and the North East, over 20 years in the trade; TrustMark registered, VELUX and Guardian certified; insurance-backed guarantees through HomePro; fully insured; pitched and flat roofs, slate and tile, Velux windows, Guardian warm roofs; Mon to Fri 7.30am to 5pm, Sat 7.30am to 12pm; same-day availability; Consett (seen 24 Dec 2026)",
+      "source": "https://www.wilkinsonroofingandsons.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 19 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Wilkinson%20Roofing%20%26%20Sons%20Ltd&query_place_id=ChIJVyc9RcQobUwRoNVdku74f1k"
+    },
+    {
+      "text": "Active company 17340754, incorporated 15 July 2026",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/17340754"
+    }
+  ],
+  "built_at": "2026-12-24T00:36:36"
+}

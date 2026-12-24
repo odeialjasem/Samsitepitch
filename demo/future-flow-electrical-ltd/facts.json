@@ -1,0 +1,320 @@
+{
+  "slug": "future-flow-electrical-ltd",
+  "design": "pinned",
+  "email": "info@futureflowelectrical.co.uk",
+  "company_number": "10205312",
+  "mobile": false,
+  "trade": "Electricians",
+  "name": "Future Flow Electrical",
+  "legal_name": "Future Flow Electrical Ltd",
+  "first_name": "Dave",
+  "phone": "01725557404",
+  "phone_display": "01725 557404",
+  "base": "Downton, Salisbury",
+  "headline": "Kitchen going in? Electrician in Downton, near Salisbury.",
+  "intro": "A kitchen fitter chose Dave for his own customer. She’ll ring him direct next time.",
+  "summary": "Electricians in Downton for kitchens, car chargers, solar and fuse boards.",
+  "areas": [
+    "Downton",
+    "Salisbury",
+    "Alderbury",
+    "Fordingbridge",
+    "Romsey",
+    "Ringwood",
+    "Amesbury"
+  ],
+  "area_note": "And the villages in between, from Redlynch to Wilton.",
+  "services": [
+    [
+      "Kitchens",
+      "Ovens, hobs, sockets and lights, timed with your fitter.",
+      "kitchen",
+      []
+    ],
+    [
+      "Car chargers",
+      "On the house, or out to a garage.",
+      "car",
+      [
+        "We’ve run a new supply to a garage in Ringwood"
+      ]
+    ],
+    [
+      "Fuse boards and rewires",
+      "Tested, with the certificate you’ll need.",
+      "board",
+      [
+        "NICEIC approved"
+      ]
+    ],
+    [
+      "Solar and batteries",
+      "Make it, store it, use it after dark.",
+      "solar",
+      [
+        "MCS certified"
+      ]
+    ],
+    [
+      "Outside power",
+      "Lights, sheds and garden rooms.",
+      "out",
+      []
+    ]
+  ],
+  "topics": [
+    "A kitchen",
+    "A car charger",
+    "A fuse board or rewire",
+    "Solar or a battery",
+    "Outside power",
+    "Something else"
+  ],
+  "form_hint": "What’s planned, and when does it start?",
+  "ask_title": "Tell Dave what’s planned",
+  "ask_text": "Even if it’s months away.",
+  "about": {
+    "title": "Dave’s firm, in the village since 2011",
+    "text": [
+      "Dave Watton runs it from Downton with a small team of our own.",
+      "Sarah rang and he came quickly. Then he went back to check it was all still right."
+    ],
+    "facts": [
+      [
+        "Since 2011",
+        "In Downton"
+      ],
+      [
+        "NICEIC approved",
+        "And MCS certified"
+      ],
+      [
+        "5.0 on Google",
+        "From 43 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-c318EdSUtK4.jpg",
+      "alt": "Glass pendant lights over a kitchen island",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "kitchen": {
+      "file": "u-BmqCwvRKAks.jpg",
+      "alt": "A white kitchen with a sink under a wide window",
+      "sizes": "100vw"
+    },
+    "car": {
+      "file": "u-YawPVmsnCbw.jpg",
+      "alt": "Plugging a cable into a car charger on a brick wall",
+      "sizes": "100vw"
+    },
+    "board": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a fuse board",
+      "sizes": "100vw"
+    },
+    "solar": {
+      "file": "u-Ja8t8nJN2I4.jpg",
+      "alt": "A house with solar panels on a slate roof",
+      "sizes": "100vw"
+    },
+    "out": {
+      "file": "u-rgm9hT413S8.jpg",
+      "alt": "A small garden building with a light by the door",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-XMsD_vbUrX0.jpg",
+      "alt": "A range cooker in a pale green kitchen",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-39Npb2siceI.jpg",
+      "alt": "Electrician fitting a wall switch",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-I2EpGVnGzlU.jpg",
+      "alt": "A black lamp on a brick wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#C99A3C",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What are you planning?",
+      "kind": "pick",
+      "options": [
+        [
+          "A kitchen",
+          "kitchen",
+          "Ring before the units go in",
+          "Dave needs to know where the oven, hob and lights are going. Send him the kitchen plan."
+        ],
+        [
+          "A car charger",
+          "car",
+          "Take two photos",
+          "One of your fuse board, and one of where you park."
+        ],
+        [
+          "A fuse board",
+          "board",
+          "Priced, then done",
+          "Paul had one changed, with two sockets and a fan on the same visit. It matched his quote."
+        ],
+        [
+          "Solar",
+          "solar",
+          "Panels, or a battery too",
+          "Tell Dave which way the roof faces and roughly what you pay a month."
+        ]
+      ]
+    },
+    "work": {
+      "title": "The kitchen first, then the rest",
+      "lead": "Inside, outside and up on the roof."
+    },
+    "moment": [
+      "moment",
+      "Picked by a kitchen fitter",
+      "Heather’s fitter sent for Dave. She says he explained everything he was doing."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "We’re having a new kitchen.",
+          "When do the units arrive?"
+        ]
+      ],
+      "more": [
+        [
+          "When should I ring you?",
+          "Before the plastering, if you can. Then the cables go in the walls."
+        ],
+        [
+          "Will the price change?",
+          "Paul’s fuse board was done as stated in his quote. If you add something, we’ll price it first."
+        ],
+        [
+          "Will you talk to my fitter?",
+          "Yes, it saves you passing messages."
+        ],
+        [
+          "Do you leave a mess?",
+          "Paul says the places we worked were left spotless."
+        ],
+        [
+          "Do you do solar?",
+          "Yes, and batteries. We’re MCS certified, which you’ll need if you want paying for what you send to the grid."
+        ],
+        [
+          "Do I get a certificate?",
+          "Yes, for any work that needs one. Keep it safe for when you sell."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From your plan to the last switch",
+      "steps": [
+        [
+          "Tell us what’s planned",
+          "A sketch or a kitchen plan is perfect."
+        ],
+        [
+          "You get a free quote",
+          "With the jobs listed, so you can see what’s in it."
+        ],
+        [
+          "We do it and clear up",
+          "We take the rubbish away and give you the certificate."
+        ]
+      ],
+      "price": [
+        [
+          "How many things",
+          "Each oven, light and socket adds a bit."
+        ],
+        [
+          "How far it runs",
+          "A charger at the end of the garden needs more cable."
+        ],
+        [
+          "Your fuse board",
+          "An old one may need changing first."
+        ],
+        [
+          "When we’re called",
+          "Before the plaster is cheaper than after."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Kitchen going in?",
+      "lead": "Downton electricians, 5.0 on Google",
+      "deep": "#2A2F36",
+      "ground": "#ECEDEE",
+      "on": "#FFF9EE",
+      "vars": "--ratio:1.7778;--iw:min(23vw,25rem);--hx:4.4vw;--hy:22%;--hs:6.6cqw;--mw:200vw;--mx:34%;--mhx:19.6%;--mhy:26%;--mhs:11.6vw;--wash:linear-gradient(rgb(42 47 54/.82),rgb(42 47 54/.45) 24%,transparent 44%),radial-gradient(44rem 28rem at 0 96%,rgb(42 47 54/.95),rgb(42 47 54/.7) 45%,transparent);--mpad:4.6rem;--wall:#33383f;--fade:linear-gradient(transparent,color-mix(in srgb,#2A2F36 90%,transparent) 21rem);--mfade:4rem;--mwash:.8;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 43,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Future%20Flow%20Electrical&query_place_id=ChIJZRuNMSWTc0gR8ZwfHL7YciY",
+    "short": "Google",
+    "quotes": [
+      [
+        "Dave arrived as the preferred choice of our kitchen fitter. Which in itself is a recommendation. Dave arrived on schedule was very thorough and explained clearly everything he was doing. We are very happy to now know a local electrician should we need one again in the future.",
+        "Heather G",
+        5
+      ],
+      [
+        "I needed an updated fuse board installed as the main job, also a couple of sockets and a new fan for my shower. The work was carried out as stated in the quote i was given, and the areas where the work was completed was left spotless. Extremely happy to recommend Dave for works required in your own home or business.",
+        "Paul T",
+        5
+      ],
+      [
+        "Dave was extremely helpful and came quickly after my call. He also came to do a follow up check soon afterwards. Highly recommend.",
+        "Sarah M",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Led by Dave Watton; family-run, based in Downton, established 2011; small in-house team; NICEIC Approved electricians and MCS Certified installers (seen 24 Dec 2026)",
+      "source": "https://futureflowelectrical.co.uk/about"
+    },
+    {
+      "text": "Installations, rewires, outdoor lighting and power, car chargers, solar panels, battery storage; areas; free quote; workspace tidied, waste removed, certification provided (seen 24 Dec 2026)",
+      "source": "https://futureflowelectrical.co.uk/"
+    },
+    {
+      "text": "Ringwood car charger job with a new supply to a detached garage (seen 24 Dec 2026)",
+      "source": "https://futureflowelectrical.co.uk/case-studies"
+    },
+    {
+      "text": "Google: 5.0 from 43 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Future%20Flow%20Electrical&query_place_id=ChIJZRuNMSWTc0gR8ZwfHL7YciY"
+    },
+    {
+      "text": "Active company 10205312, incorporated 28 May 2016",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/10205312"
+    }
+  ],
+  "built_at": "2026-12-24T00:47:15"
+}

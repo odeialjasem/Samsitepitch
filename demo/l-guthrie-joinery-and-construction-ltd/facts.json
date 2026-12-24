@@ -1,0 +1,298 @@
+{
+  "slug": "l-guthrie-joinery-and-construction-ltd",
+  "design": "pinned",
+  "email": "leeguth1985@gmail.com",
+  "company_number": "SC858005",
+  "mobile": true,
+  "trade": "Joiners",
+  "name": "Guthrie Joinery",
+  "legal_name": "L Guthrie Joinery & Construction Ltd",
+  "first_name": "Lee",
+  "phone": "07754480800",
+  "phone_display": "07754 480800",
+  "base": "Perth",
+  "headline": "One door is fine. Joiners in Perth.",
+  "intro": "Joiners in Perth. Doors, wardrobes and shelves, and the bigger jobs too.",
+  "summary": "Joiners in Perth and Kinross, for small jobs and big ones.",
+  "areas": [
+    "Perth",
+    "Kinross",
+    "Perthshire"
+  ],
+  "area_note": "We cover Perth and Kinross. Further out? Ask Lee.",
+  "services": [
+    [
+      "Doors",
+      "Inside and out, new or put right.",
+      "door",
+      []
+    ],
+    [
+      "Wardrobes",
+      "Built in to fit, or yours refitted.",
+      "robes",
+      []
+    ],
+    [
+      "Cupboards and shelves",
+      "For alcoves and the awkward corners.",
+      "shelves",
+      []
+    ],
+    [
+      "Porches and extra rooms",
+      "Porches, garage conversions, and walls moved.",
+      "porch",
+      [
+        "All the trades arranged for you"
+      ]
+    ],
+    [
+      "Stairs and banisters",
+      "A new balustrade can change a whole hall.",
+      "stairs",
+      []
+    ]
+  ],
+  "topics": [
+    "A door",
+    "Wardrobes",
+    "Shelves or cupboards",
+    "A porch or extra room",
+    "Something else"
+  ],
+  "form_hint": "Rough sizes, and what’s there now",
+  "ask_title": "Tell Lee what needs doing",
+  "ask_text": "One line will do. A photo’s even better.",
+  "about": {
+    "title": "Lee turns up, and keeps you posted",
+    "text": [
+      "Lee runs the firm from Perth. You ring him, and he’s the one who sorts it out.",
+      "He’s mended fireplaces, moved walls and built wardrobes, but he’ll still come and hang a door."
+    ],
+    "facts": [
+      [
+        "One person",
+        "From first text to finish"
+      ],
+      [
+        "Perth and Kinross",
+        "And a bit beyond"
+      ],
+      [
+        "4.8 on Google",
+        "From 16 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-Q4UcaP7tR4s.jpg",
+      "alt": "A panelled front door with brass fittings",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "door": {
+      "file": "u-1AmEImwtnFk.jpg",
+      "alt": "Hands fitting a lock to a white door",
+      "sizes": "100vw"
+    },
+    "robes": {
+      "file": "u-xlJKOToAAJ8.jpg",
+      "alt": "Fitted white wardrobes either side of a bedroom fireplace",
+      "sizes": "100vw"
+    },
+    "shelves": {
+      "file": "u-TPzXRLb64XM.jpg",
+      "alt": "A white fire surround in a sitting room with shelves",
+      "sizes": "100vw"
+    },
+    "porch": {
+      "file": "u-VdT0JXy630A.jpg",
+      "alt": "A cottage with a bow window on each side of the door",
+      "sizes": "100vw"
+    },
+    "stairs": {
+      "file": "u-n0Hc77iyEAI.jpg",
+      "alt": "A wooden staircase with turned spindles",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-NbdUuX9p2Kw.jpg",
+      "alt": "A wooden plane on a bench covered in shavings",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-NGGkGzslIaM.jpg",
+      "alt": "Tape measure held against a length of timber",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-Onty3BSYdGU.jpg",
+      "alt": "Lengths of timber stacked in a workshop",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#4FA79B",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What needs doing?",
+      "kind": "pick",
+      "options": [
+        [
+          "A door",
+          "door",
+          "Hung so it shuts",
+          "New door, or an old one that sticks. Text Lee a photo of it and the frame."
+        ],
+        [
+          "Wardrobes",
+          "robes",
+          "New, or refitted",
+          "Lee refitted one customer’s wardrobes on the same job as a new door."
+        ],
+        [
+          "Shelves",
+          "shelves",
+          "Made for the gap",
+          "Measure the width, the height and how deep it can go. Rough is fine."
+        ],
+        [
+          "Something big",
+          "porch",
+          "Lee brings the trades",
+          "He’s built a porch, moved walls and converted a garage."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one door to a new porch",
+      "lead": "Start small if you like. Plenty of people do."
+    },
+    "moment": [
+      "moment",
+      "They asked him to quote again",
+      "Derek and his wife had a new porch built. Then they asked Lee to price their next job."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s only one door, sorry.",
+          "That’s fine. Does it stick, or is it new?"
+        ]
+      ],
+      "more": [
+        [
+          "Is my job too small?",
+          "No. One customer had a single door fitted and some wardrobes refitted, and would have Lee back."
+        ],
+        [
+          "Will you leave a mess?",
+          "One customer had Lee in for months. She says it was always tidy at the end of the day."
+        ],
+        [
+          "Will you keep me posted?",
+          "Yes. Derek says he and his wife were told about any change to the dates."
+        ],
+        [
+          "Can you do the whole job?",
+          "Lee can bring in the other trades, so you’ve one person to ring."
+        ],
+        [
+          "Do you make furniture?",
+          "Yes, wardrobes made to fit. Tell Lee what you want to keep in them."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a text to a tidy room",
+      "steps": [
+        [
+          "Text Lee a photo",
+          "Tell him what’s wrong, or what you’d like."
+        ],
+        [
+          "He gives you a price",
+          "He’ll come and measure if he needs to."
+        ],
+        [
+          "He does it and clears up",
+          "Hannah says he leaves the place tidy every day."
+        ]
+      ],
+      "price": [
+        [
+          "The wood",
+          "Oak costs more than pine."
+        ],
+        [
+          "The size",
+          "Odd shapes take longer to make."
+        ],
+        [
+          "What’s behind it",
+          "Old frames and walls are rarely square."
+        ],
+        [
+          "Other trades",
+          "A wire or a pipe in the way needs moving first."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "One door\nis fine.",
+      "lead": "Perth, 4.8 on Google",
+      "deep": "#1F3F3B",
+      "ground": "#EEF1EF",
+      "vars": "--ratio:1.4995;--iw:min(21vw,24rem);--hx:62.5vw;--hy:15.8%;--hs:4.4cqw;--mw:176vw;--mx:84%;--mhx:61.5%;--mhy:11%;--mhs:10.4vw;--wash:radial-gradient(40rem 30rem at 0 88%,rgb(31 63 59/.9),rgb(31 63 59/.6) 45%,transparent);--mpad:8.6rem;--wall:#ece9e6;--fade:linear-gradient(transparent,color-mix(in srgb,#1F3F3B 90%,transparent) 21rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "4.8",
+    "count": 16,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Guthrie%20Joinery%20%26%20Construction&query_place_id=ChIJE3opjkM7hkgRYHpL5d9hPbM",
+    "short": "Google",
+    "quotes": [
+      [
+        "Lee has been working in my rented property for the last few months and I am very happy with his work. (New ceiling, fireplace/stove, cupboards,etc. He has great communication and always leaves the place tidy at the end of the day. I have had no issues.",
+        "Hannah",
+        5
+      ],
+      [
+        "Lee and his team just completed a tricky shower room and bathroom conversion for us. This included plumbing, electrical and prep for installation of specialist equipment. All problems encountered were solved quickly and professionally. If a reliable, professional and proactive service is required I would no hesitation in recommending this company.",
+        "David C",
+        5
+      ],
+      [
+        "Have no hesitation recommending Lee as he did an excellent job fitting a new door and refitting our wardrobes.  Very pleasant to deal with and would be happy to use him again.",
+        "Ele M",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Joinery and construction in Perth and Kinross, all trades provided, projects of any size; porch demolished and rebuilt, customer kept informed of changes and asked for another quote (Derek Gavin); moving walls and bespoke wardrobe furniture (Susan Morrison); garage conversion, load bearing wall, balustrade, fire and chimney work (seen 24 Dec 2026)",
+      "source": "https://guthriejoinery.com/"
+    },
+    {
+      "text": "Google: 4.8 from 16 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Guthrie%20Joinery%20%26%20Construction&query_place_id=ChIJE3opjkM7hkgRYHpL5d9hPbM"
+    },
+    {
+      "text": "Active company SC858005, incorporated 5 August 2025",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/SC858005"
+    }
+  ],
+  "built_at": "2026-12-24T00:44:37"
+}

@@ -1,0 +1,312 @@
+{
+  "slug": "shire-stoves-ltd",
+  "design": "pinned",
+  "email": "office@shirestoves.co.uk",
+  "company_number": "14875025",
+  "mobile": false,
+  "trade": "Stove fitters",
+  "name": "Shire Stoves",
+  "legal_name": "Shire Stoves Ltd",
+  "first_name": "us",
+  "phone": "01432851100",
+  "phone_display": "01432 851100",
+  "base": "Hereford",
+  "headline": "Which stove? Stove fitters in Hereford.",
+  "intro": "Stoves chosen, fitted and swept in Hereford. Ring the office with your questions first.",
+  "summary": "Wood burning, multi-fuel, gas and electric stoves, supplied and fitted from Hereford.",
+  "areas": [
+    "Hereford",
+    "Herefordshire"
+  ],
+  "area_note": "We’re at Whitestone Business Park, just outside Hereford. Ring to check we reach you.",
+  "services": [
+    [
+      "Wood and multi-fuel stoves",
+      "Tell us the room and the look you’re after.",
+      "size",
+      [
+        "HETAS registered"
+      ]
+    ],
+    [
+      "Gas and electric stoves",
+      "The look of a fire, with less to carry in.",
+      "gas",
+      []
+    ],
+    [
+      "Flues and liners",
+      "For an old chimney, or for no chimney at all.",
+      "flue",
+      []
+    ],
+    [
+      "Stone fireplaces",
+      "Natural stone, so the stove sits in something handsome.",
+      "hearth",
+      []
+    ],
+    [
+      "Chimney sweeping",
+      "Have it swept before you light it for the winter.",
+      "sweep",
+      []
+    ],
+    [
+      "Logs and kindling",
+      "Dry wood burns hotter and makes less smoke.",
+      "logs",
+      []
+    ]
+  ],
+  "topics": [
+    "A new stove",
+    "A flue or liner",
+    "A stone fireplace",
+    "Chimney sweeping",
+    "Just a question"
+  ],
+  "form_hint": "The room size, and whether there’s a chimney",
+  "ask_title": "Ask us anything about stoves",
+  "ask_text": "Rough room sizes help. So does a photo of the wall.",
+  "about": {
+    "title": "An office that answers, and fitters who care",
+    "text": [
+      "Ring with a question and you’ll get somebody who’s glad to talk about stoves.",
+      "The fitting team does the rest: the stove, the flue, the hearth and the tiles around it."
+    ],
+    "facts": [
+      [
+        "HETAS registered",
+        "For solid fuel stoves"
+      ],
+      [
+        "Whitestone",
+        "Near Hereford"
+      ],
+      [
+        "5.0 on Google",
+        "From 98 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-vNecZJJQRLE.jpg",
+      "alt": "A wood stove between two windows",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "size": {
+      "file": "u-1LtwLstsQXI.jpg",
+      "alt": "A wood stove burning in a brick alcove with logs beside it",
+      "sizes": "100vw"
+    },
+    "flue": {
+      "file": "u-kR6GiMUnhNE.jpg",
+      "alt": "A steel flue with a black cowl on top",
+      "sizes": "100vw"
+    },
+    "hearth": {
+      "file": "u-TPzXRLb64XM.jpg",
+      "alt": "A white fire surround in a sitting room with shelves",
+      "sizes": "100vw"
+    },
+    "sweep": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots",
+      "sizes": "100vw"
+    },
+    "gas": {
+      "file": "u-eygR_ULXxb8.jpg",
+      "alt": "A long gas fire set into a wall in a white room",
+      "sizes": "100vw"
+    },
+    "logs": {
+      "file": "u-GSCoe7Uk8A8.jpg",
+      "alt": "A stack of split logs",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-2OlJ1CzqmCs.jpg",
+      "alt": "A hand opening the door of a lit stove",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-7Uufa4DeTyc.jpg",
+      "alt": "A small lit stove with split logs on the hearth",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-cQeZDBoQrgs.jpg",
+      "alt": "A sitting room lit by a fire and a lamp",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D98A3D",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What are you wondering?",
+      "kind": "pick",
+      "options": [
+        [
+          "What size?",
+          "size",
+          "Measure the room first",
+          "Length, width and height. Ring us with those and we’ll tell you how much heat you need."
+        ],
+        [
+          "No chimney?",
+          "flue",
+          "You might not need one",
+          "A twin-wall flue can go up the outside or through the roof. Ask us what suits your house."
+        ],
+        [
+          "Will it look right?",
+          "hearth",
+          "Stove, hearth and tiles",
+          "We do natural stone fireplaces too. Email a photo of the wall and we’ll talk it through."
+        ],
+        [
+          "Who sweeps it?",
+          "sweep",
+          "We do",
+          "Mary had her stove fitted by us, and she says the sweeping’s sensibly priced."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Pick it, fit it, sweep it",
+      "lead": "You can ask one office about the whole lot."
+    },
+    "moment": [
+      "moment",
+      "Ask Jess as many as you like",
+      "Joy did, and thanked her for being so patient. Then the woodburner went in."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "I’d love a woodburner, but I’ve no idea.",
+          "That’s fine. How big’s the room?"
+        ]
+      ],
+      "more": [
+        [
+          "Can I have one without a chimney?",
+          "Often, yes. A twin-wall flue does the same job. We’ll tell you if it won’t work in your house."
+        ],
+        [
+          "Do I need permission?",
+          "A new stove has to meet building regulations. Ask the council first if your house is listed or in a conservation area."
+        ],
+        [
+          "Can I burn anything I like?",
+          "No. Use dry wood, or the fuel your stove’s made for. Some towns have smoke control areas, so check with the council."
+        ],
+        [
+          "How often should it be swept?",
+          "At least once a year if you burn wood, and more if you use it a lot."
+        ],
+        [
+          "Do I need an alarm?",
+          "Yes. A carbon monoxide alarm goes in the same room as the stove."
+        ],
+        [
+          "When are you open?",
+          "Monday to Friday, 9am to 5pm. Saturdays by appointment."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a phone call to the first fire",
+      "steps": [
+        [
+          "Ring and ask",
+          "Tell us about the room, and what you’d like to burn."
+        ],
+        [
+          "Choose the stove",
+          "You’ll get a price for the stove, the flue and the fitting."
+        ],
+        [
+          "We fit it",
+          "Archie says the fitters did a great job with his tiling as well."
+        ]
+      ],
+      "price": [
+        [
+          "The stove",
+          "Bigger and fancier costs more."
+        ],
+        [
+          "The chimney",
+          "Lining an old one, or putting up a new flue."
+        ],
+        [
+          "The hearth",
+          "It has to be the right size and material for the stove."
+        ],
+        [
+          "Getting to the roof",
+          "A tall house may need scaffolding."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Which stove?",
+      "lead": "Hereford stove fitters, 5.0 on Google",
+      "deep": "#3A2A20",
+      "ground": "#F2EEE8",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:13vw;--hy:18.5%;--hs:6.6cqw;--mw:172vw;--mx:20%;--mhx:11%;--mhy:17%;--mhs:12.4vw;--wash:radial-gradient(36rem 22rem at 0 92%,rgb(58 42 32/.95),rgb(58 42 32/.74) 50%,transparent);--mpad:7rem;--wall:#d9d2ca;--fade:linear-gradient(transparent 11rem,color-mix(in srgb,#3A2A20 88%,transparent) 25rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 98,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Shire%20Stoves&query_place_id=ChIJpa-qSkJKcEgRd62Xk0Lj6SU",
+    "short": "Google",
+    "quotes": [
+      [
+        "From the initial phone call to the final installation, everyone was helpful and professional. They provided an excellent service with high quality products. I love the woodburner. Special thanks to Jess for her patience in answering my many questions.",
+        "Joy C",
+        5
+      ],
+      [
+        "Shire Stoves did a great job with our wood burner installation! The team in the office were really helpful; the installation team were very professional and did a great job with the tiling.",
+        "Archie H",
+        5
+      ],
+      [
+        "At long last we have found Shire Stoves who have fitted us with a new stove; excellent job done and we can't wait to be warm this winter.  They also offer a sensibly priced and efficient chimney-sweeping service.  Highly recommended.",
+        "Mary J",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Wood burning, multi-fuel, gas and electric stoves; twinwall flue and liners; natural stone fireplaces; logs and kindling; heat calculator; Monday to Friday 9am to 5pm, Saturday by appointment; HETAS registered; Unit 1A Whitestone Business Park, Hereford (seen 24 Dec 2026)",
+      "source": "https://shirestoves.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 98 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Shire%20Stoves&query_place_id=ChIJpa-qSkJKcEgRd62Xk0Lj6SU"
+    },
+    {
+      "text": "Active company 14875025, incorporated 17 May 2023",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14875025"
+    }
+  ],
+  "built_at": "2026-12-24T00:47:08"
+}

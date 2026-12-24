@@ -1,0 +1,315 @@
+{
+  "slug": "rna-heating-ltd",
+  "design": "pinned",
+  "email": "info@rnaheating.com",
+  "company_number": "06759965",
+  "mobile": false,
+  "trade": "Heating engineers",
+  "name": "RNA Heating",
+  "legal_name": "RNA Heating Ltd",
+  "first_name": "us",
+  "phone": "01299405135",
+  "phone_display": "01299 405135",
+  "base": "Kidderminster",
+  "headline": "Old boiler out, new one in. Heating engineers in Kidderminster.",
+  "intro": "Marilyn’s old boiler came out and her new one was running the same day. We do gas, oil and LPG.",
+  "summary": "Gas, oil and LPG boilers, fitted and repaired around Kidderminster.",
+  "areas": [
+    "Kidderminster",
+    "Bromsgrove",
+    "Droitwich",
+    "Hagley",
+    "Halesowen",
+    "Worcester",
+    "Redditch"
+  ],
+  "area_note": "We also cover Dudley and Kingswinford. Not on the list? Ring and ask.",
+  "services": [
+    [
+      "New boilers",
+      "Gas, oil or LPG. The old one goes with us.",
+      "boiler",
+      [
+        "Worcester accredited installer"
+      ]
+    ],
+    [
+      "Oil and LPG",
+      "For houses off the gas main.",
+      "oil",
+      []
+    ],
+    [
+      "Repairs",
+      "With a 30-day guarantee on our work and a year on the parts.",
+      "repair",
+      []
+    ],
+    [
+      "Underfloor heating",
+      "Warm floors, and no radiators on the walls.",
+      "floor",
+      []
+    ],
+    [
+      "Bathrooms",
+      "We fit those as well.",
+      "bath",
+      []
+    ]
+  ],
+  "topics": [
+    "A new boiler",
+    "A repair",
+    "Oil or LPG",
+    "Underfloor heating",
+    "A bathroom",
+    "Something else"
+  ],
+  "form_hint": "What’s it doing, and what does it burn?",
+  "ask_title": "Tell us what’s gone cold",
+  "ask_text": "If it’s urgent, ring. It’s quicker.",
+  "about": {
+    "title": "Kieron books it, Owen fits it",
+    "text": [
+      "Ring and you’ll get someone at our unit in Kidderminster. Sam says we went above and beyond with a new boiler and radiators.",
+      "We look after houses and businesses, on gas, oil and LPG."
+    ],
+    "facts": [
+      [
+        "Since 2000",
+        "In heating"
+      ],
+      [
+        "Gas, oil, LPG",
+        "All three"
+      ],
+      [
+        "5.0 on Google",
+        "From 39 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-Whgt84a2fSQ.jpg",
+      "alt": "A long radiator under a bright window beside plants and a grey sofa",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "boiler": {
+      "file": "u-iQprhuG2ALk.jpg",
+      "alt": "Pressure gauge and valves on heating pipework",
+      "sizes": "100vw"
+    },
+    "oil": {
+      "file": "u-cHxUQv2ZC3s.jpg",
+      "alt": "A cream farmhouse with brick chimneys above fields",
+      "sizes": "100vw"
+    },
+    "repair": {
+      "file": "u-U0jpGKtMtWE.jpg",
+      "alt": "Boiler room pipework with valves and a pump",
+      "sizes": "100vw"
+    },
+    "floor": {
+      "file": "u-kB67fMuSiIs.jpg",
+      "alt": "Heating engineer in a hi-vis jacket working on an underfloor heating manifold",
+      "sizes": "100vw"
+    },
+    "bath": {
+      "file": "u-XlK9hpvuC9w.jpg",
+      "alt": "A bathroom with a long grey basin unit and two oval mirrors",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-EPxTsEJV5yg.jpg",
+      "alt": "A white room with a radiator either side of an open window",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-gPu0ZXk6O5w.jpg",
+      "alt": "Thermostatic valve on a radiator",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-JnagYT1WBv0.jpg",
+      "alt": "A yellow house in the snow with smoke from the chimney",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D9A62E",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What does yours burn?",
+      "kind": "pick",
+      "options": [
+        [
+          "Gas",
+          "boiler",
+          "Often a straight swap",
+          "Tell us the make and how old it is. The label’s usually on the front or underneath."
+        ],
+        [
+          "Oil",
+          "oil",
+          "We do those as well",
+          "Tell us where the tank is, and whether the boiler’s inside or out."
+        ],
+        [
+          "LPG",
+          "repair",
+          "Bottles or a tank?",
+          "Say which when you ring, so the right engineer comes."
+        ],
+        [
+          "Not sure",
+          "floor",
+          "Look at your bill",
+          "If there isn’t a gas bill, check outside for a tank or bottles. Or email us a photo."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Boilers, and what they heat",
+      "lead": "In houses, and in businesses too."
+    },
+    "moment": [
+      "moment",
+      "Up and running the same day",
+      "That was Marilyn’s boiler. She thanked Kieron for booking it so quickly, and Owen for fitting it."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The boiler’s died and it’s freezing.",
+          "Is it gas, oil or LPG?"
+        ]
+      ],
+      "more": [
+        [
+          "How long will I be without heating?",
+          "It depends on the job. Marilyn’s was swapped within 24 hours. We’ll tell you what to expect before we start."
+        ],
+        [
+          "I can smell gas. What do I do?",
+          "Turn the gas off at the meter if you can, open the windows, go outside and ring 0800 111 999. Don’t touch any switches."
+        ],
+        [
+          "Do you do oil boilers?",
+          "Yes, and LPG."
+        ],
+        [
+          "Is it worth mending?",
+          "Often. We’ll look first, then tell you what we’d do."
+        ],
+        [
+          "When are you open?",
+          "Monday to Friday, 8am to 5pm."
+        ],
+        [
+          "Can I spread the cost?",
+          "We do offer finance. Ask us, and we’ll send you the details to read."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From cold house to new boiler",
+      "steps": [
+        [
+          "You ring the office",
+          "Tell us what it’s doing, and what it burns."
+        ],
+        [
+          "We price it",
+          "You’ll know what’s going in and what it costs."
+        ],
+        [
+          "We fit it and show you",
+          "You see it running before we go."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "More rooms and bathrooms need a bigger boiler."
+        ],
+        [
+          "Where it goes",
+          "Moving it means more pipework."
+        ],
+        [
+          "The old pipes",
+          "Dirty water may need a power flush first."
+        ],
+        [
+          "The fuel",
+          "Gas, oil and LPG boilers cost different amounts."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Old one out,\nnew one in.",
+      "lead": "Kidderminster boilers, 5.0 on Google",
+      "deep": "#2B3A2C",
+      "ground": "#F0F1EA",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:38vw;--hy:17.6%;--hs:5.5cqw;--mw:176vw;--mx:42%;--mhx:27.5%;--mhy:11%;--mhs:11vw;--wash:radial-gradient(44rem 30rem at 0 92%,rgb(43 58 44/.92),rgb(43 58 44/.62) 45%,transparent);--mpad:8.4rem;--wall:#dcdccf;--fade:linear-gradient(transparent,color-mix(in srgb,#2B3A2C 90%,transparent) 21rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 39,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=R%20N%20A%20Heating%20Ltd&query_place_id=ChIJ80xOsJ-LcEgRWyAF0l4diC0",
+    "short": "Google",
+    "quotes": [
+      [
+        "New boiler installation, new rads. Absolutely fantastic people, I would highly recommend them, they went above and beyond. I will definitely be using RNA again any time their services are needed.",
+        "Sam S",
+        5
+      ],
+      [
+        "This company are one of the best.Highly recommend them. Had to have a new boiler fitted. My old one was taken out & new one put in, all within 24 hrs. Kieron Thank you so much for getting things arranged so quickly. Owen Thank you so much for fitting it so quickly, you worked really well to make sure it was up & running that same day. Thank you both so much for your care & concern.",
+        "Marilyn H",
+        5
+      ],
+      [
+        "We just had to have an emergency boiler change and can't speak highly enough about the whole team. Excellent work and friendly team who took time to make sure we got what we needed. Brilliant service.",
+        "Sarah S",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Gas, oil and LPG boilers, domestic and commercial; Established in 2000; Worcester Accredited Installer; areas; bathrooms, underfloor heating, power flushing; finance offered (seen 24 Dec 2026)",
+      "source": "https://rnaheating.com/"
+    },
+    {
+      "text": "Monday to Friday, 08:00 to 17:00 (seen 24 Dec 2026)",
+      "source": "https://rnaheating.com/contact-us"
+    },
+    {
+      "text": "Repairs come with a 30-day labour and 1-year parts guarantee (seen 24 Dec 2026)",
+      "source": "https://rnaheating.com/service-repairs"
+    },
+    {
+      "text": "Google: 5.0 from 39 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=R%20N%20A%20Heating%20Ltd&query_place_id=ChIJ80xOsJ-LcEgRWyAF0l4diC0"
+    },
+    {
+      "text": "Active company 06759965, incorporated 27 November 2008",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/06759965"
+    }
+  ],
+  "built_at": "2026-12-24T00:36:30"
+}

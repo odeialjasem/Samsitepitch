@@ -1,0 +1,310 @@
+{
+  "slug": "the-flooring-co-bury-ltd",
+  "design": "pinned",
+  "email": "ben@theflooring-co.com",
+  "company_number": "16472738",
+  "mobile": false,
+  "trade": "Flooring fitters",
+  "name": "The Flooring Co",
+  "legal_name": "The Flooring Co Bury Ltd",
+  "first_name": "Ben",
+  "phone": "01612220663",
+  "phone_display": "0161 222 0663",
+  "base": "Bury",
+  "headline": "Who walks on it? Flooring fitted in Bury.",
+  "intro": "Floors fitted in Bury. Ben comes out, looks at the room and talks you through it.",
+  "summary": "Wood, vinyl, laminate and carpet, measured and fitted in Bury.",
+  "areas": [
+    "Bury",
+    "Greater Manchester",
+    "The North West"
+  ],
+  "area_note": "The showroom’s at Lowercroft Business Park in Bury. Ring first, because Ben sees people by appointment.",
+  "services": [
+    [
+      "Engineered wood",
+      "A real wood top that you can see and feel.",
+      "wood",
+      []
+    ],
+    [
+      "LVT and vinyl",
+      "Looks like wood or stone, and wipes clean.",
+      "kitchen",
+      []
+    ],
+    [
+      "Stairs and landings",
+      "Carpet, or a hard floor that carries on up.",
+      "stairs",
+      []
+    ],
+    [
+      "Whole downstairs",
+      "One floor right through, room to room.",
+      "hall",
+      [
+        "Lucy’s downstairs took five days"
+      ]
+    ],
+    [
+      "Shops, schools and pubs",
+      "We fit commercial floors as well.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "One room",
+    "Stairs",
+    "The whole downstairs",
+    "A shop or office",
+    "Not sure yet"
+  ],
+  "form_hint": "Which rooms, rough sizes, and who uses them",
+  "ask_title": "Ask Ben to come and look",
+  "ask_text": "Tell him which rooms, and who’ll be walking on them.",
+  "about": {
+    "title": "Ben looks first, then recommends",
+    "text": [
+      "Ben comes to the house, sees the room, and asks who uses it. Then he tells you what he’d put down.",
+      "Glynn and the team do the fitting. We’ve over 20 years in flooring between homes, pubs, schools and offices."
+    ],
+    "facts": [
+      [
+        "20+ years",
+        "In flooring"
+      ],
+      [
+        "Showroom in Bury",
+        "By appointment"
+      ],
+      [
+        "5.0 on Google",
+        "From 17 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-HVjcYmo40nQ.jpg",
+      "alt": "A new wooden floor in an empty white room",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "wood": {
+      "file": "u-_UZddLgqz5M.jpg",
+      "alt": "A freshly finished room with a wooden floor",
+      "sizes": "100vw"
+    },
+    "stairs": {
+      "file": "u-ukA7CLd-LqE.jpg",
+      "alt": "A carpeted staircase with cream spindles",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-BmqCwvRKAks.jpg",
+      "alt": "A white kitchen with a sink under a wide window",
+      "sizes": "100vw"
+    },
+    "hall": {
+      "file": "u-K2qofQMdr6w.jpg",
+      "alt": "White panelled doors in a newly finished hall",
+      "sizes": "100vw"
+    },
+    "fire": {
+      "file": "u-WZqmoZrQ1vU.jpg",
+      "alt": "A lit stove beside a tall window in a white sitting room",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-4kgJW92pVTk.jpg",
+      "alt": "A tool bag open on a floor beside a skirting board",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-n0Hc77iyEAI.jpg",
+      "alt": "A wooden staircase with turned spindles",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-HVjcYmo40nQ.jpg",
+      "alt": "A new wooden floor in an empty white room",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#C98B4E",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Tell us who, we’ll say what",
+      "kind": "pick",
+      "options": [
+        [
+          "Children and dogs",
+          "wood",
+          "Something that wipes clean",
+          "Ask Ben about LVT, a tough vinyl that looks like wood. Rhian’s busy house has a floor from him."
+        ],
+        [
+          "A wet kitchen",
+          "kitchen",
+          "Not every wood likes water",
+          "Vinyl copes with spills better than most. Tell Ben where the sink and the back door are."
+        ],
+        [
+          "Stairs",
+          "stairs",
+          "Grip matters",
+          "Carpet’s soft and quiet. Count the steps, and tell Ben if any of them turn."
+        ],
+        [
+          "Just us two",
+          "fire",
+          "Then pick what you love",
+          "Real wood on top, without the movement of a solid board. Ask Ben to show you some."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Wood, vinyl, laminate, carpet",
+      "lead": "Look at them in the showroom, or at home with Ben."
+    },
+    "moment": [
+      "moment",
+      "Downstairs, done in five days",
+      "That was Lucy’s house. Yours depends on the rooms, and Ben will tell you before you book."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "We need a floor for a busy kitchen.",
+          "Who’s in and out of it all day?"
+        ]
+      ],
+      "more": [
+        [
+          "How long will it take?",
+          "It depends on the rooms. One customer had the whole downstairs done in five days. Ben will tell you before you book."
+        ],
+        [
+          "Do I have to move the furniture?",
+          "Ask Ben when he measures up, so everyone knows before the day."
+        ],
+        [
+          "Can I see it first?",
+          "Yes. Ring to book a time at the showroom in Bury."
+        ],
+        [
+          "Which one’s best with a dog?",
+          "Tough vinyl is easy to wipe and hard to scratch. Ask Ben to show you a few."
+        ],
+        [
+          "Will you keep me updated?",
+          "Yes. Suzanne says Ben kept in contact all the way through."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a look round to a new floor",
+      "steps": [
+        [
+          "Ben comes to look",
+          "He measures up and asks how you use the room."
+        ],
+        [
+          "You choose",
+          "He talks you through what suits it, and gives you a price."
+        ],
+        [
+          "We fit it and clear up",
+          "Suzanne says the team was very clean and tidy."
+        ]
+      ],
+      "price": [
+        [
+          "The floor itself",
+          "Real wood costs more than laminate."
+        ],
+        [
+          "What’s underneath",
+          "A bumpy or damp floor needs sorting first."
+        ],
+        [
+          "The old one",
+          "Is there something to lift and take away?"
+        ],
+        [
+          "Awkward bits",
+          "Stairs, doorways and curved edges take longer."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Who walks\non it?",
+      "lead": "Bury flooring, 5.0 on Google",
+      "deep": "#4A3322",
+      "ground": "#F1ECE6",
+      "vars": "--ratio:1.4995;--iw:min(21vw,24rem);--hx:27vw;--hy:21%;--hs:7.8cqw;--mw:180vw;--mx:34%;--mhx:18%;--mhy:24%;--mhs:13vw;--wash:radial-gradient(40rem 26rem at 0 92%,rgb(74 51 34/.92),rgb(74 51 34/.62) 45%,transparent);--mpad:4.6rem;--wall:#e4e2e0;--fade:linear-gradient(transparent,color-mix(in srgb,#4A3322 90%,transparent) 21rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 17,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Flooring%20Co&query_place_id=ChIJDz5dfcale0gRKx4wVSON-Yo",
+    "short": "Google",
+    "quotes": [
+      [
+        "Ben and his team installed a new floor for our kitchen/dining area. Ben came out to our property to look at the area then we discussed options. Ben kept in contact throughout the installation and kept us updated throughout. The team were very clean and tidy and did a great job of the floor. Overall a very good experience with great service. I would highly recommend.",
+        "Suzanne B",
+        5
+      ],
+      [
+        "We recently had our living room and stairs fitted with The Flooring Co and I couldn't be happier. The quality is outstanding, providing a luxurious, thick feel underfoot. It handles the high foot traffic of our busy household perfectly and is super easy to keep clean. It completely transformed the look and feel of our space. A brilliant investment! Would highly recommend.",
+        "Rhian P",
+        5
+      ],
+      [
+        "Ben, Glynn and the team have done an amazing job on my downstairs flooring. Professional, efficient and a fantastic quality of work and product. All done in 5 days! I would highly recommend The Flooring Co! Fantastic job, thank you SO much.",
+        "Lucy L",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Laminate, engineered wood, vinyl, LVT and carpet (seen 24 Dec 2026)",
+      "source": "https://www.theflooring-co.com/"
+    },
+    {
+      "text": "Lowercroft Business Park, Bury; phone 0161 222 0663; showroom appointments and measuring booked with Ben (seen 24 Dec 2026)",
+      "source": "https://www.theflooring-co.com/contact"
+    },
+    {
+      "text": "20+ years in commercial and residential flooring (seen 24 Dec 2026)",
+      "source": "https://www.theflooring-co.com/about"
+    },
+    {
+      "text": "Pubs, clubs, restaurants, schools, colleges, developers (seen 24 Dec 2026)",
+      "source": "https://www.theflooring-co.com/commercialflooring"
+    },
+    {
+      "text": "Google: 5.0 from 17 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=The%20Flooring%20Co&query_place_id=ChIJDz5dfcale0gRKx4wVSON-Yo"
+    },
+    {
+      "text": "Active company 16472738, incorporated 24 May 2025",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16472738"
+    }
+  ],
+  "built_at": "2026-12-24T00:30:55"
+}
