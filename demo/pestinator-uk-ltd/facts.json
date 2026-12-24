@@ -1,0 +1,344 @@
+{
+  "slug": "pestinator-uk-ltd",
+  "design": "pinned",
+  "email": "info@pestinatoruklimited.com",
+  "company_number": "09234406",
+  "mobile": false,
+  "trade": "Pest control",
+  "name": "Pestinator",
+  "legal_name": "Pestinator UK Ltd",
+  "first_name": "Luke",
+  "phone": "01522622246",
+  "phone_display": "01522 622246",
+  "base": "Lincolnshire",
+  "headline": "Something in the roof? Pest control across Lincolnshire.",
+  "intro": "Tell Luke what you’ve heard or seen. He’ll come the same day where possible, and give you a free quote before he starts.",
+  "summary": "Pest control for homes, farms, schools and businesses across Lincolnshire.",
+  "areas": [
+    "Lincoln",
+    "Boston",
+    "Spalding",
+    "Skegness",
+    "Lincolnshire"
+  ],
+  "area_note": "Homes, farms, schools and businesses.",
+  "services": [
+    [
+      "Wasps",
+      "In the eaves, the loft, the shed or the ground.",
+      "wasp",
+      []
+    ],
+    [
+      "Rats and mice",
+      "Finding how they get in matters as much as clearing them.",
+      "rat",
+      []
+    ],
+    [
+      "Birds",
+      "Pigeons and seagulls, on roofs and solar panels.",
+      "bird",
+      []
+    ],
+    [
+      "Moles",
+      "For lawns, paddocks and playing fields.",
+      "mole",
+      []
+    ],
+    [
+      "Farms and businesses",
+      "Schools too. We’re DBS checked.",
+      "farm",
+      []
+    ],
+    [
+      "Bedbugs",
+      "Ring first, before you move any furniture.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "Wasps",
+    "Rats or mice",
+    "Birds",
+    "Moles",
+    "Bedbugs",
+    "I’m not sure what it is"
+  ],
+  "form_hint": "What have you seen or heard, and when?",
+  "ask_title": "Tell Luke what it’s doing",
+  "ask_text": "Where is it, and what time of day do you notice it?",
+  "about": {
+    "title": "Ask for Luke",
+    "text": [
+      "He’s who most customers write about. Nikki calls him “genuine and knowledgeable”, and Linda says he phoned before arriving.",
+      "We’re a family business. In Boston and Spalding you can ring 01205 400246, and in Skegness it’s 01754 740246."
+    ],
+    "facts": [
+      [
+        "All of Lincolnshire",
+        "Three local numbers"
+      ],
+      [
+        "Free quote",
+        "Before any work"
+      ],
+      [
+        "4.7 on Google",
+        "From 13 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs behind a stone wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "buzz": {
+      "file": "u-Mjiz3aXo_sQ.jpg",
+      "alt": "The edge of a roof with a dark gutter",
+      "sizes": "100vw"
+    },
+    "night": {
+      "file": "u-nmw1IO9CCno.jpg",
+      "alt": "Two roof windows letting light into a white room",
+      "sizes": "100vw"
+    },
+    "drop": {
+      "file": "u-x1cPojx3CNs.jpg",
+      "alt": "A black kitchen tap over a white sink",
+      "sizes": "100vw"
+    },
+    "bird": {
+      "file": "u-Ja8t8nJN2I4.jpg",
+      "alt": "A house with solar panels on a slate roof",
+      "sizes": "100vw"
+    },
+    "wasp": {
+      "file": "u-kBc9SXXjezA.jpg",
+      "alt": "A gutter running along the edge of a tiled roof",
+      "sizes": "100vw"
+    },
+    "rat": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses",
+      "sizes": "100vw"
+    },
+    "mole": {
+      "file": "u-1ff_i7jO-4g.jpg",
+      "alt": "A bright lawn with trees around it",
+      "sizes": "100vw"
+    },
+    "farm": {
+      "file": "u-IzYBo1J2eV4.jpg",
+      "alt": "Old barns with clay-tiled roofs by a gravel drive",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-rgm9hT413S8.jpg",
+      "alt": "A small garden building with a light by the door",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-IJa036KWLNw.jpg",
+      "alt": "A tall hedge along the road in front of a white house",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-VdT0JXy630A.jpg",
+      "alt": "A cottage with a bow window on each side of the door",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#B9CC63",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What have you noticed?",
+      "kind": "pick",
+      "options": [
+        [
+          "Buzzing",
+          "buzz",
+          "It may be a wasps’ nest",
+          "Watch from indoors to see where they go in. Keep away from it, and don’t block the hole."
+        ],
+        [
+          "Scratching at night",
+          "night",
+          "It may be mice, rats or squirrels",
+          "Note the time, and which room you hear it from. That tells Luke where to look first."
+        ],
+        [
+          "Droppings",
+          "drop",
+          "Take a photo, don’t sweep",
+          "The size and shape help Luke work out what it is. Keep children and pets away."
+        ],
+        [
+          "Pigeons",
+          "bird",
+          "Under the solar panels?",
+          "Emma’s were. Luke came to quote the same day, and later proofed the panels."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What Luke deals with",
+      "lead": "If it’s not here, ring and describe it."
+    },
+    "moment": [
+      "moment",
+      "He spotted a second nest",
+      "Hayley rang about one wasps’ nest. Luke came the next working day, found another one, and sorted both on the first visit."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "I can hear buzzing in the ceiling.",
+          "Leave it alone, and don’t block it up. Which room is it?"
+        ]
+      ],
+      "more": [
+        [
+          "Can you come today?",
+          "Where possible, yes. Ring as early as you can, and Luke will tell you honestly."
+        ],
+        [
+          "Can I deal with a nest myself?",
+          "Please don’t. Wasps get angry when a nest is disturbed. Keep away from it and ring us."
+        ],
+        [
+          "What if they come back?",
+          "Tell Luke. Hayley says it was “reassuring” that he’d come out again if they weren’t all gone."
+        ],
+        [
+          "Is it safe with pets?",
+          "Tell Luke what pets you’ve got before he starts, and he’ll explain what to do."
+        ],
+        [
+          "Can you move a gulls’ nest?",
+          "Wild birds’ nests are protected by law while they’re in use. Ring before spring, so there’s time to keep them off."
+        ],
+        [
+          "Are you qualified?",
+          "We’re trained to RSPH/BPCA Level 2, and we’re NPTA members on the British Pest Register. We’re insured as well."
+        ]
+      ]
+    },
+    "job": {
+      "title": "What happens when you ring",
+      "steps": [
+        [
+          "Tell Luke what you’ve noticed",
+          "You don’t need to know what it is."
+        ],
+        [
+          "He looks, then quotes",
+          "It’s free, and you’ll know the price before any work starts."
+        ],
+        [
+          "He sees it through",
+          "We keep working until it’s solved. Nikki says he stays with a job “until the end”."
+        ]
+      ],
+      "price": [
+        [
+          "What it is",
+          "A nest can be one visit. Rats usually need more."
+        ],
+        [
+          "Where it is",
+          "High eaves and tight lofts take longer to reach."
+        ],
+        [
+          "How long it’s been there",
+          "Ring early, if you can."
+        ],
+        [
+          "Keeping them out",
+          "Netting or blocking gaps is a separate job."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Something in\nthe roof?",
+      "lead": "Lincolnshire pest control, 4.7 on Google",
+      "deep": "#5C3022",
+      "ground": "#F8F3EF",
+      "on": "#5C3022",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:42vw;--hy:19%;--hs:5.8cqw;--mw:200vw;--mx:62%;--mhx:33.5%;--mhy:7%;--mhs:14vw;--wash:linear-gradient(rgb(250 248 246/.9),transparent 15%),linear-gradient(250deg,rgb(250 248 246/.92),rgb(250 248 246/.8) 34%,transparent 60%),radial-gradient(40rem 25rem at 0 72%,rgb(70 36 26/.94),rgb(70 36 26/.7) 48%,transparent);--mpad:10rem;--wall:#f6f3f1;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#5C3022 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:10%;--mw2:34%;--mwash:.9;--mfade:3rem;"
+    }
+  },
+  "reviews": {
+    "score": "4.7",
+    "count": 13,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Pestinator%20UK%20Ltd&query_place_id=ChIJUdAswJ3h10cRyzdwB-lrxJs",
+    "short": "Google",
+    "quotes": [
+      [
+        "Called Luke out as we had a wasps nest, he attended next working day and spotted another nest we hadn’t seen. Professional service and all was sorted on first visit. (Thankfully we didn’t need to use his guarantee but it is reassuring that if they weren’t all gone he would re-attend) Would highly recommend.",
+        "Hayley",
+        5
+      ],
+      [
+        "Luke came out the same day to quote for pigeon proofing my solar panels. Job was completed today and we are very happy with the work 😊 Provides a professional, friendly service for a very reasonable price. Can highly recommend Thank you!",
+        "Emma N",
+        5
+      ],
+      [
+        "Professional service, same day response. The man who did the wasp removal has a lot of knowledge on the subject. Very good price. Highly recommended.",
+        "Maciek W",
+        5
+      ],
+      [
+        "Fantastic service from Luke. Professional company who see the job through until the end. Luke is genuine and knowledgeable and nothing is too much trouble for him. Excellent pricing too. I would recommend Luke and Pestinator to anyone looking for pest control.",
+        "Nikki C",
+        5
+      ],
+      [
+        "Luke came out to me was concerned about wast nest in eaves , no messy about, Luke did the job and I'm very happy. Thanks for getting here so quickly Luke much obliged.",
+        "Nancy M",
+        5
+      ],
+      [
+        "Thank you Luke professional service done phoned before arriving.thanks for getting rid of my wasps nest .Great job mate would definitely recommend . From Linda and roger",
+        "Linda S",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Pests from wasps and rats to moles, bedbugs and seagulls; homes, farms, schools and businesses across Lincolnshire; 01522 622246, 01205 400246 for Boston and Spalding, 01754 740246 for Skegness; NPTA members, British Pest Register, RSPH/BPCA Level 2, DBS checked, insured, family based (seen 24 Dec 2026)",
+      "source": "https://pestinatoruklimited.com/"
+    },
+    {
+      "text": "Same-day service where possible; free quote before any work; they keep working until it is solved (seen 24 Dec 2026)",
+      "source": "https://pestinatoruklimited.com/pest-management/faq"
+    },
+    {
+      "text": "Google: 4.7 from 13 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Pestinator%20UK%20Ltd&query_place_id=ChIJUdAswJ3h10cRyzdwB-lrxJs"
+    },
+    {
+      "text": "Active company 09234406, incorporated 25 September 2014",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/09234406"
+    }
+  ],
+  "built_at": "2026-12-24T09:49:15"
+}

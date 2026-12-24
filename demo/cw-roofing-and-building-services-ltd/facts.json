@@ -1,0 +1,346 @@
+{
+  "slug": "cw-roofing-and-building-services-ltd",
+  "design": "pinned",
+  "email": "cwenviro.roofing@gmail.com",
+  "company_number": "11810251",
+  "mobile": false,
+  "trade": "Roofers",
+  "name": "CW Roofing",
+  "legal_name": "CW Roofing and Building Services Ltd",
+  "first_name": "Will",
+  "phone": "08000599439",
+  "phone_display": "08000 599439",
+  "base": "Blaxton, Doncaster",
+  "headline": "A few tiles gone? Roofers in Doncaster.",
+  "intro": "Will comes to look, then gives you a price for mending it. If a new roof makes more sense, he’ll price that too.",
+  "summary": "Roof repairs, new roofs, flat roofs and gutters in and around Doncaster.",
+  "areas": [
+    "Doncaster",
+    "Blaxton"
+  ],
+  "area_note": "We go to the villages nearby as well.",
+  "services": [
+    [
+      "New roofs",
+      "Stripped back to the timbers and done again.",
+      "new",
+      []
+    ],
+    [
+      "Flat roofs",
+      "Garages and extensions, covered in rubber.",
+      "flat",
+      []
+    ],
+    [
+      "Conservatory roofs",
+      "If yours is too hot, too cold or letting water in.",
+      "cons",
+      []
+    ],
+    [
+      "Gutters and fascias",
+      "Repaired, or replaced when they’ve gone.",
+      "gutter",
+      []
+    ],
+    [
+      "Roof windows",
+      "Velux windows, for a loft or a dark extension.",
+      "velux",
+      []
+    ],
+    [
+      "Porches",
+      "A small roof over the front door.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "A leak",
+    "Missing or broken tiles",
+    "A new roof",
+    "A flat roof",
+    "Gutters",
+    "A conservatory roof"
+  ],
+  "form_hint": "What can you see from the ground?",
+  "ask_title": "Tell Will what’s wrong",
+  "ask_text": "A photo from across the road will help him.",
+  "about": {
+    "title": "Will started with bricks",
+    "text": [
+      "Will Kingham trained as a bricklayer at 16, then learnt other trades on the way to roofs. Between us, the team has more than 45 years of combined experience.",
+      "One customer says we were “very sympathetic to my house, garden, neighbours and pets”."
+    ],
+    "facts": [
+      [
+        "Blaxton",
+        "Just outside Doncaster"
+      ],
+      [
+        "Pay at the end",
+        "Not before it’s finished"
+      ],
+      [
+        "4.9 on Google",
+        "From 48 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-greuiGHn-OE.jpg",
+      "alt": "Terraced houses on a hill under a blue sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "leak": {
+      "file": "u-OqAK43_YXIQ.jpg",
+      "alt": "Stone chimneys on a slate roof above a valley",
+      "sizes": "100vw"
+    },
+    "tile": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs behind a stone wall",
+      "sizes": "100vw"
+    },
+    "sag": {
+      "file": "u-W9_OfuYmF4E.jpg",
+      "alt": "Brick houses with tiled roofs, chimneys and white windows",
+      "sizes": "100vw"
+    },
+    "old": {
+      "file": "u-fFUBw5bF38s.jpg",
+      "alt": "A red-brick terrace with a row of chimneys",
+      "sizes": "100vw"
+    },
+    "new": {
+      "file": "u-OnwxQNEbPco.jpg",
+      "alt": "Two roofers passing tiles on a half-finished roof",
+      "sizes": "100vw"
+    },
+    "flat": {
+      "file": "u-nTzln3Hf4Fw.jpg",
+      "alt": "A flat-roofed garage with a timber door",
+      "sizes": "100vw"
+    },
+    "cons": {
+      "file": "u-B1ivqMFqbtA.jpg",
+      "alt": "A conservatory on the back of a white house",
+      "sizes": "100vw"
+    },
+    "gutter": {
+      "file": "u-uLFLi2fjhQk.jpg",
+      "alt": "White plastic soffit, gutter and downpipe",
+      "sizes": "100vw"
+    },
+    "velux": {
+      "file": "u-nmw1IO9CCno.jpg",
+      "alt": "Two roof windows letting light into a white room",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-B7tNUJFJPB4.jpg",
+      "alt": "A weathered wooden gate in a stone garden wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-kBc9SXXjezA.jpg",
+      "alt": "A gutter running along the edge of a tiled roof",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#F2A65A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Mend it, or make it new?",
+      "kind": "pick",
+      "options": [
+        [
+          "It’s leaking",
+          "leak",
+          "Usually a mend",
+          "Water can run a long way before it drips. Will looks at the joins and edges first."
+        ],
+        [
+          "Tiles missing",
+          "tile",
+          "Usually a mend",
+          "If the rest are sound, only the bad ones need to go. Count the gaps from the road."
+        ],
+        [
+          "It’s sagging",
+          "sag",
+          "Get it looked at",
+          "A dip can mean trouble with the timbers. Don’t go up in the loft to check it."
+        ],
+        [
+          "It’s just old",
+          "old",
+          "It could be either",
+          "If tiles keep slipping, ask for both prices and compare them."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What we fix and fit",
+      "lead": "Roofs, and the bits round the edge."
+    },
+    "moment": [
+      "moment",
+      "Broken tiles, and the gate",
+      "One customer wanted a few tiles replaced. Will did those and fixed a gate. Got a second job? Tell him, and he’ll price them both."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s only dripped once.",
+          "Still worth a look. Where did it come through?"
+        ]
+      ],
+      "more": [
+        [
+          "How do I know if I need a new roof?",
+          "A few slipped tiles don’t mean you do. Ask Will to show you photos and explain both."
+        ],
+        [
+          "Can I be out while you do it?",
+          "Often, yes. Tell Will, and agree how he’ll keep in touch."
+        ],
+        [
+          "What if you find something else?",
+          "We’ll tell you. One customer had extra work round the chimney, and says we stuck to the time and cost agreed."
+        ],
+        [
+          "Will it be a mess?",
+          "We clear up. One customer says the “drive, paths and loft were left clean and free of debris”."
+        ],
+        [
+          "Do you do other building work?",
+          "Will trained as a bricklayer at 16 and picked up other trades after that. Ask him."
+        ],
+        [
+          "When do I pay?",
+          "When your project’s finished, not before."
+        ]
+      ]
+    },
+    "job": {
+      "title": "What Will does first",
+      "steps": [
+        [
+          "He has a proper look",
+          "He’ll take photos, so you can see what he’s seen."
+        ],
+        [
+          "You get a choice",
+          "One customer was given “a range of options” for a repair, and for making the roof better."
+        ],
+        [
+          "You hear how it’s going",
+          "Out at work? One customer got regular videos from Will while the job was on."
+        ]
+      ],
+      "price": [
+        [
+          "Mend or replace",
+          "Our jobs go from £100 up to £10,000."
+        ],
+        [
+          "Getting to it",
+          "A steep roof or a chimney may need scaffolding."
+        ],
+        [
+          "What’s under the tiles",
+          "Rotten wood is hard to see until they’re off."
+        ],
+        [
+          "When you pay",
+          "You don’t pay until the job’s finished."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "strip",
+      "card": true,
+      "front": [],
+      "big": "A few tiles\ngone?",
+      "lead": "Doncaster roofers, 4.9 on Google",
+      "deep": "#23394F",
+      "ground": "#EEF2F5",
+      "on": "#FFFFFF",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:17%;--hs:8.4cqw;--mw:185vw;--mx:40%;--mhx:21.1%;--mhy:11%;--mhs:16.5vw;--wash:linear-gradient(rgb(20 40 62/.55),rgb(20 40 62/.2) 38%,transparent 60%);--mpad:9rem;--wall:#2f5b86;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#23394F 88%,transparent) 25rem);--mfade:4rem;--mwash:.5;--fade:linear-gradient(transparent,transparent);"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 48,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=CW%20Roofing%20and%20Building%20Services%20Ltd&query_place_id=ChIJI_D1kcQFeUgRQ8L_q3dPxhk",
+    "short": "Google",
+    "quotes": [
+      [
+        "Not only did he replace the broken tiles that I asked him to do, he also fixed a gate for me. On time, non intrusive, good price, repairs carried out. What more could you want. 5*",
+        "Google review",
+        5
+      ],
+      [
+        "CW roofing did a great job removing and replacing our old, leaky village hall roof. They provided a prompt and efficient service and kept the site clean and safe. I would definitely recommend.",
+        "Google review",
+        5
+      ],
+      [
+        "Informative and friendly. Photos taken of the roof before and after work has happened. Really pleased with the knowledge of the workmen and how well it is explained - we’re not all building experts!",
+        "Google review",
+        5
+      ],
+      [
+        "Will arrived as promised and gave me a competitive quote really promptly. … he gave me a range of options for my repair and potential upgrades to my roof. … Will sent me regular update videos as I was at work during the day. … Will and his team were professional and friendly and very sympathetic to my house, garden, neighbours and pets. …",
+        "Google review",
+        5
+      ],
+      [
+        "My roof replacement was completed with care and precision. The price and timeline were accurate. The team worked hard and finished the job on schedule. My drive, paths and loft were left clean and free of debris. I highly recommend Will and his team and would not hesitate to use again. Polite and pleasant team who made what could have a stressful process for me easy.",
+        "Google review",
+        5
+      ],
+      [
+        "Excellent job. Very good communication from initial discussion through to completion. Stuck to times and costs agreed, despite finding extra work necessary around the chimney and soffits. Treated the property with consideration and cleaned up fully when finished. Would recommend Will and his team.",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "William Kingham trained as a bricklayer at 16 and learnt several trades; 45+ years of combined experience (seen 24 Dec 2026)",
+      "source": "https://cw-roofing.co.uk/about-us"
+    },
+    {
+      "text": "New roofs, flat roofs and rubber, conservatory roofs, gutters, fascias, Velux windows, porches; 08000 599 439; no payment until the project is finished; jobs from £100 to £10,000; Doncaster and villages nearby; 21 Blue Bell Court, Blaxton DN9 3BD (seen 24 Dec 2026)",
+      "source": "https://cw-roofing.co.uk/"
+    },
+    {
+      "text": "Google: 4.9 from 48 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=CW%20Roofing%20and%20Building%20Services%20Ltd&query_place_id=ChIJI_D1kcQFeUgRQ8L_q3dPxhk"
+    },
+    {
+      "text": "Active company 11810251, incorporated 6 February 2019",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/11810251"
+    }
+  ],
+  "built_at": "2026-12-24T09:42:25"
+}

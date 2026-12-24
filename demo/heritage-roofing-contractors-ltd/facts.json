@@ -1,0 +1,339 @@
+{
+  "slug": "heritage-roofing-contractors-ltd",
+  "design": "pinned",
+  "email": "heritageroofingcontractors@gmail.com",
+  "company_number": "04226879",
+  "mobile": false,
+  "trade": "Roofers for old houses",
+  "name": "Heritage Roofing",
+  "legal_name": "Heritage Roofing Contractors Ltd",
+  "first_name": "Harry",
+  "phone": "01432830586",
+  "phone_display": "01432 830586",
+  "base": "Hereford",
+  "headline": "Keep it looking old. Roofers in Hereford.",
+  "intro": "Slate, clay, stone and lead. Harry’s team mend old roofs with the right things, so they still match the house.",
+  "summary": "Slate, clay, stone and shingle roofs, chimneys and lead work in Hereford and nearby counties.",
+  "areas": [
+    "Hereford",
+    "Herefordshire"
+  ],
+  "area_note": "We work in the counties next door as well. Ring and ask.",
+  "services": [
+    [
+      "Slate",
+      "Thin, grey and split from rock. Old ones can often go back on.",
+      "slate",
+      []
+    ],
+    [
+      "Clay tiles",
+      "Small, warm and never quite the same colour.",
+      "clay",
+      []
+    ],
+    [
+      "Lead",
+      "For valleys, chimneys and anywhere two roofs meet.",
+      "lead",
+      []
+    ],
+    [
+      "Oak and cedar shingles",
+      "Wooden tiles that turn silver as they age.",
+      "wood",
+      []
+    ],
+    [
+      "Rubber for flat roofs",
+      "For the extension, the porch or the garage.",
+      "flat",
+      []
+    ],
+    [
+      "Stone tiles",
+      "Thick and heavy, and hung in rows that get smaller towards the top.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "A leak",
+    "Slipped slates or tiles",
+    "A chimney",
+    "Lead work",
+    "A flat roof",
+    "A whole roof"
+  ],
+  "form_hint": "What have you noticed, and how old is the house?",
+  "ask_title": "Show Harry your roof",
+  "ask_text": "Take it from the garden or across the road. Don’t climb up.",
+  "about": {
+    "title": "Harry and his team",
+    "text": [
+      "Jackie calls them “really nice people who inspire confidence”. Tom found Harry “prompt getting out to us, honest and very reasonable”.",
+      "We’ll come out for one slipped tile, a tired chimney or a whole country house."
+    ],
+    "facts": [
+      [
+        "Hereford",
+        "Aydon Industrial Park, HR4 9UN"
+      ],
+      [
+        "10 years",
+        "Our guarantee on all works"
+      ],
+      [
+        "4.8 on Google",
+        "From 19 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-i3Sx427bVXc.jpg",
+      "alt": "A stone cottage with a stone-tiled roof",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "stone": {
+      "file": "u-i3Sx427bVXc.jpg",
+      "alt": "A stone cottage with a stone-tiled roof",
+      "sizes": "100vw"
+    },
+    "slate": {
+      "file": "u-t7XtmgozucU.jpg",
+      "alt": "Grey slates on a pitched roof",
+      "sizes": "100vw"
+    },
+    "clay": {
+      "file": "u-iJjMzdVa5EE.jpg",
+      "alt": "A tiled roof with dormer windows and tall chimneys",
+      "sizes": "100vw"
+    },
+    "lead": {
+      "file": "u-tfnHhzRvt1s.jpg",
+      "alt": "Slate roofs meeting at a valley beside a stone wall",
+      "sizes": "100vw"
+    },
+    "wood": {
+      "file": "u-mdfbXl222nY.jpg",
+      "alt": "Weathered wooden shingles on a roof",
+      "sizes": "100vw"
+    },
+    "flat": {
+      "file": "u-SV_9qWNh0Es.jpg",
+      "alt": "A white extension with a flat roof behind a house",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-OqAK43_YXIQ.jpg",
+      "alt": "Stone chimneys on a slate roof above a valley",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-4XV2hztTNxE.jpg",
+      "alt": "A wide village street with a timber-framed house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E8B04A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Tap a bit of the roof",
+      "kind": "pick",
+      "options": [
+        [
+          "Stone tiles",
+          "stone",
+          "Big at the bottom, small at the top",
+          "They’re heavy, and old ones can often be used again. Harry will look at what’s sound first."
+        ],
+        [
+          "Lead",
+          "lead",
+          "It seals the joins",
+          "It goes where a roof meets a wall or a chimney. A split there can let water in a long way from the drip."
+        ],
+        [
+          "Dormers",
+          "clay",
+          "Lots of small corners",
+          "Each little roof has its own edges to keep dry. Send us a photo from the garden."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What’s your roof made of?",
+      "lead": "Not sure? A photo from the road will usually do."
+    },
+    "moment": [
+      "moment",
+      "Good for another 100 years",
+      "That’s how Jackie feels about the chimney now. We did the brickwork, the lead round the bottom and the pots."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s only one slate.",
+          "That’s fine. We do one tile, and we do country houses."
+        ]
+      ],
+      "more": [
+        [
+          "Can you use my old slates?",
+          "Often. Geoff’s roof went back with a mixture of his own and reclaimed ones, and he says it blends in with the neighbours."
+        ],
+        [
+          "Do I need consent for a listed house?",
+          "You might, even for a repair. Ask the council’s conservation officer before work starts."
+        ],
+        [
+          "Do you guarantee it?",
+          "Yes, all our work has a 10-year guarantee."
+        ],
+        [
+          "Do you belong to anything?",
+          "We’re in the NFRC and the Competent Roofer scheme. We’re also on the National Heritage Roofing Contractors Register."
+        ],
+        [
+          "Can you come in an emergency?",
+          "We do emergency call-outs. Ring, and stay off the roof yourself."
+        ],
+        [
+          "Can I come and see you?",
+          "Yes. We’re at Unit 10, Aydon Industrial Park, Hereford. Ring before you set off."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a drip to a dry loft",
+      "steps": [
+        [
+          "Ring Harry",
+          "Tell him what you’ve seen, and where. If it’s an emergency, say so."
+        ],
+        [
+          "He comes and looks",
+          "You’ll get a free quote with each part listed."
+        ],
+        [
+          "We do the roof and tidy up",
+          "Ina says we finished before bad weather arrived, and left the place spotless."
+        ]
+      ],
+      "price": [
+        [
+          "What it’s made of",
+          "Reclaimed slates and stone tiles cost more to find."
+        ],
+        [
+          "Getting up there",
+          "Harry can tell you if it needs scaffolding."
+        ],
+        [
+          "What’s underneath",
+          "Battens and felt may be past it, even if the slates aren’t."
+        ],
+        [
+          "If it’s listed",
+          "You may have to match what’s there now."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Keep it\nlooking old.",
+      "lead": "Hereford roofers, 4.8 on Google",
+      "deep": "#2F3A22",
+      "ground": "#F3F2E9",
+      "on": "#FFFBEA",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:65vw;--hy:21%;--hs:5.6cqw;--mw:190vw;--mx:56%;--mhx:29.2%;--mhy:7%;--mhs:14.6vw;--wash:linear-gradient(rgb(26 34 18/.8),transparent 17%),linear-gradient(248deg,rgb(26 34 18/.9),rgb(26 34 18/.62) 27%,transparent 47%),radial-gradient(40rem 25rem at 0 72%,rgb(34 42 24/.94),rgb(34 42 24/.7) 48%,transparent);--mpad:11rem;--wall:#2c3620;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#2F3A22 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:9%;--mw2:34%;--mwash:.96;",
+      "pins": {
+        "Stone tiles": [
+          "r",
+          "--x:14%;--y:37%;--dl:7rem;--ml:6.4rem;--mpx:51%;--mpy:31%"
+        ],
+        "Lead": [
+          "r",
+          "--x:36.5%;--y:34%;--dl:4rem;--ml:3.6rem;--mpx:37.5%;--mpy:36%"
+        ],
+        "Dormers": [
+          "r",
+          "--x:51.5%;--y:28%;--dl:5.8rem;--ml:5.4rem;--mpx:61%;--mpy:44%"
+        ]
+      }
+    }
+  },
+  "reviews": {
+    "score": "4.8",
+    "count": 19,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Heritage%20Roofing%20Contractors%20Ltd&query_place_id=ChIJ40gLl4I3cEgRyMd61HkS3rU",
+    "short": "Google",
+    "quotes": [
+      [
+        "I cannot recommend Heritage Roofing highly enough. Harry and his team are really nice people who inspire confidence that you are in safe hands with extra advice when asked for about scaffolding requirements etc. Harry saw the job through efficiently with excellent craftmanship and close attention to detail. The chimney brick work, flashing, flaunching and pots look amazing, good for another 100 years!",
+        "Jackie M",
+        5
+      ],
+      [
+        "Our leaking roof has been a worry for us for a little while. Listing and access issues were also of concern. However the team at Heritage Roofing didn't think twice about these and carried out the work in a very professional and friendly manner. Our roof was stripped back to the timber framework before new membrane and battens added. Then a mixture of existing and reclaimed slates were laid and 3 skylights upgraded. The result is fantastic. The roof blends in seemlessly with our neighbours and in keeping with the property. Would highly recommend Heritage Roofing",
+        "Geoff H",
+        5
+      ],
+      [
+        "Harry at heritage roofing carried out a couple of roofing repairs to fix a leak we had. He was prompt getting out to us, honest and very reasonable. I would definitly recommend Heritage roofing.",
+        "Tom G",
+        5
+      ],
+      [
+        "My flat roof was totally shot .. So I contacted Harry for an estimate to have the complete roof redone.. Everything was done exactly as I wanted and everything was explained to me.. First class job completed and a 5 star job from start to finish..",
+        "Andrew R",
+        5
+      ],
+      [
+        "I’m extremely impressed with Heritage Roofing. From the first contact, everything was handled professionally and efficiently. The team was punctual, polite, and clearly skilled, completing the work to a high standard and even finishing before bad weather arrived. The area was left spotless afterward, and the results are excellent. A reliable, honest company that I’d recommend without hesitation.",
+        "Ina S",
+        5
+      ],
+      [
+        "Cannot reccomend them enough. Have done a great job on a very difficult roof. They are great workers, good pricing, leave everything really tidy. Have already booked them for another job.",
+        "Campbell R",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Slating, clay and stone tiling, rubber roofs, oak and cedar shingles, lead work; Hereford and nearby counties; 01432 830586; Unit 10, Aydon Industrial Park, Hereford HR4 9UN, visitors welcome (seen 24 Dec 2026)",
+      "source": "https://roofing-contractor.co.uk/"
+    },
+    {
+      "text": "NFRC member, Competent Roofer Scheme, National Heritage Roofing Contractors Register; 10-year guarantee on all works; free itemised quotes; emergency call-outs; one tile to a country house (seen 24 Dec 2026)",
+      "source": "https://roofing-contractor.co.uk/faq"
+    },
+    {
+      "text": "Google: 4.8 from 19 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Heritage%20Roofing%20Contractors%20Ltd&query_place_id=ChIJ40gLl4I3cEgRyMd61HkS3rU"
+    },
+    {
+      "text": "Active company 04226879, incorporated 1 June 2001",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/04226879"
+    }
+  ],
+  "built_at": "2026-12-24T09:40:39"
+}

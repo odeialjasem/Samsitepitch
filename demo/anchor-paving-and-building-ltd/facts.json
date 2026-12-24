@@ -1,0 +1,341 @@
+{
+  "slug": "anchor-paving-and-building-ltd",
+  "design": "pinned",
+  "email": "info@anchorpavingandbuilding.co.uk",
+  "company_number": "13685503",
+  "mobile": true,
+  "trade": "Driveways, patios and roofs",
+  "name": "Anchor Paving & Building",
+  "legal_name": "Anchor Paving & Building Ltd",
+  "first_name": "Thomas",
+  "phone": "07748599525",
+  "phone_display": "07748 599525",
+  "base": "Nantwich",
+  "headline": "What goes underneath? Driveways and patios in Nantwich.",
+  "intro": "A drive sinks when the ground below it isn’t right. Thomas’s team dig out the old one and build up from a stone base.",
+  "summary": "Driveways, patios, roofs and garden building in Nantwich, Crewe and nearby.",
+  "areas": [
+    "Nantwich",
+    "Crewe",
+    "Sandbach",
+    "Winsford",
+    "Middlewich",
+    "Holmes Chapel",
+    "Northwich"
+  ],
+  "area_note": "Not on the list? Ring Thomas and ask.",
+  "services": [
+    [
+      "Driveways",
+      "Dug out, built up and finished with block paving.",
+      "drive",
+      []
+    ],
+    [
+      "Patios",
+      "Somewhere level for the table and chairs.",
+      "patio",
+      []
+    ],
+    [
+      "Roof repairs and cleaning",
+      "Jeremy’s roof had years of moss. We brushed it off by hand, to save the tiles from damage.",
+      "roof",
+      []
+    ],
+    [
+      "Roof edges",
+      "Steven’s got a neat dry verge along both gable ends.",
+      "verge",
+      []
+    ],
+    [
+      "Fencing, decking and gardens",
+      "So the rest looks as good as the paving.",
+      "garden",
+      []
+    ]
+  ],
+  "topics": [
+    "A driveway",
+    "A patio",
+    "A roof repair or clean",
+    "Roof edges and gutters",
+    "Fencing or decking",
+    "The garden"
+  ],
+  "form_hint": "What’s there now, and roughly how big is it?",
+  "ask_title": "Show Thomas what’s there now",
+  "ask_text": "Stand in the road and get the whole front in.",
+  "about": {
+    "title": "Thomas and the team",
+    "text": [
+      "James calls them “really hard working nice people”. Dale mentions “great advice”, and a finished job that’s just what was wanted.",
+      "We’re at Stapeley House on London Road, Nantwich. You can ring Thomas, text him or use WhatsApp."
+    ],
+    "facts": [
+      [
+        "Nantwich",
+        "Stapeley House, CW5 7JW"
+      ],
+      [
+        "Free survey",
+        "And a free quote"
+      ],
+      [
+        "4.9 on Google",
+        "From 28 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-pDz-sTDOdp0.jpg",
+      "alt": "Someone laying a long paving stone",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "dig": {
+      "file": "u-xOs-n6HGZkc.jpg",
+      "alt": "A digger and a dug-out drive in front of a house",
+      "sizes": "100vw"
+    },
+    "stone": {
+      "file": "u-s7uIDh2sBcg.jpg",
+      "alt": "Crushed grey stone",
+      "sizes": "100vw"
+    },
+    "sand": {
+      "file": "u-kqGwYBSvLpw.jpg",
+      "alt": "Coarse pale sand",
+      "sizes": "100vw"
+    },
+    "block": {
+      "file": "u-wII2zC7DZUY.jpg",
+      "alt": "Red block paving laid in a herringbone pattern",
+      "sizes": "100vw"
+    },
+    "drive": {
+      "file": "u-VR2aRzUqpIc.jpg",
+      "alt": "A car parked on a block-paved drive in front of a house",
+      "sizes": "100vw"
+    },
+    "patio": {
+      "file": "u-ebrpvrJQu-0.jpg",
+      "alt": "A clean stone patio behind a brick house",
+      "sizes": "100vw"
+    },
+    "roof": {
+      "file": "u-kBc9SXXjezA.jpg",
+      "alt": "A gutter running along the edge of a tiled roof",
+      "sizes": "100vw"
+    },
+    "verge": {
+      "file": "u-k_VtoXP61wk.jpg",
+      "alt": "A long tiled roof with chimneys against a blue sky",
+      "sizes": "100vw"
+    },
+    "garden": {
+      "file": "u-EE2R5Mh9Dro.jpg",
+      "alt": "Wooden garden fence with trellis along the top",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-HbbpKDkmDKY.jpg",
+      "alt": "A block-paved drive curving between hedges",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-DNy1WDBJbiw.jpg",
+      "alt": "Grey paving edged against a lawn",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-I9C_ZBNeC8s.jpg",
+      "alt": "A red-brick house behind a hedge, with a grass verge, a kerb and the road in front",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#F0B53C",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Build a drive, layer by layer",
+      "kind": "pick",
+      "options": [
+        [
+          "1. Dig out",
+          "dig",
+          "Out comes the old stuff",
+          "Soil, tarmac and rubble all go. Leave them in, and the new drive moves when they do."
+        ],
+        [
+          "2. Stone",
+          "stone",
+          "This holds the car up",
+          "Crushed stone goes in and gets packed down hard. Or “whacked”, as Bob puts it."
+        ],
+        [
+          "3. Sand",
+          "sand",
+          "A flat bed",
+          "It’s raked level, so each block sits right and none of them rock."
+        ],
+        [
+          "4. Blocks",
+          "block",
+          "Now the bit you see",
+          "They’re laid, then more sand goes in the gaps to lock them together."
+        ]
+      ]
+    },
+    "work": {
+      "title": "On the ground, and up top",
+      "lead": "Two different jobs, and one number to ring."
+    },
+    "moment": [
+      "moment",
+      "A new patio and drive, in a week",
+      "Cathryn’s were both finished and ready to use. Every job’s different, so ask Thomas how long yours would take."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "My drive’s sunk on one side.",
+          "Is it where the car sits? Send Thomas a photo."
+        ]
+      ],
+      "more": [
+        [
+          "Do I need planning permission?",
+          "Usually not, if the rain can soak away on your own land. If it would run off a new front drive into the road, ask the council first."
+        ],
+        [
+          "How long will it take?",
+          "James’s job took two days, one to prepare and one to lay. Bigger ones take longer."
+        ],
+        [
+          "Can you just go over the old drive?",
+          "Ask Thomas when he’s seen it. If the ground’s soft underneath, it’ll show through later."
+        ],
+        [
+          "Will the price change?",
+          "James says Thomas gave him a price and “stuck to it”. If you change the plan, ask what it adds."
+        ],
+        [
+          "Is it worth cleaning a roof?",
+          "Jeremy thinks so. Three weeks later his tiles had dried out, and the loft was better for it."
+        ],
+        [
+          "Can I get a dropped kerb?",
+          "That’s up to the council. Ask them before the drive’s laid."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a phone call to parking on it",
+      "steps": [
+        [
+          "Thomas comes to measure",
+          "The survey and the quote are both free."
+        ],
+        [
+          "You get it in writing",
+          "Steven had a price on the spot, then a written one a couple of days later."
+        ],
+        [
+          "The team get stuck in",
+          "We’ll tell you what’s happening. Cathryn says they were “kept well informed”."
+        ]
+      ],
+      "price": [
+        [
+          "What has to come out",
+          "Thick concrete takes longer to break up than soil."
+        ],
+        [
+          "How big it is",
+          "Count how many cars you’d like to fit."
+        ],
+        [
+          "What goes on top",
+          "Some blocks and stones cost more than others."
+        ],
+        [
+          "Where the rain goes",
+          "It may need a drain, or paving that lets water through."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "What goes\nunderneath?",
+      "lead": "Nantwich paving, 4.9 on Google",
+      "deep": "#17402F",
+      "ground": "#F4F2EC",
+      "on": "#FFFBEF",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20.5%;--hs:7cqw;--mw:185vw;--mx:46%;--mhx:23.8%;--mhy:15%;--mhs:14.6vw;--wash:linear-gradient(rgb(16 44 33/.86),rgb(16 44 33/.62) 26%,transparent 50%),radial-gradient(40rem 25rem at 0 72%,rgb(18 48 36/.94),rgb(18 48 36/.7) 48%,transparent);--mpad:8rem;--wall:#153a2b;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#17402F 88%,transparent) 25rem);--mfade:4rem;--mwash:.72;--mw1:14%;--mw2:46%;"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 28,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Anchor%20Paving%20%26%20Building%20Ltd&query_place_id=ChIJAd3kYnr1ekgRcTWPOCk2DTk",
+    "short": "Google",
+    "quotes": [
+      [
+        "Very efficient & hard working workforce within a week we had a new patio area & new drive finished ready for use!! Everything was very well organised & we were kept well informed about what was happening. Very pleased & happy with the finished landscaping would highly recommend this firm.",
+        "Cathryn E",
+        5
+      ],
+      [
+        "Thomas and his team have done a fantastic job on our new front driveway. The work was carried out in a timely manner. All the soil, old tarmac and spoil removed and new type 1 mot laid and whacked to create a solid foundation. Sand laid down, then Pavers laid and then sanded. The finished driveway is amazing and compliments the house and surroundings perfectly. We Can’t recommend these guys highly enough.",
+        "Bob B",
+        5
+      ],
+      [
+        "Really pleased with the work that was done from the quote through to the finish. Thomas gave us a quote promptly that beat the others we got, and stuck to it. The lead time for the job was short, and the guys that did the work over 2 days (1 for prep, 1 for installation) were really hard working nice people. All round super impressed, thanks Thomas and team.",
+        "James C",
+        5
+      ],
+      [
+        "Excellent company, great advice and very helpful. Awesome work, the team were brilliant worked really hard and the finished project is just what we wanted",
+        "Dale B",
+        5
+      ],
+      [
+        "I very strongly recommend APB Ltd. Thomas and his team were highly professional and approachable from first contact through to completion of the task: a much needed roof clean and roof repair. … Thomas and his team diligently cleaned the roof with wire brushes which avoided damaging the tiles. … the clean roof has improved the look of the house from the street, much more than I was expecting to be the case. …",
+        "Jeremy B",
+        5
+      ],
+      [
+        "Thomas came round when we needed a quote to fit a dry verge to the two gable ends of our three story house and remove moss from the north facing front of the roof. He gave me a quote on the spot then he came round a couple of days later with the written quote. … The finished job looks very sleek and Thomas’s suggestion to go for the continuous dry verge paid off. …",
+        "Steven P",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Driveways, patios, roofing, roofline, landscaping, fencing and decking; office 01270 381915, Thomas direct 07748 599525, WhatsApp; Crewe, Nantwich, Sandbach, Winsford, Middlewich, Holmes Chapel and Northwich; Stapeley House, London Road, Nantwich CW5 7JW; free survey and quote (seen 24 Dec 2026)",
+      "source": "https://anchorpavingandbuilding.co.uk/"
+    },
+    {
+      "text": "Google: 4.9 from 28 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Anchor%20Paving%20%26%20Building%20Ltd&query_place_id=ChIJAd3kYnr1ekgRcTWPOCk2DTk"
+    },
+    {
+      "text": "Active company 13685503, incorporated 18 October 2021",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/13685503"
+    }
+  ],
+  "built_at": "2026-12-24T09:51:32"
+}

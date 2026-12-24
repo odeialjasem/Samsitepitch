@@ -1,0 +1,355 @@
+{
+  "slug": "cfs-electrical-ltd",
+  "design": "pinned",
+  "email": "info@cfselectrical.com",
+  "company_number": "09763601",
+  "mobile": false,
+  "trade": "Electricians",
+  "name": "CFS Electrical",
+  "legal_name": "CFS Electrical Ltd",
+  "first_name": "Clint",
+  "phone": "01722504798",
+  "phone_display": "01722 504798",
+  "base": "Salisbury",
+  "headline": "Where will the lights go? Electricians in Salisbury.",
+  "intro": "Clint walks round with you first, so the switches and sockets end up where you’ll use them. Then it all gets fitted, neatly.",
+  "summary": "Lights, sockets, rewires, car chargers and testing in Salisbury and across to the coast.",
+  "areas": [
+    "Salisbury",
+    "Winchester",
+    "Romsey",
+    "Southampton",
+    "Eastleigh",
+    "Ringwood",
+    "Bournemouth",
+    "Poole"
+  ],
+  "area_note": "Somewhere in between? Ring and ask.",
+  "services": [
+    [
+      "Lights",
+      "Downlights, pendants, and lights outside.",
+      "ceiling",
+      []
+    ],
+    [
+      "Rewires and new builds",
+      "Cables in first, then the fittings once the walls are done.",
+      "wire",
+      []
+    ],
+    [
+      "Car chargers",
+      "On the drive, or on the side of the house.",
+      "car",
+      []
+    ],
+    [
+      "Testing and faults",
+      "Safety checks, and finding out why it keeps tripping.",
+      "test",
+      []
+    ],
+    [
+      "Fire and burglar alarms",
+      "Fitted for homes and for businesses.",
+      "alarm",
+      []
+    ],
+    [
+      "Heating controls",
+      "Thermostats and timers.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "Lights",
+    "Sockets and switches",
+    "An extension or new build",
+    "A car charger",
+    "A safety check",
+    "A fault"
+  ],
+  "form_hint": "Which room is it, and is the plaster on yet?",
+  "ask_title": "Tell Clint about the room",
+  "ask_text": "A photo and a rough plan are a good start.",
+  "about": {
+    "title": "Clint, Luke and Aaron",
+    "text": [
+      "One customer has had Clint back for three projects. Another says he made “‘light’ work” of the bathroom.",
+      "Luke put every fitting in one extension “exactly where we wanted them”."
+    ],
+    "facts": [
+      [
+        "Salisbury",
+        "And down to the coast"
+      ],
+      [
+        "NICEIC registered",
+        "And Part P"
+      ],
+      [
+        "4.8 on Google",
+        "From 14 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-FvGlITC4xkk.jpg",
+      "alt": "A new extension with roof windows and folding doors, before the kitchen goes in",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "ceiling": {
+      "file": "u-lGEdX8UjA9k.jpg",
+      "alt": "A kitchen with copper pendant lights",
+      "sizes": "100vw"
+    },
+    "socket": {
+      "file": "u-_2AlIm-F6pw.jpg",
+      "alt": "An electrician wiring a socket on a wall",
+      "sizes": "100vw"
+    },
+    "out": {
+      "file": "u-I2EpGVnGzlU.jpg",
+      "alt": "A black lamp on a brick wall",
+      "sizes": "100vw"
+    },
+    "wire": {
+      "file": "u-zmZR_8trbE0.jpg",
+      "alt": "Cables coming out of a plaster wall, ready to connect",
+      "sizes": "100vw"
+    },
+    "car": {
+      "file": "u-A0L8U-GTL-8.jpg",
+      "alt": "An electric car charging on a drive",
+      "sizes": "100vw"
+    },
+    "test": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a fuse board",
+      "sizes": "100vw"
+    },
+    "alarm": {
+      "file": "u-2uyCMNGYhnM.jpg",
+      "alt": "A smoke detector on a ceiling",
+      "sizes": "100vw"
+    },
+    "heat": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-5c5GDBThnoo.jpg",
+      "alt": "People playing bowls in a bright sports hall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-6Rc6qfJraLI.jpg",
+      "alt": "A bright living room with a black floor lamp and a tall plant",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-SV_9qWNh0Es.jpg",
+      "alt": "A white extension with a flat roof behind a house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#F2CF4A",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Tap a spot in the room",
+      "kind": "pick",
+      "options": [
+        [
+          "Ceiling",
+          "ceiling",
+          "Mark where the table goes",
+          "Put the sofa and table on the plan first. Then the lights land where you’ll sit."
+        ],
+        [
+          "Sockets",
+          "socket",
+          "Count what you’ll plug in",
+          "Kettle, toaster, chargers, telly. It’s far easier to add one before the plaster goes on."
+        ],
+        [
+          "Outside",
+          "out",
+          "Think about it now",
+          "A light by the door, a socket on the patio or a car charger all need a cable run out to them."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one light to a whole house",
+      "lead": "No job’s too small to ask about."
+    },
+    "moment": [
+      "moment",
+      "New lights at the community centre",
+      "We put new lighting right through Old Sarum and Longhedge, and did the five-year safety check. They say there was “minimal disruption”."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "I only want four lights.",
+          "That’s fine. Which room are they for?"
+        ]
+      ],
+      "more": [
+        [
+          "When should I ring you?",
+          "Before the plasterer comes, if you’re building. It’s much easier to move a light on paper."
+        ],
+        [
+          "Are you registered?",
+          "Yes. We’re NICEIC registered and Part P. We’ve £2 million of public liability cover too."
+        ],
+        [
+          "Will you do a small job?",
+          "Yes, big or small. One customer had a few bathroom downlights fitted."
+        ],
+        [
+          "What’s an EICR?",
+          "It’s a check of the wiring, with a written report. Rented homes in England need one at least every five years."
+        ],
+        [
+          "Do you work for businesses?",
+          "Yes. The community centre was one of ours."
+        ],
+        [
+          "Who’ll turn up?",
+          "Customers mention Clint, Luke and Aaron. Ask Clint who’s coming to you."
+        ]
+      ]
+    },
+    "job": {
+      "title": "Before, during and after",
+      "steps": [
+        [
+          "Clint comes to look",
+          "Talk through each room. The quote’s free, and one customer calls it “clear and concise”."
+        ],
+        [
+          "We fit round you",
+          "Luke came to do one extension, and the dates were worked round that family."
+        ],
+        [
+          "We tidy up",
+          "After one bathroom, the customer said Clint left “everything spotless”."
+        ]
+      ],
+      "price": [
+        [
+          "When you ring",
+          "Before the plaster’s on, there’s less to cut into."
+        ],
+        [
+          "How many",
+          "Count the lights, switches and sockets in each room."
+        ],
+        [
+          "What’s there already",
+          "An old fuse box may need changing first."
+        ],
+        [
+          "Where the cables run",
+          "Solid floors and thick walls take longer."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Where will\nthe lights go?",
+      "lead": "Salisbury electricians, 4.8 on Google",
+      "deep": "#34406A",
+      "ground": "#EFF1F6",
+      "on": "#FFFCF6",
+      "vars": "--ratio:1.3333;--iw:min(23vw,25rem);--hx:58vw;--hy:20%;--hs:5.8cqw;--mw:200vw;--mx:34%;--mhx:19.5%;--mhy:6%;--mhs:14vw;--wash:linear-gradient(rgb(40 50 88/.6),transparent 14%),linear-gradient(236deg,rgb(40 50 88/.8),rgb(40 50 88/.5) 26%,transparent 46%),radial-gradient(34rem 22rem at 0 78%,rgb(44 54 92/.93),rgb(44 54 92/.7) 48%,transparent);--mpad:11rem;--wall:#3b4772;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#34406A 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:9%;--mw2:32%;--mwash:.96;",
+      "pins": {
+        "Ceiling": [
+          "r",
+          "--x:33%;--y:27%;--dl:5.6rem;--ml:5.2rem;--mpx:43%;--mpy:26%"
+        ],
+        "Sockets": [
+          "l",
+          "--x:59.8%;--y:63%;--dl:5.8rem;--ml:5.4rem;--mpx:63.5%;--mpy:37.5%"
+        ],
+        "Outside": [
+          "r",
+          "--x:21%;--y:41%;--dl:5.4rem;--ml:5rem;--mpx:24%;--mpy:41%"
+        ]
+      }
+    }
+  },
+  "reviews": {
+    "score": "4.8",
+    "count": 14,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=CFS%20Electrical%20Ltd&query_place_id=ChIJAWGtJA7sc0gRbXWuPJ_yQb8",
+    "short": "Google",
+    "quotes": [
+      [
+        "Clint came to assess the electrical work required for our new extension…he was warm, friendly and highly professional in manner…immediately inspiring confidence in his advice and comments. His quote was clear and concise and the schedule accommodated our personal arrangements. Luke was the member of his team who came to do the work… he was prompt, had a very easy manner and worked very neatly and with pride placing all the fittings and down lighters exactly where we wanted them… ….altogether an excellent job….high quality workmanship…all delivered in a very friendly manner We are absolutely delighted with the finished extension.",
+        "Google review",
+        5
+      ],
+      [
+        "Clint has done three projects for us now and CFS are a great team to work with. Fun, professional and prompt. And keenly priced. It's always good to support a local independent company and CFS do not disappoint.",
+        "Google review",
+        5
+      ],
+      [
+        "On behalf of everyone at Old Sarum and Longhedge Community Centre, we would like to express our sincere thanks to CFS Electrical for the outstanding work they carried out at our facility. … The installation was completed to an excellent standard with minimal disruption to our daily activities, and the new lighting has made a significant improvement to both the appearance and functionality of our community spaces. …",
+        "Google review",
+        5
+      ],
+      [
+        "I needed a few bathroom downlights fitted, and Clint made 'light' work of the job. He was thorough and professional throughout—carefully protecting the space and leaving everything spotless. Highly recommend!",
+        "Google review",
+        5
+      ],
+      [
+        "The best guys around, smart uniform, seriously professional and suggested fantastic ideas throughout the project - go beyond the standard electricians! Clint and Aaron are the best!",
+        "Google review",
+        5
+      ],
+      [
+        "We were really impressed with Clint who recently carried out work for us as part of an extension project. Would highly recommend and definitely use again.",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Fault finding, lighting, car chargers, heating controls, fire and burglar alarms, new builds, rewires, testing; Salisbury, Winchester, Romsey, Southampton, Eastleigh, Ringwood, Bournemouth and Poole; 01722 504798 (seen 24 Dec 2026)",
+      "source": "https://cfselectrical.com/"
+    },
+    {
+      "text": "NICEIC registered, Part P, £2m public liability; free quotes, big or small (seen 24 Dec 2026)",
+      "source": "https://cfselectrical.com/about-us"
+    },
+    {
+      "text": "Google: 4.8 from 14 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=CFS%20Electrical%20Ltd&query_place_id=ChIJAWGtJA7sc0gRbXWuPJ_yQb8"
+    },
+    {
+      "text": "Active company 09763601, incorporated 4 September 2015",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/09763601"
+    }
+  ],
+  "built_at": "2026-12-24T09:54:14"
+}

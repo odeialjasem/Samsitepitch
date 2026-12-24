@@ -1,0 +1,348 @@
+{
+  "slug": "cambridge-trees-ltd",
+  "design": "pinned",
+  "email": "office@johntalbot.co.uk",
+  "company_number": "08893531",
+  "mobile": false,
+  "trade": "Tree surgeons",
+  "name": "John Talbot Tree Surgery",
+  "legal_name": "Cambridge Trees Ltd",
+  "first_name": "John",
+  "phone": "01480802550",
+  "phone_display": "01480 802550",
+  "base": "Godmanchester, Huntingdon",
+  "headline": "Big tree, tight spot. Tree surgeons in Godmanchester.",
+  "intro": "John’s team climb it, take it down in pieces and clear it all away. He’ll come and see it first, then send you a written price.",
+  "summary": "Trees pruned, taken down and cleared away around Huntingdon, St Ives and St Neots.",
+  "areas": [
+    "Godmanchester",
+    "Huntingdon",
+    "St Ives",
+    "St Neots",
+    "Hemingford Grey"
+  ],
+  "area_note": "In a village nearby? Ring and ask.",
+  "services": [
+    [
+      "Taking trees down",
+      "Whole trees, even close to a house or a fence.",
+      "down",
+      []
+    ],
+    [
+      "Pruning",
+      "Thinned, shaped or taken back from the roof.",
+      "prune",
+      []
+    ],
+    [
+      "Hedges",
+      "Trimmed, or brought down to a height you can manage.",
+      "hedge",
+      []
+    ],
+    [
+      "Stumps",
+      "Once the tree’s gone, that can go as well.",
+      "stump",
+      []
+    ],
+    [
+      "Firewood",
+      "Ask John what’s ready to burn.",
+      "wood",
+      []
+    ],
+    [
+      "Safety checks and tree reports",
+      "Worried about one, or planning to build? We do inspections, and BS5837 reports for planning.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "A tree near the house",
+    "Pruning",
+    "A hedge",
+    "A stump",
+    "A safety check or report",
+    "Firewood"
+  ],
+  "form_hint": "What sort of tree is it, and what’s underneath?",
+  "ask_title": "Tell John about the tree",
+  "ask_text": "Stand well back and get the whole thing in one photo.",
+  "about": {
+    "title": "John, Josh, Reece and the lads",
+    "text": [
+      "Customers name Josh, Reece, Riley, Chris and Ian. One says they were “all pleasant and very polite”.",
+      "You’ll find the office at 39 London Street, Godmanchester. You can ring it, email or send a WhatsApp."
+    ],
+    "facts": [
+      [
+        "Godmanchester",
+        "39 London Street, PE29 2HX"
+      ],
+      [
+        "Free quotes",
+        "Written down, after a visit"
+      ],
+      [
+        "4.9 on Google",
+        "From 53 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-ChgvIm7GtzU.jpg",
+      "alt": "A tree surgeon on ropes beside a brick house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "house": {
+      "file": "u-emuRuzUB6qs.jpg",
+      "alt": "Climbing roses and shrubs against an old brick house",
+      "sizes": "100vw"
+    },
+    "road": {
+      "file": "u-IJa036KWLNw.jpg",
+      "alt": "A tall hedge along the road in front of a white house",
+      "sizes": "100vw"
+    },
+    "fence": {
+      "file": "u-IT5LnGO4PCU.jpg",
+      "alt": "Bare branches above a thick hedge",
+      "sizes": "100vw"
+    },
+    "lawn": {
+      "file": "u-1uhpg8wq-po.jpg",
+      "alt": "A brick cottage beside a lawn and tall trees",
+      "sizes": "100vw"
+    },
+    "down": {
+      "file": "u-cWIu6fYY1l8.jpg",
+      "alt": "A trunk being cut into logs",
+      "sizes": "100vw"
+    },
+    "prune": {
+      "file": "u-2D7ywn_iBv0.jpg",
+      "alt": "A tree surgeon in a helmet roped into a bare tree",
+      "sizes": "100vw"
+    },
+    "hedge": {
+      "file": "u-rBY5Ek86oOI.jpg",
+      "alt": "A hedge trimmer cutting the side of a hedge",
+      "sizes": "100vw"
+    },
+    "stump": {
+      "file": "u-w54MZIcFb5o.jpg",
+      "alt": "The cut face of a tree stump among ivy",
+      "sizes": "100vw"
+    },
+    "wood": {
+      "file": "u-GSCoe7Uk8A8.jpg",
+      "alt": "A stack of split logs",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-sNt9xYxAd5o.jpg",
+      "alt": "Tall trees over the roof of a house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-SG1-tJUm3BU.jpg",
+      "alt": "A long border of flowers beside a lawn and a clipped hedge",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-dvjWB4uN25c.jpg",
+      "alt": "A cottage garden with trees and a hedge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E98A3A",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Where is it?",
+      "kind": "pick",
+      "options": [
+        [
+          "Right by the house",
+          "house",
+          "Down a piece at a time",
+          "It’s usually climbed, cut from the top and lowered on ropes, to keep them off the roof."
+        ],
+        [
+          "Over the road",
+          "road",
+          "Tell us which road",
+          "The council may need to know before anyone cuts over a pavement or a road."
+        ],
+        [
+          "On the boundary",
+          "fence",
+          "Whose tree is it?",
+          "Have a word next door first. Then we can talk about what can be cut from your side."
+        ],
+        [
+          "Out on the lawn",
+          "lawn",
+          "More room to work",
+          "That often makes it simpler. Measure the side gate, because the branches go out that way."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What John’s team do",
+      "lead": "All the cuttings go with us, unless you’d like the logs."
+    },
+    "moment": [
+      "moment",
+      "A giant eucalyptus, leaning",
+      "Steve’s was at a precarious angle. We worked out the lowest cost and least disruptive way to take it down."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s leaning more than it was.",
+          "Keep away from under it. When did you notice?"
+        ]
+      ],
+      "more": [
+        [
+          "Does it have to come down?",
+          "Not always. Thinning it, or taking some weight off, may be enough. John will tell you when he’s seen it."
+        ],
+        [
+          "Do I need permission?",
+          "You might. Some trees are protected, and so are most in a conservation area. The council can tell you, so ask before anyone cuts."
+        ],
+        [
+          "Are you insured?",
+          "Yes, for £10 million of public liability. Ask to see it."
+        ],
+        [
+          "Are you qualified?",
+          "Our staff are trained to NPTC standards, and we’re Arboricultural Association Approved Contractors."
+        ],
+        [
+          "Is there a bad time to cut?",
+          "Birds nest from about March to August, so hedges are best left until they’ve gone."
+        ],
+        [
+          "Can I keep some of the wood?",
+          "Say so when John visits, and tell him how long you’d like the logs."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a worried look to a clear lawn",
+      "steps": [
+        [
+          "John comes to see it",
+          "He’ll look at the tree, what’s under it and how we’d get in."
+        ],
+        [
+          "You get it in writing",
+          "The quote’s free, and it says what we’ll do."
+        ],
+        [
+          "The team turn up and clear up",
+          "Barry says the clear-up was “especially thorough”. We’ve a licence to carry the waste away."
+        ]
+      ],
+      "price": [
+        [
+          "Where it stands",
+          "Close to a roof or a greenhouse, it comes down in smaller pieces."
+        ],
+        [
+          "How big it is",
+          "Height matters, and so does how wide it spreads."
+        ],
+        [
+          "Getting in",
+          "A narrow side gate means more carrying."
+        ],
+        [
+          "What you keep",
+          "Hang on to the logs, or have the lot taken."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Big tree,\ntight spot.",
+      "lead": "Huntingdon tree surgeons, 4.9 on Google",
+      "deep": "#4B2723",
+      "ground": "#F5EFEB",
+      "on": "#FFF6EC",
+      "vars": "--ratio:1.5066;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20%;--hs:7.4cqw;--mw:190vw;--mx:58%;--mhx:30.1%;--mhy:19%;--mhs:13.8vw;--wash:linear-gradient(112deg,rgb(56 27 24/.84),rgb(56 27 24/.46) 34%,transparent 60%),radial-gradient(40rem 25rem at 0 72%,rgb(56 27 24/.94),rgb(56 27 24/.7) 48%,transparent);--mpad:6rem;--wall:#5a2f2b;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#4B2723 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 53,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Cambridge%20Trees%20Ltd&query_place_id=ChIJoc-il87gd0gRRgVVZp8rNDI",
+    "short": "Google",
+    "quotes": [
+      [
+        "Right from the start they were keen to work out the lowest cost and least disruptive way to take down our giant eucalyptus which was leaning at a precarious angle. They did everything they promised to the standard I hoped for the price they said. Highly recommended.",
+        "Steve J. From their website"
+      ],
+      [
+        "Chris, Reece and Ian were very professional and curtious when cutting down our trees. Left everywhere clean and tidy. Thankyou would highly recommend",
+        "Google review",
+        5
+      ],
+      [
+        "John & his team provided a friendly, courteous & professional service. They tidied up well after cutting back numerous trees & hedges. I would recommend them.",
+        "Google review",
+        5
+      ],
+      [
+        "Josh and Reece provided an excellent service from start to finish. Tree removal was carried out quickly, professionally and safely with everything left clean and tidy upon completion. I would not hesitate to use their services again and would recommend them to anyone else requiring this type of work",
+        "Google review",
+        5
+      ],
+      [
+        "5* service from John's team of Josh, Reece and Riley. Work was carried out professionally, expertly and tidily. Good comms throughout the process. The lads were all pleasant and very polite and we are extremely happy with the work undertaken - many thanks :)",
+        "Google review",
+        5
+      ],
+      [
+        "Jos, Ian and Reece arrived on time today (Friday 23 October). They were very polite and did a fantastic job in a quick and efficient manner. The after clear up was especially thorough. Would highly recommend them - a credit to their 'firm'. Barry Hemingford Grey",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trades as John Talbot Tree Surgery, 39 London Street, Godmanchester PE29 2HX; 01480 802550, WhatsApp; Huntingdon, St Ives, St Neots and nearby; pruning, felling, hedges, stumps, safety inspections, BS5837 reports, firewood; free written quotes and a site visit; Waste Carriers Licence, takes everything away (seen 24 Dec 2026)",
+      "source": "https://johntalbot.co.uk/"
+    },
+    {
+      "text": "Arboricultural Association Approved Contractors; £10 million public liability; staff trained to NPTC standards (seen 24 Dec 2026)",
+      "source": "https://johntalbot.co.uk/about.php"
+    },
+    {
+      "text": "Google: 4.9 from 53 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Cambridge%20Trees%20Ltd&query_place_id=ChIJoc-il87gd0gRRgVVZp8rNDI"
+    },
+    {
+      "text": "Active company 08893531, incorporated 13 February 2014",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/08893531"
+    }
+  ],
+  "built_at": "2026-12-24T09:38:30"
+}

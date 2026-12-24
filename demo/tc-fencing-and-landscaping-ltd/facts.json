@@ -1,0 +1,347 @@
+{
+  "slug": "tc-fencing-and-landscaping-ltd",
+  "design": "pinned",
+  "email": "enquiries@tcfencingandlandscaping.co.uk",
+  "company_number": "13538847",
+  "mobile": true,
+  "trade": "Garden design and landscaping",
+  "name": "TC Fencing & Landscaping",
+  "legal_name": "T C Fencing & Landscaping Ltd",
+  "first_name": "Brett",
+  "phone": "07944580299",
+  "phone_display": "07944 580299",
+  "base": "Stafford",
+  "headline": "An idea, not just a price. Garden design and landscaping in Stafford.",
+  "intro": "Brett looks at your garden, listens, then shows you what he’d do with it. His team can build the lot, from the fence to the lights.",
+  "summary": "Gardens designed and built, patios, driveways and fencing around Stafford.",
+  "areas": [
+    "Stafford",
+    "Stone",
+    "Penkridge",
+    "Rugeley",
+    "Eccleshall"
+  ],
+  "area_note": "Live in a village nearby? Send us your postcode.",
+  "services": [
+    [
+      "Patios",
+      "Stone or porcelain, laid so the rain runs off.",
+      "patio",
+      []
+    ],
+    [
+      "Fencing",
+      "It’s how Tony started, back in 1982.",
+      "fence",
+      []
+    ],
+    [
+      "Driveways",
+      "So the front looks as good as the back.",
+      "drive",
+      []
+    ],
+    [
+      "Planting",
+      "Picked to give you colour, bees and movement.",
+      "plant",
+      []
+    ],
+    [
+      "Lights and water",
+      "For sitting out after tea.",
+      "light",
+      []
+    ]
+  ],
+  "topics": [
+    "A whole garden",
+    "A patio",
+    "Fencing",
+    "A driveway",
+    "Planting",
+    "An easier garden to get round"
+  ],
+  "form_hint": "What do you have now, and what do you wish it was?",
+  "ask_title": "Show Brett what you’ve got",
+  "ask_text": "Take it from an upstairs window if you can.",
+  "about": {
+    "title": "Tony, Brett and two bulldogs",
+    "text": [
+      "Tony started out in 1982, putting up fences beside motorways and round military sites. His son Brett designs the gardens now.",
+      "Blane, Gee and Brody are on the team. So are Mila and George, the bulldogs."
+    ],
+    "facts": [
+      [
+        "Father and son",
+        "Tony and Brett"
+      ],
+      [
+        "Stafford",
+        "And the towns round it"
+      ],
+      [
+        "4.9 on Google",
+        "From 112 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-ujfcn8vQpUY.jpg",
+      "alt": "A pale new patio and lawn behind a modern house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "bare": {
+      "file": "u-euzKWP5BDAg.jpg",
+      "alt": "A new fence with concrete posts along a lawn",
+      "sizes": "100vw"
+    },
+    "big": {
+      "file": "u-6KTPm7R_mLM.jpg",
+      "alt": "A wooden chair on a small patio among plants",
+      "sizes": "100vw"
+    },
+    "kids": {
+      "file": "u-QtCXWUVbmSw.jpg",
+      "alt": "A new lawn with a white wall and a planted bed",
+      "sizes": "100vw"
+    },
+    "easy": {
+      "file": "u-K4AtyEl5imA.jpg",
+      "alt": "A garden path curving past flower beds and a lawn",
+      "sizes": "100vw"
+    },
+    "patio": {
+      "file": "u-95qt6si3oTc.jpg",
+      "alt": "A sandstone patio with wooden seats",
+      "sizes": "100vw"
+    },
+    "drive": {
+      "file": "u-Slr9BmQRhDw.jpg",
+      "alt": "A yellow brick house behind a wide block-paved drive",
+      "sizes": "100vw"
+    },
+    "fence": {
+      "file": "u-SgNvZ0NowoY.jpg",
+      "alt": "A tall timber fence, new and evenly spaced",
+      "sizes": "100vw"
+    },
+    "light": {
+      "file": "u-rgm9hT413S8.jpg",
+      "alt": "A small garden building with a light by the door",
+      "sizes": "100vw"
+    },
+    "plant": {
+      "file": "u-SG1-tJUm3BU.jpg",
+      "alt": "A long border of flowers beside a lawn and a clipped hedge",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-1ff_i7jO-4g.jpg",
+      "alt": "A bright lawn with trees around it",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-_5GB3bFTnwM.jpg",
+      "alt": "A garden of low plants and stone slabs with a field and trees behind",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-omsriVMVd_A.jpg",
+      "alt": "A lawn and patio beside an old stone wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#EDA85B",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s your garden like now?",
+      "kind": "pick",
+      "options": [
+        [
+          "Bare new-build",
+          "bare",
+          "Start with where you’ll sit",
+          "See where the sun is at teatime. That’s usually the place for a patio."
+        ],
+        [
+          "Too much work",
+          "big",
+          "Less mowing, more sitting",
+          "Rachel asked for “ultra low maintenance”, and says it now “feels twice the size”."
+        ],
+        [
+          "Children in it",
+          "kids",
+          "It’ll need to change",
+          "Lucy’s was planned so the play area can be altered as the children grow."
+        ],
+        [
+          "Hard to get round",
+          "easy",
+          "No steps, wider paths",
+          "Jakkie’s garden was designed to be wheelchair accessible, with non-slip tiles and a curly path."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What we can put in",
+      "lead": "One part of it, or the whole garden."
+    },
+    "moment": [
+      "moment",
+      "Out came the blue spray",
+      "Michelle’s other quotes “didn’t bring any ideas”. Brett turned up with blue spray, mapped out a patio and kept it within the budget."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "We’ve just got grass and a fence.",
+          "Good, that’s easy to start with. Where does the sun come in?"
+        ]
+      ],
+      "more": [
+        [
+          "Do I need to know what I want?",
+          "No. Lucy says Brett “gave us brilliant ideas we hadn’t even thought of”."
+        ],
+        [
+          "Who’ll be in my garden?",
+          "Brett, with people like Blane, Gee and Brody. Ask for a name before they start."
+        ],
+        [
+          "What time do you start?",
+          "8am to 5pm in winter, and 7.30am to 5.30pm in summer."
+        ],
+        [
+          "Can you do it bit by bit?",
+          "Yes, ask Brett what should go first. Michelle’s having more done later."
+        ],
+        [
+          "What will it look like in a few years?",
+          "Jakkie’s is 18 months old. The planting has grown in, and it has colour all year."
+        ],
+        [
+          "Are you insured?",
+          "Yes, we’re fully insured. Ask Brett to show you."
+        ]
+      ]
+    },
+    "job": {
+      "title": "Before the first spade goes in",
+      "steps": [
+        [
+          "Brett comes and listens",
+          "Tell him what you want, what you hate and what you’d like to spend."
+        ],
+        [
+          "You see the idea and the price",
+          "Ian’s quote was split into clear sections, with each one described."
+        ],
+        [
+          "The team build it",
+          "Ian’s garden took five days. They left it tidy every night, and jet-washed it at the end."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "Measure it roughly, or count your steps."
+        ],
+        [
+          "The ground",
+          "New-build soil can hide rubble. Slopes need walls or steps."
+        ],
+        [
+          "The paving",
+          "Porcelain and stone cost different amounts to buy and to lay."
+        ],
+        [
+          "The way in",
+          "Everything has to come through the side gate, or over it."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "An idea, not\njust a price.",
+      "lead": "Stafford landscapers, 4.9 on Google",
+      "deep": "#3C4A3B",
+      "ground": "#F3F4EE",
+      "on": "#35432F",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:20vw;--hy:19%;--hs:6.2cqw;--mw:195vw;--mx:34%;--mhx:19.1%;--mhy:8%;--mhs:14.4vw;--wash:linear-gradient(rgb(246 247 244/.88),rgb(246 247 244/.55) 26%,transparent 46%),radial-gradient(40rem 25rem at 0 72%,rgb(48 62 44/.94),rgb(48 62 44/.7) 48%,transparent);--mpad:10rem;--wall:#f1f2ee;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#3C4A3B 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:8%;--mw2:32%;--mwash:.9;--mfade:3rem;"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 112,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=T%20C%20Fencing%20%26%20Landscaping%20Ltd&query_place_id=ChIJ6X9US756ekgRtF7f7tup9OE",
+    "short": "Google",
+    "quotes": [
+      [
+        "To say we are overjoyed with our new patio would be an understatement. We had a couple of quotes but to be honest they didn’t bring any ideas on what we could do with our new build garden just a price. On meeting Brett he came in with is blue spray and mapped out an idea that didn’t break our budget and transformed the main part of our garden. …",
+        "Michelle G",
+        5
+      ],
+      [
+        "From the very first visit for a quote, Brett was so kind, patient, and knowledgeable. He really took the time to listen and he understood my vision straight away. Beyond that, he gave us brilliant ideas we hadn't even thought of … They actually finished ahead of schedule because of how hard they worked! …",
+        "Lucy C",
+        5
+      ],
+      [
+        "The quote I received was thorough and transparent, broken down into clear sections with detailed descriptions … At the end of every working day, the site was left tidy, and upon completion they jet-washed the entire area …",
+        "Ian",
+        5
+      ],
+      [
+        "The team was super professional, friendly, and hardworking. They installed the new fencing at my parents' property to an exceptionally high standard … They arrived on time, kept everything tidy, and completed the job efficiently. …",
+        "Chelsea E",
+        5
+      ],
+      [
+        "Really pleased with the work completed. Very efficient from start to finish. My existing garden was overgrown and required too much maintenance. I set a brief of ultra low maintenance and somewhere nice and relaxing to sit. Brett and the team did a fabulous job. Quick, professional and also really tidy and considerate to my neighbours. The garden now feels twice the size and is a fabulous place to sit and relax. Would recommend their services to anyone.",
+        "Rachel",
+        5
+      ],
+      [
+        "It’s now 18 months since TC designed and landscaped our garden. We loved it when first done, and love it even more now! … Their brief was to make it wheelchair accessible and low maintenance. They got it just right. The planting has now matured, giving us colour, bees and movement all year long. …",
+        "Jakkie T",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Tony started in 1982 fencing motorways and military sites; his son Brett designs the gardens; Blane, Gee and Brody; bulldogs Mila and George (seen 24 Dec 2026)",
+      "source": "https://tcfencingandlandscaping.co.uk/about"
+    },
+    {
+      "text": "Landscaping, fencing, patios, driveways, planting, lighting and water features; Stafford, Stone, Penkridge, Rugeley, Eccleshall and nearby; fully insured; 07944 580299 (seen 24 Dec 2026)",
+      "source": "https://tcfencingandlandscaping.co.uk/"
+    },
+    {
+      "text": "8am to 5pm in winter, 7.30am to 5.30pm in summer (seen 24 Dec 2026)",
+      "source": "https://tcfencingandlandscaping.co.uk/terms-conditions-tc-fencing"
+    },
+    {
+      "text": "Google: 4.9 from 112 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=T%20C%20Fencing%20%26%20Landscaping%20Ltd&query_place_id=ChIJ6X9US756ekgRtF7f7tup9OE"
+    },
+    {
+      "text": "Active company 13538847, incorporated 29 July 2021",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/13538847"
+    }
+  ],
+  "built_at": "2026-12-24T09:54:20"
+}
