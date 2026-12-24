@@ -1,0 +1,334 @@
+{
+  "slug": "assured-electrical-solutions-ltd",
+  "design": "pinned",
+  "email": "customer.relations@assuredelectriciansbridgend.co.uk",
+  "company_number": "11754338",
+  "mobile": false,
+  "trade": "Electricians",
+  "name": "Assured Electricians",
+  "legal_name": "Assured Electrical Solutions Ltd",
+  "first_name": "us",
+  "phone": "01656530601",
+  "phone_display": "01656 530601",
+  "base": "Bridgend",
+  "headline": "Coast, town or valley? Electricians in Bridgend.",
+  "intro": "Electricians in Bridgend. Salt air, damp stone, 1970s fuse boards. Where you live tells us what to look for.",
+  "summary": "Electricians for Bridgend, Porthcawl and the valleys. Fixed written prices, and the certificate on the day.",
+  "areas": [
+    "Bridgend",
+    "Porthcawl",
+    "Ogmore Vale",
+    "Nantymoel",
+    "Pencoed",
+    "Laleston",
+    "Tondu",
+    "Pyle",
+    "Kenfig Hill"
+  ],
+  "area_note": "Ring if you can’t see yours.",
+  "services": [
+    [
+      "Faults and repairs",
+      "We find the cause, mend it, then test it.",
+      "fault",
+      []
+    ],
+    [
+      "Fuse boards and rewires",
+      "Planned round the people living there.",
+      "board",
+      []
+    ],
+    [
+      "Outdoor sockets and lights",
+      "With marine-grade fittings if you’re near the sea.",
+      "outside",
+      []
+    ],
+    [
+      "Ovens, showers and fans",
+      "Connected safely, on the right size of cable.",
+      "oven",
+      []
+    ],
+    [
+      "Car chargers",
+      "Fitted, tested and certified.",
+      "car",
+      []
+    ],
+    [
+      "Rented houses",
+      "Checked to the Welsh rules, not the English ones.",
+      "rent",
+      []
+    ]
+  ],
+  "topics": [
+    "Something’s broken",
+    "A fuse board or rewire",
+    "Outdoor sockets or lights",
+    "An oven, shower or fan",
+    "A car charger",
+    "A rented house",
+    "A business",
+    "Something else"
+  ],
+  "form_hint": "Which town, and what’s it doing?",
+  "ask_title": "Tell us what’s wrong",
+  "ask_text": "In an emergency, ring. Our line’s answered day and night.",
+  "about": {
+    "title": "The price comes first, in writing",
+    "text": [
+      "We test what’s there, then give you a fixed price. If we find something else once we’ve started, we stop and ask you.",
+      "One customer rang on a Thursday about new heating and electrics. Lee and the team started on the Monday."
+    ],
+    "facts": [
+      [
+        "NICEIC",
+        "Registered"
+      ],
+      [
+        "Day and night",
+        "For emergencies"
+      ],
+      [
+        "On the day",
+        "You get the certificate"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#C24E63",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Where are you?",
+      "kind": "pick",
+      "options": [
+        [
+          "By the sea",
+          "coast",
+          "Salt gets into everything",
+          "Outdoor sockets rust early near Rest Bay and Newton. We fit marine-grade ones that last."
+        ],
+        [
+          "In town",
+          "town",
+          "A board that trips with the shower",
+          "It’s often an older fuse board. We test it before we tell you it needs changing."
+        ],
+        [
+          "Up the valley",
+          "valley",
+          "Thick walls and very old cable",
+          "Stone two feet deep can hide wiring from three different decades. So it’s slower work."
+        ],
+        [
+          "I’m a landlord",
+          "rent",
+          "Wales has its own rules",
+          "A report at least every five years, and a copy to your contract holder within 14 days."
+        ]
+      ]
+    },
+    "work": {
+      "title": "One number for the lot",
+      "lead": "From an oven to a whole rewire."
+    },
+    "moment": [
+      "moment",
+      "Sockets that can stand the sea",
+      "A mile from the beach, metal corrodes faster. So we use marine-grade fittings outside, made for salt air."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It trips when the shower’s on.",
+          "Every time, or now and then?"
+        ]
+      ],
+      "more": [
+        [
+          "Do you come out at night?",
+          "For an emergency, yes. The line’s answered day and night, weekends and bank holidays too."
+        ],
+        [
+          "Could the price go up?",
+          "It’s fixed and in writing. If we uncover something else, we stop and check with you first."
+        ],
+        [
+          "I’ve read about landlord rules online. Are they the same here?",
+          "Often they’re the English ones. In Wales you need a report at least every five years, with a copy to the contract holder within 14 days."
+        ],
+        [
+          "Will I get a certificate?",
+          "For the jobs that need one, yes. It’s tested, registered with NICEIC and handed over before we leave."
+        ],
+        [
+          "Can you just swap an oven?",
+          "Yes. One customer had theirs done by Will, who came on time and “got straight to work”."
+        ],
+        [
+          "Something smells of burning. What do I do?",
+          "Turn the power off at the main switch if it’s safe, and ring. If there’s smoke, get out and ring 999."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Coast, town\nor valley?",
+      "rest": "",
+      "kind": "strip",
+      "lead": "Bridgend electricians, 5.0 on Google",
+      "deep": "#2B4650",
+      "ground": "#F0F2F0",
+      "vars": "--ratio:1.4995;--hx:4.2vw;--hy:18.5%;--hs:7.4cqw;--mw:190vw;--mx:14%;--mhx:9.3%;--mhy:9%;--mhs:16vw;--mwash:.5;--mw1:12%;--mw2:30%;--wash:linear-gradient(170deg,rgb(238 241 248/.85),rgb(238 241 248/.5) 26%,transparent 44%);--fade:linear-gradient(transparent,transparent);--mpad:10rem;--mfade:3rem;--wall:#dcdfea",
+      "front": []
+    },
+    "job": {
+      "title": "Call, test, certificate",
+      "steps": [
+        [
+          "Ring and talk to an electrician",
+          "We’ll say if it’s urgent, or if it can wait."
+        ],
+        [
+          "We test, then price it",
+          "Fixed, and in writing, before we start."
+        ],
+        [
+          "Done and handed over",
+          "With the certificate, if the job needs one."
+        ]
+      ],
+      "price": [
+        [
+          "The walls",
+          "Stone takes longer to get a cable through than plasterboard."
+        ],
+        [
+          "The old wiring",
+          "Some of it can’t safely be added to."
+        ],
+        [
+          "Inside or out",
+          "Outdoor fittings cost more, and sea-proof ones more again."
+        ],
+        [
+          "When you need it",
+          "A night call-out is dearer than a planned visit. Ask when you ring."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-h2EbKvf5Jng.jpg",
+      "alt": "A colourful terrace above a green valley",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "fault": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a fuse board",
+      "sizes": "100vw"
+    },
+    "board": {
+      "file": "u-oj1zW_PNI4k.jpg",
+      "alt": "Breakers and wiring inside an open fuse board",
+      "sizes": "100vw"
+    },
+    "outside": {
+      "file": "u-rgm9hT413S8.jpg",
+      "alt": "A small garden building with a light by the door",
+      "sizes": "100vw"
+    },
+    "oven": {
+      "file": "u-rJe9rkOvBWY.jpg",
+      "alt": "A small white kitchen with a gas hob and a washing machine",
+      "sizes": "100vw"
+    },
+    "car": {
+      "file": "u-A0L8U-GTL-8.jpg",
+      "alt": "An electric car charging on a drive",
+      "sizes": "100vw"
+    },
+    "rent": {
+      "file": "u-tRsxrYxvrG0.jpg",
+      "alt": "A row of pastel terraced houses under a blue sky",
+      "sizes": "100vw"
+    },
+    "coast": {
+      "file": "u-n4GIV1L7qFo.jpg",
+      "alt": "A green headland above a calm sea",
+      "sizes": "100vw"
+    },
+    "town": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses",
+      "sizes": "100vw"
+    },
+    "valley": {
+      "file": "u-vtRMImxIZPI.jpg",
+      "alt": "Black and white cottages below a Welsh hillside",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-0DczJOD45eo.jpg",
+      "alt": "Caravans along a grassy cliff above the sea",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-39Npb2siceI.jpg",
+      "alt": "Electrician fitting a wall switch",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-64G9ZIBJzTY.jpg",
+      "alt": "White cottages beside a rough stone wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 67,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Assured%20Electricians%20Bridgend&query_place_id=ChIJj_i9C_dtbkgRI1l9W6dKSNg",
+    "short": "Google",
+    "quotes": [
+      [
+        "This company had been great , helping me with my EV home charger! Massive shout out to Nick , he was extremely helpful and a genuine joy to talk to , Nick made the whole process a million times better and was so friendly and helpful on the phone! Called me when he said he would , when I missed it he would pop me a message , 10/10 service and an asset to this company !",
+        "Google review",
+        5
+      ],
+      [
+        "Great job replacing our oven ,Will arrive on time and got straight to work .Would definately use again.",
+        "Google review",
+        5
+      ],
+      [
+        "We needed a new heating system and electrical upgrade. Lee and the team were excellent...after an initial telephone call on a Thursday they began the installation on the following Monday. Thanks all great service",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Bridgend, Porthcawl and the valleys; registered with NICEIC, work inspected on site; on call day and night, weekends and bank holidays; fixed written price up front, stop and check before going on if something else is uncovered; notifiable work tested, registered with NICEIC and certificate handed over before leaving; marine-grade fittings and glands near Rest Bay and Newton; 1970s board in Brackla; two-foot stone walls and old rubber cable in Ogmore Vale and Nantymoel; Wales: electrical condition report at least every five years, copy to the contract holder within 14 days; fuse boards, rewires, faults, EV chargers, showers, cookers, extractor fans, CCTV, outdoor sockets, commercial; area list; 01656 530601 (seen 24 Dec 2026)",
+      "source": "https://assuredelectriciansbridgend.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 67 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Assured%20Electricians%20Bridgend&query_place_id=ChIJj_i9C_dtbkgRI1l9W6dKSNg"
+    },
+    {
+      "text": "Active company 11754338",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/11754338"
+    }
+  ],
+  "built_at": "2026-12-24T01:36:47"
+}

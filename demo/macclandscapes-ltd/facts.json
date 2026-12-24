@@ -1,0 +1,339 @@
+{
+  "slug": "macclandscapes-ltd",
+  "design": "pinned",
+  "email": "management@macclandscapes.com",
+  "company_number": "16224305",
+  "mobile": true,
+  "trade": "Landscapers",
+  "name": "Macc Landscapes",
+  "legal_name": "Macclandscapes Ltd",
+  "first_name": "Dan",
+  "phone": "07403915609",
+  "phone_display": "07403 915609",
+  "base": "Macclesfield, Cheshire",
+  "headline": "You’ll know what’s next. Landscapers in Macclesfield.",
+  "intro": "Landscapers in Macclesfield. At the end of each day, we tell you what’s happening tomorrow.",
+  "summary": "Patios, drives, lawns, fences and decks in Macclesfield and Cheshire, with an update every day.",
+  "areas": [
+    "Macclesfield",
+    "Congleton",
+    "Sandbach",
+    "Poynton",
+    "Knutsford",
+    "Biddulph",
+    "Stockport",
+    "Alderley Edge",
+    "Wilmslow",
+    "Prestbury"
+  ],
+  "area_note": "Not on the list? Ask Dan.",
+  "services": [
+    [
+      "Patios",
+      "Sandstone or porcelain, level and well drained.",
+      "patio",
+      []
+    ],
+    [
+      "Drives",
+      "Resin, block paving or slate.",
+      "drive",
+      []
+    ],
+    [
+      "Lawns",
+      "The ground’s put right first, then the turf goes down.",
+      "lawn",
+      []
+    ],
+    [
+      "Decks, fences and pergolas",
+      "Timber, composite, or a mix.",
+      "deck",
+      []
+    ],
+    [
+      "The whole garden",
+      "Bring a drawing, or work it out with Dan.",
+      "whole",
+      []
+    ]
+  ],
+  "topics": [
+    "A patio",
+    "A drive",
+    "A lawn",
+    "Decking",
+    "A fence",
+    "A pergola",
+    "The whole garden",
+    "Something else"
+  ],
+  "form_hint": "How big is it, and what’s there now?",
+  "ask_title": "Ask Dan to come and measure",
+  "ask_text": "The visit’s free. Got a sketch of what you want? Take a photo of it and send it over.",
+  "about": {
+    "title": "Dan, Chris, Joel and Luis",
+    "text": [
+      "It’s a family firm, led by Dan and Chris Pemberton.",
+      "Lewis showed Dan some designs at the first visit. The review says “being a perfectionist myself, this made me very satisfied”."
+    ],
+    "facts": [
+      [
+        "Family run",
+        "By Dan and Chris"
+      ],
+      [
+        "Free visit",
+        "Then an itemised quote"
+      ],
+      [
+        "Every day",
+        "You hear what’s next"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#C9622B",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "A patio, stage by stage",
+      "kind": "pick",
+      "options": [
+        [
+          "Measuring",
+          "measure",
+          "Dan comes to see you",
+          "You’ll get an itemised quote and a start date after."
+        ],
+        [
+          "Digging out",
+          "dig",
+          "“Tomorrow: the digger comes.”",
+          "An example of what we’d tell you the evening before. Time to move the car."
+        ],
+        [
+          "The base",
+          "base",
+          "“Tomorrow: stone goes down.”",
+          "An example. You’ll never see this bit, but it’s what keeps the slabs level."
+        ],
+        [
+          "Laying",
+          "lay",
+          "“Tomorrow: the first slabs.”",
+          "An example. Come out and say if you’d like anything changed."
+        ],
+        [
+          "Finished",
+          "patio",
+          "“Tomorrow: we clear up.”",
+          "An example. We’ll walk round it with you before we go."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Patios, drives and all the rest",
+      "lead": "One bit of the garden, or all of it."
+    },
+    "moment": [
+      "moment",
+      "“We never felt in the dark”",
+      "Howard had a front garden designed and built. At the end of each day, we said what was coming the next."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "I’ve got a rough drawing.",
+          "Great. Show me when I come."
+        ]
+      ],
+      "more": [
+        [
+          "How long will it take?",
+          "You’ll get a timescale with the quote. One whole back garden took four weeks."
+        ],
+        [
+          "Porcelain or sandstone?",
+          "Porcelain’s easier to keep clean. Sandstone has more colour in it, and it weathers. Ask to see both."
+        ],
+        [
+          "Can I change my mind halfway?",
+          "Say so as early as you can. Lewis says we “discussed any changes at length”."
+        ],
+        [
+          "Can the dog still go out?",
+          "Not across open ground or wet mortar. Ask us each evening which bits are safe."
+        ],
+        [
+          "Who takes the rubble?",
+          "We do. It’s gone before you see the finished garden."
+        ],
+        [
+          "Will there be a puddle by the back door?",
+          "There shouldn’t be. A patio needs a slight slope away from the house, so ask Dan which way yours will run."
+        ]
+      ]
+    },
+    "open": {
+      "big": "You’ll know\nwhat’s next.",
+      "rest": "",
+      "kind": "strip",
+      "lead": "Macclesfield landscapers, 5.0 on Google",
+      "deep": "#3F3A30",
+      "ground": "#F4F2EE",
+      "on": "#FCFAF5",
+      "vars": "--ratio:1.4995;--hx:4.2vw;--hy:18%;--hs:8cqw;--mw:148vw;--mx:45%;--mhx:18%;--mhy:10%;--mhs:16vw;--mwash:.7;--mw1:14%;--mw2:44%;--wash:linear-gradient(115deg,rgb(38 34 28/.78),rgb(38 34 28/.5) 34%,transparent 60%);--fade:linear-gradient(transparent,transparent);--mpad:10rem;--mfade:3rem;--wall:#4a463e",
+      "front": []
+    },
+    "job": {
+      "title": "Measure, quote, build, hand over",
+      "steps": [
+        [
+          "Dan comes and measures",
+          "Bring your ideas, or just say what annoys you."
+        ],
+        [
+          "Quote and start date",
+          "Itemised, so you can see what each part costs."
+        ],
+        [
+          "Built, with a daily update",
+          "Then we clear up and walk round it with you."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "And how much has to be dug out."
+        ],
+        [
+          "The surface",
+          "Porcelain, sandstone, resin and block all differ."
+        ],
+        [
+          "The ground",
+          "A slope or soft soil needs more under it."
+        ],
+        [
+          "The way in",
+          "A narrow side gate means more carrying."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-taaMG-ioJU8.jpg",
+      "alt": "Pale paving, a clipped hedge and a stone wall in autumn",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "patio": {
+      "file": "u-ebrpvrJQu-0.jpg",
+      "alt": "A clean stone patio behind a brick house",
+      "sizes": "100vw"
+    },
+    "drive": {
+      "file": "u-3kDj0zpGpyg.jpg",
+      "alt": "A block-paved drive curving between tall hedges",
+      "sizes": "100vw"
+    },
+    "lawn": {
+      "file": "u-1ff_i7jO-4g.jpg",
+      "alt": "A bright lawn with trees around it",
+      "sizes": "100vw"
+    },
+    "deck": {
+      "file": "u-WSjAqAe46hI.jpg",
+      "alt": "Oiled wooden decking along the side of a red house",
+      "sizes": "100vw"
+    },
+    "whole": {
+      "file": "u-omsriVMVd_A.jpg",
+      "alt": "A lawn and seats beside an old stone wall",
+      "sizes": "100vw"
+    },
+    "measure": {
+      "file": "u-NGGkGzslIaM.jpg",
+      "alt": "A tape measure held against a length of timber",
+      "sizes": "100vw"
+    },
+    "dig": {
+      "file": "u-hQYGBi01P74.jpg",
+      "alt": "A wheelbarrow beside ground being dug out",
+      "sizes": "100vw"
+    },
+    "base": {
+      "file": "u-MNxynPJOFiM.jpg",
+      "alt": "A shovel in a heap of gravel",
+      "sizes": "100vw"
+    },
+    "lay": {
+      "file": "u-pDz-sTDOdp0.jpg",
+      "alt": "Someone laying a long paving stone",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-cHxUQv2ZC3s.jpg",
+      "alt": "A cream farmhouse with brick chimneys above fields",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-DNy1WDBJbiw.jpg",
+      "alt": "Grey paving edged against a lawn",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-1uhpg8wq-po.jpg",
+      "alt": "A brick cottage beside a lawn and tall trees",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 46,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Macclandscapes&query_place_id=ChIJqfUOt89JekgR7RaIZ8Au-Ws",
+    "short": "Google",
+    "quotes": [
+      [
+        "⭐⭐⭐⭐⭐  Absolutely fantastic service from start to finish! The team did an amazing job transforming our garden, and we couldn’t be happier with the results. They were professional, hardworking, reliable and clearly take real pride in their work.  The attention to detail was excellent, and everything was completed to a really high standard. They left everything clean and tidy, and the finished garden looks even better than we’d imagined.  Would highly recommend to anyone looking for a quality landscaping company. Thanks again for a brilliant job, Dan.",
+        "Adam L",
+        5
+      ],
+      [
+        "Dan, Chris, Joel and Louie at Macclandscapes have blown us away with our garden transformation. The pictures don’t do it justice. … Dan made sure I was kept informed of start date, materials arriving etc. throughout the build Dan and team were in constant communication with me about the practicalities of my design, and discussed any changes at length with me. The quality of their workmanship is excellent. Being a perfectionist myself, this made me very satisfied seeing the garden come together. …",
+        "Lewis W",
+        5
+      ],
+      [
+        "Macclandscapes have just completed a landscaping design and installation of my front garden that has transformed the house completely. A summary of what was going to happen the following day was provided at the end of each day so we never felt in the dark. Project management skills were top class.",
+        "Howard T. From their website"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Led by Dan and Chris Pemberton, family run; free site visits; Dan visits and measures up; prompt itemised quote and agreed plan with a timescale; daily updates with a summary of what happens next and when deliveries land; waste removed and handover with the team; sandstone and porcelain patios, resin, block and slate drives, lawns over prepared ground, closeboard, composite and slatted fencing, timber and composite decking, pergolas; areas; 07403 915609 (seen 24 Dec 2026)",
+      "source": "https://macclandscapes.com/"
+    },
+    {
+      "text": "Howard Terry and Mike Kelly, reviews shown on their website: daily summary; full back garden, “the full 4 weeks” (seen 24 Dec 2026)",
+      "source": "https://macclandscapes.com/"
+    },
+    {
+      "text": "Google: 5.0 from 46 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Macclandscapes&query_place_id=ChIJqfUOt89JekgR7RaIZ8Au-Ws"
+    },
+    {
+      "text": "Active company 16224305",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16224305"
+    }
+  ],
+  "built_at": "2026-12-24T01:56:25"
+}

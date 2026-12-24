@@ -78,7 +78,7 @@ def check(mail, openers):
         err.append(f"{len(links)} links (need exactly 1, plus the privacy link)")
     elif f"samsitepitch.co.uk/demo/{slug}" not in links[0]:
         err.append(f"link isn't this lead's demo: {links[0]}")
-    low = body.lower()
+    low = re.sub(r"\S*samsitepitch\S*", "", body.lower())  # a firm's own name in the link is not our wording
     err += [f"banned phrase: {b}" for b in BANNED if b in low]
     if "—" in body or " – " in body:
         err.append("long dash")

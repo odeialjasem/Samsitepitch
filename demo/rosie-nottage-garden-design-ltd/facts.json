@@ -1,0 +1,323 @@
+{
+  "slug": "rosie-nottage-garden-design-ltd",
+  "design": "pinned",
+  "email": "design@rosienottage.com",
+  "company_number": "07831623",
+  "mobile": true,
+  "trade": "Garden designer",
+  "name": "Rosie Nottage",
+  "legal_name": "Rosie Nottage Garden Design Ltd",
+  "first_name": "Rosie",
+  "phone": "07967316259",
+  "phone_display": "07967 316259",
+  "base": "Bath",
+  "headline": "Drawn while you watch. Garden designer in Bath.",
+  "intro": "A small garden design studio in Bath. Rosie listens first, then draws your ideas in front of you.",
+  "summary": "Garden design in Bath, London and the South West. Drawings, planting plans, and gardens for people and wildlife.",
+  "areas": [
+    "Bath",
+    "London",
+    "The South West"
+  ],
+  "area_note": "Ask Rosie if you’re somewhere else.",
+  "services": [
+    [
+      "The whole garden",
+      "Where to sit, where to dig, where the children go.",
+      "whole",
+      []
+    ],
+    [
+      "Planting plans",
+      "What goes where, and what it’ll look like through the year.",
+      "plant",
+      []
+    ],
+    [
+      "Small and awkward spaces",
+      "A sun-baked front garden, or a narrow one behind a terrace.",
+      "small",
+      []
+    ],
+    [
+      "Detailed drawings",
+      "So whoever builds it knows exactly what to do.",
+      "draw",
+      []
+    ],
+    [
+      "Coming back",
+      "Gardens change. A yearly look can keep yours on track.",
+      "later",
+      []
+    ]
+  ],
+  "topics": [
+    "A whole garden",
+    "Planting",
+    "A front garden",
+    "A small or awkward space",
+    "A garden after building work",
+    "Something else"
+  ],
+  "form_hint": "How big is it, what’s there now, and what do you wish it was?",
+  "ask_title": "Tell Rosie about the garden",
+  "ask_text": "A few photos from the back door, and the thing that annoys you most.",
+  "about": {
+    "title": "A small studio, on purpose",
+    "text": [
+      "It’s Rosie and a few others. They take time to listen to you, and to look hard at the garden itself.",
+      "A landscaper who’s built her gardens for years says the drawings are “highly detailed”, and that she’s “kind, friendly, and easy to get along with”."
+    ],
+    "facts": [
+      [
+        "Since 2011",
+        "As a company"
+      ],
+      [
+        "Bath",
+        "And London, and the South West"
+      ],
+      [
+        "People and wildlife",
+        "She designs for both"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#D4622A",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Tap something you like.",
+      "kind": "pick",
+      "options": [
+        [
+          "Climbers",
+          "plant",
+          "They need something to hold",
+          "A pergola gives you shade as well. Think about which side the evening sun comes from."
+        ],
+        [
+          "Raised beds",
+          "small",
+          "Easier on the knees",
+          "Good where the soil’s poor. They dry out faster, so put them near a tap."
+        ],
+        [
+          "Gravel",
+          "gravel",
+          "Good for hot, dry spots",
+          "Rosie did a front garden in full sun with gravel, grasses and daisies. It’s easy to look after."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From a sketch to somewhere to sit",
+      "lead": "One small bit of it, or all of it."
+    },
+    "moment": [
+      "moment",
+      "An hour with a sketchpad",
+      "John watched Rosie draw one idea after another, “right before our eyes”. Going through them “made us realise exactly what we wanted”."
+    ],
+    "talk": {
+      "title": "How a chat might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "We never use the bottom half.",
+          "What’s down there now?"
+        ]
+      ],
+      "more": [
+        [
+          "What do I get for a design?",
+          "Drawings, planting plans, and someone to talk it through with. Ask Rosie what’s included at each stage."
+        ],
+        [
+          "What if I don’t know what I want?",
+          "Most people don’t. That’s what the sketching’s for."
+        ],
+        [
+          "Is my garden too small?",
+          "No. One terraced garden in Bath fitted in a dining space, a sandpit, a greenhouse and vegetable beds."
+        ],
+        [
+          "We’ve just finished building work. Is it too soon?",
+          "No. Becky’s garden had years of builders in it. It’s now somewhere the whole family uses."
+        ],
+        [
+          "Do you build it as well?",
+          "Landscapers build it from Rosie’s drawings. She’s worked with some of them for years."
+        ],
+        [
+          "Can it be good for wildlife?",
+          "Yes. Say so at the start, and it’ll be in the plan from the first sketch."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Drawn while\nyou watch.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Garden designer in Bath",
+      "deep": "#4A3A2E",
+      "ground": "#F6F1EA",
+      "on": "#2E2A20",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.3333;--hx:52vw;--hy:17.5%;--hs:6.2cqw;--mw:175vw;--mx:78%;--mhx:36.5%;--mhy:9%;--mhs:14.6vw;--mwash:.72;--mw1:12%;--mw2:28%;--wash:linear-gradient(230deg,rgb(247 248 250/.9),rgb(247 248 250/.6) 24%,transparent 40%),radial-gradient(38rem 26rem at 0 92%,rgb(48 36 26/.95),rgb(48 36 26/.8) 50%,transparent);--fade:linear-gradient(transparent,transparent);--mpad:10rem;--mfade:3rem;--wall:#edf1f5",
+      "front": [],
+      "pins": {
+        "Climbers": [
+          "l",
+          "--x:27%;--y:40%;--dl:5.6rem;--ml:4.8rem;--mpx:54%;--mpy:33%"
+        ],
+        "Raised beds": [
+          "r",
+          "--x:52%;--y:64%;--dl:6.6rem;--ml:5.8rem;--mpx:42%;--mpy:57%"
+        ],
+        "Gravel": [
+          "r",
+          "--x:57%;--y:47%;--dl:4.8rem;--ml:4.2rem;--mpx:66%;--mpy:46%"
+        ]
+      }
+    },
+    "job": {
+      "title": "Listen, draw, plant",
+      "steps": [
+        [
+          "Rosie comes to see it",
+          "And listens to what you’d like to do out there."
+        ],
+        [
+          "You get drawings",
+          "Change them on paper. It’s much cheaper than changing them in stone."
+        ],
+        [
+          "It’s built and planted",
+          "From the drawings, by landscapers she knows."
+        ]
+      ],
+      "price": [
+        [
+          "How big it is",
+          "And how much of it you want to change."
+        ],
+        [
+          "How much detail",
+          "A planting plan is less work than a full set of drawings."
+        ],
+        [
+          "Slopes",
+          "Levels and steps take more working out."
+        ],
+        [
+          "Doing it in stages",
+          "You can plan it all now, and build it a bit each year."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-arlSP1JhtEg.jpg",
+      "alt": "A gravel garden with raised brick beds and vines",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "whole": {
+      "file": "u-ly3djlhy-kw.jpg",
+      "alt": "A gravel path curving through flower beds",
+      "sizes": "100vw"
+    },
+    "plant": {
+      "file": "u-F7aue2ipBPI.jpg",
+      "alt": "A garden path between two banks of lavender",
+      "sizes": "100vw"
+    },
+    "small": {
+      "file": "u-Q6idntPxHdE.jpg",
+      "alt": "A honey-coloured stone house behind a garden wall and gate",
+      "sizes": "100vw"
+    },
+    "draw": {
+      "file": "u-95qt6si3oTc.jpg",
+      "alt": "A sandstone patio with wooden seats",
+      "sizes": "100vw"
+    },
+    "later": {
+      "file": "u-Le38CDsGaY4.jpg",
+      "alt": "A garden path between spring blossom and new leaves",
+      "sizes": "100vw"
+    },
+    "gravel": {
+      "file": "u-_5GB3bFTnwM.jpg",
+      "alt": "A garden of low plants and stone slabs with a field and trees behind",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-cJoVbvvdRq4.jpg",
+      "alt": "Old cottages behind a full flower garden",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-gmyQShe40CA.jpg",
+      "alt": "Steps between lavender and ferns",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-y264Zs2_70k.jpg",
+      "alt": "A path through tall planting to a small garden room",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 10,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Rosie%20Nottage%20Garden%20Design%20Ltd&query_place_id=ChIJZwEHRv4FdkgRQ5u9wrpJkUA",
+    "short": "Google",
+    "quotes": [
+      [
+        "Rosie designed the front garden of our converted barn and we're very happy with the result.  We particularly valued the hour or so we spent at the start of the process when she created so many design options on your sketchpad right before our eyes.  Going through the options made us realise exactly what we wanted.",
+        "John B",
+        5
+      ],
+      [
+        "After eight years of renovations and building work we were so pleased to be able to put Rosie’s beautiful garden plan in place. The planting and hard landscaping fit beautifully with both our original building and new, more contemporary, extension. Rosie had the vision to turn our sloped, large overgrown garden that had been further damaged over a number of years of building projects and previous neglect into an eye catching family garden with multiple areas of use.  Rosie was punctual and professional for all appointments and didn’t make us ever feel rushed.",
+        "Becky H",
+        5
+      ],
+      [
+        "Fantastic garden AND landscape design ! Rosie can design both, with an amazing breadth of expertise, technical knowledge and passion. They do come up an array of ideas visuals and  drawings. The execution is superb and seamless ! We highly  recommend .",
+        "Verity W",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "An intentionally small studio in Bath, working in Bath, London and the South West; landscapes for people and the creatures around us; take time to listen to clients and the space; customer comments: small terraced Bath garden with dining, sandpit, greenhouse and raised beds, annual follow up; gravel garden for the sun-baked front of a house (seen 24 Dec 2026)",
+      "source": "https://rosienottage.com/"
+    },
+    {
+      "text": "Phone 07967 316259 recorded by our researcher on 24 Dec 2026 from the firm’s listing (seen 24 Dec 2026)",
+      "source": "https://rosienottage.com/"
+    },
+    {
+      "text": "Company incorporated 2 November 2011 (seen 24 Dec 2026)",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07831623"
+    },
+    {
+      "text": "Google: 5.0 from 10 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Rosie%20Nottage%20Garden%20Design%20Ltd&query_place_id=ChIJZwEHRv4FdkgRQ5u9wrpJkUA"
+    },
+    {
+      "text": "Active company 07831623",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07831623"
+    }
+  ],
+  "built_at": "2026-12-24T01:55:35"
+}
