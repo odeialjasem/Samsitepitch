@@ -1,104 +1,22 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Tam Rudge, locksmith in Calderwick</title>
-<link rel="preload" href="f/host.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="s.css">
-<script src="s.js"></script>
-</head>
-<body>
-<header>
-  <h1>Tam Rudge, locksmith in Calderwick</h1>
-  <p id="now">Day price 8am to 6pm, evening price after</p>
-</header>
-<main>
-  <details name="job" open>
-    <summary><h2>Locked out</h2><b class="far" data-day="70" data-eve="95" aria-hidden="true">£70</b></summary>
-    <div class="in">
-      <p class="price"><b data-day="70" data-eve="95">£70</b> <span>Day price, 8am to 6pm. In the evening it’s £95.</span></p>
-      <p class="how">I pick the lock and you walk in. If it won’t pick I drill the lock, never the door. Then a new lock is £50.</p>
-      <p class="facts"><span>Your door is saved</span> <span>Takes about 20 minutes</span></p>
-    </div>
-  </details>
-  <details name="job">
-    <summary><h2>Lost the keys</h2><b class="far" data-day="120" data-eve="150" aria-hidden="true">£120</b></summary>
-    <div class="in">
-      <p class="price"><b data-day="120" data-eve="150">£120</b> <span>Day price, 8am to 6pm. In the evening it’s £150.</span></p>
-      <p class="how">I let you in, then change the lock, so whoever finds them can’t. The new lock’s in the price.</p>
-      <p class="facts"><span>Your door is saved, the lock is new</span> <span>Takes about 45 minutes</span></p>
-    </div>
-  </details>
-  <details name="job">
-    <summary><h2>Key snapped</h2><b class="far" data-day="65" data-eve="90" aria-hidden="true">£65</b></summary>
-    <div class="in">
-      <p class="price"><b data-day="65" data-eve="90">£65</b> <span>Day price, 8am to 6pm. In the evening it’s £90.</span></p>
-      <p class="how">I draw the broken half out and cut you a new key from the two pieces, at the van.</p>
-      <p class="facts"><span>Door and lock both saved</span> <span>Takes about 30 minutes</span></p>
-    </div>
-  </details>
-  <details name="job">
-    <summary><h2>Lock’s stiff</h2><b class="far" data-day="60" data-eve="85" aria-hidden="true">£60</b></summary>
-    <div class="in">
-      <p class="price"><b data-day="60" data-eve="85">£60</b> <span>Day price, 8am to 6pm. In the evening it’s £85.</span></p>
-      <p class="how">It’s often the door that’s dropped, not the lock. I line them up again. Don’t force it: that’s how keys snap.</p>
-      <p class="facts"><span>Door and lock both saved</span> <span>Takes about 40 minutes</span></p>
-    </div>
-  </details>
-  <details name="job">
-    <summary><h2>Just moved in</h2><b class="far" data-day="160" data-eve="190" aria-hidden="true">£160</b></summary>
-    <div class="in">
-      <p class="price"><b data-day="160" data-eve="190">£160</b> <span>Day price, 8am to 6pm. In the evening it’s £190.</span></p>
-      <p class="how">I change the front and back locks, because nobody knows who’s still got a key. Both locks are in the price.</p>
-      <p class="facts"><span>Doors saved, two new locks</span> <span>Takes about an hour</span></p>
-    </div>
-  </details>
-<section class="who">
-  <h2>This is who turns up</h2>
-  <p>I answer the phone and I drive the van. There’s no call centre, and nobody else gets your address.</p>
-  <p>I’ll show you my card before I touch the door. Then I’ll ask to see something with your name and address on it. If it’s inside, I’ll look once we’re in.</p>
-  <img src="img/tam.webp" alt="Tam, smiling, in a dark jacket" width="566" height="619" loading="lazy">
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Tam Rudge, locksmith in Calderwick (example site)</title>
+<link rel="preload" href="f/head.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="s.css"></head><body>
+<header><b>Tam Rudge, locksmith</b><nav aria-label="Page"><a href="#first">Prices</a><a href="#tam">Who’s coming</a><a href="#ask">Before you ring</a></nav></header>
+<main><section class="first" id="first">
+<picture><source media="(max-width:760px)" srcset="img/door-m.webp"><img src="img/door.webp" alt="A pale blue front door with a brass handle, in a brick house" fetchpriority="high"></picture><i class="night" aria-hidden="true"></i>
+<div class="say"><h1>Locked out?</h1><p>Tam’s in Calderwick, day and night. This is the whole price, before you ring.</p></div>
+<div class="glass"><div class="chips" role="group" aria-label="What’s happened?"></div>
+<div class="ans" aria-live="polite"><strong id="p"></strong><div><h2 id="h"></h2><p id="w"></p></div></div>
+<p class="when" id="when"></p>
+<a class="no" href="tel:01632960482"><span>Ring Tam</span>01632 960482</a></div>
 </section>
-<section class="fit"><img src="img/fit.webp" alt="Fitting a new lock into the edge of a white door" width="1300" height="976" loading="lazy"></section>
-<section class="ask3">
-  <h2>Ask anyone these three</h2>
-  <p>Anybody can call themselves a locksmith. The <a href="https://www.locksmiths.co.uk/rogue-scam-locksmith-report-advice/">Master Locksmiths Association</a> says to be careful of a very cheap price on the phone, often £39, £49 or £59.</p>
-  <ol>
-    <li><b>“What’s the whole price?”</b><span>Mine’s on this page. No call-out fee, no VAT on top.</span></li>
-    <li><b>“Will you drill it?”</b><span>Only if it won’t pick, and I’ll ask you first. The new lock is £50.</span></li>
-    <li><b>“Is it you who’s coming?”</b><span>Yes. If I can’t get to you, I’ll say so.</span></li>
-  </ol>
-</section>
-<section class="said two">
-  <h2>After the door opened</h2>
-  <div><p class="q">He said £70 on the phone and it was £70 at the door.</p><p>Marcus, locked out</p></div>
-  <div><p class="q">Two in the morning, a baby and no shoes on. He was so calm.</p><p>Ines, locked out</p></div>
-  <div><p class="q">He oiled it, moved a hinge and told me I didn’t need a new lock.</p><p>Bev, stiff lock</p></div>
-  <p class="sample">Sample reviews, because Tam is made up.</p>
-</section>
-<section class="more">
-  <h2>While you wait</h2>
-  <details><summary>Should I try it myself?</summary><div class="in"><p>Check the back door and the windows first. Don’t force the key: a snapped one costs more.</p></div></details>
-  <details><summary>There’s a child or a pan on inside</summary><div class="in"><p>Ring 999, not me. They’ll come faster and they’ll break the door.</p></div></details>
-  <details><summary>I’ve been burgled</summary><div class="in"><p>Ring the police first and get a crime number. Then I’ll come and make the door safe.</p></div></details>
-  <details><summary>I rent. Who pays?</summary><div class="in"><p>Ring your landlord or agent first if you can. If you lost the keys it’s usually you. If the lock wore out it’s usually them.</p></div></details>
-</section>
-<section class="note">
-  <h2>Not in a rush?</h2>
-  <form id="note">
-    <p>Leave your number and I’ll ring you back between jobs.</p>
-    <label>What’s wrong<select name="job"><option>Just moved in</option><option>Lock’s stiff</option><option>Lost the keys</option><option>Something else</option></select></label>
-    <label>Your number<input name="tel" type="tel" autocomplete="tel" required></label>
-    <button>Ring me back</button><p class="done" role="status"></p>
-  </form>
-</section>
-<footer><p>Tam Rudge is made up. An example by <a href="/" style="display:inline;color:inherit;text-decoration:underline">Sam Site Pitch</a>.</p></footer>
-  <a class="call" href="tel:01632960482"><span>Ring Tam, day or night</span><b>01632 960482</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.600 10.800a15.200 15.200 0 0 0 6.600 6.600l2.200-2.200c.3-.3.7-.4 1-.2 1.200.4 2.400.6 3.600.6.600 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.300 0 .7-.2 1z"/></svg></a>
-</main>
-
-<script>clock()
-document.getElementById('note').addEventListener('submit', e => { e.preventDefault(); e.target.querySelector('.done').textContent = 'That would leave Tam your number. This is an example, so nothing was sent.'; });</script>
-<script src="/work/again.js"></script></body>
-</html>
+<section class="tam" id="tam"><picture><source media="(max-width:760px)" srcset="img/tam-m.webp"><img src="img/tam.webp" width="1600" height="854" loading="lazy" alt="Tam, smiling, in a dark blue jacket"></picture><div><h2>This is who turns up.</h2><p>I answer the phone and I drive the van. There’s no call centre, and nobody else gets your address.</p><p>I’ll show you my card before I touch the door. Then I’ll ask for something with your name and address on it. If it’s inside, I’ll look once we’re in.</p></div></section>
+<section class="three" id="ask"><img src="img/fit.webp" width="1400" height="1051" loading="lazy" alt="Hands fitting a lock into the edge of a white door"><div><h2>Ask anyone these three.</h2><p>Anybody can call themselves a locksmith. The <a href="https://www.locksmiths.co.uk/rogue-scam-locksmith-report-advice/" rel="noopener">Master Locksmiths Association</a> warns about very cheap prices on the phone.</p>
+<dl><dt>“What’s the whole price?”</dt><dd>Mine’s on this page. No call-out fee, and no VAT on top.</dd><dt>“Will you drill it?”</dt><dd>Only if it won’t pick, and I’ll ask you first. The new lock is £50.</dd><dt>“Is it you who’s coming?”</dt><dd>Yes. If I can’t get to you, I’ll say so.</dd></dl></div></section>
+<section class="said" aria-label="Reviews"><figure class="big"><blockquote>Two in the morning, a baby and no shoes on. He was so calm.</blockquote><figcaption>Ines, locked out</figcaption></figure><figure><blockquote>He said £70 on the phone and it was £70 at the door.</blockquote><figcaption>Marcus, locked out</figcaption></figure><figure><blockquote>He oiled it, moved a hinge and told me I didn’t need a new lock.</blockquote><figcaption>Bev, stiff lock</figcaption></figure><p class="note">Sample reviews, because Tam is made up.</p></section>
+<section class="wait"><h2>While you wait</h2><div><p class="now"><strong>A child or a hot pan inside?</strong> Ring <a href="tel:999">999</a>, not me. They’ll be quicker, and they’ll break the door if they have to.</p><details><summary>Should I try it myself?</summary><p>Check the back door and the windows first. Don’t force the key: a snapped one costs more.</p></details><details><summary>I’ve been burgled</summary><p>Ring the police first and get a crime number. Then I’ll come and make the door safe.</p></details><details><summary>I rent. Who pays?</summary><p>Ring your landlord or agent first if you can. If you lost the keys it’s usually you. If the lock wore out it’s usually them.</p></details></div></section>
+<section class="back"><img src="img/hall.webp" width="1552" height="1067" loading="lazy" alt="A bright hallway with a white front door and a wooden floor"><form id="send" class="glass"><h2>Not in a rush?</h2><p>Leave your number and I’ll ring you back between jobs.</p><label>What’s wrong<select name="job"><option>Just moved in</option><option>Lock’s stiff</option><option>Lost the keys</option><option>Something else</option></select></label><label>Your number<input name="tel" type="tel" required autocomplete="tel"></label><button>Ring me back</button><p class="done" role="status"></p></form></section>
+</main><footer><p>Tam Rudge is made up. An example by <a href="/" style="display:inline;color:inherit;text-decoration:underline">Sam Site Pitch</a>.</p></footer><a class="bar" href="tel:01632960482"><span>Ring Tam</span>01632 960482</a>
+<script src="s.js"></script><script src="/work/again.js"></script></body></html>
