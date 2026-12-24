@@ -1,0 +1,336 @@
+{
+  "slug": "atlantic-bathrooms-and-kitchens-ltd",
+  "design": "pinned",
+  "email": "sales@atlanticbathrooms.com",
+  "company_number": "04633435",
+  "mobile": false,
+  "trade": "Kitchens, bathrooms and bedrooms",
+  "name": "Atlantic",
+  "legal_name": "Atlantic Bathrooms & Kitchens Ltd",
+  "first_name": "Lewis",
+  "phone": "01603402222",
+  "phone_display": "01603 402222",
+  "base": "Norwich",
+  "headline": "Pop in and have a look. Kitchens and bathrooms in Norwich.",
+  "intro": "Our Norwich showroom’s open Monday to Saturday. If you’d like to sit down with a designer, book first, so one’s free.",
+  "summary": "Kitchens, bathrooms and bedrooms, designed and fitted by a family firm in Norwich.",
+  "areas": [
+    "Norwich",
+    "Norfolk"
+  ],
+  "area_note": "The showroom’s at 21-23 Waterloo Road, NR3 1EH.",
+  "services": [
+    [
+      "Kitchens",
+      "Drawn up for your room, then fitted. We do German Schüller ones too.",
+      "kitchen",
+      []
+    ],
+    [
+      "Bathrooms",
+      "From the first drawing to the last bit of tidying up.",
+      "bath",
+      []
+    ],
+    [
+      "Walk-in showers",
+      "Good for small rooms, and for stiff knees.",
+      "shower",
+      []
+    ],
+    [
+      "Bedrooms",
+      "Wardrobes and drawers made to fit the wall.",
+      "bed",
+      []
+    ],
+    [
+      "Worktops and taps",
+      "Bring a cupboard door from home, to see them together.",
+      "top",
+      []
+    ]
+  ],
+  "topics": [
+    "A kitchen",
+    "A bathroom",
+    "A walk-in shower",
+    "A bedroom",
+    "Worktops",
+    "Booking a designer"
+  ],
+  "form_hint": "Which room is it, and roughly what size?",
+  "ask_title": "Tell Lewis about the room",
+  "ask_text": "Say which day suits you, and he’ll see who’s free.",
+  "about": {
+    "title": "Al, June and Lewis",
+    "text": [
+      "Al started Atlantic in 1999, and June’s been there from the beginning. Their showroom’s on Waterloo Road.",
+      "Lewis is Al’s son. He joined in 2005, and he’s the one Jason and Paul thanked “for turning our ideas into reality”."
+    ],
+    "facts": [
+      [
+        "Waterloo Road",
+        "Norwich, NR3 1EH"
+      ],
+      [
+        "Monday to Saturday",
+        "Pop in, or book"
+      ],
+      [
+        "4.9 on Google",
+        "From 70 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-vLrJsvmHstA.jpg",
+      "alt": "A white bathroom with a corner shower and a plant on a stool",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "size": {
+      "file": "u-NGGkGzslIaM.jpg",
+      "alt": "Tape measure held against a length of timber",
+      "sizes": "100vw"
+    },
+    "pic": {
+      "file": "u-7cm9oKHLFHY.jpg",
+      "alt": "Small square tiles in orange, green and blue",
+      "sizes": "100vw"
+    },
+    "budget": {
+      "file": "u-DPUf9G_3Iyo.jpg",
+      "alt": "A pale grey kitchen with a long white worktop",
+      "sizes": "100vw"
+    },
+    "idea": {
+      "file": "u-d5yfKfMSk9o.jpg",
+      "alt": "Two basins with brushed taps and arched mirrors",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-gJOi9vPBIt8.jpg",
+      "alt": "A cream kitchen with a range cooker",
+      "sizes": "100vw"
+    },
+    "bath": {
+      "file": "u-ODU4mXpF-5I.jpg",
+      "alt": "A long grey bathroom with a white bath under the window",
+      "sizes": "100vw"
+    },
+    "shower": {
+      "file": "u-LSKfjiXsbUU.jpg",
+      "alt": "A white shower room with a black-framed glass screen",
+      "sizes": "100vw"
+    },
+    "bed": {
+      "file": "u-LVMi1lJOp7s.jpg",
+      "alt": "A wall of pale fitted wardrobes",
+      "sizes": "100vw"
+    },
+    "top": {
+      "file": "u-x1cPojx3CNs.jpg",
+      "alt": "A black kitchen tap over a white sink",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-5IS9bHXGbvk.jpg",
+      "alt": "A bathroom with a heated towel rail, a glass shower and plants",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-K681pLrE1Is.jpg",
+      "alt": "A wall of small pale green tiles",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-WHwu_Pzo37s.jpg",
+      "alt": "A kitchen with a wooden table and copper pans",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E7A66C",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What can you bring us?",
+      "kind": "pick",
+      "options": [
+        [
+          "Room sizes",
+          "size",
+          "Rough ones will do",
+          "Length, width and height. Mark the door, the window and where the pipes come up."
+        ],
+        [
+          "Some photos",
+          "pic",
+          "Yours, and ones you like",
+          "Take your room from each corner. Then add anything you’ve seen and wished was yours."
+        ],
+        [
+          "A budget",
+          "budget",
+          "Tell us early",
+          "Maria kept one customer’s budget in mind, and found a walk-in shower that fitted it."
+        ],
+        [
+          "Just an idea",
+          "idea",
+          "That’s plenty",
+          "Jason and Paul only came in for worktops. They went home planning a kitchen."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What we design and fit",
+      "lead": "Come and see some of it before you decide."
+    },
+    "moment": [
+      "moment",
+      "Back after 22 years",
+      "We did their bathroom 22 years ago. When it was time to do it all again, they came straight back."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Do I need an appointment?",
+          "Not to look round. To sit with a designer, yes please."
+        ]
+      ],
+      "more": [
+        [
+          "When are you open?",
+          "Monday to Friday, 8.30am to 5pm, and Saturday, 9.30am to 3pm. We’re shut on Sundays. We’re closed for Christmas until Monday 4 January 2027."
+        ],
+        [
+          "Do you fit it as well?",
+          "Yes. We design it and fit it."
+        ],
+        [
+          "Can you work with my electrician?",
+          "Yes. Lewis gave one couple’s electrician and plumbers detailed plans to work from, and spoke to their flooring firm."
+        ],
+        [
+          "Who’ll design mine?",
+          "Customers mention Lewis for kitchens and Maria for shower rooms. Ask who’s free when you book."
+        ],
+        [
+          "What if there’s a problem?",
+          "We sort it out. One customer says Josh went “above and beyond” on something that wasn’t even his job."
+        ],
+        [
+          "Have you done many round here?",
+          "Al started the firm in 1999. One customer has used us three times since 2005."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From popping in to moving in",
+      "steps": [
+        [
+          "Have a look round",
+          "You don’t need to book for that. Book if you’d like a designer to yourself."
+        ],
+        [
+          "We draw it up",
+          "You’ll get plans and a price. Change what you like while it’s still on paper."
+        ],
+        [
+          "We fit it",
+          "Shaun left one house tidy every day. Lewis often calls in to see how a job’s going."
+        ]
+      ],
+      "price": [
+        [
+          "What you choose",
+          "Doors, worktops and taps make the biggest difference."
+        ],
+        [
+          "Moving things",
+          "It costs less if the sink and toilet stay where they are."
+        ],
+        [
+          "What we find",
+          "Old floors and pipes can need work first."
+        ],
+        [
+          "What you keep",
+          "Good units or tiles may be able to stay."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Pop in and\nhave a look.",
+      "lead": "Norwich bathrooms, 4.9 on Google",
+      "deep": "#214C47",
+      "ground": "#F1F5F4",
+      "on": "#1F4A45",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:21%;--hs:6.4cqw;--mw:195vw;--mx:28%;--mhx:16.2%;--mhy:7%;--mhs:14.8vw;--wash:radial-gradient(40rem 25rem at 0 72%,rgb(32 72 67/.94),rgb(32 72 67/.7) 48%,transparent),linear-gradient(110deg,rgb(246 250 249/.82),rgb(246 250 249/.4) 30%,transparent 46%);--mpad:10rem;--wall:#eef2f1;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#214C47 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:8%;--mw2:30%;--mwash:.8;--mfade:3rem;"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 70,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Atlantic%20Bathrooms%20%26%20Kitchens%20Ltd&query_place_id=ChIJ25xOidDj2UcRQh2Adz3oST0",
+    "short": "Google",
+    "quotes": [
+      [
+        "Having done an excellent job of refurbishing our bathroom 22 years ago we had no hesitation in getting them do a complete update. From the planning stage , choice of Fixtures and Fittings and workmanship everything is first class. If you want the best look no further",
+        "Google review",
+        5
+      ],
+      [
+        "The second kitchen refurbishment by Atlantic expertly carried out from design to implementation with an emphasis on attention to detail.",
+        "Google review",
+        5
+      ],
+      [
+        "We had reached the point where it was time to replace our kitchen, and we thought we had a pretty clear idea of what we wanted. We initially popped into Atlantic simply to look at worktops … after speaking with the exceptionally knowledgeable and friendly Lewis, we decided to take a look at their kitchens too. … The quality is outstanding, the design is incredibly stylish and, remarkably, it came in exactly on budget. … Jason & Paul",
+        "Google review",
+        5
+      ],
+      [
+        "This is the third time we have used Atlantic since 2005 and we are extremely happy with our new shower room. A big thank you to Maria who did a superb job in designing it. … Thanks also to Josh who worked tirelessly to install it - even going above and beyond to resolve an issue which was outside of his remit. …",
+        "Google review",
+        5
+      ],
+      [
+        "From walking in to the showroom to completion day, my entire experience with Atlantic has been a positive one. Maria could not have been more helpful. Offering solutions to my specific needs while being mindful of my budget. … Shaun’s workmanship is absolutely faultless. Making sure he left my house tidy before he left every day. …",
+        "Google review",
+        5
+      ],
+      [
+        "From start to finish Atlantic have been efficient, attentive and thorough. We were given a very personal service and our bathrooms were finished to an extremely high standard. We would have no hesitation to enlist the services of Atlantic again.",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Kitchens, bathrooms and bedrooms, designed and fitted; Al started it in 1999, his son Lewis joined in 2005, June there from the start; showroom at 21-23 Waterloo Road, Norwich NR3 1EH; Monday to Friday 8.30am to 5pm, Saturday 9.30am to 3pm, closed Sunday; 01603 402222; open for casual visits, book to be sure of a designer; closed for Christmas from 22 December, back Monday 4 January 2027 (seen 24 Dec 2026)",
+      "source": "https://atlanticbathrooms.com/"
+    },
+    {
+      "text": "Google: 4.9 from 70 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Atlantic%20Bathrooms%20%26%20Kitchens%20Ltd&query_place_id=ChIJ25xOidDj2UcRQh2Adz3oST0"
+    },
+    {
+      "text": "Active company 04633435, incorporated 10 January 2003",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/04633435"
+    }
+  ],
+  "built_at": "2026-12-24T10:31:31"
+}

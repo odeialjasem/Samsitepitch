@@ -177,7 +177,7 @@
       "pins": {
         "A tired patio": [
           "l",
-          "--x:45%;--y:78%;--dl:8.4rem;--ml:7.4rem;--mpx:58%;--mpy:86%"
+          "--x:45%;--y:72%;--dl:8.4rem;--ml:7.4rem;--mpx:58%;--mpy:86%"
         ],
         "An empty corner": [
           "l",
@@ -185,7 +185,7 @@
         ],
         "An old fence": [
           "l",
-          "--x:62.6%;--y:36.5%;--dl:7.6rem;--ml:6.8rem;--mpx:78%;--mpy:38%"
+          "--x:62.6%;--y:33.5%;--dl:7.6rem;--ml:6.8rem;--mpx:78%;--mpy:38%"
         ]
       }
     },
@@ -318,5 +318,5 @@
       "source": "https://find-and-update.company-information.service.gov.uk/company/15484626"
     }
   ],
-  "built_at": "2026-12-24T00:49:59"
+  "built_at": "2026-12-24T10:31:13"
 }

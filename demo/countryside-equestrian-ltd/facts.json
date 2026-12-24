@@ -1,0 +1,332 @@
+{
+  "slug": "countryside-equestrian-ltd",
+  "design": "pinned",
+  "email": "sales@countryside-gates.co.uk",
+  "company_number": "07759194",
+  "mobile": false,
+  "trade": "Gates and fencing",
+  "name": "Countryside Gates",
+  "legal_name": "Countryside Equestrian Ltd",
+  "first_name": "Neil",
+  "phone": "01473735005",
+  "phone_display": "01473 735005",
+  "base": "Woodbridge",
+  "headline": "Got an awkward gap? Wooden gates and fencing near Woodbridge.",
+  "intro": "Wooden gates in any size, for drives, gardens and fields. Fit it yourself, or we’ll do it for you.",
+  "summary": "Hardwood and softwood gates, side panels and fencing, supplied or fitted, within 80 miles of Woodbridge in Suffolk.",
+  "areas": [
+    "Woodbridge",
+    "Clopton",
+    "Suffolk"
+  ],
+  "area_note": "We go up to 80 miles from Woodbridge.",
+  "services": [
+    [
+      "Garden and drive gates",
+      "We can engrave them too, with a house name, say.",
+      "gates",
+      []
+    ],
+    [
+      "Side panels",
+      "They fill the space beside the gate, so it all matches.",
+      "panels",
+      []
+    ],
+    [
+      "Timber and chestnut fencing",
+      "One customer had close-boarded, and asked for changes along the way.",
+      "fencing",
+      []
+    ],
+    [
+      "Post and rail",
+      "It marks the edge and keeps the view.",
+      "rail",
+      []
+    ],
+    [
+      "Supply only",
+      "Handy yourself? Just buy the gate.",
+      "supply",
+      []
+    ]
+  ],
+  "topics": [
+    "A drive gate",
+    "A garden or side gate",
+    "A field gate",
+    "Fencing",
+    "Engraving",
+    "Supply only"
+  ],
+  "form_hint": "How wide is the gap, and is the ground level?",
+  "ask_title": "Send Neil the width",
+  "ask_text": "A rough one will do. When your email opens, add a photo of the gap.",
+  "about": {
+    "title": "Neil in the office, Simon on the gates",
+    "text": [
+      "One customer met Neil in the office, then had a back gate fitted by Simon. Simon told them: “I work like I am doing it for myself”.",
+      "Another had two new gates fitted. They say “We can not praise Simon too much”."
+    ],
+    "facts": [
+      [
+        "Clopton",
+        "Unit 2 Uplandside, IP13 6SH"
+      ],
+      [
+        "80 miles",
+        "How far we go from Woodbridge"
+      ],
+      [
+        "4.8 on Google",
+        "From 57 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-V0AVukPMQX0.jpg",
+      "alt": "A wooden field gate with the sea behind",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "slope": {
+      "file": "u-_NHbtNLocok.jpg",
+      "alt": "A five-bar wooden gate and rails in front of a field with trees",
+      "sizes": "100vw"
+    },
+    "odd": {
+      "file": "u-B7tNUJFJPB4.jpg",
+      "alt": "A weathered wooden gate in a stone garden wall",
+      "sizes": "100vw"
+    },
+    "wide": {
+      "file": "u-ZF8rroDwwVE.jpg",
+      "alt": "A pale five-bar gate in front of trees",
+      "sizes": "100vw"
+    },
+    "posts": {
+      "file": "u-649OmhxSq9Q.jpg",
+      "alt": "An open wooden gate beside a green field",
+      "sizes": "100vw"
+    },
+    "gates": {
+      "file": "u-ZkpOGdn0zSE.jpg",
+      "alt": "A pale wooden garden gate between hedges",
+      "sizes": "100vw"
+    },
+    "panels": {
+      "file": "u-KskuW2VW8m4.jpg",
+      "alt": "Ivy growing over a slatted fence panel",
+      "sizes": "100vw"
+    },
+    "fencing": {
+      "file": "u-SgNvZ0NowoY.jpg",
+      "alt": "A tall timber fence, new and evenly spaced",
+      "sizes": "100vw"
+    },
+    "rail": {
+      "file": "u-Fn0SU9QsLs0.jpg",
+      "alt": "A post-and-rail fence running along a green field",
+      "sizes": "100vw"
+    },
+    "supply": {
+      "file": "u-NGGkGzslIaM.jpg",
+      "alt": "Tape measure held against a length of timber",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-RBsD3Lm887g.jpg",
+      "alt": "Tall wooden gates across a paved drive",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-K5j6ougg7Jg.jpg",
+      "alt": "A dark wooden gatepost in the sun",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-IzYBo1J2eV4.jpg",
+      "alt": "Old barns with clay-tiled roofs by a gravel drive",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E0B04A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s the gap like?",
+      "kind": "pick",
+      "options": [
+        [
+          "It slopes",
+          "slope",
+          "Send us a photo",
+          "Stand back and get both posts in. If the ground climbs, the gate may need to open the other way."
+        ],
+        [
+          "It’s an odd width",
+          "odd",
+          "Any size is fine",
+          "Measure it at the top, middle and bottom. Give us the smallest number."
+        ],
+        [
+          "It’s very wide",
+          "wide",
+          "One gate or two?",
+          "With a pair, each half needs less room to swing. It’s less weight on each post too."
+        ],
+        [
+          "The posts are old",
+          "posts",
+          "Give them a push",
+          "If they rock, they’ll probably need changing before a new gate goes on."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Gates first, then the fence",
+      "lead": "Hardwood or softwood, and any size you need."
+    },
+    "moment": [
+      "moment",
+      "Hardwood gates, awkward spot",
+      "One customer had them put in “a difficult position”. We took the old ones out carefully, and made good the area around them."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The ground slopes. Can I still have a gate?",
+          "Usually, yes. Which way does it need to open?"
+        ]
+      ],
+      "more": [
+        [
+          "How do I measure it?",
+          "Measure between the posts at the top, middle and bottom. Use the smallest number, and tell us if the ground isn’t level."
+        ],
+        [
+          "Hardwood or softwood?",
+          "Hardwood usually lasts longer. Softwood is lighter, and needs treating more often."
+        ],
+        [
+          "Do I need planning permission?",
+          "Often not, if it’s under 1 metre beside a road, or under 2 metres anywhere else. Check with your council if you’re listed or not sure."
+        ],
+        [
+          "Can I fit it myself?",
+          "Yes. You can buy the gate on its own, or have us fit it."
+        ],
+        [
+          "How far do you go?",
+          "Up to 80 miles from Woodbridge."
+        ],
+        [
+          "When are you open?",
+          "Monday to Friday, 8.30am to 4.30pm. We’re at Unit 2 Uplandside, Manor Road, Clopton."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From gap to gate",
+      "steps": [
+        [
+          "Measure the gap",
+          "Go from post to post, and take a photo of the ground."
+        ],
+        [
+          "Talk to Neil",
+          "Ring, or come to the office at Clopton. You’ll go through the wood, the shape and the size."
+        ],
+        [
+          "Buy it, or have it fitted",
+          "If the old gates need to come out, tell us. We’ve done that, and made good around them."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "A wide gate needs more wood and stronger posts."
+        ],
+        [
+          "The wood",
+          "Hardwood usually costs more than softwood."
+        ],
+        [
+          "The posts",
+          "Good ones might stay. Loose ones will need to come out."
+        ],
+        [
+          "The fitting",
+          "Slopes and hard ground take longer."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Got an\nawkward gap?",
+      "lead": "Woodbridge gates, 4.8 on Google",
+      "deep": "#34463F",
+      "ground": "#F3F6F4",
+      "on": "#33463E",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:27.5vw;--hy:20.5%;--hs:5.9cqw;--mw:190vw;--mx:38%;--mhx:20.6%;--mhy:14%;--mhs:15.6vw;--wash:radial-gradient(40rem 25rem at 0 72%,rgb(38 50 44/.94),rgb(38 50 44/.7) 48%,transparent),linear-gradient(rgb(240 246 244/.55),rgb(240 246 244/.3) 34%,transparent 46%);--mpad:9rem;--wall:#dfe7e4;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#34463F 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:14%;--mw2:40%;--mwash:.8;--mfade:3rem;"
+    }
+  },
+  "reviews": {
+    "score": "4.8",
+    "count": 57,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Countryside%20Equestrian%20Ltd&query_place_id=ChIJU6rtpHaZ2UcRTMw9UPYTXeU",
+    "short": "Google",
+    "quotes": [
+      [
+        "Installed hardwood gates in a difficult position. The quality of service throughout from quotes to installation was excellent and matched the quality of the gates. The installation team are skilled, friendly and take great pride in their work. They removed old gates carefully and expertly made good surrounding area. I would have no hesitation in recommending them.",
+        "Google review",
+        5
+      ],
+      [
+        "Our fencing and gate look really good. The guys were lovely. They worked hard and their skill and attention to detail was very much appreciated. I would highly recommend them.",
+        "Google review",
+        5
+      ],
+      [
+        "The installation of the close-boarded fencing was carried out most professionally and efficiently and the end result was brilliant. The contractor was most accommodating to the needs of the situation and carried out any modifications as required. They were very friendly.",
+        "Google review",
+        5
+      ],
+      [
+        "We totally recommend Countryside Gates for a five Star Service from the time we met Neil in the office, to the fitting of our top quality back gate . … We also highly recommend Simon the fitter nothing was too much trouble and he takes pride in all he does , he said to us \"I work like I am doing it for myself \"yes Simon a great craftsman , and also James . …",
+        "Google review",
+        5
+      ],
+      [
+        "We can not praise Simon too much for the amazing job of fitting our 2 new gates. The quality of which was superb. A thoroughly professional service",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Trades as Countryside Gates & Fencing; softwood and hardwood gates, side panels, timber and chestnut fencing, post and rail, gate engraving, any size; supply only or supplied and fitted; Monday to Friday 8.30am to 4.30pm; within 80 miles of Woodbridge; Unit 2 Uplandside, Manor Road, Clopton IP13 6SH; 01473 735005 (seen 24 Dec 2026)",
+      "source": "https://countryside-gates.co.uk/"
+    },
+    {
+      "text": "Google: 4.8 from 57 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Countryside%20Equestrian%20Ltd&query_place_id=ChIJU6rtpHaZ2UcRTMw9UPYTXeU"
+    },
+    {
+      "text": "Active company 07759194, incorporated 1 September 2011",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07759194"
+    }
+  ],
+  "built_at": "2026-12-24T10:31:48"
+}

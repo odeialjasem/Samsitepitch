@@ -178,7 +178,7 @@
       "deep": "#1B2C4F",
       "ground": "#ECEFF4",
       "on": "#FBF9F4",
-      "vars": "--iw:max(21vw,15rem);--ratio:1.2698;--hx:30vw;--hy:20.5%;--hs:8.2cqw;--mw:178vw;--mx:88%;--mhx:42%;--mhy:17%;--mhs:18vw;--mwash:.5;--mw1:12%;--mw2:46%;--wash:linear-gradient(200deg,rgb(20 52 108/.62),rgb(20 52 108/.3) 26%,transparent 44%),radial-gradient(38rem 26rem at 0 80%,rgb(24 36 66/.92),rgb(24 36 66/.72) 45%,transparent);--fade:linear-gradient(transparent 10rem,rgb(24 36 66/.55) 28rem);--mpad:8.6rem;--mfade:3rem;--wall:#15508f",
+      "vars": "--iw:max(21vw,15rem);--ratio:1.2698;--hx:30vw;--hy:20.5%;--hs:8.2cqw;--mw:178vw;--mx:88%;--mhx:42%;--mhy:17%;--mhs:18vw;--mwash:.5;--mw1:12%;--mw2:46%;--wash:radial-gradient(26rem 9rem at 4rem 1rem,rgb(20 52 108/.8),rgb(20 52 108/.5) 50%,transparent),linear-gradient(200deg,rgb(20 52 108/.62),rgb(20 52 108/.3) 26%,transparent 44%),radial-gradient(38rem 26rem at 0 80%,rgb(24 36 66/.92),rgb(24 36 66/.72) 45%,transparent);--fade:linear-gradient(transparent 10rem,rgb(24 36 66/.55) 28rem);--mpad:8.6rem;--mfade:3rem;--wall:#15508f",
       "front": [],
       "pins": {
         "By the chimney": [
@@ -321,5 +321,5 @@
       "source": "https://find-and-update.company-information.service.gov.uk/company/16689137"
     }
   ],
-  "built_at": "2026-12-24T01:23:13"
+  "built_at": "2026-12-24T10:30:25"
 }

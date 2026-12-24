@@ -1,0 +1,335 @@
+{
+  "slug": "anglia-kitchens-and-bedrooms-ltd",
+  "design": "pinned",
+  "email": "enquiries@angliakb.co.uk",
+  "company_number": "03217041",
+  "mobile": false,
+  "trade": "Handmade kitchens and bedrooms",
+  "name": "Anglia Kitchens & Bedrooms",
+  "legal_name": "Anglia Kitchens & Bedrooms Ltd",
+  "first_name": "Robert",
+  "phone": "01603417072",
+  "phone_display": "01603 417072",
+  "base": "Norwich",
+  "headline": "Made here in Norwich. Handmade kitchens and bedrooms.",
+  "intro": "Robert draws it and our workshop builds it. Come and look round, and meet the people who’ll make yours.",
+  "summary": "Kitchens, bedrooms and bathrooms, designed and handmade in a Norwich workshop.",
+  "areas": [
+    "Norwich",
+    "Norfolk"
+  ],
+  "area_note": "The workshop’s at Hellesdon Park. Come and look round.",
+  "services": [
+    [
+      "Kitchens",
+      "In your colour, and round your awkward corners.",
+      "kitchen",
+      []
+    ],
+    [
+      "Bedrooms",
+      "Wardrobes that use every bit of the wall.",
+      "bed",
+      []
+    ],
+    [
+      "Bathrooms",
+      "Fitted furniture, so there’s somewhere to put things.",
+      "bath",
+      []
+    ],
+    [
+      "Old and crooked houses",
+      "We did a kitchen, a bathroom and more joinery in Tom’s 17th century thatched cottage.",
+      "old",
+      []
+    ],
+    [
+      "A look round",
+      "See the workshop and meet the team before you decide.",
+      "shop",
+      []
+    ]
+  ],
+  "topics": [
+    "A kitchen",
+    "Wardrobes or a bedroom",
+    "A bathroom",
+    "Something for an old house",
+    "A look round the workshop"
+  ],
+  "form_hint": "Which room is it, and what’s wrong with it now?",
+  "ask_title": "Tell Robert about the room",
+  "ask_text": "A photo of each wall, and a rough size, is a good start.",
+  "about": {
+    "title": "Robert, Melanie and the team",
+    "text": [
+      "Robert and Melanie Brown run it, with Matthew and Richard. We’ve been making kitchens here since 1996.",
+      "Ben runs the workshop. Darren’s been with us for more than 20 years."
+    ],
+    "facts": [
+      [
+        "Hellesdon Park",
+        "Unit 7, Norwich"
+      ],
+      [
+        "Since 1996",
+        "A family firm"
+      ],
+      [
+        "4.9 on Google",
+        "From 40 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-C2hQHuQ9Evw.jpg",
+      "alt": "A kitchen with dark blue painted cupboards and a wooden table",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "draw": {
+      "file": "u-WRy3gg0qAW4.jpg",
+      "alt": "A kitchen with grey-green painted cupboards and a round table",
+      "sizes": "100vw"
+    },
+    "cut": {
+      "file": "u-Onty3BSYdGU.jpg",
+      "alt": "Lengths of timber stacked in a workshop",
+      "sizes": "100vw"
+    },
+    "paint": {
+      "file": "u-712YAykhAD8.jpg",
+      "alt": "An open tin of green paint on a dust sheet",
+      "sizes": "100vw"
+    },
+    "fit": {
+      "file": "u-1AmEImwtnFk.jpg",
+      "alt": "Hands fitting a lock to a white door",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-ghHkI5gS6os.jpg",
+      "alt": "A kitchen with green painted cupboards and a wooden island",
+      "sizes": "100vw"
+    },
+    "bed": {
+      "file": "u-xlJKOToAAJ8.jpg",
+      "alt": "Fitted white wardrobes either side of a bedroom fireplace",
+      "sizes": "100vw"
+    },
+    "bath": {
+      "file": "u-2X9H1lD_k2Q.jpg",
+      "alt": "A bathroom with two oval mirrors, an oak unit and a bath",
+      "sizes": "100vw"
+    },
+    "old": {
+      "file": "u-NqeB4q6KOFg.jpg",
+      "alt": "A white thatched cottage on a country lane",
+      "sizes": "100vw"
+    },
+    "shop": {
+      "file": "u-v13x0qU4afA.jpg",
+      "alt": "An old joiner’s workshop with benches and hand tools",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-WHwu_Pzo37s.jpg",
+      "alt": "A kitchen with a wooden table and copper pans",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-NbdUuX9p2Kw.jpg",
+      "alt": "A wooden plane on a bench covered in shavings",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-XMsD_vbUrX0.jpg",
+      "alt": "A range cooker in a pale green kitchen",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E8A33D",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Follow one cupboard door",
+      "kind": "pick",
+      "options": [
+        [
+          "1. Drawn",
+          "draw",
+          "Your wall, to the millimetre",
+          "We measure the room, bumps and all. Then Robert draws it to fit."
+        ],
+        [
+          "2. Cut",
+          "cut",
+          "Made from scratch",
+          "It’s built here in the workshop, which Ben runs. He’s been with us 18 years."
+        ],
+        [
+          "3. Painted",
+          "paint",
+          "Any colour you can find",
+          "Bring a paint chart, a plate or a cushion. We matched G T’s."
+        ],
+        [
+          "4. Fitted",
+          "fit",
+          "Hung by people who know it",
+          "If there’s a mark, it goes back. One pillar was home again two days later, put right."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What comes out of the workshop",
+      "lead": "All designed for one house at a time."
+    },
+    "moment": [
+      "moment",
+      "Fifteen years, and hardly a change",
+      "Lizzie says the kitchen “barely looked any different” after about 15 years. Then came a house move, and a phone call to us about wardrobes."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Our walls aren’t straight.",
+          "They never are. We’ll make it to fit."
+        ]
+      ],
+      "more": [
+        [
+          "Can we come and see you?",
+          "Yes. Monday to Friday, 9am to 4.45pm, and Saturday, 10am to 4pm. Sundays and evenings are by appointment."
+        ],
+        [
+          "Will you tell us what we should have?",
+          "Sarah says Robert “guided us without telling us what to do”."
+        ],
+        [
+          "We’re away a lot. Can you still do it?",
+          "Yes. Tom was overseas, so the small decisions were made over WhatsApp and video calls."
+        ],
+        [
+          "Do we have to find a plumber?",
+          "No. We’ve got tradespeople we work with, and we can book them all in."
+        ],
+        [
+          "How long will it take?",
+          "It depends on the room. Tom needed his before Christmas, and it was done with more than two weeks to spare."
+        ],
+        [
+          "Can you match a colour?",
+          "Yes. Bring something with it on."
+        ]
+      ]
+    },
+    "job": {
+      "title": "Who’s coming, and when",
+      "steps": [
+        [
+          "You get the dates first",
+          "One customer “knew exactly who was coming to the house on which day”."
+        ],
+        [
+          "The old one comes out",
+          "Then the plumbing, wiring and plaster get done. We can book the trades for you."
+        ],
+        [
+          "Yours goes in",
+          "Your cupboards arrive from our own workshop. Paul explained each step to one couple as he went."
+        ]
+      ],
+      "price": [
+        [
+          "How many cupboards",
+          "Tall ones and drawers take longer to make."
+        ],
+        [
+          "The worktop",
+          "It can cost as much as the cupboards underneath."
+        ],
+        [
+          "The room",
+          "Moving a sink or a wall adds other trades."
+        ],
+        [
+          "The finish",
+          "Ask Robert what each one costs before you fall for it."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Made here\nin Norwich.",
+      "lead": "Handmade kitchens, 4.9 on Google",
+      "deep": "#34496A",
+      "ground": "#F4F1EC",
+      "on": "#FFFAF0",
+      "vars": "--ratio:1.3333;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20%;--hs:6.6cqw;--mw:185vw;--mx:34%;--mhx:18.3%;--mhy:9%;--mhs:15vw;--wash:linear-gradient(rgb(34 48 72/.62),transparent 16%),linear-gradient(112deg,rgb(38 54 82/.86),rgb(38 54 82/.6) 32%,transparent 54%),radial-gradient(40rem 25rem at 0 72%,rgb(42 58 86/.94),rgb(42 58 86/.7) 48%,transparent);--mpad:9.5rem;--wall:#33486a;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#34496A 88%,transparent) 25rem);--mfade:4rem;--mwash:.8;--mw1:14%;--mw2:44%;"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 40,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Anglia%20Kitchens%20%26%20Bedrooms%20Ltd&query_place_id=ChIJ2SRrCArh2UcRhaUndf7Eg5s",
+    "short": "Google",
+    "quotes": [
+      [
+        "We first used Anglia Kitchens & Bedrooms about 15 years ago to design and fit a new kitchen for us. We were very happy with the result and when we sold our house just 6 months ago the kitchen barely looked any different to when the work was done all those years before. In our new house we went back to them asking them to design, build and install our fitted bedroom wardrobes. …",
+        "Lizzie B",
+        5
+      ],
+      [
+        "This company is exceptional. The service abd product is excellent. Would highly recommend Anglia. Thank you.",
+        "Google review",
+        5
+      ],
+      [
+        "A superb company to work with. Robert helped us to design our kitchen and did a fantastic job. All contractors were booked in by Anglia (they have their own recommended tradespeople), so we knew exactly who was coming to the house on which day, and how long each job would take. … when the kitchen fitter noticed a slight mark on one of the pillars, it was immediately taken back for repair, and returned two days later. …",
+        "Google review",
+        5
+      ],
+      [
+        "Had a great experience with Anglia Kitchens and bathrooms. Robert designed our bedroom to fit our spaces perfectly. He guided us without telling us what to do and we found that incredibly helpful. We had a choice of more colours and styles than you could imagine and a tour of the workshop where the furniture is hand made. We were pleasantly surprised with the price given the bespoke nature of the products. The staff who built the furniture fitted it. They were clean tidy and prompt. Couldn’t be happier.",
+        "Sarah P",
+        5
+      ],
+      [
+        "We are thrilled with our new kitchen, new bathroom, and the additional joinery work done through our 17th century thatched cottage. … we needed it done before Christmas and that was achieved with more than 2 weeks to spare! … a lot of the design iterating and small decisions were done over whatsapp and video calls …",
+        "Tom C",
+        5
+      ],
+      [
+        "We are absolutely delighted with our new kitchen. From the initial enquiry right through from design to installation Rob and his team delivered a beautiful kitchen, keeping us informed throughout the process to ensure all went smoothly. … Colour - what colour? you choose and they will match it as they did for us, which was a real plus point. …",
+        "G T",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Kitchens, bedrooms and bathrooms, designed and handmade in their Norwich workshop; since 1996; Unit 7, Hellesdon Park Industrial Estate; Monday to Friday 9am to 4.45pm, Saturday 10am to 4pm, Sundays and evenings by appointment; Robert and Melanie, with Matthew and Richard; Ben runs the workshop, 18 years there; Darren over 20; visitors can tour the workshop; 01603 417072 (seen 24 Dec 2026)",
+      "source": "https://angliakb.co.uk/"
+    },
+    {
+      "text": "Google: 4.9 from 40 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Anglia%20Kitchens%20%26%20Bedrooms%20Ltd&query_place_id=ChIJ2SRrCArh2UcRhaUndf7Eg5s"
+    },
+    {
+      "text": "Active company 03217041, incorporated 26 June 1996",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/03217041"
+    }
+  ],
+  "built_at": "2026-12-24T10:31:35"
+}

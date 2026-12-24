@@ -1,0 +1,337 @@
+{
+  "slug": "shropshire-home-interiors-group-ltd",
+  "design": "pinned",
+  "email": "info@shropshirebathrooms.co.uk",
+  "company_number": "15421994",
+  "mobile": false,
+  "trade": "Bathrooms and kitchens",
+  "name": "Shropshire Bathrooms",
+  "legal_name": "Shropshire Home Interiors Group Ltd",
+  "first_name": "Kirran",
+  "phone": "01952256683",
+  "phone_display": "01952 256683",
+  "base": "Telford",
+  "headline": "No step, no fuss. Bathrooms and kitchens in Telford.",
+  "intro": "We make bathrooms easier to use, and they still look like yours. Come and see us in Telford, or ring Kirran.",
+  "summary": "Bathrooms, easy access showers, walk-in baths and kitchens in Telford, Shrewsbury and all of Shropshire.",
+  "areas": [
+    "Telford",
+    "Shrewsbury",
+    "Shropshire"
+  ],
+  "area_note": "We cover the whole county.",
+  "services": [
+    [
+      "Easy access bathrooms",
+      "Walk-in baths, level showers and grab rails.",
+      "easy",
+      []
+    ],
+    [
+      "Bathrooms and ensuites",
+      "A fresh start, with everything taken out first.",
+      "bath",
+      []
+    ],
+    [
+      "Wet rooms",
+      "The whole floor drains, so there’s no tray at all.",
+      "wet",
+      []
+    ],
+    [
+      "Kitchens",
+      "Howard had one fitted, with new floors downstairs and some remodelling.",
+      "kitchen",
+      []
+    ],
+    [
+      "Tiles, or supply only",
+      "Got your own fitter? You can just buy from us.",
+      "tiles",
+      []
+    ]
+  ],
+  "topics": [
+    "An easier bathroom",
+    "A new bathroom",
+    "A wet room",
+    "A walk-in bath",
+    "A kitchen",
+    "Tiles or supply only"
+  ],
+  "form_hint": "Who’s it for, and what’s hard to use now?",
+  "ask_title": "Tell Kirran about the room",
+  "ask_text": "Say what’s difficult, and we’ll start there.",
+  "about": {
+    "title": "Kirran, the office and the fitters",
+    "text": [
+      "Howard says dealing with Kirran and the team “was always easy”. Another customer went to three other firms first, then found us.",
+      "We look after people afterwards as well. One of them had a leaking pipe later on. It wasn’t our work, but we came out and fixed it."
+    ],
+    "facts": [
+      [
+        "Ketley Business Park",
+        "Unit 7, Telford TF1 5JD"
+      ],
+      [
+        "12 months",
+        "Warranty on our work"
+      ],
+      [
+        "4.8 on Google",
+        "From 64 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-Omz4pLzWHfg.jpg",
+      "alt": "A towel on hooks beside a tiled shower",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "step": {
+      "file": "u-Ks7telPjAGk.jpg",
+      "alt": "A tiled bathroom with a glass shower",
+      "sizes": "100vw"
+    },
+    "level": {
+      "file": "u-8RXUZg5h_QA.jpg",
+      "alt": "A walk-in shower tiled in pale stone",
+      "sizes": "100vw"
+    },
+    "rail": {
+      "file": "u-i9RGUQGrhwg.jpg",
+      "alt": "A white shower room with glass doors and a flat floor",
+      "sizes": "100vw"
+    },
+    "loo": {
+      "file": "u-clEunYaIhNg.jpg",
+      "alt": "A cloakroom with a round basin and a toilet",
+      "sizes": "100vw"
+    },
+    "easy": {
+      "file": "u-3utObo8pdZ8.jpg",
+      "alt": "A shower room with a dark tiled floor",
+      "sizes": "100vw"
+    },
+    "bath": {
+      "file": "u-2X9H1lD_k2Q.jpg",
+      "alt": "A bathroom with two oval mirrors, an oak unit and a bath",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-e_J73qui2bo.jpg",
+      "alt": "Green painted kitchen cupboards under a window",
+      "sizes": "100vw"
+    },
+    "tiles": {
+      "file": "u-7cm9oKHLFHY.jpg",
+      "alt": "Small square tiles in orange, green and blue",
+      "sizes": "100vw"
+    },
+    "wet": {
+      "file": "u-LSKfjiXsbUU.jpg",
+      "alt": "A white bathroom with a black-framed shower screen and a high window",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-FwPEZgVJPdQ.jpg",
+      "alt": "A small basin under a sloping ceiling",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-_cP2JPH04Bk.jpg",
+      "alt": "A tiled bathroom wall with a shower, a long basin and plants",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-etsk_xv8pQ8.jpg",
+      "alt": "A row of timbered brick cottages behind a wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E99A5B",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s the tricky bit?",
+      "kind": "pick",
+      "options": [
+        [
+          "Getting in the bath",
+          "step",
+          "A bath with a door",
+          "You walk in, shut the door and sit down. Try the height of the seat before you choose."
+        ],
+        [
+          "The shower tray",
+          "level",
+          "Take the step away",
+          "The floor slopes very slightly to the drain, so there’s nothing to climb over."
+        ],
+        [
+          "Nothing to hold",
+          "rail",
+          "Rails where you reach",
+          "Stand where you’d wobble and put your hand out. That’s usually the spot."
+        ],
+        [
+          "The toilet’s low",
+          "loo",
+          "A bit higher helps",
+          "A few centimetres can make standing up easier. A rail beside it helps too."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Bathrooms for everybody",
+      "lead": "Easy access or not, they’re all designed the same careful way."
+    },
+    "moment": [
+      "moment",
+      "The curved ceiling",
+      "One bathroom had a tricky curved ceiling. Owen and Milo worked out a way to do it."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Mum can’t get in the bath any more.",
+          "We hear that a lot. Would she rather have a bath or a shower?"
+        ]
+      ],
+      "more": [
+        [
+          "When can I come in?",
+          "Monday, Tuesday, Thursday and Friday, 9am to 4pm. Saturday, 10am to 1pm. Wednesdays are by appointment, and we’re shut on Sundays."
+        ],
+        [
+          "Will it look like a hospital?",
+          "It shouldn’t. You choose the tiles, taps and colours, and the rails can match."
+        ],
+        [
+          "Can I get help with the cost?",
+          "Ask your council about a Disabled Facilities Grant. Apply before any work starts."
+        ],
+        [
+          "Is the work covered?",
+          "Yes, there’s a 12-month warranty on our workmanship."
+        ],
+        [
+          "Do you belong to anything?",
+          "We’re members of the Federation of Master Builders and the Federation of Small Businesses."
+        ],
+        [
+          "Who comes to fit it?",
+          "Customers mention Owen and Milo, and Kieron and Adam. There’s a plasterer and an electrician when they’re needed."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From tricky to easy",
+      "steps": [
+        [
+          "Come in, or ring Kirran",
+          "Tell us who uses the room, and what’s hard about it now."
+        ],
+        [
+          "We agree the design",
+          "You’ll go through it with us before anything’s ordered."
+        ],
+        [
+          "The fitters do it, and tidy up",
+          "Owen and Milo said each day what they’d be doing. They swept or hoovered before they left."
+        ]
+      ],
+      "price": [
+        [
+          "The floor",
+          "A level shower may mean lowering it, or moving a drain."
+        ],
+        [
+          "Moving things",
+          "It’s cheaper if the toilet stays where it is."
+        ],
+        [
+          "The tiles",
+          "Small ones take longer to lay than big ones."
+        ],
+        [
+          "The extras",
+          "Rails, seats and lights can go in now or later."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "No step,\nno fuss.",
+      "lead": "Telford bathrooms, 4.8 on Google",
+      "deep": "#68412E",
+      "ground": "#F9F3EE",
+      "on": "#5A3826",
+      "vars": "--ratio:1.5009;--iw:min(23vw,25rem);--hx:45.2vw;--hy:18%;--hs:5.8cqw;--mw:185vw;--mx:62%;--mhx:31.2%;--mhy:14%;--mhs:15.6vw;--wash:radial-gradient(40rem 25rem at 0 72%,rgb(86 54 38/.94),rgb(86 54 38/.7) 48%,transparent),linear-gradient(rgb(252 240 230/.5),transparent 24%);--mpad:9rem;--wall:#efdcca;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#68412E 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:18%;--mw2:46%;--mwash:.85;--mfade:3rem;"
+    }
+  },
+  "reviews": {
+    "score": "4.8",
+    "count": 64,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Shropshire%20Home%20Interiors%20Group%20Ltd&query_place_id=ChIJHSc3_cGBekgROEkyMm6txbc",
+    "short": "Google",
+    "quotes": [
+      [
+        "From the first day when Owen & Milo came they kept us informed of all they would do each day. … There communication was excellent, as we had a challenging ceiling because of the curved shape, but they worked out a solution. They never left before they had sweeped or hoovered up always leaving a clean tidy space. …",
+        "Google review",
+        5
+      ],
+      [
+        "Having decided to have a new kitchen fitted, new flooring installed throughout downstairs and some remodelling work undertaken, the process was straightforward from start to finish and I am really pleased with the outcome. Dealing with Kirran and the rest of the team was always easy, with nothing being too much trouble for them should you have a query or needed to amend your requirements. The various tradesmen used were always polite & professional, with the workmanship being of the highest standard. Thanks again, and I look forward to using your services for any future work that I decide to undertake on the house. Howard Rowe",
+        "Google review",
+        5
+      ],
+      [
+        "Shropshire bathrooms have just finished installing our lovely new bathroom which we are really pleased with. From the beginning when we reviewed the designs to agreeing what we wanted we were met with friendly, professional and helpful staff. Kieron and Adam who installed our bathroom were excellent. They arrived on time, checked everything with us throughout the work, always cleaned up after themselves and were friendly and polite. They were a pleasure to have in the house. Both the plasterer and electrician also did an excellent job for us. We would highly recommend Shropshire Bathrooms.",
+        "Google review",
+        5
+      ],
+      [
+        "Very well priced, great quality and workmanship. Very nice team and easy to communicate with. Will be using again.",
+        "Google review",
+        5
+      ],
+      [
+        "Shropshire bathroom fitted a new bathroom make over 18mths ago The work was excellent, the fitter did a really good job, The after service was marvellous! Had an issue with a leaking pipe, nothing to do with the work they did, they came out & fixed the leak, Would really recommend the company & the fitters",
+        "Google review",
+        5
+      ],
+      [
+        "Amazing from start to finish. Having visited 3 other bathroom fitting companies in Telford, I then discovered Shropshire Bathrooms & talked through my ideas. … Arrived daily on times, tidied up daily & totally respected our home. …",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Bathrooms and kitchens fitted, or supply only; easy access showers, walk-in baths, wet rooms and grab rails; Unit 7, Ketley Business Park, Telford TF1 5JD; Monday, Tuesday, Thursday and Friday 9am to 4pm, Saturday 10am to 1pm, Wednesday by appointment only, closed Sunday; Telford, Shrewsbury and all of Shropshire; 12-month workmanship warranty; Federation of Master Builders and Federation of Small Businesses members; 01952 256683 (seen 24 Dec 2026)",
+      "source": "https://shropshirebathrooms.co.uk/"
+    },
+    {
+      "text": "Google: 4.8 from 64 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Shropshire%20Home%20Interiors%20Group%20Ltd&query_place_id=ChIJHSc3_cGBekgROEkyMm6txbc"
+    },
+    {
+      "text": "Active company 15421994, incorporated 17 January 2024",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/15421994"
+    }
+  ],
+  "built_at": "2026-12-24T10:31:44"
+}

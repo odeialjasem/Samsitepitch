@@ -1,0 +1,329 @@
+{
+  "slug": "diamond-glazing-lincs-ltd",
+  "design": "pinned",
+  "email": "info@diamondglazing.com",
+  "company_number": "05960740",
+  "mobile": false,
+  "trade": "Windows, doors and roofline",
+  "name": "Diamond Glazing",
+  "legal_name": "Diamond Glazing (Lincs) Ltd",
+  "first_name": "John",
+  "phone": "01522548366",
+  "phone_display": "01522 548366",
+  "base": "Lincoln",
+  "headline": "Five vans turned up. Windows, doors and roofline in Lincoln.",
+  "intro": "John and Debbie’s customer had expected one or two. The showroom’s on Bishops Road, open Monday to Saturday from 9am.",
+  "summary": "Windows, doors, conservatories, porches and roofline from a family firm in Lincoln.",
+  "areas": [
+    "Lincoln",
+    "Lincolnshire"
+  ],
+  "area_note": "The showroom’s on Bishops Road, LN2 4JZ.",
+  "services": [
+    [
+      "Windows",
+      "One, or every window in the house. We fit Liniar frames, made in the UK.",
+      "win",
+      []
+    ],
+    [
+      "Doors",
+      "Front, back, and wide ones that fold right open.",
+      "wide",
+      []
+    ],
+    [
+      "Conservatories and porches",
+      "More light, or somewhere for wet coats.",
+      "cons",
+      []
+    ],
+    [
+      "Gutters, boards and cladding",
+      "So the top of the house matches the new windows.",
+      "roof",
+      []
+    ],
+    [
+      "Small extensions and garages",
+      "One customer had both, and we worked well with the other trades.",
+      "ext",
+      []
+    ]
+  ],
+  "topics": [
+    "Windows",
+    "A door",
+    "Folding doors",
+    "A conservatory or porch",
+    "Gutters and cladding",
+    "A garage or extension"
+  ],
+  "form_hint": "What have you got now, and how many are there?",
+  "ask_title": "Send us the front of your house",
+  "ask_text": "Get all of it in one photo, and tell us which bits you’d change.",
+  "about": {
+    "title": "John, Debbie and the team",
+    "text": [
+      "We’re a family firm. One customer says John “even managed to keep a smile on his face”.",
+      "Another had two old windows replaced, and new glass in both doors. We’re happy with small jobs like that too."
+    ],
+    "facts": [
+      [
+        "Bishops Road",
+        "Lincoln, LN2 4JZ"
+      ],
+      [
+        "Monday to Saturday",
+        "Open from 9am"
+      ],
+      [
+        "4.9 on Google",
+        "From 65 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-VHKeslz35-I.jpg",
+      "alt": "A brick house with white windows on a village corner",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "win": {
+      "file": "u-kEFIcw2_as8.jpg",
+      "alt": "A white window with net curtains in a brick wall",
+      "sizes": "100vw"
+    },
+    "door": {
+      "file": "u-7KV_RNLorTk.jpg",
+      "alt": "Black front door beside a white window on a brick house",
+      "sizes": "100vw"
+    },
+    "roof": {
+      "file": "u-uLFLi2fjhQk.jpg",
+      "alt": "White plastic soffit, gutter and downpipe",
+      "sizes": "100vw"
+    },
+    "garage": {
+      "file": "u-a0fFOvWPqQU.jpg",
+      "alt": "A white panelled garage door in a stone house",
+      "sizes": "100vw"
+    },
+    "cons": {
+      "file": "u-ljX2si20Vek.jpg",
+      "alt": "A glass-roofed sunroom with wicker sofas",
+      "sizes": "100vw"
+    },
+    "wide": {
+      "file": "u-YYOuMH0ilqQ.jpg",
+      "alt": "A wide new doorway in the back of an extension being built",
+      "sizes": "100vw"
+    },
+    "ext": {
+      "file": "u-SV_9qWNh0Es.jpg",
+      "alt": "A white extension with a flat roof behind a house",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-I9C_ZBNeC8s.jpg",
+      "alt": "A red-brick house behind a hedge, with a grass verge, a kerb and the road in front",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-E8fXT092H5o.jpg",
+      "alt": "A new window frame going in, one side still wrapped",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-MTLo8L8L5i4.jpg",
+      "alt": "A brick terrace with doors in different colours",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#EE8A62",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s bothering you?",
+      "kind": "pick",
+      "options": [
+        [
+          "The windows",
+          "win",
+          "Is it the glass or the frame?",
+          "If it’s only misted between the panes, ask whether the frame can stay."
+        ],
+        [
+          "The front door",
+          "door",
+          "More light, more privacy",
+          "One customer had reeded glass front and back. You can’t see in, and it looks more modern."
+        ],
+        [
+          "The gutters",
+          "roof",
+          "Watch it when it rains",
+          "See where it drips, and tell us. We do the boards and cladding behind it too."
+        ],
+        [
+          "The garage",
+          "garage",
+          "It could be a room",
+          "We do garage conversions. What’s in there now, and could it live somewhere else?"
+        ]
+      ]
+    },
+    "work": {
+      "title": "What we fit",
+      "lead": "Come and look at the real thing before you choose."
+    },
+    "moment": [
+      "moment",
+      "What five vans got done",
+      "Six windows replaced, two bricked up and a new one opened. Then a front door, all the gutters and the cladding. Five days, plus one for the trim."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s only one window.",
+          "That’s fine. Upstairs or down?"
+        ]
+      ],
+      "more": [
+        [
+          "When’s the showroom open?",
+          "Monday to Thursday, 9am to 4.30pm. Friday and Saturday, 9am to 4pm."
+        ],
+        [
+          "Do you give a guarantee?",
+          "Yes. Windows and doors come with an insurance-backed one. Ask us to show you what it covers."
+        ],
+        [
+          "Are you FENSA registered?",
+          "Yes. Ask about the certificate, and keep it for when you sell."
+        ],
+        [
+          "Do I need permission?",
+          "Most new windows don’t need any. A listed house does, so ask the council first."
+        ],
+        [
+          "Who do I ring if something’s not right?",
+          "The same number, 01522 548366. Tell us what’s wrong and send a photo if you can."
+        ],
+        [
+          "Can you do it all at once?",
+          "Yes. That’s how one house got windows, a door, gutters and cladding in one go."
+        ]
+      ]
+    },
+    "job": {
+      "title": "No waiting about for us",
+      "steps": [
+        [
+          "Come in, or ring",
+          "Debbie and John will help you choose. Bring a photo of the house."
+        ],
+        [
+          "We’ll ring before we start",
+          "One customer had a call a few days ahead. The skip and materials came the day before."
+        ],
+        [
+          "We fit it and clean up",
+          "“Cleaned up perfectly after the fitting”, one customer says."
+        ]
+      ],
+      "price": [
+        [
+          "How many",
+          "One window, or all of them at once."
+        ],
+        [
+          "The glass",
+          "Patterned and coloured glass can cost more."
+        ],
+        [
+          "The opening",
+          "Bricking up a window, or making a new one, is extra building work."
+        ],
+        [
+          "Getting up there",
+          "Gutters and upstairs windows may need a tower or scaffolding."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Five vans\nturned up.",
+      "lead": "Lincoln windows, 4.9 on Google",
+      "deep": "#38434F",
+      "ground": "#F0F2F4",
+      "on": "#323D49",
+      "vars": "--ratio:1.5080;--iw:min(23vw,25rem);--hx:4.4vw;--hy:21%;--hs:7.6cqw;--mw:195vw;--mx:46%;--mhx:25.0%;--mhy:7%;--mhs:15.4vw;--wash:radial-gradient(40rem 25rem at 0 72%,rgb(46 56 67/.94),rgb(46 56 67/.7) 48%,transparent),linear-gradient(115deg,rgb(240 245 248/.72),rgb(240 245 248/.3) 30%,transparent 46%);--mpad:10rem;--wall:#e9eff2;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#38434F 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:20%;--mw2:40%;--mwash:.97;--mfade:3rem;"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 65,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Diamond%20Glazing%20%28Lincs%29%20Ltd&query_place_id=ChIJJ2a2PV9beEgRc06c-ym9QVg",
+    "short": "Google",
+    "quotes": [
+      [
+        "Debbie, John and their team went beyond my expectations. Debbie and her team were very knowledgeable and were able to help us select the cladding and agreed on the work to be carried out. … The materials and skip arrived the day before so there was no waiting around on the actual day. I expected maybe 1 or 2 vans to turn up but 5 did and they got straight into it. … With John we never felt rushed and we were very happy with the finish. …",
+        "Google review",
+        5
+      ],
+      [
+        "Had 2 old windows replaced and reeded glass put in the front and back doors to give the exterior a more modern look Very happy Thanks John, Debbie and Team",
+        "Google review",
+        5
+      ],
+      [
+        "Had a window fitted this week. Fitter was very neat and tidy. Cleaned up perfectly after the fitting. Sales were lovely and helpful throughout. Price was also the most competitive. Would rate higher if I could.",
+        "Google review",
+        5
+      ],
+      [
+        "Great company to deal with. Really accommodating. Kept to tight deadlines. Fitters really neat job and paid attention to detail. Windows and bifolds fitted.",
+        "Google review",
+        5
+      ],
+      [
+        "Great experience using Diamond Glazing for a single storey extension and partial garage conversion. Would highly recommend. Great work at a reasonable price. Very happy with the communication and how issues were handled effectively. Worked well with other trades as well.",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Windows, doors, conservatories, porches, garage conversions, small extensions, carports and roofline; FENSA registered; insurance backed guarantees on windows and doors; 01522 548366 (seen 24 Dec 2026)",
+      "source": "https://diamondglazing.com/"
+    },
+    {
+      "text": "Showroom on Bishops Road, Lincoln LN2 4JZ; Monday to Thursday 9am to 4.30pm, Friday and Saturday 9am to 4pm (seen 24 Dec 2026)",
+      "source": "https://diamondglazing.com/contact-us"
+    },
+    {
+      "text": "Family run; fits Liniar frames, made in the UK (seen 24 Dec 2026)",
+      "source": "https://diamondglazing.com/about-diamond-glazing-lincoln"
+    },
+    {
+      "text": "Google: 4.9 from 65 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Diamond%20Glazing%20%28Lincs%29%20Ltd&query_place_id=ChIJJ2a2PV9beEgRc06c-ym9QVg"
+    },
+    {
+      "text": "Active company 05960740, incorporated 9 October 2006",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05960740"
+    }
+  ],
+  "built_at": "2026-12-24T10:31:21"
+}

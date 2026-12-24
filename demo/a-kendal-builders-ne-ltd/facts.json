@@ -1,0 +1,361 @@
+{
+  "slug": "a-kendal-builders-ne-ltd",
+  "design": "pinned",
+  "email": "info@akendalbuilders.com",
+  "company_number": "10477187",
+  "mobile": true,
+  "trade": "Builders",
+  "name": "A. Kendal Builders",
+  "legal_name": "A.Kendal Builders (N/E) Ltd",
+  "first_name": "Michael",
+  "phone": "07403443497",
+  "phone_display": "07403 443497",
+  "base": "Sunderland",
+  "headline": "He’s there every day. Builders in Sunderland.",
+  "intro": "Michael keeps the team small on purpose. He’s on site with them every day, so you always know who to ask.",
+  "summary": "Extensions, porches, roofs, lofts and repairs in Sunderland and across Tyneside.",
+  "areas": [
+    "Sunderland",
+    "South Shields",
+    "North Shields",
+    "Newcastle",
+    "Gateshead"
+  ],
+  "area_note": "Just outside? Text Michael your address and ask.",
+  "services": [
+    [
+      "Extensions",
+      "From the trench to the back doors.",
+      "door",
+      []
+    ],
+    [
+      "Porches and garages",
+      "New ones, or a new roof on the old one.",
+      "porch",
+      []
+    ],
+    [
+      "Roofs and lofts",
+      "We can fly a drone up first, to see what’s wrong.",
+      "loft",
+      []
+    ],
+    [
+      "Barns and older houses",
+      "Put right, or changed into something new.",
+      "barn",
+      []
+    ],
+    [
+      "Pointing",
+      "Fresh mortar between tired bricks.",
+      "point",
+      []
+    ],
+    [
+      "Patios and drives",
+      "Often the last job after an extension.",
+      "patio",
+      []
+    ]
+  ],
+  "topics": [
+    "An extension",
+    "A porch or garage",
+    "A roof",
+    "A loft",
+    "Pointing or brickwork",
+    "A patio or drive"
+  ],
+  "form_hint": "What would you like built or mended?",
+  "ask_title": "Tell Michael where you are",
+  "ask_text": "Your name, address and one photo is all he needs.",
+  "about": {
+    "title": "The Kendals’ firm, now Michael’s",
+    "text": [
+      "Alan and Elizabeth Kendal started it. Michael, or Micky, owns it now.",
+      "Adam and Cookie are on the team. We’ve stayed small so Michael can be at every job."
+    ],
+    "facts": [
+      [
+        "Family run",
+        "Based in Sunderland"
+      ],
+      [
+        "Free quotes",
+        "If you own it or rent it"
+      ],
+      [
+        "4.6 on Google",
+        "From 22 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-OvqY7ZZIhr0.jpg",
+      "alt": "New block walls and scaffolding on the back of a house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "dig": {
+      "file": "u-hQYGBi01P74.jpg",
+      "alt": "Wheelbarrow and rubble outside a house being altered",
+      "sizes": "100vw"
+    },
+    "wall": {
+      "file": "u-i6V6diaf71A.jpg",
+      "alt": "Hands laying a block onto fresh mortar",
+      "sizes": "100vw"
+    },
+    "roof": {
+      "file": "u-yica25Tg73w.jpg",
+      "alt": "An extension going up behind a semi-detached house, with scaffolding",
+      "sizes": "100vw"
+    },
+    "inside": {
+      "file": "u-FvGlITC4xkk.jpg",
+      "alt": "A new extension with roof windows and folding doors, before the kitchen goes in",
+      "sizes": "100vw"
+    },
+    "door": {
+      "file": "u-YYOuMH0ilqQ.jpg",
+      "alt": "A wide new doorway in the back of an extension being built",
+      "sizes": "100vw"
+    },
+    "porch": {
+      "file": "u-LRTVPRmMXi0.jpg",
+      "alt": "Stone cottages with timber windows and a porch",
+      "sizes": "100vw"
+    },
+    "loft": {
+      "file": "u-McPfYQCpYfw.jpg",
+      "alt": "Two roof windows seen through scaffolding",
+      "sizes": "100vw"
+    },
+    "barn": {
+      "file": "u-IzYBo1J2eV4.jpg",
+      "alt": "Old barns with clay-tiled roofs by a gravel drive",
+      "sizes": "100vw"
+    },
+    "point": {
+      "file": "u-YHsQqcyhePg.jpg",
+      "alt": "A red brick wall close up",
+      "sizes": "100vw"
+    },
+    "patio": {
+      "file": "u-ebrpvrJQu-0.jpg",
+      "alt": "A clean stone patio behind a brick house",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-SV_9qWNh0Es.jpg",
+      "alt": "A white extension with a flat roof behind a house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-pE9fOOJy5rA.jpg",
+      "alt": "Scaffolding boards round a new block wall",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-fFUBw5bF38s.jpg",
+      "alt": "A red-brick terrace with a row of chimneys",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#F08A5D",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "How an extension goes up",
+      "kind": "pick",
+      "options": [
+        [
+          "1. The ground",
+          "dig",
+          "The messy bit comes first",
+          "Trenches get dug and filled with concrete. The council’s building inspector usually checks them."
+        ],
+        [
+          "2. The walls",
+          "wall",
+          "Now you can see the size",
+          "Stand in it before the windows go in. It’s the best time to ask about a door or a socket."
+        ],
+        [
+          "3. The roof",
+          "roof",
+          "Dry at last",
+          "Once it’s covered, the weather matters a lot less."
+        ],
+        [
+          "4. Inside",
+          "inside",
+          "It starts to look like yours",
+          "Wiring, plaster and floors. Then the kitchen goes in."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Big jobs and small ones",
+      "lead": "All with Michael on site."
+    },
+    "moment": [
+      "moment",
+      "The car port and the porch",
+      "Both had flat roofs. Michael and his lads took them off, then put on new rubber and new gutters."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Will I be passed around?",
+          "No. You’ll have Michael’s number, and he’ll be there."
+        ]
+      ],
+      "more": [
+        [
+          "Who do I ask if something’s wrong?",
+          "Michael. He owns the firm, and he’s on site every day."
+        ],
+        [
+          "Do I need planning permission?",
+          "Smaller extensions often don’t. Check with the council before you spend money on drawings."
+        ],
+        [
+          "Will it be a mess?",
+          "Some of it, yes. Rob and Pat’s was “always left tidy at the end of each day”."
+        ],
+        [
+          "What about the little jobs at the end?",
+          "We do those too. Rob and Pat say “nothing was a bother”, even the “niggly bits”."
+        ],
+        [
+          "What’s a drone survey?",
+          "We fly a camera over the roof, so you can see the problem without anyone climbing up."
+        ],
+        [
+          "Do you do small jobs?",
+          "Ask Michael. A porch roof counts."
+        ]
+      ]
+    },
+    "job": {
+      "title": "Three steps, and one face",
+      "steps": [
+        [
+          "Text Michael",
+          "Your name, your address and a photo. He likes to start that way."
+        ],
+        [
+          "He comes and prices it",
+          "Quotes are free, on a home you own or rent."
+        ],
+        [
+          "He’s there while it’s built",
+          "Rob and Pat say they were “always kept informed”, and it was left tidy each day."
+        ]
+      ],
+      "price": [
+        [
+          "How big it is",
+          "Two floors don’t cost twice as much as one."
+        ],
+        [
+          "The ground",
+          "Drains, soft soil or tree roots mean deeper digging."
+        ],
+        [
+          "What goes inside",
+          "A kitchen or a bathroom adds pipes and wiring."
+        ],
+        [
+          "Getting in",
+          "If a digger can’t fit, it’s dug by hand."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "He’s there\nevery day.",
+      "lead": "Sunderland builders, 4.6 on Google",
+      "deep": "#263F63",
+      "ground": "#F5F2EE",
+      "on": "#FFFFFF",
+      "vars": "--ratio:1.3333;--iw:min(23vw,25rem);--hx:4.4vw;--hy:19%;--hs:6.6cqw;--mw:190vw;--mx:30%;--mhx:16.8%;--mhy:7%;--mhs:15.4vw;--wash:linear-gradient(120deg,rgb(28 52 92/.72),rgb(28 52 92/.42) 30%,transparent 52%),radial-gradient(40rem 25rem at 0 72%,rgb(34 56 90/.94),rgb(34 56 90/.7) 48%,transparent);--mpad:10.5rem;--wall:#4a70b0;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#263F63 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:8%;--mw2:30%;--mwash:.9;--mfade:3rem;"
+    }
+  },
+  "reviews": {
+    "score": "4.6",
+    "count": 22,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=A.Kendal%20Builders%20%28N/E%29%20Ltd&query_place_id=ChIJT-jEUmxmfkgRyvJwl7ev9g8",
+    "short": "Google",
+    "quotes": [
+      [
+        "Excellent workmanship, Michael and his crew did a brilliant job on our extension, nothing was a bother even all the niggly bits towards the end, we where always kept informed of the progress and any issues that arose, the area was always left tidy at the end of each day. We would highly recommend Michael to anyone who needs any type of building work carried out. Rob & Pat Photos Before and After",
+        "Google review",
+        5
+      ],
+      [
+        "Excellent service from A Kendal Builders NE Ltd! Very professional, friendly, and reliable team. The work was completed to a high standard, and communication was great throughout. Highly recommended for anyone looking for quality building services!",
+        "Google review",
+        5
+      ],
+      [
+        "Car port and porch flat roofs replaced with rubber sheeting and guttering. Michael and his lads were excellent, very friendly and professional. Great job, thank you.",
+        "Google review",
+        5
+      ],
+      [
+        "A.Kendal Builders NE LTD are highly recommended, Michael and his team are friendly and knowledgeable with a positive attitude, the quality of work they provide is excellent and I will most definitely use this company again for any future projects.",
+        "Google review",
+        5
+      ],
+      [
+        "Lovely guys,fabulous job would definitely use again and again. Professional and went above and beyond",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Family run in Sunderland; Michael on site every day; a small team on purpose (seen 24 Dec 2026)",
+      "source": "https://akendalbuilders.com/about"
+    },
+    {
+      "text": "Alan and Elizabeth Kendal started it; Michael (Micky) owns it now; Adam and Cookie on the team (seen 24 Dec 2026)",
+      "source": "https://akendalbuilders.com/meet-the-team"
+    },
+    {
+      "text": "Extensions, porches, garages, roofs, lofts, barns, renovations, pointing, patios, drives, drone roof surveys (seen 24 Dec 2026)",
+      "source": "https://akendalbuilders.com/services"
+    },
+    {
+      "text": "07403 443497; asks callers to text their name and address; free quotes on homes you own or rent (seen 24 Dec 2026)",
+      "source": "https://akendalbuilders.com/contact"
+    },
+    {
+      "text": "Sunderland, South Shields, North Shields, Newcastle, Gateshead (seen 24 Dec 2026)",
+      "source": "https://akendalbuilders.com/"
+    },
+    {
+      "text": "Google: 4.6 from 22 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=A.Kendal%20Builders%20%28N/E%29%20Ltd&query_place_id=ChIJT-jEUmxmfkgRyvJwl7ev9g8"
+    },
+    {
+      "text": "Active company 10477187, incorporated 14 November 2016",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/10477187"
+    }
+  ],
+  "built_at": "2026-12-24T10:31:26"
+}

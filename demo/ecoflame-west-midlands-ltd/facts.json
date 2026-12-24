@@ -1,0 +1,344 @@
+{
+  "slug": "ecoflame-west-midlands-ltd",
+  "design": "pinned",
+  "email": "ecoflame.westmids@gmail.com",
+  "company_number": "14669930",
+  "mobile": false,
+  "trade": "Boilers, heating and bathrooms",
+  "name": "Ecoflame",
+  "legal_name": "Ecoflame West Midlands Ltd",
+  "first_name": "Dan",
+  "phone": "01212479739",
+  "phone_display": "0121 247 9739",
+  "base": "Solihull",
+  "headline": "Boiler, or bathroom? Heating and bathrooms in Solihull.",
+  "intro": "We do both. Ring Dan about boilers and heating, or Shaun about a new bathroom. It’s one family firm.",
+  "summary": "Boilers, heating, gas fires, plumbing, bathrooms and kitchens in Solihull.",
+  "areas": [
+    "Solihull",
+    "West Midlands"
+  ],
+  "area_note": "Not sure if we’ll come to you? Ring Dan with your postcode.",
+  "services": [
+    [
+      "Boilers",
+      "Serviced, repaired or replaced by Gas Safe engineers.",
+      "serve",
+      []
+    ],
+    [
+      "Bathrooms",
+      "Shaun looks after these from start to finish.",
+      "room",
+      []
+    ],
+    [
+      "Radiators and heating",
+      "Cold rooms, noisy pipes and new controls.",
+      "rad",
+      []
+    ],
+    [
+      "Gas fires",
+      "Fitted, checked and put right.",
+      "fire",
+      []
+    ],
+    [
+      "Kitchens",
+      "The whole room, not just the pipes.",
+      "kitchen",
+      []
+    ],
+    [
+      "Home renovations",
+      "If it’s bigger than one room, ask Dan.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "No heat or hot water",
+    "A boiler service",
+    "A new boiler",
+    "A bathroom",
+    "A kitchen",
+    "A gas fire"
+  ],
+  "form_hint": "What’s happening, and how old is the boiler or bathroom?",
+  "ask_title": "Tell Dan what’s up",
+  "ask_text": "A photo of the boiler, with the make showing, is a good start.",
+  "about": {
+    "title": "Dan and Shaun",
+    "text": [
+      "Dan does the heating side. One customer has used him “many times” and says he always gives a prompt answer.",
+      "Shaun does bathrooms. “Nothing was too much trouble”, says one customer, who’s asked for quotes on more work since."
+    ],
+    "facts": [
+      [
+        "Solihull",
+        "Marlpit Close, B90 1FX"
+      ],
+      [
+        "12 months",
+        "Warranty on our work"
+      ],
+      [
+        "4.9 on Google",
+        "From 66 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-rJe9rkOvBWY.jpg",
+      "alt": "A small white kitchen with a gas hob and a washing machine",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "cold": {
+      "file": "u-Whgt84a2fSQ.jpg",
+      "alt": "A long radiator under a bright window beside plants and a grey sofa",
+      "sizes": "100vw"
+    },
+    "serve": {
+      "file": "u-iQprhuG2ALk.jpg",
+      "alt": "Pressure gauge and valves on heating pipework",
+      "sizes": "100vw"
+    },
+    "bath": {
+      "file": "u-UtLUJqLN-5k.jpg",
+      "alt": "A white bath against a plain tiled wall",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-DPUf9G_3Iyo.jpg",
+      "alt": "A pale grey kitchen with a long white worktop",
+      "sizes": "100vw"
+    },
+    "fire": {
+      "file": "u-eygR_ULXxb8.jpg",
+      "alt": "A long gas fire set into a wall in a white room",
+      "sizes": "100vw"
+    },
+    "rad": {
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "White column radiator under a window",
+      "sizes": "100vw"
+    },
+    "room": {
+      "file": "u-Ks7telPjAGk.jpg",
+      "alt": "A tiled bathroom with a glass shower",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-fNy4-Qwvd5Q.jpg",
+      "alt": "An old bath under a window in a bare, crumbling room",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-ApnrxGVFBfA.jpg",
+      "alt": "A red brick house with a white front door, on the corner of a street",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#F2946C",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What’s it about?",
+      "kind": "pick",
+      "options": [
+        [
+          "No heat",
+          "cold",
+          "Check two things, then ring Dan",
+          "Is the thermostat turned up, and is the pressure gauge near zero? Tell him both."
+        ],
+        [
+          "A boiler service",
+          "serve",
+          "Once a year",
+          "Book it before the cold weather, if you can. Dan will need the make, and where it is."
+        ],
+        [
+          "A new bathroom",
+          "bath",
+          "That’s Shaun",
+          "You can ring him straight away on 07974 168901. Rough sizes and a photo will help."
+        ],
+        [
+          "A new kitchen",
+          "kitchen",
+          "We do those too",
+          "One customer has had us for the boiler for years. Now we’ve fitted the whole kitchen."
+        ]
+      ]
+    },
+    "work": {
+      "title": "One firm for all of it",
+      "lead": "So the plumber and the fitter know each other."
+    },
+    "moment": [
+      "moment",
+      "What was under the old bath",
+      "When we took it out, there were problems underneath. Shaun explained every one, and kept them up to date all the way."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "I’ve got no hot water.",
+          "Is the heating off as well? What’s the pressure gauge say?"
+        ]
+      ],
+      "more": [
+        [
+          "What if I smell gas?",
+          "Turn off the gas at the meter, open the windows and get out. Ring 0800 111 999, then us once it’s safe."
+        ],
+        [
+          "Are you Gas Safe?",
+          "Yes, our gas engineers are. Ask to see the card, and check the number on the Gas Safe Register."
+        ],
+        [
+          "How soon can you mend it?",
+          "Ring and ask. One customer had the problem found and fixed on the same day."
+        ],
+        [
+          "Is the work covered?",
+          "Yes, there’s a 12-month warranty on our workmanship, and we’re insured."
+        ],
+        [
+          "What if you find something bad?",
+          "We’ll show you before we carry on. That’s what happened under that old bath."
+        ],
+        [
+          "Who do I ring about a bathroom?",
+          "Shaun, on 07974 168901. For boilers and everything else it’s Dan, on 0121 247 9739."
+        ]
+      ]
+    },
+    "job": {
+      "title": "What happens at a boiler service",
+      "steps": [
+        [
+          "Dan books you in",
+          "One customer calls it “easy to plan/organise”."
+        ],
+        [
+          "It gets checked over",
+          "That usually means the gas pressure, the flue and the safety parts, and a clean where it needs one."
+        ],
+        [
+          "You get it in writing",
+          "Keep the record. Most boiler guarantees ask for one every year."
+        ]
+      ],
+      "price": [
+        [
+          "Mend or replace",
+          "It depends on the age, and whether you can still get parts."
+        ],
+        [
+          "Moving a boiler",
+          "New pipes and a new flue add to it."
+        ],
+        [
+          "What’s under the floor",
+          "In a bathroom, nobody knows until the old one’s out."
+        ],
+        [
+          "What you choose",
+          "Taps, tiles and a shower can cost a little or a lot."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Boiler, or\nbathroom?",
+      "lead": "Solihull heating, 4.9 on Google",
+      "deep": "#5F2D41",
+      "ground": "#F7F3F3",
+      "on": "#5F2D41",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20.5%;--hs:7.2cqw;--mw:185vw;--mx:30%;--mhx:16.5%;--mhy:7%;--mhs:15.4vw;--wash:radial-gradient(46rem 30rem at 0 84%,rgb(80 38 55/.96),rgb(80 38 55/.86) 52%,transparent 92%),linear-gradient(112deg,rgb(253 250 250/.93),rgb(253 250 250/.74) 30%,transparent 52%);--mpad:10rem;--wall:#f8f5f5;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#5F2D41 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;--mw1:10%;--mw2:34%;--mwash:.93;--mfade:3rem;"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 66,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Ecoflame%20West%20Midlands%20Ltd&query_place_id=ChIJCyRebKiwcEgR4AXAIZt7TGo",
+    "short": "Google",
+    "quotes": [
+      [
+        "Amazing, we instructed Eco Flame to renovate our bathroom. Even when problems were discovered when the bath and shower was removed we were kept up to date and informed every step of the way. Nothing was too much trouble for Shaun, he explained everything, went above and beyond at every stage. We have already requested quotes for further work from the company. 100 percent reliable and trustworthy.",
+        "Google review",
+        5
+      ],
+      [
+        "Had boiler serviced today Great service from great company. Quick tidy and very knowledgeable. Reasonable price . Would recommend.",
+        "Google review",
+        5
+      ],
+      [
+        "have been using eco flame for many years - very reliable and knowledgeable Not only do Ecoflame service my boiler they undertake kitchen installations - they have just completed mine & they have carried out an amazing job - i would not hesitate to recommend Ecoflame",
+        "Google review",
+        5
+      ],
+      [
+        "Excellent service. Problem identified and repaired within same day. Highly recommend",
+        "Google review",
+        5
+      ],
+      [
+        "Dan from Eco Flame has been fantastic, prompt responses. Great work, easy to plan/organise. Quick payment - all digital. No messing, great help. Used many times, shall again in the future. 💪🏼",
+        "Google review",
+        5
+      ],
+      [
+        "Fitted Air conditioning. Very happy. Clean install",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Boilers, heating, plumbing, gas fires, bathrooms and home renovations; Gas Safe engineers (seen 24 Dec 2026)",
+      "source": "https://eco-flame.com/"
+    },
+    {
+      "text": "1 Marlpit Close, Solihull B90 1FX; 0121 247 9739; bathrooms: Shaun, 07974 168901 (seen 24 Dec 2026)",
+      "source": "https://eco-flame.com/contact/"
+    },
+    {
+      "text": "Family run; insured (seen 24 Dec 2026)",
+      "source": "https://eco-flame.com/about-eco-flame/"
+    },
+    {
+      "text": "12-month warranty on workmanship (seen 24 Dec 2026)",
+      "source": "https://eco-flame.com/terms-and-conditions/"
+    },
+    {
+      "text": "Google: 4.9 from 66 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Ecoflame%20West%20Midlands%20Ltd&query_place_id=ChIJCyRebKiwcEgR4AXAIZt7TGo"
+    },
+    {
+      "text": "Active company 14669930, incorporated 17 February 2023",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14669930"
+    }
+  ],
+  "built_at": "2026-12-24T10:31:39"
+}

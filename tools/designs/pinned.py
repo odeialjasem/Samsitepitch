@@ -9,6 +9,7 @@ Facts are the same as `scene`, plus scene.open:
   (scene.job, optional: {title, steps: [[bold, text]] x3, price: [[bold, text]] x4}, how it goes and what changes the price)
   vars    sizes and positions; number: true shows the phone number large
 """
+import re
 from html import escape as e
 
 from designs import pages, reviews, scene
@@ -78,7 +79,8 @@ def render(f):
             said = said.replace(f"<b>{e(own['score'])}</b>", f"<b>{e(own['score'])} <span>out of 5</span></b>", 1).replace("out of 5, from", "from", 1)
         elif r["short"] != own.get("short"):
             said = said.replace("</h2>", f'</h2><p class="also">{e(r["score"])} out of 5 from {r["count"]} customers on {e(r["short"])}, run with Trading Standards</p>', 1)
-        return real(f, "pinned", FONTS, {**extra, "vars": f'--brand:{s["accent"]};--head:"Fraunces";--text:"Hanken Grotesk";--deep:{o["deep"]};--ground:{o["ground"]};--on:{o.get("on", "var(--deep)")};{o["vars"]}',
+        low = max([float(m) for v in o.get("pins", {}).values() for m in re.findall(r"--mpy:([\d.]+)%", v[1])] or [0]) / 100
+        return real(f, "pinned", FONTS, {**extra, "vars": f'--brand:{s["accent"]};--head:"Fraunces";--text:"Hanken Grotesk";--deep:{o["deep"]};--ground:{o["ground"]};--on:{o.get("on", "var(--deep)")};--low:{low:g};{o["vars"]}',
                                          "kind": o["kind"], "glass": " g" if o.get("card") or not o.get("pins") else "", "rest": e(o["rest"]), "stage": stage(f, o, s["tool"]), "tool": tool(f, o, s["tool"]), "score": score, "reviews": said, "job": job(s.get("job")),
                                          "number": f'<a class="bignum" href="tel:{f["phone"]}">{e(f["phone_display"])}</a>' if o.get("number") else "",
                                          "snap": f'<br><a class="or" href="sms:{f["phone"]}">Text a photo</a>' if f.get("mobile") else "",

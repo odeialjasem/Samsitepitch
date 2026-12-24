@@ -12,7 +12,7 @@ P.forEach(b=>b.onclick=()=>{P.forEach(x=>x.setAttribute('aria-pressed',x===b));i
   const pic=pics.find(x=>x.dataset.k===b.dataset.k);if(pic){const show=()=>b.getAttribute('aria-pressed')==='true'&&pics.forEach(x=>x.classList.toggle('on',x===pic));pic.loading='eager';pic.decode().then(show,show)}
   A.classList.remove('new');A.firstChild.textContent=b.dataset.h;A.lastChild.textContent=b.dataset.p;requestAnimationFrame(()=>requestAnimationFrame(()=>A.classList.add('new')));
   // Keep the answer in sight, clear of the bars at the top and bottom
-  const r=A.getBoundingClientRect(),d=$('.dock').getBoundingClientRect().top;if(r.bottom>d)scrollBy({top:r.bottom-d+16,behavior:'smooth'});else if(r.top<72)scrollBy({top:r.top-90,behavior:'smooth'})});
+  const r=A.getBoundingClientRect(),d=$('.dock').getBoundingClientRect().top;const z=(A.nextElementSibling||A).getBoundingClientRect().bottom;if(z>d)scrollBy({top:Math.min(z-d+16,r.top-90),behavior:'smooth'});else if(r.top<72)scrollBy({top:r.top-90,behavior:'smooth'})});
 const T=$$('.tick input'),S=$('.said'),G=$('#send'),hint=S&&S.textContent;
 T.forEach(t=>t.onchange=()=>{const on=T.filter(x=>x.checked).map(x=>x.value),m='Hi, I’ve got a list: '+(on.length>1?on.slice(0,-1).join(', ')+' and '+on.at(-1):on[0])+'. Can you help?';
   S.textContent=on.length?'“'+m+'”':hint;if(G)G.href=on.length?G.href.split(/[?&]/)[0]+'?&body='+encodeURIComponent(m):G.href.split('?')[0];if(G)G.lastChild.textContent=on.length?`, ${on.length} job${on.length>1?'s':''}`:''});

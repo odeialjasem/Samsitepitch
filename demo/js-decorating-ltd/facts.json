@@ -177,7 +177,7 @@
         ],
         "The worktop": [
           "l",
-          "--x:62%;--y:78%;--dl:8rem;--ml:7rem;--mpx:66%;--mpy:79%"
+          "--x:62%;--y:72%;--dl:8rem;--ml:7rem;--mpx:66%;--mpy:79%"
         ],
         "The walls": [
           "l",
@@ -313,5 +313,5 @@
       "source": "https://find-and-update.company-information.service.gov.uk/company/08840708"
     }
   ],
-  "built_at": "2026-12-24T00:50:04"
+  "built_at": "2026-12-24T10:31:17"
 }

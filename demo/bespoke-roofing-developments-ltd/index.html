@@ -247,9 +247,9 @@ footer{align-items:baseline}
 /* Phones: the photo stops early enough for the line and the score to show above the bottom bar */
 @media (max-width:33.99rem){:is(.strip,.side){--below:12.4rem}:is(.strip,.side):has(.bignum){--below:15.8rem}:is(.strip,.side) .stage{margin-bottom:min(0px,calc(max(100svh,37rem) - var(--dock) - var(--below) - 3.5rem - (var(--mpad,0rem) - 4rem) - var(--mw)/var(--ratio)))}:is(.strip,.side) .first{position:relative;background:var(--ground)}:is(.strip,.side) .words{display:flex;flex-direction:column;align-items:flex-start}:is(.strip,.side) .words .intro{order:1;margin-top:1rem}:is(.strip,.side) .score{margin-top:.7rem;font-size:1rem}.score .nw{white-space:nowrap}}
 @media (min-width:60.01rem) and (max-height:45rem){.roof .first:has(.tool.g) .words .intro{display:none}.hero:has(.roof) .stage h1 em,.roof .stage h1 em{display:block}}
-/* Choices pinned to the photo, answered on a glass card */
+/* Choices pinned to the photo, answered on a glass card. On short phones the photo never stops above its lowest choice (--low) */
 @media (min-width:60.01rem){.roof .tool.g{top:auto;bottom:calc(var(--dock) + 1.4rem);left:auto;width:25rem;padding:1.5rem 1.7rem 1.6rem}.roof .tool.g h2{font-size:1.9rem}.roof .first:has(.tool.g) .words .intro{max-width:var(--iw,min(24vw,26rem))}}
-@media (max-width:33.99rem){.roof:has(.tool.g) .stage{margin-bottom:min(0px,calc(max(100svh,37rem) - var(--dock) - 10.6rem - 3.5rem - (var(--mpad,0rem) - 4rem) - var(--mw)/var(--ratio)))}.roof .first:has(.tool.g){position:relative;background:var(--ground)}}
+@media (max-width:33.99rem){.roof:has(.tool.g) .stage{margin-bottom:min(0px,max(calc(max(100svh,37rem) - var(--dock) - 10.6rem - 3.5rem - (var(--mpad,0rem) - 4rem) - var(--mw)/var(--ratio)),calc((var(--low,0) - 1)*var(--mw)/var(--ratio) + 1.6rem)))}.roof .first:has(.tool.g){position:relative;background:var(--ground)}}
 @media (max-width:60rem){.roof .tool.g{order:-1;padding:1.4rem 1.3rem}.roof .tool.g h2{font-family:var(--head);font-weight:400;font-size:1.9rem;letter-spacing:-.015em}}
 /* Very large text: the menu, the line over the headline and the photo labels go by screen width, so no word is split or cut off */
 @media (max-width:17em){.tabs{--th:calc(11vw + .4rem)}.tabs a{padding:0 2.4vw;font-size:4.1vw;min-height:11vw;white-space:nowrap}.stage h1 em{font-size:4.2vw}.pin{font-size:3.7vw}.pin.l,.pin.r{--l:calc(var(--ml)*.56)}}
@@ -267,6 +267,8 @@ footer{align-items:baseline}
  .job ol{grid-template-columns:minmax(0,1fr);gap:1.8rem;margin:2rem 0 3rem}.job li:nth-child(n){margin-top:0;display:grid;grid-template-columns:4rem minmax(0,1fr);align-content:start}.job li::before{grid-row:1/3;font-size:4.6rem;margin:0}.job li p{max-width:none;font-size:1.125rem;margin-top:.25rem}
  .cost{grid-template-columns:minmax(0,1fr);gap:1.1rem;margin:0 calc(.8rem - var(--gut)) -8rem;padding:1.8rem 1.5rem 2.4rem;border-radius:2rem 2rem 6rem 2rem}.cost dl{grid-template-columns:minmax(0,1fr);gap:.9rem;padding-right:0}.job+.moment{height:36rem}.moment p{padding-bottom:7rem}.talk{padding-block:11rem 4rem}.who{padding-block:2rem 3rem}}
 @media (max-width:17em){.job li:nth-child(n){display:block}.job li::before{font-size:2rem}.cost{padding:1rem;border-radius:1rem}}
+/* Laptop: a soft shade of the page's own dark colour sits behind the line and the score, so they read on a bright photo too */
+@media (min-width:60.01rem){.side .words{position:relative}:is(.roof,.side) .words{isolation:isolate}:is(.roof,.side) .words::before{content:"";position:absolute;z-index:-1;inset:-5.6rem auto -4.4rem -7rem;width:calc(max(17rem,var(--iw,26rem)) + 14rem);background:radial-gradient(closest-side,color-mix(in srgb,var(--deep) 90%,#000),color-mix(in srgb,var(--deep) 84%,transparent) 55%,color-mix(in srgb,var(--deep) 40%,transparent) 80%,transparent)}}
 </style>
 <!-- og:start -->
 <meta property="og:type" content="website">
@@ -284,7 +286,7 @@ footer{align-items:baseline}
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to main content</a>
-<div class="page" style='--brand:#E5813A;--head:"Fraunces";--text:"Hanken Grotesk";--deep:#1B2C4F;--ground:#ECEFF4;--on:#FBF9F4;--iw:max(21vw,15rem);--ratio:1.2698;--hx:30vw;--hy:20.5%;--hs:8.2cqw;--mw:178vw;--mx:88%;--mhx:42%;--mhy:17%;--mhs:18vw;--mwash:.5;--mw1:12%;--mw2:46%;--wash:linear-gradient(200deg,rgb(20 52 108/.62),rgb(20 52 108/.3) 26%,transparent 44%),radial-gradient(38rem 26rem at 0 80%,rgb(24 36 66/.92),rgb(24 36 66/.72) 45%,transparent);--fade:linear-gradient(transparent 10rem,rgb(24 36 66/.55) 28rem);--mpad:8.6rem;--mfade:3rem;--wall:#15508f'>
+<div class="page" style='--brand:#E5813A;--head:"Fraunces";--text:"Hanken Grotesk";--deep:#1B2C4F;--ground:#ECEFF4;--on:#FBF9F4;--low:0.74;--iw:max(21vw,15rem);--ratio:1.2698;--hx:30vw;--hy:20.5%;--hs:8.2cqw;--mw:178vw;--mx:88%;--mhx:42%;--mhy:17%;--mhs:18vw;--mwash:.5;--mw1:12%;--mw2:46%;--wash:radial-gradient(26rem 9rem at 4rem 1rem,rgb(20 52 108/.8),rgb(20 52 108/.5) 50%,transparent),linear-gradient(200deg,rgb(20 52 108/.62),rgb(20 52 108/.3) 26%,transparent 44%),radial-gradient(38rem 26rem at 0 80%,rgb(24 36 66/.92),rgb(24 36 66/.72) 45%,transparent);--fade:linear-gradient(transparent 10rem,rgb(24 36 66/.55) 28rem);--mpad:8.6rem;--mfade:3rem;--wall:#15508f'>
 <nav class="tabs glide-box" aria-label="Jump to"><i class="ghost"></i><i class="ghost"></i><i class="glide"></i><a href="#reviews">Reviews</a><a href="#ask">Questions</a><a href="#form">Message</a></nav>
 <div class="hero roof">
 <header class="in"><b>Bespoke Roofing</b><a class="topcall" href="tel:07821004866">Call Daniel</a></header>
@@ -401,7 +403,7 @@ P.forEach(b=>b.onclick=()=>{P.forEach(x=>x.setAttribute('aria-pressed',x===b));i
   const pic=pics.find(x=>x.dataset.k===b.dataset.k);if(pic){const show=()=>b.getAttribute('aria-pressed')==='true'&&pics.forEach(x=>x.classList.toggle('on',x===pic));pic.loading='eager';pic.decode().then(show,show)}
   A.classList.remove('new');A.firstChild.textContent=b.dataset.h;A.lastChild.textContent=b.dataset.p;requestAnimationFrame(()=>requestAnimationFrame(()=>A.classList.add('new')));
   // Keep the answer in sight, clear of the bars at the top and bottom
-  const r=A.getBoundingClientRect(),d=$('.dock').getBoundingClientRect().top;if(r.bottom>d)scrollBy({top:r.bottom-d+16,behavior:'smooth'});else if(r.top<72)scrollBy({top:r.top-90,behavior:'smooth'})});
+  const r=A.getBoundingClientRect(),d=$('.dock').getBoundingClientRect().top;const z=(A.nextElementSibling||A).getBoundingClientRect().bottom;if(z>d)scrollBy({top:Math.min(z-d+16,r.top-90),behavior:'smooth'});else if(r.top<72)scrollBy({top:r.top-90,behavior:'smooth'})});
 const T=$$('.tick input'),S=$('.said'),G=$('#send'),hint=S&&S.textContent;
 T.forEach(t=>t.onchange=()=>{const on=T.filter(x=>x.checked).map(x=>x.value),m='Hi, I’ve got a list: '+(on.length>1?on.slice(0,-1).join(', ')+' and '+on.at(-1):on[0])+'. Can you help?';
   S.textContent=on.length?'“'+m+'”':hint;if(G)G.href=on.length?G.href.split(/[?&]/)[0]+'?&body='+encodeURIComponent(m):G.href.split('?')[0];if(G)G.lastChild.textContent=on.length?`, ${on.length} job${on.length>1?'s':''}`:''});
