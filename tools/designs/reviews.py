@@ -220,6 +220,8 @@ def from_facts(f, title=None, expand=True):
         if source in meta:
             meta = ""
         cards.append({"text": q[0], "name": name, "meta": meta, "stars": q[2] if len(q) > 2 else None})
+    if title is None and cards and all("From their website" in q[1] for q in r["quotes"]):  # never put the firm's own comments under a Google heading
+        title = "What our customers say"
     if expand and len(cards) > 1:
         return expander(cards, source, f, title=title)
     return section(cards, source, r.get("url"), r.get("count"), title=title, score=r.get("score"))

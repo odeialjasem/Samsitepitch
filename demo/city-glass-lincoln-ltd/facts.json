@@ -1,0 +1,304 @@
+{
+  "slug": "city-glass-lincoln-ltd",
+  "design": "pinned",
+  "email": "info@cityglasslincoln.co.uk",
+  "company_number": "16829524",
+  "mobile": false,
+  "trade": "Glass cut to size",
+  "name": "City Glass",
+  "legal_name": "City Glass Lincoln Ltd",
+  "first_name": "us",
+  "phone": "01522689999",
+  "phone_display": "01522 689999",
+  "base": "Lincoln",
+  "headline": "Broken pane? Glass cut to size in Lincoln.",
+  "intro": "A family glass shop in Lincoln. Bring the measurements, and small panes can often be cut while you wait.",
+  "summary": "Glass cut to size in Lincoln. Greenhouse panes, double-glazed units, safety glass, shelves and splashbacks.",
+  "areas": [
+    "Lincoln"
+  ],
+  "area_note": "We’re at 9 Farrier Road, LN6 3RU.",
+  "services": [
+    [
+      "Single panes",
+      "For greenhouses, garages and sheds.",
+      "green",
+      []
+    ],
+    [
+      "Double-glazed units",
+      "Made in our own Lincoln factory, to go in the frame you’ve already got.",
+      "unit",
+      []
+    ],
+    [
+      "Safety glass",
+      "Toughened for doors, shelves and tables.",
+      "door",
+      []
+    ],
+    [
+      "Splashbacks and balustrades",
+      "For behind the hob, or up the stairs.",
+      "splash",
+      []
+    ],
+    [
+      "Coloured, leaded and frosted",
+      "Lynn’s back door came out just how she wanted it.",
+      "colour",
+      []
+    ]
+  ],
+  "topics": [
+    "A greenhouse pane",
+    "A garage or shed window",
+    "A misted double-glazed unit",
+    "A shelf or table top",
+    "A splashback",
+    "Coloured or frosted glass",
+    "Trade order",
+    "Something else"
+  ],
+  "form_hint": "Width, height and thickness in millimetres",
+  "ask_title": "Send us the size",
+  "ask_text": "Or just ring and tell us what’s broken. We’re here Monday to Friday, eight till four.",
+  "about": {
+    "title": "Kev and Pauline started it. Barry and Kelly joined in",
+    "text": [
+      "We’ve been cutting glass as a family since 2004. We sell to anybody, one pane or a vanload.",
+      "We make it and supply it. If you need it fitting, ask us who to ring."
+    ],
+    "facts": [
+      [
+        "2004",
+        "When Kev and Pauline began"
+      ],
+      [
+        "8 till 4",
+        "Monday to Friday"
+      ],
+      [
+        "Public and trade",
+        "Everyone’s welcome"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#E0A21B",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What broke?",
+      "kind": "pick",
+      "options": [
+        [
+          "Greenhouse",
+          "green",
+          "Measure one that isn’t broken",
+          "Width, then height, in millimetres. If they’re all the same size, that’s the easy way."
+        ],
+        [
+          "Garage window",
+          "door",
+          "Measure the gap, not the glass",
+          "Ask us how much to take off so it slides in. Wear gloves for the old bits."
+        ],
+        [
+          "Misty double glazing",
+          "unit",
+          "The frame can often stay",
+          "Give us the width, height and thickness. The thickness is printed inside the edge on some units."
+        ],
+        [
+          "Shelf or table",
+          "splash",
+          "Tell us what’s going on it",
+          "That decides how thick it should be, and if it needs to be toughened."
+        ]
+      ]
+    },
+    "work": {
+      "title": "One pane or a whole kitchen",
+      "lead": "Cut, made and supplied from Farrier Road."
+    },
+    "moment": [
+      "moment",
+      "Mended within the hour",
+      "Mark rang about some greenhouse panes. We cut them, packed them and loaded the car, and the greenhouse was fixed within the hour."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "A football’s gone through the greenhouse.",
+          "How many panes?"
+        ]
+      ],
+      "more": [
+        [
+          "Can you cut it while I wait?",
+          "Often, for a simple pane. Ruby’s garage glass took about ten minutes. Ring first if you’re coming a long way."
+        ],
+        [
+          "Do you come and fit it?",
+          "No, we make it and supply it. If you don’t want to fit it yourself, ask us who could."
+        ],
+        [
+          "What do I need to bring?",
+          "The width, the height and the thickness. If you’ve got a piece of the old glass, wrap it up well and bring it."
+        ],
+        [
+          "My double glazing’s gone misty. Do I need new windows?",
+          "Often just the glass unit. If the frame’s sound, we can make a new one to go in it."
+        ],
+        [
+          "Does it have to be safety glass?",
+          "In doors, beside doors and low down, yes. Tell us where it’s going and we’ll say."
+        ],
+        [
+          "Are you open on Saturday?",
+          "No. Monday to Friday, eight till four."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Broken pane?",
+      "rest": "",
+      "kind": "strip",
+      "lead": "Lincoln glass shop, 5.0 on Google",
+      "deep": "#24483E",
+      "ground": "#F2F3EC",
+      "vars": "--ratio:1.4995;--hx:31.5vw;--hy:20%;--hs:5.8cqw;--mw:190vw;--mx:54%;--mhx:29%;--mhy:3%;--mhs:14.6vw;--mwash:.55;--mw1:10%;--mw2:26%;--wash:radial-gradient(36rem 12rem at 50% 12%,rgb(246 249 244/.9),rgb(246 249 244/.55) 50%,transparent),radial-gradient(24rem 7rem at 0 0,rgb(246 249 244/.95),rgb(246 249 244/.7) 50%,transparent);--fade:linear-gradient(transparent,transparent);--mpad:12rem;--mfade:3rem;--wall:#e4eae6",
+      "front": []
+    },
+    "job": {
+      "title": "Measure, ring, collect",
+      "steps": [
+        [
+          "Measure it twice",
+          "In millimetres. Write it down as width, then height."
+        ],
+        [
+          "Ring or bring it in",
+          "We’ll say if we can cut it there and then."
+        ],
+        [
+          "Take it home",
+          "Wrapped, with a hand to get it in the car."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "And how many you need."
+        ],
+        [
+          "The thickness",
+          "A table top needs more than a greenhouse."
+        ],
+        [
+          "Plain or toughened",
+          "Toughened glass has to be ordered to size. It can’t be cut later."
+        ],
+        [
+          "Shapes and holes",
+          "Curves and socket holes take extra work."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-yo9-gClXk8k.jpg",
+      "alt": "Pots of flowers on a greenhouse sill",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "green": {
+      "file": "u-IxWJRBFpx_Q.jpg",
+      "alt": "Plants pressing against tall greenhouse windows",
+      "sizes": "100vw"
+    },
+    "unit": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "White sash-style windows in a stone cottage",
+      "sizes": "100vw"
+    },
+    "door": {
+      "file": "u-3JdubjN5xTI.jpg",
+      "alt": "A white kitchen with a long island",
+      "sizes": "100vw"
+    },
+    "splash": {
+      "file": "u-BmqCwvRKAks.jpg",
+      "alt": "A white kitchen with a sink under a wide window",
+      "sizes": "100vw"
+    },
+    "colour": {
+      "file": "u-9UJ2R2uPbq0.jpg",
+      "alt": "A white leaded window in a cobbled wall",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-dvjWB4uN25c.jpg",
+      "alt": "A cottage garden with trees and a hedge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-NGGkGzslIaM.jpg",
+      "alt": "Tape measure held against a length of timber",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs behind a stone wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 50,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=City%20Glass%20Lincoln%20Limited&query_place_id=ChIJZbzWG_FPeEgRlULacoVhb70",
+    "short": "Google",
+    "quotes": [
+      [
+        "Needed some replacement panels for my greenhouse. Phoned these guys, explained and they invited me down. Cut the pieces I needed immediately, packed and loaded it into my car for me. I was away and the greenhouse fixed within the hour. Excellent friendly, helpful service and I would highly recommend them. Thanks again fellas.....Mark",
+        "Mark F",
+        5
+      ],
+      [
+        "Thank you so much for letting me visit to confirm the design and colours of the glazing for my back door. I'm thrilled with the outcome. It looks just as we wanted - fabulous! Perfect dimensions, lovely bright colours and thin lead. Thank you SO much for listening and exceeding my excpectations.",
+        "Lynn G",
+        5
+      ],
+      [
+        "I followed the other reviews and went to City Glass. Very impressed with customer service and price. I needed glass to replace a garage window and it was cut quickly and accurately within 10 minutes. Would definitely use again.",
+        "Ruby C",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Glass suppliers since 2004, founded by Kev and Pauline Chapman, son Barry and daughter Kelly joined; public and trade; double-glazed units manufactured in our factory in Lincoln; toughened glass, balustrades, splashbacks, decorative, sandblasted, coloured and Georgian bar units, cut-to-size glass; manufactured and supplied by City Glass, installed by another firm; 9 Farrier Rd, Lincoln LN6 3RU; Monday to Friday 08:00 to 16:00, closed Saturday and Sunday; 01522 689999; Timothy B: replacement double-glazed unit in less than 2 hours (seen 24 Dec 2026)",
+      "source": "https://cityglasslincoln.com/"
+    },
+    {
+      "text": "The limited company dates from 3 November 2025; the family business from 2004, so the page says family, never company, since 2004 (seen 24 Dec 2026)",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16829524"
+    },
+    {
+      "text": "Google: 5.0 from 50 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=City%20Glass%20Lincoln%20Limited&query_place_id=ChIJZbzWG_FPeEgRlULacoVhb70"
+    },
+    {
+      "text": "Active company 16829524",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16829524"
+    }
+  ],
+  "built_at": "2026-12-24T01:26:50"
+}

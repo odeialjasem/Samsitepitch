@@ -1,0 +1,325 @@
+{
+  "slug": "jc-kitchen-bathrooms-ltd",
+  "design": "pinned",
+  "email": "jckitchenbathroom@gmail.com",
+  "company_number": "15989519",
+  "mobile": true,
+  "trade": "Kitchen and bathroom fitters",
+  "name": "JC Kitchen & Bathrooms",
+  "legal_name": "JC Kitchen & Bathrooms Ltd",
+  "first_name": "Jamie",
+  "phone": "07817603380",
+  "phone_display": "07817 603380",
+  "base": "Norwich",
+  "headline": "What can you keep? Kitchen and bathroom fitters in Norwich.",
+  "intro": "Kitchen and bathroom fitters in Norwich. You might not need to change all of it. Jamie will tell you.",
+  "summary": "Kitchens, bathrooms and wet rooms in Norwich, from new worktops to the whole room.",
+  "areas": [
+    "Norwich",
+    "Dereham",
+    "Wymondham",
+    "Aylsham",
+    "Drayton",
+    "Horsford",
+    "Taverham",
+    "Hellesdon",
+    "Catton",
+    "Horsham St Faith",
+    "Golden Triangle"
+  ],
+  "area_note": "Ring if you’re just outside.",
+  "services": [
+    [
+      "Bathrooms",
+      "Even tiny ones. Showers, tiling, flooring, the lot.",
+      "bath",
+      [
+        "Guaranteed for a year"
+      ]
+    ],
+    [
+      "Kitchens",
+      "New units and worktops, or new worktops on the units you’ve got.",
+      "kitchen",
+      []
+    ],
+    [
+      "Wet rooms",
+      "Sealed underneath before a single tile goes on.",
+      "wet",
+      []
+    ],
+    [
+      "Tiling and floors",
+      "On their own, or as part of the room.",
+      "tiles",
+      []
+    ],
+    [
+      "Bigger jobs",
+      "Two rooms knocked into one, or the whole house done up.",
+      "plaster",
+      []
+    ]
+  ],
+  "topics": [
+    "A bathroom",
+    "A wet room",
+    "A kitchen",
+    "Worktops, sink or taps",
+    "Tiling or flooring",
+    "Knocking through",
+    "Something else"
+  ],
+  "form_hint": "Rough size of the room, and what you’d like to keep",
+  "ask_title": "Show Jamie the room",
+  "ask_text": "Send a few photos and the rough size. The first visit’s free.",
+  "about": {
+    "title": "Too much money? Say so",
+    "text": [
+      "One customer’s first quote came to a bit more than they wanted to pay. Jamie suggested a cheaper way, and it turned out better than the first plan.",
+      "We sort out the trades as well, so there’s one person to ring."
+    ],
+    "facts": [
+      [
+        "One year",
+        "Guarantee on every job"
+      ],
+      [
+        "20 years",
+        "And more, in the trade"
+      ],
+      [
+        "Insured",
+        "Fully"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#A4552B",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Tap what you’ve got.",
+      "kind": "pick",
+      "options": [
+        [
+          "The basin",
+          "bath",
+          "Often an easy swap",
+          "If the pipes stay where they are, a new basin and tap is a small job."
+        ],
+        [
+          "The shower",
+          "wet",
+          "Keep it, if it’s dry behind",
+          "Loose tiles or a soft wall mean water’s getting in. Then it’s worth taking out."
+        ],
+        [
+          "The tiles",
+          "tiles",
+          "New ones change it most",
+          "Old tiles usually come off first, so the new ones have something sound to stick to."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Part of the room, or all of it",
+      "lead": "Kitchens too. Have a look at what we do."
+    },
+    "moment": [
+      "moment",
+      "Same kitchen, new worktops",
+      "Ian had new worktops, sinks and taps. Now Jamie’s “due back to do more work for us soon”."
+    ],
+    "talk": {
+      "title": "How a chat might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s a really small bathroom.",
+          "What’s in there now?"
+        ]
+      ],
+      "more": [
+        [
+          "Can I keep the kitchen units?",
+          "Often, if they’re solid. New worktops, a sink and taps can go on the units you’ve got."
+        ],
+        [
+          "Do I have to find a plumber and an electrician?",
+          "No, we organise the trades. Ask who’ll do the gas and electrics, as those need someone registered."
+        ],
+        [
+          "Will the price go up halfway?",
+          "You get a clear quote first. Ask what happens if we find something rotten under the floor."
+        ],
+        [
+          "How long will I be without a shower?",
+          "It depends on the room. Ask Jamie for the days in order, so you can plan round it."
+        ],
+        [
+          "How soon will I hear back?",
+          "Jamie replies within one working day."
+        ],
+        [
+          "What if something goes wrong later?",
+          "Every job’s guaranteed for one year. Ring Jamie."
+        ]
+      ]
+    },
+    "open": {
+      "big": "What can\nyou keep?",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Norwich kitchen fitters, 5.0 on Google",
+      "deep": "#24372F",
+      "ground": "#F1F3F0",
+      "on": "#24372F",
+      "vars": "--iw:max(19vw,15rem);--ratio:1.4995;--hx:50.5vw;--hy:21.5%;--hs:7.1cqw;--mw:190vw;--mx:64%;--mhx:33%;--mhy:16%;--mhs:16vw;--mwash:.8;--mw1:18%;--mw2:40%;--wash:linear-gradient(200deg,rgb(247 248 247/.8),rgb(247 248 247/.55) 28%,transparent 46%),radial-gradient(44rem 28rem at 0 88%,rgb(28 46 39/.95),rgb(28 46 39/.86) 52%,rgb(28 46 39/.3) 78%,transparent);--fade:linear-gradient(transparent 60rem,transparent);--mpad:8.2rem;--mfade:3rem;--wall:#eceeed",
+      "front": [],
+      "pins": {
+        "The basin": [
+          "r",
+          "--x:41%;--y:72%;--dl:6rem;--ml:5.4rem;--mpx:42%;--mpy:70%"
+        ],
+        "The shower": [
+          "r",
+          "--x:46.5%;--y:43%;--dl:6.6rem;--ml:5.8rem;--mpx:46.5%;--mpy:43%"
+        ],
+        "The tiles": [
+          "l",
+          "--x:62%;--y:57%;--dl:5rem;--ml:4.6rem;--mpx:66%;--mpy:57%"
+        ]
+      }
+    },
+    "job": {
+      "title": "Everything in the right order",
+      "steps": [
+        [
+          "Old bits out, pipes in",
+          "Whatever’s staying gets covered up first. Wiring goes in now too."
+        ],
+        [
+          "Plaster, seal, tile",
+          "The part you can’t see is what keeps the water out."
+        ],
+        [
+          "Fitted and finished",
+          "Kim says we tidied up at the end of every day."
+        ]
+      ],
+      "price": [
+        [
+          "What stays",
+          "Good units, a sound floor or a decent bath all save money."
+        ],
+        [
+          "Moving the pipes",
+          "A toilet that stays put is a cheaper toilet."
+        ],
+        [
+          "The tiles",
+          "Big ones, tiny ones and patterns all take different time."
+        ],
+        [
+          "Behind the wall",
+          "Old damp has to be put right before anything new goes on."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-GU2iaEpbIQQ.jpg",
+      "alt": "A small white-tiled bathroom with a plant",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "bath": {
+      "file": "u-vLrJsvmHstA.jpg",
+      "alt": "A white bathroom with a corner shower and a plant on a stool",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-WRy3gg0qAW4.jpg",
+      "alt": "A kitchen with grey-green painted cupboards and a round table",
+      "sizes": "100vw"
+    },
+    "wet": {
+      "file": "u-8RXUZg5h_QA.jpg",
+      "alt": "A walk-in shower tiled in pale stone",
+      "sizes": "100vw"
+    },
+    "tiles": {
+      "file": "u-7cm9oKHLFHY.jpg",
+      "alt": "Small square tiles in orange, green and blue",
+      "sizes": "100vw"
+    },
+    "plaster": {
+      "file": "u-Re1O5byZ8bY.jpg",
+      "alt": "Hands spreading plaster with a wide knife",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-x1cPojx3CNs.jpg",
+      "alt": "A black kitchen tap over a white sink",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-K681pLrE1Is.jpg",
+      "alt": "A wall of small pale green tiles",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-WHwu_Pzo37s.jpg",
+      "alt": "A kitchen with a wooden table and copper pans",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 10,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=JC%20Kitchen%20%26%20Bathrooms%20Ltd&query_place_id=ChIJU6xU5L3h2UcRurXNGmA93BQ",
+    "short": "Google",
+    "quotes": [
+      [
+        "Jamie did a fantastic job of replacing all our work tops and fitting new sinks and taps. He was very professional, and gave good advice about the task but very much listened to what we wanted. His work was exceptional, so much so that he is due back to do more work for us soon. 100% recommended!",
+        "Ian H",
+        5
+      ],
+      [
+        "Really pleased with the work Jamie did on our bathroom. He was friendly, reliable and kept us updated throughout. The finish looks great and everything was left tidy.  We’d definitely recommend JC Kitchens & Bathrooms to anyone looking for a bathroom fitter in Norwich or Norfolk.",
+        "Archie W",
+        5
+      ],
+      [
+        "I can't recommend Jamie and his team enough. He fitted our new bathroom in good time, overcoming some issues on the way, but it didn't stop him. A fantastic job!",
+        "Scott T",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Kitchens, bathrooms and wet rooms across Norwich and Norfolk; organise the trades; free home survey; clear quote before work starts; 20+ years’ experience; fully insured and every job guaranteed for one year; full renovations, knock throughs, tiling, flooring; fully tanked wet rooms; send a few photos; areas; customer review: tiny bathroom, first quote a bit more than wanted, ideas to make it more cost effective turned out better than originally asked for; Kim Willis: tidied at the end of every day; 07817 603380 (seen 24 Dec 2026)",
+      "source": "https://jckitchensnorfolk.co.uk/"
+    },
+    {
+      "text": "Jamie replies within one working day (seen 24 Dec 2026)",
+      "source": "https://jckitchensnorfolk.co.uk/contact"
+    },
+    {
+      "text": "Google: 5.0 from 10 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=JC%20Kitchen%20%26%20Bathrooms%20Ltd&query_place_id=ChIJU6xU5L3h2UcRurXNGmA93BQ"
+    },
+    {
+      "text": "Active company 15989519",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/15989519"
+    }
+  ],
+  "built_at": "2026-12-24T01:26:39"
+}

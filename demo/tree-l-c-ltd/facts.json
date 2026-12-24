@@ -1,0 +1,319 @@
+{
+  "slug": "tree-l-c-ltd",
+  "design": "pinned",
+  "email": "info@treelc.co.uk",
+  "company_number": "09012492",
+  "mobile": true,
+  "trade": "Tree surgeons",
+  "name": "Tree LC",
+  "legal_name": "Tree L C Ltd",
+  "first_name": "Ed",
+  "phone": "07788847288",
+  "phone_display": "07788 847288",
+  "base": "Horsham, West Sussex",
+  "headline": "Neat hedges, healthy trees. Tree surgeons in Horsham.",
+  "intro": "Tree surgeons in Horsham. Ed will tell you what to cut, what to leave, and the best month to do it.",
+  "summary": "Tree and hedge care around Horsham. Trimming, thinning, felling and stumps, with everything cleared.",
+  "areas": [
+    "Horsham",
+    "Barns Green",
+    "Southwater",
+    "Slinfold",
+    "Cowfold",
+    "Henfield",
+    "Pulborough",
+    "Storrington",
+    "Steyning",
+    "Amberley"
+  ],
+  "area_note": "Ring Ed if your village isn’t here.",
+  "services": [
+    [
+      "Hedges",
+      "One customer calls it “second to none”.",
+      "hedge",
+      []
+    ],
+    [
+      "Thinning and shaping",
+      "Lets the light back in, or takes it back to a size that fits.",
+      "climb",
+      []
+    ],
+    [
+      "Pollarding",
+      "Cut back hard while it’s asleep for the winter.",
+      "bare",
+      [
+        "October to February"
+      ]
+    ],
+    [
+      "Taking a tree down",
+      "A piece at a time, on ropes if it needs it.",
+      "logs",
+      []
+    ],
+    [
+      "Stumps",
+      "Ground out below the soil. The chippings make good mulch.",
+      "stump",
+      []
+    ]
+  ],
+  "topics": [
+    "A hedge",
+    "A tree to thin or shorten",
+    "A tree to come down",
+    "A stump",
+    "Dead branches",
+    "Not sure, just advice",
+    "Something else"
+  ],
+  "form_hint": "What is it, how tall, and what’s underneath?",
+  "ask_title": "Ask Ed about your tree",
+  "ask_text": "A photo with somebody standing next to it shows how tall it is. Quotes are free.",
+  "about": {
+    "title": "Ed knows his trees",
+    "text": [
+      "Ed Coulson runs it. Customers say he’s “super careful and helpful”, and that he knows a lot.",
+      "Lorraine had just moved in, so Ed gave her some gardening tips as well."
+    ],
+    "facts": [
+      [
+        "NPTC",
+        "Qualified"
+      ],
+      [
+        "BS 3998",
+        "The tree work standard we keep to"
+      ],
+      [
+        "Free",
+        "Quotes"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D0624F",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "When’s the best time?",
+      "kind": "pick",
+      "options": [
+        [
+          "Winter",
+          "bare",
+          "Pollards, and big shaping jobs",
+          "From October to February most trees are dormant, so a hard cut upsets them less."
+        ],
+        [
+          "Spring",
+          "hedge",
+          "Mind the nests",
+          "Birds nest from about March to August. Leave the hedge alone if there’s a nest in it."
+        ],
+        [
+          "Late summer",
+          "climb",
+          "Hedges, once the nests are empty",
+          "A cut now stays neat into winter. Get in early, as everybody asks at once."
+        ],
+        [
+          "Any time",
+          "stump",
+          "Dead branches and stumps",
+          "These don’t have to wait for a season. Text Ed a photo."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Everything from the hedge up",
+      "lead": "And the stump, if you want that gone too."
+    },
+    "moment": [
+      "moment",
+      "They even took the old leaves",
+      "Ed’s team took down a tree and some shrubs for Lorraine. Then they cleared up all the leaves that were there before they came."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The hedge is over the gutters.",
+          "When was it last cut?"
+        ]
+      ],
+      "more": [
+        [
+          "Will you wreck the lawn?",
+          "We’re careful, and we clear up. Customers have called it “immaculately tidy” and “clean and tidy”."
+        ],
+        [
+          "Do I need permission?",
+          "You might. Ask the council if the tree’s protected or you’re in a conservation area. Check before booking anything."
+        ],
+        [
+          "Does it have to come down?",
+          "Not always. Thinning it, or making it smaller, can be enough. Ask Ed what he’d do."
+        ],
+        [
+          "There’s a nest in it. What now?",
+          "Leave it alone till the birds have gone. It’s against the law to disturb one that’s in use."
+        ],
+        [
+          "Can I keep the logs or chippings?",
+          "Say so before we start, and we’ll leave them. Chippings are good on flower beds."
+        ],
+        [
+          "Is a quote free?",
+          "Yes. Ring Ed, or text a photo first."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Neat hedges,\nhealthy trees.",
+      "rest": "",
+      "kind": "side",
+      "lead": "Horsham tree surgeons, 5.0 on Google",
+      "deep": "#48292A",
+      "ground": "#F3EFEB",
+      "on": "#FDFAF4",
+      "vars": "--ratio:2.2222;--hx:4.2vw;--hy:24%;--hs:5.89cqw;--mw:260vw;--mx:46%;--mhx:30.2%;--mhy:20%;--mhs:14.4vw;--mwash:.72;--mw1:10%;--mw2:44%;--wash:linear-gradient(100deg,rgb(22 36 20/.82),rgb(22 36 20/.5) 34%,transparent 56%),radial-gradient(50rem 22rem at 0 92%,rgb(20 32 16/.9),rgb(20 32 16/.7) 52%,transparent);--fade:linear-gradient(transparent 26rem,rgb(30 34 22/.3) 40rem);--mpad:8.4rem;--mfade:3rem;--wall:#33452b",
+      "front": []
+    },
+    "job": {
+      "title": "Look, cut, sweep",
+      "steps": [
+        [
+          "Ed has a look",
+          "He tells you what it needs, and if it’d be better in another month."
+        ],
+        [
+          "The work",
+          "Branches come down in pieces, away from the shed and the flower beds."
+        ],
+        [
+          "The clear-up",
+          "Branches, leaves and sawdust."
+        ]
+      ],
+      "price": [
+        [
+          "How tall, how wide",
+          "A big tree means more climbing."
+        ],
+        [
+          "What’s below",
+          "A shed or greenhouse means going slowly, with ropes."
+        ],
+        [
+          "Getting it out",
+          "Straight to the drive is quicker than through the house."
+        ],
+        [
+          "How often",
+          "A hedge cut every year is a smaller job each time."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-wOZFQmCYCxU.jpg",
+      "alt": "A long clipped hedge in front of a cottage with brick chimneys",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "hedge": {
+      "file": "u-IJa036KWLNw.jpg",
+      "alt": "A tall hedge along the road in front of a white house",
+      "sizes": "100vw"
+    },
+    "climb": {
+      "file": "u-2D7ywn_iBv0.jpg",
+      "alt": "A tree surgeon in a helmet roped into a bare tree",
+      "sizes": "100vw"
+    },
+    "bare": {
+      "file": "u-dvjWB4uN25c.jpg",
+      "alt": "A cottage garden with trees and a hedge",
+      "sizes": "100vw"
+    },
+    "logs": {
+      "file": "u-V11_jDoLhaY.jpg",
+      "alt": "Logs stacked beside a tree",
+      "sizes": "100vw"
+    },
+    "stump": {
+      "file": "u-Whc7yVd45wA.jpg",
+      "alt": "Gloved hands cutting a stump low with a chainsaw",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-xsAj4IwTYik.jpg",
+      "alt": "A red rake pulling yellow leaves into a pile",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-rBY5Ek86oOI.jpg",
+      "alt": "A hedge trimmer cutting the side of a hedge",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-vgrUU9YUPi8.jpg",
+      "alt": "A brick cottage with a neat lawn, a clipped hedge and gravel paths",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 19,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Tree%20LC&query_place_id=ChIJi7JYCHPqdUgRaM3bDxh0N04",
+    "short": "Google",
+    "quotes": [
+      [
+        "Highly recommend Ed and his team.  I had a tree removed, plus several other shrubs. The work was carried out quickly and very efficiently. The garden and path to the side of the house was left clean and tidy.  They even cleared away all the leaves that were already in the garden!  Ed is very knowledgeable and even gave me some gardening tips which, having just moved in, were gratefully received  I would absolutely recommend them and will be using them again.",
+        "Lorraine",
+        5
+      ],
+      [
+        "We always have excellent service from Tree LC in all areas of our garden.    In particular their hedge cutting is second to none.",
+        "Google review",
+        5
+      ],
+      [
+        "There are some people who call themselves tree surgeons and they are not. Ed is incredibly knowledgeable and did an excellent job in our garden taming and removing our trees. Ed is super careful and helpful.  Far better than any one else we have tried. I highly recommend him without hesitation. Brilliant work again. Thank you Ed!",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Horsham tree surgeons; British Standard 3998 as a minimum; NPTC qualified; free quotes; areas; 07788 847288 (seen 24 Dec 2026)",
+      "source": "https://www.treelc.co.uk/"
+    },
+    {
+      "text": "Felling and dismantling at any time of year except with roosting bats or nesting birds; stump ground to below ground level, chippings an excellent garden mulch; crown thinning lets in light; crown reduction for a tree that has outgrown its place; deadwooding; pollarding between October and February (seen 24 Dec 2026)",
+      "source": "https://www.treelc.co.uk/our-services"
+    },
+    {
+      "text": "Ed Coulson, 07788 847288, 1 Saxon Crescent, Horsham RH12 2HX (seen 24 Dec 2026)",
+      "source": "https://www.treelc.co.uk/contact-us"
+    },
+    {
+      "text": "Google: 5.0 from 19 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Tree%20LC&query_place_id=ChIJi7JYCHPqdUgRaM3bDxh0N04"
+    },
+    {
+      "text": "Active company 09012492",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/09012492"
+    }
+  ],
+  "built_at": "2026-12-24T01:26:28"
+}

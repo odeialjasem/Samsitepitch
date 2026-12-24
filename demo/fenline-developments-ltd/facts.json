@@ -1,0 +1,314 @@
+{
+  "slug": "fenline-developments-ltd",
+  "design": "pinned",
+  "email": "enquiries@fenlinetreesurgery.com",
+  "company_number": "16473925",
+  "mobile": true,
+  "trade": "Tree surgeons",
+  "name": "Fenline Tree Surgery",
+  "legal_name": "Fenline Developments Ltd",
+  "first_name": "Jared",
+  "phone": "07731105958",
+  "phone_display": "07731 105958",
+  "base": "Ramsey, Huntingdon",
+  "headline": "What happens to the wood? Tree surgeons in Ramsey and Huntingdon.",
+  "intro": "Tree surgeons in Ramsey, near Huntingdon. We can take it away, leave you some, or leave a pile for the hedgehogs.",
+  "summary": "Tree surgeons for Huntingdon, St Neots and Cambridge. Trees cut back, taken down and cleared away.",
+  "areas": [
+    "Ramsey",
+    "Huntingdon",
+    "St Neots",
+    "Cambridge"
+  ],
+  "area_note": "And the villages in between.",
+  "services": [
+    [
+      "Making a tree smaller",
+      "Shorter and lighter, but still the right shape.",
+      "climb",
+      []
+    ],
+    [
+      "Taking trees down",
+      "One customer had four large ones out, and the garden left immaculate.",
+      "logs",
+      []
+    ],
+    [
+      "Stumps",
+      "Ground out, so you can plant or turf over the top.",
+      "stump",
+      []
+    ],
+    [
+      "Room for wildlife",
+      "Dead wood and spare branches left where they’ll do some good.",
+      "wild",
+      []
+    ],
+    [
+      "Estates and councils",
+      "Bigger sites, looked after with the same care.",
+      "estate",
+      []
+    ]
+  ],
+  "topics": [
+    "A tree to make smaller",
+    "A tree to come down",
+    "A dead or leaning tree",
+    "A stump",
+    "A council, estate or business",
+    "Something else"
+  ],
+  "form_hint": "What sort of tree, how tall, and what would you like done with the wood?",
+  "ask_title": "Ask Jared about your tree",
+  "ask_text": "A photo from a few steps back helps. We’re here Monday to Friday, nine till five.",
+  "about": {
+    "title": "Jared and Wayne turn up, and tidy up",
+    "text": [
+      "Customers name them both. One got in touch on a Wednesday, and by the Friday four big trees were coming down.",
+      "They’ll give you advice about the tree first, if you’d like it."
+    ],
+    "facts": [
+      [
+        "Weekdays",
+        "Nine till five"
+      ],
+      [
+        "Ramsey",
+        "Where we’re based"
+      ],
+      [
+        "Wildlife",
+        "Dead wood left for it, where we can"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#C26A14",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What would you like done with it?",
+      "kind": "pick",
+      "options": [
+        [
+          "Take it away",
+          "climb",
+          "All gone by the time we leave",
+          "Ryan had a big dead tree taken down. We took the wood away and left the place tidy."
+        ],
+        [
+          "Leave me logs",
+          "logs",
+          "Good for next winter",
+          "Fresh logs are too wet to burn. Stack them off the ground under cover for a year or two."
+        ],
+        [
+          "Make a wildlife pile",
+          "wild",
+          "For beetles and hedgehogs",
+          "Pick a shady corner. We’ll leave the dead wood there, and you leave it alone."
+        ],
+        [
+          "Cut me some planks",
+          "planks",
+          "It’s been done",
+          "Jared cut some oak planks for Collette to use on future projects. Ask before we start."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Cut back, taken down, cleared up",
+      "lead": "For gardens, estates and councils."
+    },
+    "moment": [
+      "moment",
+      "The children got to help",
+      "Jared’s team stopped their tools so Collette’s children could “help” move the logs."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s a big old pine.",
+          "What’s it standing next to?"
+        ]
+      ],
+      "more": [
+        [
+          "How soon can you come?",
+          "Ring and ask. One customer waited two days, but it depends what else is booked in."
+        ],
+        [
+          "Will you leave a mess?",
+          "No. “Left the garden immaculate despite 4 large trees coming down”, says one customer."
+        ],
+        [
+          "Do I need permission?",
+          "You might, if the tree’s protected or you’re in a conservation area. Ask your council before booking the work."
+        ],
+        [
+          "Could you just make it smaller?",
+          "Often, yes. It keeps its shape and lets more light in."
+        ],
+        [
+          "The tree’s dead. Is it safe?",
+          "Keep people away from under it, and ring us. Dead branches can drop without any wind."
+        ],
+        [
+          "Is there a best time of year?",
+          "It depends on the tree. Birds nest from about March to August, so look for nests first."
+        ]
+      ]
+    },
+    "open": {
+      "big": "What happens\nto the wood?",
+      "rest": "",
+      "kind": "strip",
+      "lead": "Huntingdon tree surgeons, 5.0 on Google",
+      "deep": "#24405F",
+      "ground": "#F2F1EC",
+      "vars": "--ratio:1.3278;--hx:4.2vw;--hy:15.5%;--hs:6.6cqw;--mw:165vw;--mx:58%;--mhx:26.5%;--mhy:4%;--mhs:13.6vw;--mwash:.35;--mw1:8%;--mw2:30%;--wash:linear-gradient(rgb(226 238 252/.7),rgb(226 238 252/.3) 24%,transparent 40%);--fade:linear-gradient(transparent,transparent);--mpad:12rem;--mfade:3rem;--wall:#a9c8f0",
+      "front": []
+    },
+    "job": {
+      "title": "From tall tree to tidy garden",
+      "steps": [
+        [
+          "Jared has a look",
+          "He’ll say what he’d do, and what he’d leave."
+        ],
+        [
+          "Down it comes",
+          "With you and the dog indoors."
+        ],
+        [
+          "The wood goes where you want",
+          "Then we rake up."
+        ]
+      ],
+      "price": [
+        [
+          "The size of it",
+          "More tree, more climbing, more to carry."
+        ],
+        [
+          "How near the house",
+          "Close to a roof, it comes down in small pieces."
+        ],
+        [
+          "The state it’s in",
+          "Dead trees can’t always be climbed."
+        ],
+        [
+          "What you’re keeping",
+          "Leaving the logs with you means less to take away."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-jHU0dKDD-4I.jpg",
+      "alt": "A wide oak beside a field path under a blue sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "climb": {
+      "file": "u-jmDOAIgSMSY.jpg",
+      "alt": "A cherry picker reaching into tall greenery",
+      "sizes": "100vw"
+    },
+    "logs": {
+      "file": "u-6b2-LdRN72s.jpg",
+      "alt": "Cut logs lying on a sunny lawn",
+      "sizes": "100vw"
+    },
+    "stump": {
+      "file": "u-Whc7yVd45wA.jpg",
+      "alt": "Gloved hands cutting a stump low with a chainsaw",
+      "sizes": "100vw"
+    },
+    "wild": {
+      "file": "u-lLiAVJAh7cM.jpg",
+      "alt": "A pile of old logs in the woods",
+      "sizes": "100vw"
+    },
+    "estate": {
+      "file": "u-dvjWB4uN25c.jpg",
+      "alt": "A cottage garden with trees and a hedge",
+      "sizes": "100vw"
+    },
+    "planks": {
+      "file": "u-NGGkGzslIaM.jpg",
+      "alt": "Tape measure held against a length of timber",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-V11_jDoLhaY.jpg",
+      "alt": "Logs stacked beside a tree",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-GSCoe7Uk8A8.jpg",
+      "alt": "A stack of split logs",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-1uhpg8wq-po.jpg",
+      "alt": "A brick cottage beside a lawn and tall trees",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 10,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Fenline%20tree%20surgery&query_place_id=ChIJsWPOC5S1niIRHex6UI5czcU",
+    "short": "Google",
+    "quotes": [
+      [
+        "Jared and Wayne were fantastic, we reached out on a wednesday and by Friday they were on the job. Great guys with a great work ethic, left the garden immaculate despite 4 large trees coming down. Highly recommended.",
+        "Google review",
+        5
+      ],
+      [
+        "Excellent service, from quoting through to the completion of work which was for the removal of a large pine tree in our garden. Jared and Wayne were professional and exceptionally tidy. We would highly recommend them.",
+        "Google review",
+        5
+      ],
+      [
+        "Brilliant service, turned up on time and did what they said. Gave great advice on the trees and left no mess. Would certainly use again.",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Fenline Tree Surgery, Ramsey Huntingdon; tree pruning, crown reduction, removal, stump grinding; local businesses, county and district councils, large estate owners; branches reused for wildlife and dead wood left where possible; Collette T: very large oak and yew taken down, Jared cut some oak planks for future projects, stopped tools so the children could help moving logs; Ryan W: wood taken away; Huntingdon, Ramsey, St Neots, Cambridge; 07731 105958 (seen 24 Dec 2026)",
+      "source": "https://fenlinetreesurgery.com/"
+    },
+    {
+      "text": "Hopbine Court, Ramsey; Monday to Friday 9am to 5pm (seen 24 Dec 2026)",
+      "source": "https://fenlinetreesurgery.com/contact-us-2"
+    },
+    {
+      "text": "Fenline Development Limited, trading as Fenline Tree Surgery (seen 24 Dec 2026)",
+      "source": "https://fenlinetreesurgery.com/privacy-policy"
+    },
+    {
+      "text": "Google: 5.0 from 10 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Fenline%20tree%20surgery&query_place_id=ChIJsWPOC5S1niIRHex6UI5czcU"
+    },
+    {
+      "text": "Active company 16473925",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16473925"
+    }
+  ],
+  "built_at": "2026-12-24T01:15:35"
+}

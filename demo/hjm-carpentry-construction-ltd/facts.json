@@ -1,0 +1,315 @@
+{
+  "slug": "hjm-carpentry-construction-ltd",
+  "design": "pinned",
+  "email": "info@hjmcc.co.uk",
+  "company_number": "16494562",
+  "mobile": true,
+  "trade": "Carpenters",
+  "name": "HJM Carpentry",
+  "legal_name": "HJM Carpentry & Construction Ltd",
+  "first_name": "Hayden",
+  "phone": "07471223544",
+  "phone_display": "07471 223544",
+  "base": "Stroud, Gloucestershire",
+  "headline": "What’s under your stairs? Carpenters in Stroud.",
+  "intro": "Carpenters in Stroud. Hayden builds cupboards and drawers for the spaces nothing from a shop will fit.",
+  "summary": "Carpenters for Stroud, Gloucester and Cheltenham. Fitted storage, kitchens, doors, stairs and conversions.",
+  "areas": [
+    "Stroud",
+    "Gloucester",
+    "Cheltenham",
+    "The Cotswolds"
+  ],
+  "area_note": "Ring Hayden if you’re not sure.",
+  "services": [
+    [
+      "Under-stairs storage",
+      "Drawers, cupboards, or a door to hide the lot.",
+      "under",
+      []
+    ],
+    [
+      "Kitchens",
+      "The old one out, the new one in, and changed to suit you.",
+      "kitchen",
+      []
+    ],
+    [
+      "Doors, floors and shelves",
+      "Four heavy oak doors for one customer, a new floor for another.",
+      "door",
+      []
+    ],
+    [
+      "Lofts, garages and barns",
+      "Turned into rooms, stairs and all.",
+      "loft",
+      []
+    ],
+    [
+      "Outside",
+      "Cladding, garden doors, and roofs cut to fit.",
+      "outside",
+      []
+    ]
+  ],
+  "topics": [
+    "Under the stairs",
+    "A kitchen",
+    "Doors, floors or shelves",
+    "A loft, garage or barn",
+    "Something outside",
+    "A few small jobs",
+    "Something else"
+  ],
+  "form_hint": "Rough width, height and depth, if you’ve got a tape handy",
+  "ask_title": "Show Hayden the space",
+  "ask_text": "A photo and three measurements will do. The quote’s free.",
+  "about": {
+    "title": "You can still live there while he works",
+    "text": [
+      "Jeannie had a kitchen redone. Hayden’s crew left the place “as liveable as possible” each day.",
+      "Sara recommended Hayden to her mum, who had a new kitchen as well."
+    ],
+    "facts": [
+      [
+        "Over 10 years",
+        "In the trade"
+      ],
+      [
+        "Free",
+        "Quotes, no obligation"
+      ],
+      [
+        "Stroud",
+        "And across Gloucestershire"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#B8683A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Tap a gap.",
+      "kind": "pick",
+      "options": [
+        [
+          "Under the stairs",
+          "under",
+          "Drawers, doors, or both",
+          "Tracy’s was an awkward space. Hayden built the cabinet off-site, then took a day to fit it and finish it off."
+        ],
+        [
+          "The landing",
+          "door",
+          "Shelves go where a wardrobe can’t",
+          "Measure the width at the top, middle and bottom. Old walls are never straight."
+        ],
+        [
+          "The stairs",
+          "loft",
+          "New ones, or going up another floor",
+          "For a loft room the stairs come first, because they decide what fits upstairs."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Made for the gap you’ve got",
+      "lead": "Small jobs and whole houses."
+    },
+    "moment": [
+      "moment",
+      "“I’ve never seen such a tidy skip!”",
+      "Trish had the “ugly tiles” on a 1970s bungalow swapped for new cladding, and a door put in to the garden."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s full of coats and the hoover.",
+          "How deep does it go?"
+        ]
+      ],
+      "more": [
+        [
+          "Can you build round the meter?",
+          "Usually, as long as it can still be read and turned off. Send a photo of it."
+        ],
+        [
+          "Can I paint it myself?",
+          "Yes. Tracy wanted to paint the doors, so Hayden left them off, then came back to hang them."
+        ],
+        [
+          "Will it be a mess?",
+          "There’ll be dust. But the place gets swept. “Everything was left spotless”, says Tracy."
+        ],
+        [
+          "Do you only do big jobs?",
+          "No. For Debra the team built drawers, hung new doors and put up shelves in one go."
+        ],
+        [
+          "Can you change a kitchen I’ve bought?",
+          "Yes. Sara says Hayden didn’t just fit it out of the box, but adapted the units to suit."
+        ],
+        [
+          "Is the quote free?",
+          "Yes, and there’s no obligation."
+        ]
+      ]
+    },
+    "open": {
+      "big": "What’s under\nyour stairs?",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Stroud carpenters, 5.0 on Google",
+      "deep": "#46403A",
+      "ground": "#F4F0EA",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.4995;--hx:58vw;--hy:19%;--hs:5.4cqw;--mw:185vw;--mx:62%;--mhx:31.4%;--mhy:13%;--mhs:14vw;--mwash:.88;--mw1:18%;--mw2:44%;--wash:linear-gradient(250deg,rgb(246 238 228/.84),rgb(246 238 228/.6) 34%,transparent 52%),radial-gradient(38rem 26rem at 0 92%,rgb(52 43 36/.94),rgb(52 43 36/.78) 48%,transparent);--fade:linear-gradient(transparent,transparent);--mpad:8.4rem;--mfade:3rem;--wall:#efe5d8",
+      "front": [],
+      "pins": {
+        "Under the stairs": [
+          "l",
+          "--x:62%;--y:68%;--dl:9rem;--ml:8.2rem;--mpx:62%;--mpy:78%"
+        ],
+        "The landing": [
+          "r",
+          "--x:36%;--y:21%;--dl:7.2rem;--ml:6.4rem;--mpx:52%;--mpy:44%"
+        ],
+        "The stairs": [
+          "r",
+          "--x:26%;--y:52%;--dl:6.2rem;--ml:5.6rem;--mpx:36%;--mpy:56%"
+        ]
+      }
+    },
+    "job": {
+      "title": "Measured, made, tidied",
+      "steps": [
+        [
+          "Send a photo and some sizes",
+          "Then Hayden comes to measure up."
+        ],
+        [
+          "Built to fit",
+          "Often off-site, so there’s less sawdust in your hall."
+        ],
+        [
+          "Fitted and swept up",
+          "Paint it yourself, or ask us to finish it."
+        ]
+      ],
+      "price": [
+        [
+          "The shape",
+          "Slopes and odd corners take longer than a square box."
+        ],
+        [
+          "What it’s made of",
+          "Painted board costs less than solid oak."
+        ],
+        [
+          "Drawers or doors",
+          "Drawers have more in them, so they cost more."
+        ],
+        [
+          "One job or three",
+          "Doors and shelves at the same visit save you money."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-ukA7CLd-LqE.jpg",
+      "alt": "A carpeted staircase with oak posts and iron spindles",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "under": {
+      "file": "u--3w-DoXV-qk.jpg",
+      "alt": "A wooden staircase with a space underneath",
+      "sizes": "100vw"
+    },
+    "kitchen": {
+      "file": "u-e_J73qui2bo.jpg",
+      "alt": "Green painted kitchen cupboards under a window",
+      "sizes": "100vw"
+    },
+    "door": {
+      "file": "u-K2qofQMdr6w.jpg",
+      "alt": "White panelled doors in a newly finished hall",
+      "sizes": "100vw"
+    },
+    "loft": {
+      "file": "u-wEcXRsOd0HE.jpg",
+      "alt": "A bright loft room with a window in the roof",
+      "sizes": "100vw"
+    },
+    "outside": {
+      "file": "u-WSjAqAe46hI.jpg",
+      "alt": "Oiled wooden decking along the side of a red house",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-1uhpg8wq-po.jpg",
+      "alt": "A brick cottage beside a lawn and tall trees",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-NGGkGzslIaM.jpg",
+      "alt": "Tape measure held against a length of timber",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-VdT0JXy630A.jpg",
+      "alt": "A cottage with a bow window on each side of the door",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 26,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=HJM%20Carpentry%20%26%20Construction%20Ltd&query_place_id=ChIJhdum1KjARaERKR6Sn_x_Omk",
+    "short": "Google",
+    "quotes": [
+      [
+        "Hayden and the team did a fantastic job updating the outside of our 1970's bungalow by replacing ugly tiles with modern cladding and adding a door direct to the garden. They are a very professional team and nothing was too much trouble. The quality of the work was of the highest standard and they were very tidy - I've never seen such a tidy skip! I would highly recommend Hayden if you want a professional, high quality and reliable service.",
+        "Trish J",
+        5
+      ],
+      [
+        "Hayden and his complete crew of sub contractors were brilliant. Trustworthy, reliable, knowledgeable, conscientious and willing to do anything! They were also very clean & tidy. Having a kitchen redone affects your entire living space, but they always left the place as liveable as possible. I would highly recommend this crew, and if i have anything done in the future Hayden will be my first call. Thank you HJM carpentry & construction. Fabulous job.",
+        "Jeannie W",
+        5
+      ],
+      [
+        "HJM Carpentry and construction. Hayden created and built for us bespoke under stair cupboard and storage drawers. We are and remain 100% delighted with the results. The team also carried out a number of other jobs around our home, including sourcing and hanging new doors fitted shelves all work carried out was completed to a very high standard and on time. A very professional, tidy dedicated friendly team. Would have no hesitation in highly recommended their work and services.",
+        "Debra M",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Carpentry, joinery, renovations covering Stroud, Gloucester, Cheltenham, the Cotswolds; over a decade of experience; free, no obligation quote; first and second fix, kitchens, renovations, bespoke storage, cut and truss roofs, stairs, loft, garage and barn conversions, new builds; review: Hayden fitted four heavy oak doors (seen 24 Dec 2026)",
+      "source": "https://hjm-carpentry.co.uk/"
+    },
+    {
+      "text": "Phone 07471 223544 and company match recorded by our researcher on 24 Dec 2026 (seen 24 Dec 2026)",
+      "source": "https://hjm-carpentry.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 26 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=HJM%20Carpentry%20%26%20Construction%20Ltd&query_place_id=ChIJhdum1KjARaERKR6Sn_x_Omk"
+    },
+    {
+      "text": "Active company 16494562",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16494562"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:49"
+}

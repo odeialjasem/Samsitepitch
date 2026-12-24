@@ -1,0 +1,312 @@
+{
+  "slug": "bramham-electrical-ltd",
+  "design": "pinned",
+  "email": "enquiries@bramham-electrical.co.uk",
+  "company_number": "06313338",
+  "mobile": false,
+  "trade": "Electricians",
+  "name": "Bramham Electrical",
+  "legal_name": "Bramham Electrical Ltd",
+  "first_name": "Trevor",
+  "phone": "01553763685",
+  "phone_display": "01553 763685",
+  "base": "King’s Lynn",
+  "headline": "Just one light? Electricians in King’s Lynn.",
+  "intro": "Electricians in King’s Lynn. One new light, a new fuse board, or anything in between. Trevor will send someone.",
+  "summary": "Electricians in King’s Lynn for homes, rented houses and businesses. Small jobs welcome.",
+  "areas": [
+    "King’s Lynn"
+  ],
+  "area_note": "Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "Lights, sockets and switches",
+      "One or twenty. Clare’s had us back a few times for lights.",
+      "light",
+      []
+    ],
+    [
+      "Fuse boards and wiring",
+      "For houses, shops and industry.",
+      "board",
+      []
+    ],
+    [
+      "Rented houses",
+      "The electrical check a landlord needs, by a firm the NICEIC has approved to do it.",
+      "rent",
+      []
+    ],
+    [
+      "Heating and car charging",
+      "Electric heaters, and a charger for the car.",
+      "car",
+      []
+    ],
+    [
+      "Alarms, gates and door entry",
+      "Fire alarms and emergency lights too, for shops and workshops.",
+      "gate",
+      []
+    ]
+  ],
+  "topics": [
+    "A light, socket or switch",
+    "Something’s stopped working",
+    "A fuse board or rewire",
+    "A rented house check",
+    "A car charger",
+    "A business or workshop",
+    "Something else"
+  ],
+  "form_hint": "Which room, and what’s it doing?",
+  "ask_title": "Tell Trevor what needs doing",
+  "ask_text": "However small it is. We’re here Monday to Friday, eight till five.",
+  "about": {
+    "title": "You ring Trevor. He sends the right person",
+    "text": [
+      "We’ve been electricians for more than 25 years, for houses, shops and factories.",
+      "Lesley says the price was fair, and we stuck to it."
+    ],
+    "facts": [
+      [
+        "25 years",
+        "And a bit more"
+      ],
+      [
+        "Insured",
+        "Public and indemnity"
+      ],
+      [
+        "Austin Street",
+        "In King’s Lynn"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#B9622B",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Big or small?",
+      "kind": "pick",
+      "options": [
+        [
+          "One light",
+          "light",
+          "Yes, we’ll come for one",
+          "Have the new light ready if you’ve bought one. If not, ask Trevor what would suit the room."
+        ],
+        [
+          "It’s stopped working",
+          "switch",
+          "Tell us what happened first",
+          "Did it buzz, flicker or trip the board? Switch it off and leave it off till we’ve looked."
+        ],
+        [
+          "A rented house",
+          "rent",
+          "The check, and any repairs",
+          "Have the last report to hand if there is one, and a time the tenant can let us in."
+        ],
+        [
+          "A shop or workshop",
+          "board",
+          "Lights, power, fire alarms",
+          "Tell us your opening hours, so we can plan when to turn things off."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From a bedside lamp to a factory",
+      "lead": "The same number for all of it."
+    },
+    "moment": [
+      "moment",
+      "Yes, even a garden fountain",
+      "Michael’s needed a new pump wiring in. Charlie turned up first thing, sorted an old switch as well, and took the old pump away."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s only one light, sorry.",
+          "That’s fine. Which room?"
+        ]
+      ],
+      "more": [
+        [
+          "How soon can you come?",
+          "Ring and ask. Clare called at lunchtime and we were there about an hour later. It won’t always be that quick."
+        ],
+        [
+          "Do I need to buy the light myself?",
+          "You can, or ask us first. Some fittings are heavy, and some aren’t safe in a bathroom."
+        ],
+        [
+          "Something keeps tripping. What should I do?",
+          "Unplug whatever you used last and leave it unplugged. If it still trips, leave that switch off and ring us."
+        ],
+        [
+          "How often does a rented house need checking?",
+          "In England, at least every five years, and sooner if the last report says so."
+        ],
+        [
+          "What does it cost?",
+          "That depends on the job. Ask for the price before we start."
+        ],
+        [
+          "Are you insured?",
+          "Yes, fully. Ask to see it if you’d like to."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Just one\nlight?",
+      "rest": "",
+      "kind": "strip",
+      "lead": "King’s Lynn electricians, 5.0 on Google",
+      "deep": "#3E322D",
+      "ground": "#F1EFEC",
+      "vars": "--ratio:1.4995;--hx:51.5vw;--hy:19.5%;--hs:8.2cqw;--wash:linear-gradient(rgb(240 242 247/.78),rgb(240 242 247/.5) 30%,transparent 50%);--mw:190vw;--mx:85%;--mhx:43%;--mhy:16.5%;--mhs:17vw;--mwash:.85;--mw1:30%;--mw2:62%;--fade:linear-gradient(transparent,transparent);--mpad:8.2rem;--mfade:3rem;--wall:#ccd1da",
+      "front": []
+    },
+    "job": {
+      "title": "Ring, fix, done",
+      "steps": [
+        [
+          "Tell Trevor",
+          "What it is, where it is, and when you’re in."
+        ],
+        [
+          "Someone comes out",
+          "Ask for the price before we start."
+        ],
+        [
+          "It works",
+          "Try it before we go."
+        ]
+      ],
+      "price": [
+        [
+          "Where the cable runs",
+          "Behind plaster takes longer than under a floor."
+        ],
+        [
+          "The age of the wiring",
+          "Old wiring may need sorting before we can add to it."
+        ],
+        [
+          "The fitting",
+          "You can buy your own, or ask us to."
+        ],
+        [
+          "More than one job",
+          "Save up a few. It’s one visit instead of three."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-wItbwu49Wdc.jpg",
+      "alt": "A white bed with a small lit wall lamp beside it",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "light": {
+      "file": "u-I2EpGVnGzlU.jpg",
+      "alt": "A black lamp on a brick wall",
+      "sizes": "100vw"
+    },
+    "board": {
+      "file": "u-PkHf7BUWbtk.jpg",
+      "alt": "Testing the wiring inside a fuse board",
+      "sizes": "100vw"
+    },
+    "rent": {
+      "file": "u-bBdA8WKhPBY.jpg",
+      "alt": "A street of red-brick terraced houses",
+      "sizes": "100vw"
+    },
+    "car": {
+      "file": "u-DqkqZkS3wdc.jpg",
+      "alt": "A car plugged in on a drive",
+      "sizes": "100vw"
+    },
+    "gate": {
+      "file": "u-RBsD3Lm887g.jpg",
+      "alt": "Tall wooden gates across a paved drive",
+      "sizes": "100vw"
+    },
+    "switch": {
+      "file": "u-39Npb2siceI.jpg",
+      "alt": "Electrician fitting a wall switch",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-cwL7afYCV7Y.jpg",
+      "alt": "A pond beside a deck with sun loungers",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-4kgJW92pVTk.jpg",
+      "alt": "A tool bag open on a floor beside a skirting board",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-B9nRzMIZ6OE.jpg",
+      "alt": "Brick houses with tiled roofs behind a stone wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 7,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Bramham%20Electrical%20Ltd&query_place_id=ChIJvenJ6jGL10cRXp4wE25_MMc",
+    "short": "Google",
+    "quotes": [
+      [
+        "Outstanding service from this brilliant local company . I have used them a few times now for  light installations. They are polite , tidy and just offer great customer service . Look no further if you need any electrical work . Called Trevor lunchtime today and the team were here about an hour later , to install my new light . Wouldn’t go anywhere else . Thank you",
+        "Clare H",
+        5
+      ],
+      [
+        "Phoned Trevor about wiring in a replacement pump for our large garden fountain. He promised to send someone this morning and Charlie turned up first thing. He was polite, friendly and knowledgeable. Fitted the new pump and sorted out historic issues with kinetic switch efficiently. Even took away the old pump and wiring. Would recommend.",
+        "Michael B",
+        5
+      ],
+      [
+        "Really efficient and friendly service. A fair price quoted and stuck to. It’s refreshing to deal with a company that provides personal and professional service and pays attention to getting things right. I will definitely use them again.",
+        "Lesley S",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Read by our researcher on 24 Dec 2026: over 25 years experience; homes, businesses and industry; Monday to Friday 8am to 5pm; 01553 763685; The Stables, Austin Street, King’s Lynn; fuse boards and wiring, fire alarms, emergency lighting, electric heating, security, data cabling, car charging, electric gates, door entry; full public and indemnity insurance (seen 24 Dec 2026)",
+      "source": "https://www.electricians-norfolk.com/"
+    },
+    {
+      "text": "Approved by the NICEIC to carry out rented-home safety inspections (seen 24 Dec 2026)",
+      "source": "https://www.electricians-norfolk.com/landlord-services"
+    },
+    {
+      "text": "Trevor Bramham named, company number 06313338 (seen 24 Dec 2026)",
+      "source": "https://www.electricians-norfolk.com/privacy-policy"
+    },
+    {
+      "text": "Google: 5.0 from 7 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Bramham%20Electrical%20Ltd&query_place_id=ChIJvenJ6jGL10cRXp4wE25_MMc"
+    },
+    {
+      "text": "Active company 06313338",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/06313338"
+    }
+  ],
+  "built_at": "2026-12-24T01:05:23"
+}

@@ -1,0 +1,330 @@
+{
+  "slug": "canalside-landscaping-and-green-space-management-ltd",
+  "design": "pinned",
+  "email": "shane.canalside@gmail.com",
+  "company_number": "17160496",
+  "mobile": true,
+  "trade": "Gardens and green spaces",
+  "name": "Canalside Landscaping",
+  "legal_name": "Canalside Landscaping And Green Space Management Ltd",
+  "first_name": "Shane",
+  "phone": "07713236813",
+  "phone_display": "07713 236813",
+  "base": "Bathampton, Bath",
+  "headline": "Mow it, or let it flower? Gardens and green spaces in Bath.",
+  "intro": "Shane cuts grass every week and looks after wildflower meadows too. He’ll help you choose.",
+  "summary": "Mowing, meadows, hedges, planting and patios around Bath.",
+  "areas": [
+    "Bathampton",
+    "Bath"
+  ],
+  "area_note": "We’re based in Bathampton. Further out? Ring Shane and ask.",
+  "services": [
+    [
+      "Grass cutting",
+      "Gardens, sports pitches and shared greens.",
+      "mow",
+      []
+    ],
+    [
+      "Wildflower meadows",
+      "Sown, cut and looked after through the year.",
+      "wild",
+      []
+    ],
+    [
+      "Hedges and planting",
+      "Kept in shape, or started from scratch.",
+      "hedge",
+      []
+    ],
+    [
+      "Patios, steps and walls",
+      "Sleepers, retaining walls and pergolas too.",
+      "patio",
+      []
+    ],
+    [
+      "Ponds",
+      "Somewhere for the frogs, and for you to sit.",
+      "pond",
+      []
+    ]
+  ],
+  "topics": [
+    "Regular mowing",
+    "A wildflower patch",
+    "A clear-up",
+    "Hedges or planting",
+    "A patio, steps or a wall",
+    "A shared green"
+  ],
+  "form_hint": "Roughly how big is it, and what’s it like now?",
+  "ask_title": "Tell Shane about your patch",
+  "ask_text": "One photo from the back door is a good start.",
+  "about": {
+    "title": "Shane does the talking and the work",
+    "text": [
+      "He’s based in Bathampton. People say he turns up on time, and that he’s a very genuine guy.",
+      "In July 2026 he joined the Chartered Institute of Horticulture."
+    ],
+    "facts": [
+      [
+        "Bathampton",
+        "Just outside Bath"
+      ],
+      [
+        "Homes and greens",
+        "Gardens, pitches, shared land"
+      ],
+      [
+        "5.0 on Google",
+        "From 12 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-X5ThSAAa-Rg.jpg",
+      "alt": "A man mowing the grass under apple trees",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "mow": {
+      "file": "u-zfwyrIA6bFw.jpg",
+      "alt": "A mower on a cut lawn",
+      "sizes": "100vw"
+    },
+    "wild": {
+      "file": "u-3nf7LmCy1tI.jpg",
+      "alt": "A path through long autumn grasses",
+      "sizes": "100vw"
+    },
+    "over": {
+      "file": "u-6xMClJG5dW8.jpg",
+      "alt": "Gloved hands lifting a weed from a bed",
+      "sizes": "100vw"
+    },
+    "shared": {
+      "file": "u-I9C_ZBNeC8s.jpg",
+      "alt": "A red-brick house behind a hedge, with a grass verge, a kerb and the road in front",
+      "sizes": "100vw"
+    },
+    "hedge": {
+      "file": "u-rBY5Ek86oOI.jpg",
+      "alt": "A hedge trimmer cutting the side of a hedge",
+      "sizes": "100vw"
+    },
+    "pond": {
+      "file": "u-cwL7afYCV7Y.jpg",
+      "alt": "A pond beside a deck with sun loungers",
+      "sizes": "100vw"
+    },
+    "patio": {
+      "file": "u-ebrpvrJQu-0.jpg",
+      "alt": "A clean stone patio behind a brick house",
+      "sizes": "100vw"
+    },
+    "plant": {
+      "file": "u-L3hyEbDk194.jpg",
+      "alt": "Stepping stones winding through a flower border",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-hMnON34Y-yo.jpg",
+      "alt": "A small paved garden with a shed, fence and seats",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-6KTPm7R_mLM.jpg",
+      "alt": "A wooden chair on a small patio among plants",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-F7aue2ipBPI.jpg",
+      "alt": "A garden path between two banks of lavender",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D9B0D0",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What have you got?",
+      "kind": "pick",
+      "options": [
+        [
+          "Grass to cut",
+          "mow",
+          "How often would you like us?",
+          "Tell Shane the size, roughly, and whether there’s a gate wide enough for a mower."
+        ],
+        [
+          "A bit to let go",
+          "wild",
+          "Start with one patch",
+          "Leave it uncut through spring and early summer. Cut it once the flowers have dropped their seed, and take the cuttings away."
+        ],
+        [
+          "It’s got away from me",
+          "over",
+          "That’s a normal call",
+          "Sonja needed a clean-up at short notice. Send a photo and don’t tidy it first."
+        ],
+        [
+          "A shared green",
+          "shared",
+          "For flats, clubs and estates",
+          "We cut sports pitches and shared green spaces as well as gardens."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What Shane looks after",
+      "lead": "From a front lawn to a whole green."
+    },
+    "moment": [
+      "moment",
+      "A few prices to pick from",
+      "George got more than one option, and a proper talk about each before anything started."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Can I have a meadow in a small garden?",
+          "Yes. Even a strip along the fence."
+        ]
+      ],
+      "more": [
+        [
+          "Isn’t a meadow just leaving it?",
+          "Not quite. It needs cutting and clearing once a year, or the grass takes over from the flowers."
+        ],
+        [
+          "When do you sow one?",
+          "Autumn or spring. The ground should be fairly bare, and it mustn’t be fed."
+        ],
+        [
+          "Will it look scruffy?",
+          "Mow a neat path through it, or an edge round it, and it looks meant."
+        ],
+        [
+          "Would you come for a small job?",
+          "Ring and ask. A clear-up is how some people start with us."
+        ],
+        [
+          "Do you do patios as well?",
+          "Yes, with steps, walls, sleepers and pergolas."
+        ],
+        [
+          "Can you help before a drive goes in?",
+          "James asked Shane for advice on the ground for his. Tell him what’s planned."
+        ]
+      ]
+    },
+    "job": {
+      "title": "How it starts, and how it carries on",
+      "steps": [
+        [
+          "Ring Shane",
+          "Tell him what you’ve got and what you wish it was."
+        ],
+        [
+          "He gives you options",
+          "You can do some of it now and some of it next year."
+        ],
+        [
+          "He does it, and comes back if you like",
+          "James had his garden cleared, and he’s asking Shane back for the rest."
+        ]
+      ],
+      "price": [
+        [
+          "How much ground",
+          "A rough length and width is enough to begin with."
+        ],
+        [
+          "How often",
+          "Regular cuts keep each visit short."
+        ],
+        [
+          "Getting in",
+          "Steps or a narrow gate mean smaller machines."
+        ],
+        [
+          "What goes away",
+          "Cuttings and rubbish all have to be carried off."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Mow it, or\nlet it flower?",
+      "lead": "Bath gardens and meadows, 5.0 on Google",
+      "deep": "#2C3B2E",
+      "ground": "#EFF2EA",
+      "on": "#FBF7EC",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20%;--hs:6.8cqw;--mw:168vw;--mx:66%;--mhx:33.5%;--mhy:19%;--mhs:12.4vw;--wash:linear-gradient(rgb(24 44 74/.62),rgb(24 44 74/.28) 34%,transparent 54%),radial-gradient(40rem 25rem at 0 72%,rgb(38 52 40/.94),rgb(38 52 40/.7) 48%,transparent);--mpad:6rem;--wall:#2f5fa0;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#2C3B2E 88%,transparent) 25rem);--mfade:4rem;--mwash:.45;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 12,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Canalside%20Landscaping%20and%20Green%20Space%20Management&query_place_id=ChIJoyl8ko2BWooRwZelKbz540Y",
+    "short": "Google",
+    "quotes": [
+      [
+        "Shane was brilliant! Arrived on time, gave us a few price options and spoke to us in great detail before and throughout the works. Very genuine guy and will be definitely using him again",
+        "George B",
+        5
+      ],
+      [
+        "Shane has been excellent, helping clear garden rubbish and also advising on groundwork for a drive I am building. I will be using Canalside/Shane again on the rest of our projects.",
+        "James W",
+        5
+      ],
+      [
+        "Would definitely recommend Canalside Landscaping and Waste Management - excellent communication, professional service and great value for money, 5 stars 🌟🌟🌟🌟🌟",
+        "Connie R",
+        5
+      ],
+      [
+        "Polite, professional and punctual. Arrived on short notice for much needed garden clean up. Great value for money and  highly recommend.",
+        "Sonja B",
+        5
+      ],
+      [
+        "Excellent service. Professional, friendly, trustworthy and approachable. You will not be disappointed. Can’t recommend enough",
+        "Erika H",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Grass cutting, wildflower meadows, hedges, planting, patios, ponds, sleepers, retaining walls, steps, pergolas; homes, sports pitches and shared green spaces; July 2026 membership of the Chartered Institute of Horticulture (seen 24 Dec 2026)",
+      "source": "https://www.canalsidelandscapingandgreenspace.co.uk/"
+    },
+    {
+      "text": "Based in Bathampton, BA2 6UX; 07713 236813 (seen 24 Dec 2026)",
+      "source": "https://www.canalsidelandscapingandgreenspace.co.uk/about-us"
+    },
+    {
+      "text": "Google: 5.0 from 12 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Canalside%20Landscaping%20and%20Green%20Space%20Management&query_place_id=ChIJoyl8ko2BWooRwZelKbz540Y"
+    },
+    {
+      "text": "Active company 17160496, incorporated 15 April 2026",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/17160496"
+    }
+  ],
+  "built_at": "2026-12-24T01:29:56"
+}

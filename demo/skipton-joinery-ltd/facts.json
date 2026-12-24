@@ -1,0 +1,314 @@
+{
+  "slug": "skipton-joinery-ltd",
+  "design": "pinned",
+  "email": "info@skiptonjoinery.co.uk",
+  "company_number": "12347728",
+  "mobile": false,
+  "trade": "Joiners",
+  "name": "Skipton Joinery",
+  "legal_name": "Skipton Joinery Ltd",
+  "first_name": "Jonathan",
+  "phone": "01756794775",
+  "phone_display": "01756 794775",
+  "base": "Skipton",
+  "headline": "Made to fit your house. Joiners in Skipton.",
+  "intro": "Stairs, doors, windows and shelves, made in our own workshop and fitted by us.",
+  "summary": "Made-to-measure joinery from a Skipton workshop.",
+  "areas": [
+    "Skipton",
+    "Ilkley",
+    "Keighley",
+    "Harrogate",
+    "Settle",
+    "Burnley"
+  ],
+  "area_note": "Our workshop’s at Airedale Business Centre, Skipton, BD23 2DD.",
+  "services": [
+    [
+      "Staircases",
+      "With cupboards underneath, if you’d like.",
+      "stairs",
+      []
+    ],
+    [
+      "Windows",
+      "Sash and period styles, and newer ones too.",
+      "window",
+      []
+    ],
+    [
+      "Doors",
+      "Inside, outside, and the odd-shaped ones.",
+      "door",
+      []
+    ],
+    [
+      "Wardrobes and bookcases",
+      "Built round your room.",
+      "shelves",
+      []
+    ],
+    [
+      "Kitchens, gates and roof trusses",
+      "Big or small, it comes off the same bench.",
+      "gate",
+      []
+    ]
+  ],
+  "topics": [
+    "A staircase",
+    "Windows",
+    "Doors",
+    "Wardrobes or shelves",
+    "A kitchen",
+    "Something else"
+  ],
+  "form_hint": "Rough sizes, and what’s there now",
+  "ask_title": "Send Jonathan the sizes",
+  "ask_text": "Rough ones are fine. We’ll measure it properly.",
+  "about": {
+    "title": "Jonathan and his team",
+    "text": [
+      "There’s 45 years of experience between us, and a workshop where it all gets made.",
+      "One customer had new windows from Ferguson and James, and says they rejuvenated the whole place."
+    ],
+    "facts": [
+      [
+        "45 years",
+        "Between us"
+      ],
+      [
+        "Our own workshop",
+        "With a spray booth"
+      ],
+      [
+        "4.9 on Google",
+        "From 9 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-n0Hc77iyEAI.jpg",
+      "alt": "A wooden staircase with turned spindles",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "door": {
+      "file": "u-ap3n3KnB5H4.jpg",
+      "alt": "A planked wooden door and leaded window in a stone wall",
+      "sizes": "100vw"
+    },
+    "window": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "White sash-style windows in a stone cottage",
+      "sizes": "100vw"
+    },
+    "stairs": {
+      "file": "u-ukA7CLd-LqE.jpg",
+      "alt": "A carpeted staircase with cream spindles",
+      "sizes": "100vw"
+    },
+    "shelves": {
+      "file": "u-LVMi1lJOp7s.jpg",
+      "alt": "A wall of pale fitted wardrobes",
+      "sizes": "100vw"
+    },
+    "shop": {
+      "file": "u-v13x0qU4afA.jpg",
+      "alt": "A sunlit joiner's workshop with tools on the benches",
+      "sizes": "100vw"
+    },
+    "gate": {
+      "file": "u-RBsD3Lm887g.jpg",
+      "alt": "Tall wooden gates across a paved drive",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-NbdUuX9p2Kw.jpg",
+      "alt": "A wooden plane on a bench covered in shavings",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-v8vz-Roj8zo.jpg",
+      "alt": "Chisels on a wooden bench",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-XxsVlMQ_ukc.jpg",
+      "alt": "A row of stone houses with rows of chimney pots",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#C98B55",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What are you missing?",
+      "kind": "pick",
+      "options": [
+        [
+          "A door",
+          "door",
+          "Measure the hole, not the door",
+          "Width at the top, middle and bottom. Old frames are hardly ever square."
+        ],
+        [
+          "A window",
+          "window",
+          "Take a photo of the best one",
+          "If you’ve one good old window left, we can look at making others to go with it."
+        ],
+        [
+          "Stairs",
+          "stairs",
+          "Floor to floor",
+          "Measure straight up from one floor to the next. Then tell us what’s in the way."
+        ],
+        [
+          "Somewhere for books",
+          "shelves",
+          "Go right to the ceiling",
+          "We made one customer a huge bookcase, with its own ladder."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Out of our own workshop",
+      "lead": "We’ll fit it, deliver it, or you can collect."
+    },
+    "moment": [
+      "moment",
+      "A bookcase that needed a ladder",
+      "So we made the ladder as well. Then we fitted the lot in a customer’s bedroom."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Nothing in this house is square.",
+          "That’s all right. We’ll measure it."
+        ]
+      ],
+      "more": [
+        [
+          "Can you match what’s here?",
+          "Bring a piece in, or send a photo with a tape measure beside it. We’ll tell you how close we can get."
+        ],
+        [
+          "Can I have it without fitting?",
+          "Yes. We can deliver it, or you can collect it."
+        ],
+        [
+          "How long will it take?",
+          "It depends what’s on the bench. Ask Jonathan before you book anybody else."
+        ],
+        [
+          "My house is listed. Can I change the windows?",
+          "Ask the council’s conservation officer first. You’ll often need consent."
+        ],
+        [
+          "Do you only do wood?",
+          "No. Ask us about other windows as well."
+        ],
+        [
+          "Are you insured?",
+          "Yes, with public and product liability cover."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a tape measure to a finish",
+      "steps": [
+        [
+          "Tell us what you’d like",
+          "Rough sizes and a photo are enough to start."
+        ],
+        [
+          "We measure and price it",
+          "You choose the wood, the shape and the finish."
+        ],
+        [
+          "We make it, then fit it",
+          "It’s sprayed in our own booth before it leaves."
+        ]
+      ],
+      "price": [
+        [
+          "The wood",
+          "Oak costs more than softwood."
+        ],
+        [
+          "The shape",
+          "Curves and old mouldings take longer to make."
+        ],
+        [
+          "The finish",
+          "Bare, primed, or sprayed and ready."
+        ],
+        [
+          "Fitting",
+          "Or save that, and collect it from us."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Made to fit\nyour house.",
+      "lead": "Skipton joiners, 4.9 on Google",
+      "deep": "#3B2A20",
+      "ground": "#F2EFEB",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20.4%;--hs:6.4cqw;--mw:170vw;--mx:34%;--mhx:16.6%;--mhy:15%;--mhs:12.4vw;--wash:radial-gradient(40rem 25rem at 0 72%,rgb(59 42 32/.94),rgb(59 42 32/.7) 48%,transparent);--mpad:7.4rem;--wall:#d7d5d1;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#3B2A20 88%,transparent) 25rem);--mfade:4rem;--mwash:0;"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 9,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Skipton%20Joinery%20Ltd&query_place_id=ChIJyxLnPbTze0gRf85ERyai_gI",
+    "short": "Google",
+    "quotes": [
+      [
+        "High quality bespoke bedroom furniture - huge bookcase with ladder and separate cupboard - beautifully manufactured and effortlessly installed with every attention to detail and for a sensible price! I would highly recommend Jonathan and his team.",
+        "Google review",
+        5
+      ],
+      [
+        "Great new Windows provided to totally rejuvenate my property. Excellent communication throughout & great quality & professional workmanship from Ferguson & James.",
+        "Google review",
+        5
+      ],
+      [
+        "Jonathan and his team have installed a new staircase with understairs cupboards. We have been extremely pleased with the work. Guys on site were very professional and helpful.",
+        "Google review",
+        5
+      ],
+      [
+        "Great joinery company. Excellent customer service, quality workmanship, very accomodating and reaonsably priced. I would highly recommend.",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Doors, sash and period windows, staircases, wardrobes, kitchens, gates, roof trusses; own Skipton workshop with a spray booth; fits, delivers or collect; 45 years of experience between them; public and product liability; Skipton, Ilkley, Keighley, Harrogate, Burnley, Settle; Airedale Business Centre, BD23 2DD (seen 24 Dec 2026)",
+      "source": "https://www.skiptonjoinery.co.uk/"
+    },
+    {
+      "text": "Google: 4.9 from 9 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Skipton%20Joinery%20Ltd&query_place_id=ChIJyxLnPbTze0gRf85ERyai_gI"
+    },
+    {
+      "text": "Active company 12347728, incorporated 4 December 2019",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/12347728"
+    }
+  ],
+  "built_at": "2026-12-24T01:04:39"
+}

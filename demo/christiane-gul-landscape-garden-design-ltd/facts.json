@@ -1,0 +1,324 @@
+{
+  "slug": "christiane-gul-landscape-garden-design-ltd",
+  "design": "pinned",
+  "email": "cgulgardens@gmail.com",
+  "company_number": "11370835",
+  "mobile": true,
+  "trade": "Garden design",
+  "name": "Christiane Gul",
+  "legal_name": "Christiane Gul Landscape & Garden Design Ltd",
+  "first_name": "Christiane",
+  "phone": "07789588028",
+  "phone_display": "07789 588028",
+  "base": "Harrogate",
+  "headline": "See your garden before it’s dug. Garden design in Harrogate.",
+  "intro": "Christiane draws it and models it in 3D first, so you can change your mind while it’s still on paper.",
+  "summary": "Garden design, 3D models, drawings and planting plans in Harrogate.",
+  "areas": [
+    "Harrogate",
+    "Huby"
+  ],
+  "area_note": "Christiane has worked in Harrogate and Huby. Ring to ask about yours.",
+  "services": [
+    [
+      "The first idea",
+      "A layout you can talk about, with the big decisions in it.",
+      "plan",
+      []
+    ],
+    [
+      "3D models",
+      "See the steps, the seats and the heights before you pay for any stone.",
+      "new",
+      []
+    ],
+    [
+      "Drawings to build from",
+      "So landscapers are all pricing the same garden.",
+      "lawn",
+      []
+    ],
+    [
+      "Planting plans",
+      "What goes where, and how much of it.",
+      "plant",
+      []
+    ]
+  ],
+  "topics": [
+    "The whole garden",
+    "One border",
+    "Privacy",
+    "A planting plan",
+    "I’m not sure yet"
+  ],
+  "form_hint": "What do you want to do out there?",
+  "ask_title": "Tell Christiane about your garden",
+  "ask_text": "Photos from an upstairs window are the most useful.",
+  "about": {
+    "title": "Textiles first, then gardens",
+    "text": [
+      "Christiane was a textile designer in Mexico City. Then she trained at the Oxford College of Garden Design.",
+      "Tessa found her by chance online. She says Christiane listened, then came back with a design they loved."
+    ],
+    "facts": [
+      [
+        "Oxford College of Garden Design",
+        "Where she trained"
+      ],
+      [
+        "Drawn, then built",
+        "Plans and 3D models"
+      ],
+      [
+        "5.0 on Google",
+        "From 8 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-_5GB3bFTnwM.jpg",
+      "alt": "A garden of low plants and stone slabs with a field and trees behind",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "lawn": {
+      "file": "u-ZXglwy3lTBs.jpg",
+      "alt": "A brick house behind a dark lawn and shrubs",
+      "sizes": "100vw"
+    },
+    "roots": {
+      "file": "u-SG1-tJUm3BU.jpg",
+      "alt": "A long border of flowers beside a lawn and a clipped hedge",
+      "sizes": "100vw"
+    },
+    "seen": {
+      "file": "u-EE2R5Mh9Dro.jpg",
+      "alt": "Wooden garden fence with trellis along the top",
+      "sizes": "100vw"
+    },
+    "new": {
+      "file": "u-IFKgs02kdQ0.jpg",
+      "alt": "A paved garden with raised beds and decking",
+      "sizes": "100vw"
+    },
+    "plan": {
+      "file": "u-bYRy1Jjuk_Y.jpg",
+      "alt": "A terraced garden with a pale path and low walls behind a house",
+      "sizes": "100vw"
+    },
+    "plant": {
+      "file": "u-L3hyEbDk194.jpg",
+      "alt": "Stepping stones winding through a flower border",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-Le38CDsGaY4.jpg",
+      "alt": "A garden path between spring blossom and new leaves",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-y264Zs2_70k.jpg",
+      "alt": "A path through tall planting to a small garden room",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-F7aue2ipBPI.jpg",
+      "alt": "A garden path between two banks of lavender",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E7C24A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What would you change first?",
+      "kind": "pick",
+      "options": [
+        [
+          "It’s just lawn",
+          "lawn",
+          "What would you do out there?",
+          "Eat, grow things, watch the children? Write three down. They’re the start of the design."
+        ],
+        [
+          "Old tired borders",
+          "roots",
+          "It may only need part of it",
+          "Sara had one border redesigned and the old roots taken out. It doesn’t have to be the whole garden."
+        ],
+        [
+          "We’re overlooked",
+          "seen",
+          "Which window is it?",
+          "Christiane used pleached hornbeams for privacy in one Harrogate garden. They’re trees trained flat, on tall clear stems."
+        ],
+        [
+          "Where do we start?",
+          "new",
+          "With a visit",
+          "She comes to see it and listens. Then she’ll say whether it needs measuring properly."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What Christiane draws up",
+      "lead": "Have all of it, or only the part you need."
+    },
+    "moment": [
+      "moment",
+      "Two months, on the Duchy Estate",
+      "Seating, raised vegetable beds, a greenhouse and a line of trees for privacy, in a Harrogate garden."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "We don’t know what we want.",
+          "What do you want to do out there?"
+        ]
+      ],
+      "more": [
+        [
+          "Will it end up like the drawing?",
+          "Alice says hers was exactly what was on paper."
+        ],
+        [
+          "Do you build it as well?",
+          "Landscapers do. Christiane helps you get prices and works with them while it’s built."
+        ],
+        [
+          "Can you do just the planting?",
+          "Yes. Sara had a border and some screening done."
+        ],
+        [
+          "How long will it take?",
+          "It depends on the size and the season. One Harrogate garden was finished in two months."
+        ],
+        [
+          "Can I keep some of my plants?",
+          "Say which ones you love at the first visit, and she can work round them."
+        ],
+        [
+          "Should I tell you my budget?",
+          "Please do. R L says theirs came in on budget."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From your list to the last plant",
+      "steps": [
+        [
+          "A visit",
+          "You talk, she listens. If the ground needs measuring, a survey comes next."
+        ],
+        [
+          "Paper, then 3D",
+          "Change what you like while it’s still a drawing."
+        ],
+        [
+          "Prices, building, planting",
+          "She gets landscapers to quote from the drawings. D G says she worked closely with theirs and was always there for questions."
+        ]
+      ],
+      "price": [
+        [
+          "The whole garden or a border",
+          "You can ask for one part."
+        ],
+        [
+          "How much drawing",
+          "A layout costs less than full plans and models."
+        ],
+        [
+          "The ground",
+          "Slopes, walls and drains need more working out."
+        ],
+        [
+          "What you want built",
+          "Tell her your budget early. It shapes the design."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "See it before\nit’s dug.",
+      "lead": "Harrogate garden designer, 5.0 on Google",
+      "deep": "#24364A",
+      "ground": "#EEF1F4",
+      "on": "#FFFFFF",
+      "vars": "--ratio:1.7448;--iw:min(23vw,25rem);--hx:4.4vw;--hy:24%;--hs:6.8cqw;--mw:196vw;--mx:52%;--mhx:27.6%;--mhy:20.5%;--mhs:12.4vw;--wash:linear-gradient(rgb(36 54 74/.62),rgb(36 54 74/.3) 36%,transparent 56%),radial-gradient(40rem 25rem at 0 72%,rgb(36 54 74/.94),rgb(36 54 74/.7) 48%,transparent);--mpad:6rem;--wall:#6d84a6;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#24364A 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 8,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Christiane%20Gul%20Landscape%20%26%20Garden%20Design%20Ltd&query_place_id=ChIJk-RP8UVTeUgRmKy4E619kVs",
+    "short": "Google",
+    "quotes": [
+      [
+        "We have had a wonderful experience with Christiane and her team they have achieved exactly what Christiane's garden design vision was on paper. We can highly recommend Christiane Gul.",
+        "Alice T. From their website"
+      ],
+      [
+        "We can thoroughly recommend Christiane to anyone who wants to implement a garden landscape scheme. She was utterly professional, on budget and worked to a fairly pressing timeline. First class service.",
+        "R L. From their website"
+      ],
+      [
+        "Christiane re-design the border in our back garden and designed a new planting scheme and screening for the front. She is very easy to work with and our borders having being planted for many years were a challenge to remove all of the old roots but her team did an amazing job. Highly recommended and will continue to use Christiane.",
+        "Sara S. From their website"
+      ],
+      [
+        "Christiane designed and created the perfect garden for our family to enjoy and we are absolutely delighted with it. Christiane worked closely with the landscapers, provided excellent detailed drawings and was always available for questions and advice along the way... Her extensive knowledge of garden design, plants, her attention to detail and creativity mean we have a well thought out, varied & manageable garden, which is exactly what we wanted. We would highly recommend Christiane!",
+        "D G. From their website"
+      ],
+      [
+        "We found Christiane by chance online. From start to finish Christiane was ‘on it’. She listened to what we wanted and delivered a design that we loved! A wonderful and enjoyable experience delivered by a talented professional. I would recommend her 100%!",
+        "Tessa G. From their website"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Harrogate garden designer: concepts, masterplans, 3D models, technical drawings, planting plans; 07789 588028 (seen 24 Dec 2026)",
+      "source": "https://christianegul.com/"
+    },
+    {
+      "text": "Oxford College of Garden Design; before that textile design in Mexico City (seen 24 Dec 2026)",
+      "source": "https://christianegul.com/garden-designer-christiane-gul"
+    },
+    {
+      "text": "Order of work: visit, survey if needed, 3D models, drawings, tendering, planting plans (seen 24 Dec 2026)",
+      "source": "https://christianegul.com/servicesweprovide"
+    },
+    {
+      "text": "Duchy Estate garden finished in 2 months: seating, raised vegetable beds, greenhouse, pleached hornbeams for privacy (seen 24 Dec 2026)",
+      "source": "https://christianegul.com/harrogate-garden"
+    },
+    {
+      "text": "Sunny Bank, Huby (seen 24 Dec 2026)",
+      "source": "https://christianegul.com/large-countryside-garden"
+    },
+    {
+      "text": "Customer comments copied word for word (seen 24 Dec 2026)",
+      "source": "https://christianegul.com/testimonials-garden-design"
+    },
+    {
+      "text": "Google: 5.0 from 8 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Christiane%20Gul%20Landscape%20%26%20Garden%20Design%20Ltd&query_place_id=ChIJk-RP8UVTeUgRmKy4E619kVs"
+    },
+    {
+      "text": "Active company 11370835, incorporated 18 May 2018",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/11370835"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:00"
+}

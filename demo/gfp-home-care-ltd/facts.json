@@ -1,0 +1,308 @@
+{
+  "slug": "gfp-home-care-ltd",
+  "design": "pinned",
+  "email": "enquiries@gfphomecare.co.uk",
+  "company_number": "07308373",
+  "mobile": false,
+  "trade": "Heating engineers",
+  "name": "GFP Home Care",
+  "legal_name": "GFP Home Care Ltd",
+  "first_name": "Simon",
+  "phone": "01723377587",
+  "phone_display": "01723 377587",
+  "base": "Burniston, Scarborough",
+  "headline": "A much warmer house. Heating engineers in Scarborough.",
+  "intro": "Heating engineers in Burniston, near Scarborough. Boilers, heat pumps, and a plan if you’d rather not think about it.",
+  "summary": "Boilers and air source heat pumps around Scarborough. Repairs, yearly services, new systems and cover plans.",
+  "areas": [
+    "Burniston",
+    "Scarborough",
+    "North Yorkshire"
+  ],
+  "area_note": "Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "Boiler repairs",
+      "Find the fault, get the part, get it going.",
+      "boiler",
+      []
+    ],
+    [
+      "Yearly service",
+      "On a plan, you get a reminder when it’s due.",
+      "service",
+      []
+    ],
+    [
+      "Cover plans",
+      "Labour and parts for repairs, and you go to the front of the queue.",
+      "plan",
+      [
+        "Ask what each plan covers"
+      ]
+    ],
+    [
+      "New boilers",
+      "Sized to the house, not just swapped for the same again.",
+      "radiator",
+      []
+    ],
+    [
+      "Air source heat pumps",
+      "Simon does the sums for your house first. The survey’s free.",
+      "pump",
+      []
+    ]
+  ],
+  "topics": [
+    "It’s stopped working",
+    "A yearly service",
+    "A cover plan",
+    "A new boiler",
+    "A heat pump",
+    "Rented or holiday property",
+    "Something else"
+  ],
+  "form_hint": "What have you got now, and what’s wrong with it?",
+  "ask_title": "Tell Simon about the house",
+  "ask_text": "How old it is, what heats it now, and which rooms never get warm.",
+  "about": {
+    "title": "Simon does the sums first",
+    "text": [
+      "Jake says Simon did the calculations, made his recommendations and put it all in one clear proposal.",
+      "Graham lets places to guests, and rings us when something has to be working again quickly. The review says Simon and Zoe are “great to deal with”."
+    ],
+    "facts": [
+      [
+        "Since 2010",
+        "As a company"
+      ],
+      [
+        "Free",
+        "Heat pump survey"
+      ],
+      [
+        "A reminder",
+        "When your service is due, on a plan"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#C95A3C",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What would suit you?",
+      "kind": "pick",
+      "options": [
+        [
+          "Mend it",
+          "boiler",
+          "Tell us what it’s doing",
+          "The make, the age and any code on the screen will help us bring the right part."
+        ],
+        [
+          "Look after it",
+          "plan",
+          "Service it, or put it on a plan",
+          "A plan covers labour and parts for repairs, and puts you first when things break."
+        ],
+        [
+          "Replace it",
+          "radiator",
+          "Start with the cold rooms",
+          "Tell Simon which ones never warm up. A new boiler won’t fix a bad radiator."
+        ],
+        [
+          "Try a heat pump",
+          "pump",
+          "It depends on the house",
+          "Simon works out how much heat it loses first, then tells you if it’s a good idea."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Mend it, mind it, or change it",
+      "lead": "For your own house, or one you let."
+    },
+    "moment": [
+      "moment",
+      "A new boiler before Christmas",
+      "A customer’s daughter had no heating or hot water, the week before Christmas. Simon had a new boiler in a few days before the day itself."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The installer can’t come till Friday.",
+          "What’s the boiler doing?"
+        ]
+      ],
+      "more": [
+        [
+          "What if my installer can’t come?",
+          "Ring us. One customer was told five days by the maker. We were there within the hour, though it can’t always be that quick."
+        ],
+        [
+          "Would a heat pump work in an old house?",
+          "Sometimes. It depends how well the house keeps its heat. Ask Simon for the figures before you decide."
+        ],
+        [
+          "What’s in a plan?",
+          "Labour and parts for repairs, call-outs up to what your plan covers, and priority when something breaks. Ask for the details in writing."
+        ],
+        [
+          "Do you look after rented places?",
+          "Yes. Graham and another landlord have used us across several properties for years."
+        ],
+        [
+          "Will you tell me what’s wrong?",
+          "Yes. Sheila says Simon explains things clearly, and wrote “I now have a much warmer house”."
+        ],
+        [
+          "What if I smell gas?",
+          "Turn it off at the meter if you can, open the windows and ring 0800 111 999. Then ring us."
+        ]
+      ]
+    },
+    "open": {
+      "big": "A much\nwarmer house.",
+      "rest": "",
+      "kind": "side",
+      "lead": "Scarborough heating engineers, 4.9 on Google",
+      "deep": "#2C3632",
+      "ground": "#F2F0EA",
+      "on": "#FBF8F0",
+      "vars": "--ratio:1.4995;--hx:4.2vw;--hy:20%;--hs:6.9cqw;--mw:180vw;--mx:10%;--mhx:7.2%;--mhy:14%;--mhs:14.6vw;--mwash:.5;--mw1:8%;--mw2:30%;--wash:linear-gradient(100deg,rgb(24 32 26/.42),rgb(24 32 26/.16) 40%,transparent 58%),radial-gradient(56rem 22rem at 0 92%,rgb(24 30 26/.86),rgb(24 30 26/.62) 52%,transparent);--fade:linear-gradient(transparent,transparent);--mpad:8.4rem;--mfade:3rem;--wall:#1c2620",
+      "front": []
+    },
+    "job": {
+      "title": "From cold to comfortable",
+      "steps": [
+        [
+          "Tell us what’s going on",
+          "Ring, or send the form if it can wait."
+        ],
+        [
+          "Simon has a proper look",
+          "For a new system he measures up and does the sums."
+        ],
+        [
+          "You see it in writing",
+          "What he’d do, and why. Then you decide."
+        ]
+      ],
+      "price": [
+        [
+          "Mend or replace",
+          "An old boiler can cost more in parts than it’s worth."
+        ],
+        [
+          "The size of the house",
+          "More rooms need more heat."
+        ],
+        [
+          "Keeping the heat in",
+          "A draughty house needs a bigger system."
+        ],
+        [
+          "Radiators and pipes",
+          "A heat pump may need bigger ones."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-uSWk45kjEHw.jpg",
+      "alt": "A stone farmhouse at the end of a lane under a wide sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "boiler": {
+      "file": "u-7cNw5DZAVkc.jpg",
+      "alt": "Boiler room pipework, valves and a gas meter",
+      "sizes": "100vw"
+    },
+    "service": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
+    },
+    "plan": {
+      "file": "u-2VCtLsPEaWI.jpg",
+      "alt": "Cat asleep on a warm white radiator",
+      "sizes": "100vw"
+    },
+    "radiator": {
+      "file": "u-EPxTsEJV5yg.jpg",
+      "alt": "A white room with a radiator either side of an open window",
+      "sizes": "100vw"
+    },
+    "pump": {
+      "file": "u-f_CWFcR6TFg.jpg",
+      "alt": "A long white cottage beside a village road",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-JnagYT1WBv0.jpg",
+      "alt": "A yellow house in the snow with smoke from the chimney",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-gPu0ZXk6O5w.jpg",
+      "alt": "Thermostatic valve on a radiator",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-4Xy0pi7uoNo.jpg",
+      "alt": "A slate-roofed white house below a fell",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 19,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=GFP%20Homecare&query_place_id=ChIJJ9qM04xHf0gRI8qV5ZQ3jBk",
+    "short": "Google",
+    "quotes": [
+      [
+        "Excellent, thorough, trustworthy service. I have used this company now on several occasions and they have never let me down. Simon explains things clearly. I now have a much warmer house.",
+        "Sheila D",
+        5
+      ],
+      [
+        "GFP look after the boiler servicing and maintenance across several of our properties and have always provided an excellent service. Simon and Zoe are great to deal with, always helpful, responsive and reliable. With the nature of our business, we often need repairs carried out at short notice to get things back up and running for our guests as quickly as possible, and the team at GFP are always on hand to help. Would highly recommend.",
+        "Graham B",
+        5
+      ],
+      [
+        "Had a great experience with Simon, Zoe and the team at GFP. From the first visit, Simon was very structured and methodical in his approach. Did the calcs, provided recommendations and packaged up a clear proposal. They’ve since been back to finalise setup since finishing our building works and anytime I’ve had questions they’ve been available to help. Would strongly recommend. Thanks!",
+        "Jake W",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Installs and maintains air source heat pumps across North Yorkshire; free survey; boiler servicing, repair, installation; cover plans include labour and parts for all repairs, unlimited callouts as covered by the plan, priority breakdown service, repairs guaranteed for the lifetime of the cover, reminder letter or phone call when servicing is due; 01723 377587; Limestone Road, Burniston; December 2023 review: daughter without heating or hot water the week before Christmas, Simon made sensible recommendations and installed a new boiler a few days before the holiday; April 2024 review: installers could not come for 5 days, GFP came within the hour and fitted the part that morning (seen 24 Dec 2026)",
+      "source": "https://www.gfphomecare.co.uk/"
+    },
+    {
+      "text": "Company incorporated 8 July 2010 (seen 24 Dec 2026)",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07308373"
+    },
+    {
+      "text": "Google: 4.9 from 19 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=GFP%20Homecare&query_place_id=ChIJJ9qM04xHf0gRI8qV5ZQ3jBk"
+    },
+    {
+      "text": "Active company 07308373",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/07308373"
+    }
+  ],
+  "built_at": "2026-12-24T01:28:19"
+}

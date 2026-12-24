@@ -1,0 +1,321 @@
+{
+  "slug": "tall-marek-ltd",
+  "design": "pinned",
+  "email": "office@tallmarek.co.uk",
+  "company_number": "13304262",
+  "mobile": true,
+  "trade": "Painters and decorators",
+  "name": "Tall Marek",
+  "legal_name": "Tall Marek Ltd",
+  "first_name": "Marek",
+  "phone": "07562067073",
+  "phone_display": "07562 067073",
+  "base": "Cheltenham",
+  "headline": "Good with old houses. Painters and decorators in Cheltenham.",
+  "intro": "Cornices, sash windows and old radiators, done with care. Miroslaw’s job was finished ahead of schedule.",
+  "summary": "Painting inside and out for period homes in and around Cheltenham.",
+  "areas": [
+    "Cheltenham",
+    "Prestbury",
+    "Kemble",
+    "Gloucestershire"
+  ],
+  "area_note": "We work within about 20 miles of Cheltenham.",
+  "services": [
+    [
+      "Period rooms",
+      "Cornices, panelling and tall ceilings.",
+      "wood",
+      [
+        "Listed homes too"
+      ]
+    ],
+    [
+      "Outside",
+      "Walls, doors and windows, from our own towers.",
+      "out",
+      [
+        "IPAF and PASMA"
+      ]
+    ],
+    [
+      "Sash windows",
+      "Repaired first, then painted.",
+      "sash",
+      []
+    ],
+    [
+      "Wallpaper",
+      "Hung straight, even where the walls aren’t.",
+      "paper",
+      []
+    ],
+    [
+      "Spraying and plastering",
+      "Radiators, doors, and walls that need more than filler.",
+      "walls",
+      []
+    ]
+  ],
+  "topics": [
+    "A room or two",
+    "The whole house",
+    "Outside",
+    "Sash windows",
+    "An old radiator",
+    "Something else"
+  ],
+  "form_hint": "How old’s the house, and what needs doing?",
+  "ask_title": "Tell Marek about the house",
+  "ask_text": "Photos of the worst bits are the most use.",
+  "about": {
+    "title": "Marek and his team",
+    "text": [
+      "Marek has been in Cheltenham since 2008. You might meet Jan too. David says the care he took was exemplary.",
+      "Hedley’s had them back again and again since 2016."
+    ],
+    "facts": [
+      [
+        "Up to £5 million",
+        "Insured"
+      ],
+      [
+        "IPAF and PASMA",
+        "For working up high"
+      ],
+      [
+        "5.0 on Google",
+        "From 50 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-4t8_1MKvPd8.jpg",
+      "alt": "A white painted bay window in a sitting room full of books and flowers",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "sash": {
+      "file": "u-b68RTMes38M.jpg",
+      "alt": "Oak framed windows looking out on a garden",
+      "sizes": "100vw"
+    },
+    "wood": {
+      "file": "u-K2qofQMdr6w.jpg",
+      "alt": "White panelled doors in a newly finished hall",
+      "sizes": "100vw"
+    },
+    "walls": {
+      "file": "u-rMVjOX8nm2U.jpg",
+      "alt": "A roller covering a bare wall",
+      "sizes": "100vw"
+    },
+    "out": {
+      "file": "u-JrJd3x6cX4I.jpg",
+      "alt": "A painter on a ladder painting the outside of a house",
+      "sizes": "100vw"
+    },
+    "paper": {
+      "file": "u-Fr9IC5Svy6s.jpg",
+      "alt": "Red patterned wallpaper beside a painted window seat",
+      "sizes": "100vw"
+    },
+    "front": {
+      "file": "u-tRsxrYxvrG0.jpg",
+      "alt": "A terrace of houses painted in different colours",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-l4MSGX319CE.jpg",
+      "alt": "Tall cast-iron radiator against a dark wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-jo4CWjIw4Wc.jpg",
+      "alt": "A roller in a tray of white paint",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-bkRFra3gCEg.jpg",
+      "alt": "A teal sitting room with white woodwork and a bay window",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#2E7F86",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Which bit’s bothering you?",
+      "kind": "pick",
+      "options": [
+        [
+          "The windows",
+          "sash",
+          "Do they still open?",
+          "Tell Marek which ones stick or rattle. We repair sash windows as well as painting them."
+        ],
+        [
+          "Doors and skirting",
+          "wood",
+          "It’s mostly preparation",
+          "Filling, sanding and priming take longer than the paint. That’s why it lasts."
+        ],
+        [
+          "Cracked walls",
+          "walls",
+          "We can plaster those too",
+          "Hedley’s ceiling had lots of cracks. He says you can’t see them any more."
+        ],
+        [
+          "The outside",
+          "out",
+          "Best in dry weather",
+          "Ring early in the year. We’ve got our own towers for the high bits."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Inside, outside and the awkward bits",
+      "lead": "Eighty per cent preparation, twenty per cent paint."
+    },
+    "moment": [
+      "moment",
+      "Even the radiator",
+      "Hedley’s sitting room had an antique cast iron one. We resprayed it, mended the door and patched the plaster, all in two and a half days."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The windows are a hundred years old.",
+          "Do they open?"
+        ]
+      ],
+      "more": [
+        [
+          "Do you work on listed houses?",
+          "Yes. Check with the council before you change a colour outside."
+        ],
+        [
+          "Is it old lead paint?",
+          "It can be, in older houses. Tell us the age, and it can be tested before anyone sands it."
+        ],
+        [
+          "When’s best for outside?",
+          "Late spring to early autumn, when it’s dry. Ask early for a date."
+        ],
+        [
+          "Do I move the furniture?",
+          "Small things, please. Ask Marek about the heavy ones."
+        ],
+        [
+          "Are you insured?",
+          "Yes, up to £5 million."
+        ],
+        [
+          "How long will it take?",
+          "Hedley’s large sitting room took two and a half days, with some plastering. Marek will tell you about yours."
+        ]
+      ]
+    },
+    "job": {
+      "title": "What happens in your house",
+      "steps": [
+        [
+          "Marek comes to see it",
+          "He gave David advice on what paint to use, and why."
+        ],
+        [
+          "We cover, fill and sand",
+          "It’s the dull part, and it’s most of the job."
+        ],
+        [
+          "We paint and tidy up",
+          "Hedley says the team were super polite, and his wife was comfortable having them around."
+        ]
+      ],
+      "price": [
+        [
+          "The woodwork",
+          "Windows and doors take longer than walls."
+        ],
+        [
+          "What’s underneath",
+          "Flaking paint and cracks need putting right first."
+        ],
+        [
+          "How high",
+          "Tall rooms and house fronts need towers."
+        ],
+        [
+          "What you choose",
+          "Some paints and papers cost a lot more than others."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Good with\nold houses.",
+      "lead": "Cheltenham decorators, 5.0 on Google",
+      "deep": "#1F4348",
+      "ground": "#EEF3F3",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20%;--hs:6.8cqw;--mw:178vw;--mx:28%;--mhx:14%;--mhy:19.5%;--mhs:13vw;--wash:linear-gradient(100deg,rgb(246 249 249/.94),rgb(246 249 249/.78) 34%,transparent 60%),radial-gradient(40rem 25rem at 0 72%,rgb(31 67 72/.94),rgb(31 67 72/.7) 48%,transparent);--mpad:6rem;--wall:#eef1f2;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#1F4348 88%,transparent) 25rem);--mfade:4rem;--mwash:.45;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 50,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Tall%20Marek%20Ltd&query_place_id=ChIJTc1ls2kbcUgR0W5k0XKUC_o",
+    "short": "Google",
+    "quotes": [
+      [
+        "We hired Tall Marek for an extensive interior painting project in our home in Prestbury. Marek’s attention to detail is exceptional, especially with the period features and woodwork. He was professional, tidy, and finished the job ahead of schedule. If you are looking for a high-quality painter and decorator in Cheltenham, I cannot recommend him enough! Thank you Marek.",
+        "Miroslaw R",
+        5
+      ],
+      [
+        "100% recommend Marek and his team! They did such a beautiful job painting the exterior of our house! Very trustworthy and friendly team! Heleen Miller",
+        "Heleen M",
+        5
+      ],
+      [
+        "Marek painted an exterior door and window for us.  He gave good advice on what material to use; the quality of the workmanship was excellent, with attention to detail and quality of finish.  His response to my initial enquiry was quick; the work was done sooner than I had expected and speedily.  His service was friendly and helpful.  I recommend him without hesitation.",
+        "David P",
+        5
+      ],
+      [
+        "My wife and I are thrilled with the results of Marek's team in carrying out external decorating work to our house. The workmanship and care that Jan and his workmate showed was exemplary. We will certainly recommend Tall Marek to others, and come back to them in the future if we need any further decorating work. Thank you so much for the efficient way in which you have helped us.",
+        "David C",
+        5
+      ],
+      [
+        "I have used Marek and his team for a lot of work since 2016. Our most recent job was a large sitting room involving the respray of an antique cast iron radiator. As usual, the standard of the finish is outstanding on all aspects of the job - walls (including some replastering), door repair, radiator and ceiling (many cracks no longer in evidence). The Tall Marek team were super polite and made my wife very comfortable having them around. They will be asked to return for multiple projects in the future. This piece of work was completed in 2.5 days in Kemble, Gloucestershire in early February 2026.",
+        "Hedley W",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Led by Marek, in Cheltenham since 2008; homes, offices, shops and schools within 20 miles; inside and outside painting, wallpaper, spraying, sash window repair, plastering; period and listed homes; insured up to £5m, IPAF and PASMA; own towers; 80% preparation, 20% paint (seen 24 Dec 2026)",
+      "source": "https://tallmarek.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 50 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Tall%20Marek%20Ltd&query_place_id=ChIJTc1ls2kbcUgR0W5k0XKUC_o"
+    },
+    {
+      "text": "Active company 13304262, incorporated 30 March 2021",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/13304262"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:19"
+}

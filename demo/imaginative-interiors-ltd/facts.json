@@ -1,0 +1,320 @@
+{
+  "slug": "imaginative-interiors-ltd",
+  "design": "pinned",
+  "email": "lee@imaginativeinteriors.co.uk",
+  "company_number": "09365419",
+  "mobile": true,
+  "trade": "Kitchen and furniture painting",
+  "name": "Imaginative Interiors",
+  "legal_name": "Imaginative Interiors Ltd",
+  "first_name": "Lee",
+  "phone": "07808989856",
+  "phone_display": "07808 989856",
+  "base": "Harrogate",
+  "headline": "Keep the kitchen. Change the colour. Hand-painted kitchens in Harrogate.",
+  "intro": "Lee paints your cupboards by hand. Catherine’s pine kitchen was 25 years old, and he painted a spare door first so she could see it.",
+  "summary": "Kitchens, furniture, murals and paint effects by hand, around Harrogate and Yorkshire.",
+  "areas": [
+    "Harrogate",
+    "Leeds",
+    "York",
+    "Ripon",
+    "Wetherby",
+    "Ilkley",
+    "Thirsk",
+    "Halifax",
+    "Wakefield"
+  ],
+  "area_note": "And the places in between.",
+  "services": [
+    [
+      "Kitchen cupboards",
+      "The same doors, looking new.",
+      "pine",
+      []
+    ],
+    [
+      "Furniture",
+      "Wardrobes, dressers and bathroom units.",
+      "furn",
+      []
+    ],
+    [
+      "Marble and wood effects",
+      "Painted to look like the real thing.",
+      "mural",
+      []
+    ],
+    [
+      "Murals",
+      "Carrie calls hers an outstanding work of art.",
+      "blue",
+      []
+    ]
+  ],
+  "topics": [
+    "My kitchen",
+    "A piece of furniture",
+    "A fireplace or handrail",
+    "A mural",
+    "Something else"
+  ],
+  "form_hint": "What are the doors made of, and how many are there?",
+  "ask_title": "Show Lee your kitchen",
+  "ask_text": "One photo of the whole room, and one door up close.",
+  "about": {
+    "title": "Lee has a very steady hand",
+    "text": [
+      "Lee Simone started the business in 1999. He paints kitchens, furniture, murals, and marble and wood you’d swear were real.",
+      "Tony says it was fascinating just to watch."
+    ],
+    "facts": [
+      [
+        "Since 1999",
+        "Painting by hand"
+      ],
+      [
+        "Harrogate",
+        "And across Yorkshire"
+      ],
+      [
+        "5.0 on Google",
+        "From 9 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-K0Cwyiu_9SM.jpg",
+      "alt": "A pale painted kitchen with a wooden table under the window",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "pine": {
+      "file": "u-WHwu_Pzo37s.jpg",
+      "alt": "A kitchen with a wooden table and copper pans",
+      "sizes": "100vw"
+    },
+    "lam": {
+      "file": "u-ghHkI5gS6os.jpg",
+      "alt": "A kitchen with green painted cupboards and a wooden island",
+      "sizes": "100vw"
+    },
+    "done": {
+      "file": "u-e_J73qui2bo.jpg",
+      "alt": "Green painted kitchen cupboards under a window",
+      "sizes": "100vw"
+    },
+    "wrap": {
+      "file": "u-WRy3gg0qAW4.jpg",
+      "alt": "A kitchen with grey-green painted cupboards and a round table",
+      "sizes": "100vw"
+    },
+    "furn": {
+      "file": "u-LVMi1lJOp7s.jpg",
+      "alt": "A wall of pale fitted wardrobes",
+      "sizes": "100vw"
+    },
+    "mural": {
+      "file": "u-Fr9IC5Svy6s.jpg",
+      "alt": "A painted window seat beside red patterned wallpaper",
+      "sizes": "100vw"
+    },
+    "blue": {
+      "file": "u-C2hQHuQ9Evw.jpg",
+      "alt": "A kitchen with dark blue painted cupboards and a wooden table",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-xlJKOToAAJ8.jpg",
+      "alt": "Fitted white wardrobes either side of a bedroom fireplace",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-712YAykhAD8.jpg",
+      "alt": "An open tin of green paint on a dust sheet",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-8OvuBRDLN4U.jpg",
+      "alt": "A dark green panelled kitchen with a brass tap",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#C9762F",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What are your doors made of?",
+      "kind": "pick",
+      "options": [
+        [
+          "Pine or oak",
+          "pine",
+          "Knots need sealing first",
+          "Or they can show through later. Lee paints plain wood and varnished wood."
+        ],
+        [
+          "Laminate",
+          "lam",
+          "Yes, it can be painted",
+          "It’s smooth, so the preparation is what makes the paint stay on."
+        ],
+        [
+          "Wrapped",
+          "wrap",
+          "Press the edges",
+          "If the plastic’s lifting anywhere, tell Lee. That bit needs sorting out before any paint."
+        ],
+        [
+          "Painted already",
+          "done",
+          "A new colour, then",
+          "Tell him what’s on there now, if you know. Chips and drips get rubbed down first."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Painted by hand",
+      "lead": "Not sprayed."
+    },
+    "moment": [
+      "moment",
+      "An iron fireplace, turned to marble",
+      "Tony’s was cast iron and looked cold. Lee painted it like Carrara marble, then made the handrail match the oak doors."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Is it worth painting? It’s 25 years old.",
+          "Are the doors still solid?"
+        ]
+      ],
+      "more": [
+        [
+          "Will it look painted?",
+          "Kate says hers looks as good as new, or better, and without the hassle of having one fitted."
+        ],
+        [
+          "Do you spray?",
+          "No, Lee paints by hand."
+        ],
+        [
+          "Can I still use the kitchen?",
+          "Ask Lee when he comes to look. He’ll tell you which days and which doors."
+        ],
+        [
+          "Will it chip?",
+          "Any paint can if you knock it. Good preparation helps most, and he’ll tell you how to clean it."
+        ],
+        [
+          "Can I change the handles?",
+          "Yes, and choose them early. Old holes can be filled before he paints."
+        ],
+        [
+          "How soon can you start?",
+          "Good kitchens get booked ahead, so ring early and ask."
+        ]
+      ]
+    },
+    "job": {
+      "title": "What happens to your kitchen",
+      "steps": [
+        [
+          "Lee comes to see it",
+          "You talk about colours, handles and how long it’ll take."
+        ],
+        [
+          "A test door",
+          "He did one for Catherine, so she could see the real finish at home."
+        ],
+        [
+          "Preparation, then paint",
+          "He tells you what’s happening as he goes, and how to look after it when he’s done."
+        ]
+      ],
+      "price": [
+        [
+          "How many doors",
+          "Count them, and the drawers."
+        ],
+        [
+          "What they’re made of",
+          "Some need more preparation than others."
+        ],
+        [
+          "One colour or two",
+          "James went for contrasting colours in places. He says it’s a real wow."
+        ],
+        [
+          "The insides",
+          "Say if you’d like those painted as well."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Keep the kitchen.\nPaint it.",
+      "lead": "Harrogate kitchen painter, 5.0 on Google",
+      "deep": "#3C3A2A",
+      "ground": "#F1F0EA",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:19.5%;--hs:6.2cqw;--mw:176vw;--mx:40%;--mhx:20%;--mhy:19.5%;--mhs:11.2vw;--wash:linear-gradient(100deg,rgb(247 246 241/.9),rgb(247 246 241/.6) 34%,transparent 58%),radial-gradient(40rem 25rem at 0 72%,rgb(60 58 42/.94),rgb(60 58 42/.7) 48%,transparent);--mpad:6rem;--wall:#f3f1ea;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#3C3A2A 88%,transparent) 25rem);--mfade:4rem;--mwash:.3;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 9,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Imaginative%20Interiors%20Ltd&query_place_id=ChIJVXeLOGxTeUgRVW6XutT5BL4",
+    "short": "Google",
+    "quotes": [
+      [
+        "We are delighted with the transformation which Lee has brought about in our 25 year old pine kitchen. From the outset Lee was extremely helpful in advising on details of what would be involved, timings, colour choice and selection of door handles. He even went to the trouble of painting up a spare door to let us see what the final finish would look like. When it came to the job, Lee was meticulous in his preparation and attention to detail; he was always punctual, kept us informed of his plans at all times, communicated well and treated our home with care and respect. We cannot speak highly enough of his skill and professionalism and are delighted with his refurbishment of our kitchen.",
+        "Catherine C",
+        5
+      ],
+      [
+        "We cannot recommend Lee highly enough. His quality of work is absolutely outstanding. He is a true professional, with a level of attention to detail that is second to none. We had a nice, but tired kitchen and it has been absolutely transformed. It looks as good (better!) as new, but without the hassle of an instal. The result has exceeded our expectations. Lee was easy to work with from the very outset, accommodating and proactive; all in all, a delight to have working in our home. We now have him booked in to paint some furniture in the bedroom and ensuite.",
+        "Kate L",
+        5
+      ],
+      [
+        "We cannot recommend Lee highly enough. Our dated and tired kitchen now looks brand new thanks to Lee’s expertise and exceptional workmanship. His attention to detail is incredible and the standard of finish is flawless. He offered great suggestions to help create a more modern look with contrasting colours in certain areas - something we would never have thought of but adds a real wow factor. A truly professional service from the first meeting to the final instructions on how to look after our updated units and it was a pleasure having Lee in the house. The final result has far exceeded all our expectations and we would highly recommend Lee.",
+        "James M",
+        5
+      ],
+      [
+        "Lee has just recently completed painting a large cast iron fireplace, which to us looked cold & industrial, to look like Carrara marble & our handrail on the stairs to look like our oak doors. What can I say other than totally blown away with completed work. Lee’s attention to detail was fascinating to watch. Dedicated, tidy, neat, friendly, professional. We asked his advice as we were uncertain (& lacked knowledge!) & valued his comments which made the end results even better than we could have imagined. Our comments don’t do his work justice. Everything just looks so natural that you don’t notice it. Absolutely no hesitation in recommending Lee & in the future if we require any more work like this we would happily welcome him back. Thanks Lee, very much appreciated. Janice & Tony",
+        "Tony R",
+        5
+      ],
+      [
+        "Lee painted a fabulous mural with amazing paint effects and that matches our decor perfectly. He is friendly, diligent and was very responsive to our ideas. We now have an outstanding work of art on our wall and could not be happier.",
+        "Carrie A",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Lee Simone paints kitchen cabinets, furniture, murals, and marble and wood effects by hand; founded 1999; wood, laminate, varnished, already painted or wrapped cabinets, by hand and not sprayed; areas; 07808 989856 (seen 24 Dec 2026)",
+      "source": "https://imaginativeinteriors.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 9 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Imaginative%20Interiors%20Ltd&query_place_id=ChIJVXeLOGxTeUgRVW6XutT5BL4"
+    },
+    {
+      "text": "Active company 09365419, incorporated 23 December 2014",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/09365419"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:12"
+}

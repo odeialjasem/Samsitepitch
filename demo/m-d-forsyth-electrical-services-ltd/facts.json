@@ -1,0 +1,311 @@
+{
+  "slug": "m-d-forsyth-electrical-services-ltd",
+  "design": "pinned",
+  "email": "info@manddforsythelectrical.co.uk",
+  "company_number": "05954010",
+  "mobile": false,
+  "trade": "Electricians",
+  "name": "M & D Forsyth Electrical",
+  "legal_name": "M & D Forsyth Electrical Services Ltd",
+  "first_name": "Darren",
+  "phone": "01524380469",
+  "phone_display": "01524 380469",
+  "base": "Lancaster",
+  "headline": "House or caravan? Electricians in Lancaster and Morecambe.",
+  "intro": "Electricians for Lancaster and Morecambe. Homes, businesses, and one caravan or a whole park of them.",
+  "summary": "Electricians in Lancaster for homes, caravans, businesses and solar.",
+  "areas": [
+    "Lancaster",
+    "Morecambe"
+  ],
+  "area_note": "And round about. Ring if you’re not sure.",
+  "services": [
+    [
+      "Caravans and parks",
+      "Hook-ups, lights, tests and repairs. A single van is fine.",
+      "van",
+      [
+        "Certificates"
+      ]
+    ],
+    [
+      "Homes",
+      "A rewire, a new light, or bringing an older house up to date.",
+      "home",
+      []
+    ],
+    [
+      "Shops, schools and workshops",
+      "Lighting, power and testing.",
+      "board",
+      []
+    ],
+    [
+      "Cameras",
+      "So you can see the front door, or the yard.",
+      "camera",
+      []
+    ],
+    [
+      "Solar",
+      "Panels on the roof, wired in.",
+      "solar",
+      []
+    ]
+  ],
+  "topics": [
+    "A house or flat",
+    "A caravan",
+    "A caravan park",
+    "A business",
+    "Cameras",
+    "Solar",
+    "Something else"
+  ],
+  "form_hint": "Where is it, and what’s it doing or not doing?",
+  "ask_title": "Tell Darren what needs power",
+  "ask_text": "If it’s a caravan, say which park and the pitch number.",
+  "about": {
+    "title": "They’ll tell you what they’re doing, and why",
+    "text": [
+      "Adam and Lee went to a flat in Lancaster. The owner says they were polite, and took the time to explain it all.",
+      "Another customer thanks Vanessa, Darren and the team for arriving on time, “and as quoted”."
+    ],
+    "facts": [
+      [
+        "Since 2006",
+        "As a company"
+      ],
+      [
+        "Certified",
+        "And fully qualified"
+      ],
+      [
+        "Homes and parks",
+        "And everything between"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#B4476E",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What needs power?",
+      "kind": "pick",
+      "options": [
+        [
+          "A caravan",
+          "van",
+          "One van, or the whole park",
+          "Have the park’s name and pitch number ready. Ask the office if they want a certificate."
+        ],
+        [
+          "A house",
+          "home",
+          "Old wiring or a new light",
+          "Tell us roughly when it was last rewired, if you know."
+        ],
+        [
+          "A business",
+          "board",
+          "Shops, schools, workshops",
+          "Tell us your quiet hours, so the lights don’t go off mid-morning."
+        ],
+        [
+          "Solar",
+          "solar",
+          "Which way does the roof face?",
+          "A photo from the road, and a recent bill, are a good start."
+        ]
+      ]
+    },
+    "work": {
+      "title": "On wheels, on a roof or in a school",
+      "lead": "The same team looks after all of it."
+    },
+    "moment": [
+      "moment",
+      "A certificate for one caravan",
+      "You don’t need to own a park to ring us. We’ve tested a single static for its owner, and given them the paperwork."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The park says I need a certificate.",
+          "No problem. Which pitch?"
+        ]
+      ],
+      "more": [
+        [
+          "What’s the certificate for?",
+          "It shows the electrics were tested, and what was found. A park or an insurer may ask to see one."
+        ],
+        [
+          "Will you explain what you’ve done?",
+          "Yes. A Lancaster customer says Adam and Lee explained what they were doing, and why."
+        ],
+        [
+          "Do you come out in an emergency?",
+          "We have done, and it was “super reasonable”, says one customer. Ring and ask what we can do today."
+        ],
+        [
+          "Something smells of burning. What do I do?",
+          "Turn the power off at the main switch if you can reach it safely, and ring. If there’s smoke, get out and ring 999."
+        ],
+        [
+          "Will it cost what you said?",
+          "“As quoted”, one customer wrote. If something changes, ask us to tell you before we carry on."
+        ],
+        [
+          "Do you do small jobs?",
+          "Ring and ask. Tell us if there are a few, and we can do them together."
+        ]
+      ]
+    },
+    "open": {
+      "big": "House or\ncaravan?",
+      "rest": "",
+      "kind": "side",
+      "lead": "Lancaster electricians, 5.0 on Google",
+      "deep": "#2C4351",
+      "ground": "#F1F2EF",
+      "on": "#23353F",
+      "vars": "--ratio:1.8497;--hx:4.2vw;--hy:20%;--hs:8.4cqw;--mw:210vw;--mx:28%;--mhx:17%;--mhy:15%;--mhs:17vw;--mwash:.4;--mw1:10%;--mw2:34%;--wash:linear-gradient(rgb(246 249 251/.6),transparent 34%),radial-gradient(68rem 25rem at 0 90%,rgb(246 247 242/.97),rgb(246 247 242/.9) 58%,transparent);--fade:linear-gradient(transparent,transparent);--mpad:8.4rem;--mfade:3rem;--wall:#dbe6f0",
+      "front": []
+    },
+    "job": {
+      "title": "Ring, test, sign off",
+      "steps": [
+        [
+          "Tell us what and where",
+          "A house, a pitch or a unit."
+        ],
+        [
+          "One of us comes out",
+          "We’ll tell you what we’ve found, in plain words."
+        ],
+        [
+          "Working, and written up",
+          "Ask for your certificate, and keep it safe."
+        ]
+      ],
+      "price": [
+        [
+          "Test or repair",
+          "A test tells you what’s wrong. Putting it right is priced after."
+        ],
+        [
+          "The age of it",
+          "Older wiring takes longer to follow."
+        ],
+        [
+          "One or several",
+          "Neighbours on a park can book together."
+        ],
+        [
+          "Getting to it",
+          "A long cable run to a pitch costs more than a short one."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-MHFLVqp4l8s.jpg",
+      "alt": "A row of cream static caravans beside a lawn",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "van": {
+      "file": "u-0DczJOD45eo.jpg",
+      "alt": "Caravans along a grassy cliff above the sea",
+      "sizes": "100vw"
+    },
+    "home": {
+      "file": "u-ap3n3KnB5H4.jpg",
+      "alt": "A planked wooden door and leaded window in a stone wall",
+      "sizes": "100vw"
+    },
+    "board": {
+      "file": "u-XBF5CEon_Tg.jpg",
+      "alt": "An open cabinet with rows of circuit breakers",
+      "sizes": "100vw"
+    },
+    "camera": {
+      "file": "u-1LWUKBjcRKI.jpg",
+      "alt": "A small security camera on a white wall",
+      "sizes": "100vw"
+    },
+    "solar": {
+      "file": "u-Ja8t8nJN2I4.jpg",
+      "alt": "A house with solar panels on a slate roof",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-xUByie7yVw0.jpg",
+      "alt": "A green static caravan among pine trees",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-hrIpsXkrAO0.jpg",
+      "alt": "Gloved hands running a cable across a tiled roof",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-3-O7XTJo9qk.jpg",
+      "alt": "A row of stone cottages with slate roofs",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 32,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=M%20%26%20D%20Forsyth%20Electrical%20Ltd&query_place_id=ChIJVffFUeydfEgR36tnVh2TgSA",
+    "short": "Google",
+    "quotes": [
+      [
+        "Many thanks to Adam and Lee for the superb electrical work carried out this morning at my apartment in The Residence, Lancaster.  Both young men were professional, polite and took the time to explain what they were doing and why. Great ambassadors for your company!",
+        "Google review",
+        5
+      ],
+      [
+        "Vanessa ,Darren and team have completed a great upgrade on my house and brought it up to the latest elec spec. Arrived on time and and as quoted. Many thanks.",
+        "Google review",
+        5
+      ],
+      [
+        "Absolutely brilliant service 🫶 emergency call out, saved my bacon, super reasonable charge, courteous, quick and will definitely be dealing with again xxx thank you",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Read by our researcher on 24 Dec 2026: homes, businesses, industry, caravan parks, solar; Lancaster, Morecambe and around; CCTV, lighting, testing, rewires; 01524 380469; a static caravan owner got an electrical certificate; a head teacher thanks the workmen (seen 24 Dec 2026)",
+      "source": "https://manddforsythelectrical.co.uk/"
+    },
+    {
+      "text": "Caravan parks: hook-ups, lighting, testing and inspections, emergency repairs; fully qualified and certified (seen 24 Dec 2026)",
+      "source": "https://manddforsythelectrical.co.uk/caravan-park-electrical-services"
+    },
+    {
+      "text": "Company incorporated 3 October 2006 (seen 24 Dec 2026)",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05954010"
+    },
+    {
+      "text": "Google: 5.0 from 32 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=M%20%26%20D%20Forsyth%20Electrical%20Ltd&query_place_id=ChIJVffFUeydfEgR36tnVh2TgSA"
+    },
+    {
+      "text": "Active company 05954010",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05954010"
+    }
+  ],
+  "built_at": "2026-12-24T01:13:39"
+}

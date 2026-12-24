@@ -1,0 +1,310 @@
+{
+  "slug": "east-fencing-ltd",
+  "design": "pinned",
+  "email": "info@eastfencing.co.uk",
+  "company_number": "17172407",
+  "mobile": true,
+  "trade": "Fencing",
+  "name": "East Fencing",
+  "legal_name": "East Fencing Ltd",
+  "first_name": "us",
+  "phone": "07545681972",
+  "phone_display": "07545 681972",
+  "base": "Ipswich",
+  "headline": "How much has gone? Fencing in Ipswich.",
+  "intro": "One panel or the whole garden. We’ll come and look for free.",
+  "summary": "Fences and gates for homes, businesses and farms around Ipswich.",
+  "areas": [
+    "Ipswich",
+    "Suffolk"
+  ],
+  "area_note": "Further out? Send us your postcode and we’ll tell you.",
+  "services": [
+    [
+      "Garden fences",
+      "Close board, panels, and gravel boards to keep the wood off the soil.",
+      "side",
+      []
+    ],
+    [
+      "One panel",
+      "Out with the broken one, in with a new one.",
+      "panel",
+      []
+    ],
+    [
+      "Gates",
+      "For the side of the house, or across the drive.",
+      "gate",
+      []
+    ],
+    [
+      "Farms and businesses",
+      "Longer runs, and whole boundaries.",
+      "farm",
+      []
+    ]
+  ],
+  "topics": [
+    "One or two panels",
+    "New posts",
+    "A new fence",
+    "A gate",
+    "A farm or business",
+    "Something else"
+  ],
+  "form_hint": "How many panels, and what size?",
+  "ask_title": "Send us what’s left of it",
+  "ask_text": "A photo from each end is best.",
+  "about": {
+    "title": "The two who turn up",
+    "text": [
+      "Customers often talk about Sigi and his colleague: on time, polite and hard at it.",
+      "Paul says he’s never seen any contractors work as hard."
+    ],
+    "facts": [
+      [
+        "Free visit",
+        "To measure up"
+      ],
+      [
+        "8am to 7pm",
+        "For calls"
+      ],
+      [
+        "5.0 on Google",
+        "From 28 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-EE2R5Mh9Dro.jpg",
+      "alt": "Wooden garden fence with trellis along the top",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "panel": {
+      "file": "u-wHvrpU8hs4U.jpg",
+      "alt": "Overlapping timber fence panels",
+      "sizes": "100vw"
+    },
+    "posts": {
+      "file": "u-K5j6ougg7Jg.jpg",
+      "alt": "A dark wooden gatepost in the sun",
+      "sizes": "100vw"
+    },
+    "side": {
+      "file": "u-SgNvZ0NowoY.jpg",
+      "alt": "A tall timber fence, new and evenly spaced",
+      "sizes": "100vw"
+    },
+    "whole": {
+      "file": "u-zfwyrIA6bFw.jpg",
+      "alt": "A mower on a cut lawn",
+      "sizes": "100vw"
+    },
+    "gate": {
+      "file": "u-RBsD3Lm887g.jpg",
+      "alt": "Tall wooden gates across a paved drive",
+      "sizes": "100vw"
+    },
+    "farm": {
+      "file": "u-Fn0SU9QsLs0.jpg",
+      "alt": "A post-and-rail fence running along a green field",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-JN8FtdhdSJ8.jpg",
+      "alt": "Stone steps up to a wooden fence among trees",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-KquWQRu_-fI.jpg",
+      "alt": "Green wooden garden gate",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-vgrUU9YUPi8.jpg",
+      "alt": "A brick cottage with a neat lawn, a clipped hedge and gravel paths",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D9B25F",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Count what’s down",
+      "kind": "pick",
+      "options": [
+        [
+          "One panel",
+          "panel",
+          "That’s not too small for us",
+          "Measure the gap between the posts. Then send a photo of the ones each side."
+        ],
+        [
+          "A few posts",
+          "posts",
+          "Give each one a push",
+          "If it moves at the bottom it’s rotten, or the concrete’s broken. Count how many."
+        ],
+        [
+          "One side",
+          "side",
+          "Pace it out",
+          "Jane had 19 metres of close board put up. A long stride is about a metre."
+        ],
+        [
+          "The whole garden",
+          "whole",
+          "Let’s walk round it",
+          "We’ll come and measure for free. Tell us where the gate is, and any trees."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Fences and gates",
+      "lead": "At home, at work or on the farm."
+    },
+    "moment": [
+      "moment",
+      "Last year the back. This year the rest",
+      "Emily had Sigi round for one fence, and got him back for the next."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s only one panel. Is that worth a visit?",
+          "Yes. What size is it?"
+        ]
+      ],
+      "more": [
+        [
+          "Do you really do one panel?",
+          "Yes, just one."
+        ],
+        [
+          "Is it my fence or theirs?",
+          "Look at your deeds. There’s no rule about it always being the left or right side."
+        ],
+        [
+          "Wood or concrete posts?",
+          "Wood looks softer. Concrete lasts longer in wet ground. We’ll show you both."
+        ],
+        [
+          "How high can it be?",
+          "Usually two metres without planning permission, or one metre beside a road. Ask the council if you’re not sure."
+        ],
+        [
+          "What are gravel boards for?",
+          "They sit along the bottom, so the wood isn’t in wet soil."
+        ],
+        [
+          "When can I ring?",
+          "Between 8am and 7pm."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From fallen down to finished",
+      "steps": [
+        [
+          "Send photos, or ring",
+          "We can give you a rough idea from those."
+        ],
+        [
+          "We come and measure",
+          "It’s free. You’ll get a price for the whole job."
+        ],
+        [
+          "Up it goes",
+          "Aurelijus says everything was clearly explained, and left clean and tidy."
+        ]
+      ],
+      "price": [
+        [
+          "The length",
+          "And how many corners there are."
+        ],
+        [
+          "Wood or concrete posts",
+          "Concrete costs more, and won’t rot."
+        ],
+        [
+          "The old fence",
+          "Somebody has to take it down and get rid of it."
+        ],
+        [
+          "The digging",
+          "Roots and old footings slow it down."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "How much\nhas gone?",
+      "lead": "Ipswich fencing, 5.0 on Google",
+      "deep": "#263022",
+      "ground": "#F0F1EA",
+      "on": "#FBF7E6",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20.6%;--hs:7.2cqw;--mw:176vw;--mx:42%;--mhx:20.6%;--mhy:17%;--mhs:13vw;--wash:linear-gradient(rgb(24 30 22/.6),rgb(24 30 22/.24) 30%,transparent 46%),radial-gradient(40rem 25rem at 0 72%,rgb(38 48 34/.94),rgb(38 48 34/.7) 48%,transparent);--mpad:6.4rem;--wall:#1f2a22;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#263022 88%,transparent) 25rem);--mfade:4rem;--mwash:.5;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 28,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=East%20Fencing&query_place_id=ChIJ8x62aTF5UycRdKkAP4Q6IbE",
+    "short": "Google",
+    "quotes": [
+      [
+        "Sigi and his colleague installed out gravelboard fence, and it looks fantastic. I used them for my back fence last year also, and would highly recommend them to anyone in the Suffolk area needing garden fencing work done!",
+        "Emily M",
+        5
+      ],
+      [
+        "Really pleased with our new fence from East Fencing! The work was completed to a high standard, and everything was left clean and tidy afterwards. Communication was excellent throughout, with everything clearly explained from start to finish. A professional and reliable service — highly recommended!",
+        "Aurelijus V",
+        5
+      ],
+      [
+        "Used east fencing because of good reviews and am glad I did as they are very friendly and I have never seen any contractors work as hard and to such a high standard before . I would thoroughly recommend them to anybody",
+        "Paul F",
+        5
+      ],
+      [
+        "Cannot recommend these guys enough. Very quick to respond to my initial message for a quote. Quote was very well priced. The work carried out was excellent (19 meters of close board fencing). These guys work very efficiently and left the place very tidy.",
+        "Jane W",
+        5
+      ],
+      [
+        "Have used East Fencing to install some new fencing in garden and was extremely happy with results. Both were punctual, polite and did a professional job in good time. Will be using them again and can recommend the guys to anyone needing fencing in the area.",
+        "Daniel Y",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Homes, businesses and farms; fences and gates; single fence panel or entire property; free visit or online estimate; Ipswich; 8am to 7pm (seen 24 Dec 2026)",
+      "source": "https://eastfencing.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 28 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=East%20Fencing&query_place_id=ChIJ8x62aTF5UycRdKkAP4Q6IbE"
+    },
+    {
+      "text": "Active company 17172407, incorporated 21 April 2026",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/17172407"
+    }
+  ],
+  "built_at": "2026-12-24T01:04:21"
+}

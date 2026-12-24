@@ -1,0 +1,315 @@
+{
+  "slug": "selby-landscapes-ltd",
+  "design": "pinned",
+  "email": "info@selbylandscapes.com",
+  "company_number": "10626986",
+  "mobile": false,
+  "trade": "Landscapers",
+  "name": "Selby Landscapes",
+  "legal_name": "Selby Landscapes Ltd",
+  "first_name": "Sam",
+  "phone": "01225234544",
+  "phone_display": "01225 234544",
+  "base": "Bath",
+  "headline": "Too much garden? Landscapers in Bath.",
+  "intro": "Landscapers in Bath. Sam and the team clear it, shape it and plant it, then look after it if you’d like.",
+  "summary": "Landscapers in Bath for old houses, steep plots and gardens that have got away.",
+  "areas": [
+    "Bath",
+    "Somerset"
+  ],
+  "area_note": "Ring Sam if you’re further out.",
+  "services": [
+    [
+      "Clearing and digging out",
+      "Bamboo, brambles, and whatever’s under them.",
+      "clear",
+      []
+    ],
+    [
+      "Paving, patios and decks",
+      "Level places to sit, on ground that often isn’t.",
+      "patio",
+      []
+    ],
+    [
+      "Planting",
+      "Chosen for your soil, your light and how much weeding you’ll do.",
+      "plant",
+      []
+    ],
+    [
+      "Ponds and pools",
+      "New ones, or an old edge taken up and relaid.",
+      "pond",
+      []
+    ],
+    [
+      "Looking after it",
+      "Regular visits for homes, offices and grounds.",
+      "care",
+      []
+    ]
+  ],
+  "topics": [
+    "An overgrown garden",
+    "A slope",
+    "A courtyard",
+    "A patio or deck",
+    "Planting",
+    "Regular garden care",
+    "Something else"
+  ],
+  "form_hint": "What’s it like now, and how do we get in?",
+  "ask_title": "Tell Sam what you’re stuck with",
+  "ask_text": "The worse it looks, the more a description helps. Say how you’d get a barrow in.",
+  "about": {
+    "title": "Sam runs it. Sean and James turn up",
+    "text": [
+      "Caroline wanted a garden she could manage. She calls Sean and James hardworking, helpful and tidy.",
+      "We’ve worked at No. 1 Royal Crescent, so we’re used to being careful round old stone."
+    ],
+    "facts": [
+      [
+        "Since 2017",
+        "As a company"
+      ],
+      [
+        "Bath and Somerset",
+        "Where we work"
+      ],
+      [
+        "After too",
+        "Regular garden care"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#8C6BB1",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "How does yours look today?",
+      "kind": "pick",
+      "options": [
+        [
+          "Overgrown",
+          "clear",
+          "We’ve seen bamboo win",
+          "Sharon’s was “rampant”. We dug it out, “in sometimes horrible conditions”, and built a base for a greenhouse."
+        ],
+        [
+          "Sloping",
+          "steps",
+          "Steps, walls or terraces",
+          "Bath’s full of steep gardens. Tell Sam if it goes up from the house, or down."
+        ],
+        [
+          "A tired courtyard",
+          "yard",
+          "Small, stony and shady",
+          "Start with what you want to see from the kitchen window. Then sort the drains."
+        ],
+        [
+          "Too much to keep up",
+          "plant",
+          "Less lawn, fewer weeds",
+          "Caroline’s aim was a garden she could manage. “That has been achieved”, the review says."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Dug out, laid out, looked after",
+      "lead": "For homes, parks and grounds."
+    },
+    "moment": [
+      "moment",
+      "On time and on budget, in a park",
+      "At Henrietta Park we took up the edge round the memorial garden pond, changed the levels and laid it again."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s all bamboo.",
+          "How far has it got?"
+        ]
+      ],
+      "more": [
+        [
+          "Will the bamboo come back?",
+          "It can, if any root’s left behind. Ask Sam how deep they’ll dig, and what happens if a bit pops up."
+        ],
+        [
+          "The only way in is through the house. Is that a problem?",
+          "No, but it’s slower. Measure the narrowest doorway before you ring."
+        ],
+        [
+          "Do I need permission in Bath?",
+          "For a listed house, or big changes to walls and levels, you might. Check with the council first."
+        ],
+        [
+          "Can you make it easier to look after?",
+          "Yes. Tell Sam how many hours a month you want to spend on it, and be honest."
+        ],
+        [
+          "Do you come back afterwards?",
+          "Yes, if you’d like us to. Ask about regular garden care."
+        ],
+        [
+          "What’s the messiest bit?",
+          "The first few days, when it’s all coming out. After that it starts to look like a garden."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Too much\ngarden?",
+      "rest": "",
+      "kind": "side",
+      "lead": "Bath landscapers, 4.9 on Google",
+      "deep": "#393249",
+      "ground": "#F2F0F3",
+      "on": "#FCFAF5",
+      "vars": "--ratio:1.4911;--hx:4.2vw;--hy:20%;--hs:8cqw;--mw:185vw;--mx:20%;--mhx:12%;--mhy:14%;--mhs:17vw;--mwash:.72;--mw1:10%;--mw2:36%;--wash:linear-gradient(110deg,rgb(40 32 34/.8),rgb(40 32 34/.5) 30%,transparent 50%),radial-gradient(56rem 20rem at 0 94%,rgb(34 30 40/.93),rgb(34 30 40/.78) 52%,transparent);--fade:linear-gradient(transparent,transparent);--mpad:8.4rem;--mfade:3rem;--wall:#4b4043",
+      "front": []
+    },
+    "job": {
+      "title": "Clear, build, plant",
+      "steps": [
+        [
+          "Sam walks round it",
+          "And you say what you’d like to be rid of."
+        ],
+        [
+          "Out with the old",
+          "Then the levels, the drains and the paving."
+        ],
+        [
+          "Plants last",
+          "When nobody’s going to stand on them."
+        ]
+      ],
+      "price": [
+        [
+          "What has to go",
+          "Roots and rubble cost money to dig out and take away."
+        ],
+        [
+          "The way in",
+          "A digger’s quicker than a barrow through the hall."
+        ],
+        [
+          "The slope",
+          "Holding a bank back takes walls and footings."
+        ],
+        [
+          "The finish",
+          "Reclaimed stone costs more than new."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-bYRy1Jjuk_Y.jpg",
+      "alt": "Raised beds and pale paving in a planted garden",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "clear": {
+      "file": "u-dvjWB4uN25c.jpg",
+      "alt": "A cottage garden with trees and a hedge",
+      "sizes": "100vw"
+    },
+    "patio": {
+      "file": "u-pDz-sTDOdp0.jpg",
+      "alt": "Someone laying a long paving stone",
+      "sizes": "100vw"
+    },
+    "plant": {
+      "file": "u-RRXvT5iD-q4.jpg",
+      "alt": "A path and lawn below a planted bank",
+      "sizes": "100vw"
+    },
+    "pond": {
+      "file": "u-cwL7afYCV7Y.jpg",
+      "alt": "A pond beside a deck with sun loungers",
+      "sizes": "100vw"
+    },
+    "care": {
+      "file": "u-xsAj4IwTYik.jpg",
+      "alt": "A red rake pulling yellow leaves into a pile",
+      "sizes": "100vw"
+    },
+    "steps": {
+      "file": "u-gmyQShe40CA.jpg",
+      "alt": "Steps between lavender and ferns",
+      "sizes": "100vw"
+    },
+    "yard": {
+      "file": "u-yKm8TSrq-m8.jpg",
+      "alt": "Curving stone steps up a slope",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-K4AtyEl5imA.jpg",
+      "alt": "A garden path curving past flower beds and a lawn",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-JN8FtdhdSJ8.jpg",
+      "alt": "Stone steps up to a raised deck among trees",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-Q6idntPxHdE.jpg",
+      "alt": "A honey-coloured stone house behind a garden wall and gate",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 30,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Selby%20Landscapes%20Limited&query_place_id=ChIJvSKRI9QpckgRSLY-fw2n2wA",
+    "short": "Google",
+    "quotes": [
+      [
+        "I can highly recommend Selby Landscapes. The company is efficient and professional. Sam Selby is pleasant, kind, efficient and supportive. Sean and James were hardworking, knowledgeable, friendly, kind, helpful and tidy. The aim was to make my garden manageable and that has been achieved. Thank you.",
+        "Caroline",
+        5
+      ],
+      [
+        "The Selby guys were great... they worked so hard digging out our rampant bamboo, in sometimes horrible conditions. They were always on time and careful to respond to our changing requests and questions. They created a base for our new greenhouse really proficiently and with great care. Highly recommend!",
+        "Sharon A",
+        5
+      ],
+      [
+        "Selby Landscapes completed a great job in Henrietta Park in Bath. They removed, relaid and changed the levels of the pond surround in the Memorial Garden.  On time and budget.  I would recommend them to anyone.",
+        "Ian H",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Read by our researcher on 24 Dec 2026: Sam Selby; garden design and build, paving, patios, decking, outdoor kitchens, planting, pools and grounds care contracts; courtyard at No. 1 Royal Crescent with Bath Preservation Trust; steep gardens, restricted access and drainage; Bath and Somerset; 01225 234544 (seen 24 Dec 2026)",
+      "source": "https://selbylandscapes.com/"
+    },
+    {
+      "text": "Company incorporated 17 February 2017 (seen 24 Dec 2026)",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/10626986"
+    },
+    {
+      "text": "Google: 4.9 from 30 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Selby%20Landscapes%20Limited&query_place_id=ChIJvSKRI9QpckgRSLY-fw2n2wA"
+    },
+    {
+      "text": "Active company 10626986",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/10626986"
+    }
+  ],
+  "built_at": "2026-12-24T01:34:51"
+}

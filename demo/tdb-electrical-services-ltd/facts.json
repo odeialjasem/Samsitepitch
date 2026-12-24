@@ -1,0 +1,299 @@
+{
+  "slug": "tdb-electrical-services-ltd",
+  "design": "pinned",
+  "email": "sales@tdb-services.co.uk",
+  "company_number": "08863139",
+  "mobile": false,
+  "trade": "Electricians",
+  "name": "TDB Electrical",
+  "legal_name": "TDB Electrical Services Ltd",
+  "first_name": "us",
+  "phone": "01905671685",
+  "phone_display": "01905 671685",
+  "base": "Droitwich and Worcester",
+  "headline": "Bright or cosy? Electricians in Worcester and Droitwich.",
+  "intro": "Electricians in Droitwich and Worcester. Lights you can turn down, ovens, showers, car chargers and whole houses.",
+  "summary": "Electricians for Worcester and Droitwich. Lighting control, smart heating, repairs, car chargers, solar and rewires.",
+  "areas": [
+    "Worcester",
+    "Droitwich"
+  ],
+  "area_note": "Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "Lights and blinds",
+      "One button for bright, one for a film. The blinds can go down too.",
+      "lights",
+      [
+        "Lutron Pro installers"
+      ]
+    ],
+    [
+      "Ovens and showers",
+      "Old one out, new one wired in.",
+      "oven",
+      []
+    ],
+    [
+      "Heating controls",
+      "Kara had a smart system fitted and connected to the boiler.",
+      "heat",
+      []
+    ],
+    [
+      "Renovations and new builds",
+      "First cables to last switch, then tested.",
+      "wires",
+      []
+    ],
+    [
+      "Car chargers, solar and batteries",
+      "Worked out, fitted and looked after.",
+      "car",
+      []
+    ]
+  ],
+  "topics": [
+    "Lights or blinds",
+    "An oven or shower",
+    "Something’s broken",
+    "A renovation or new build",
+    "A car charger",
+    "Solar or a battery",
+    "A defibrillator",
+    "Something else"
+  ],
+  "form_hint": "What would you like done, and in which room?",
+  "ask_title": "Tell us about the job",
+  "ask_text": "Say as much as you can. Photos help us give you a closer price.",
+  "about": {
+    "title": "On time, and tidy afterwards",
+    "text": [
+      "Stan says we arrived when we said we would. Sarah says we were quick, very tidy, and gave good advice.",
+      "Emma was doing up her house, and says we helped her make good decisions."
+    ],
+    "facts": [
+      [
+        "Homes",
+        "And shops, offices and factories"
+      ],
+      [
+        "Lutron Pro",
+        "For lights and blinds"
+      ],
+      [
+        "Free",
+        "Defibrillator fitting"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#C76B80",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What’s the room for tonight?",
+      "kind": "pick",
+      "options": [
+        [
+          "Homework",
+          "lights",
+          "Everything up",
+          "Bright and even, so nobody’s squinting. One press does the whole room."
+        ],
+        [
+          "A film",
+          "cosy",
+          "Lamps low, blinds down",
+          "Set it how you like it once. After that it’s one button."
+        ],
+        [
+          "Just cooking",
+          "oven",
+          "Light where your hands are",
+          "Under the cupboards and over the hob, so you’re not chopping in your own shadow."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one oven to a whole house",
+      "lead": "For homes and for businesses."
+    },
+    "moment": [
+      "moment",
+      "We fit defibrillators for nothing",
+      "If your village hall, club or shop has one waiting to go up, we’ll put it in free. That covers the labour and the materials."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The new oven’s arriving Thursday.",
+          "What’s it plugged into now?"
+        ]
+      ],
+      "more": [
+        [
+          "Can I dim the lights I’ve already got?",
+          "Often, but not every bulb will dim. Tell us what’s in there now and we’ll say if they need changing."
+        ],
+        [
+          "Do I need new wiring for it?",
+          "Not always. It depends on the switches and what’s behind them, so we’ll look first."
+        ],
+        [
+          "Can you fit an oven I’ve bought?",
+          "Yes. Sarah’s was put in quickly, and the kitchen left very tidy."
+        ],
+        [
+          "Is the defibrillator really free?",
+          "The fitting is, with labour and materials. You’d need to have the defibrillator itself. Ring us about your building."
+        ],
+        [
+          "Do you work on whole houses?",
+          "Yes, from the first cables to the last switch, then testing and the certificate."
+        ],
+        [
+          "Something smells of burning. What do I do?",
+          "Turn the power off at the main switch if it’s safe, and ring. If there’s smoke, get out and ring 999."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Bright\nor cosy?",
+      "rest": "",
+      "kind": "strip",
+      "lead": "Worcester electricians, 5.0 on Google",
+      "deep": "#34506B",
+      "ground": "#F1F3F4",
+      "vars": "--ratio:1.4995;--hx:28.5vw;--hy:20%;--hs:9cqw;--mw:190vw;--mx:56%;--mhx:29.2%;--mhy:13%;--mhs:18vw;--mwash:.3;--mw1:8%;--mw2:30%;--wash:radial-gradient(26rem 8rem at 0 0,rgb(248 249 250/.97),rgb(248 249 250/.85) 50%,transparent);--fade:linear-gradient(transparent,transparent);--mpad:8.4rem;--mfade:3rem;--wall:#f0f0f1",
+      "front": []
+    },
+    "job": {
+      "title": "Look, fit, test",
+      "steps": [
+        [
+          "Tell us what you want",
+          "Use the form, and add photos to the email."
+        ],
+        [
+          "You get a price",
+          "An estimate first, then a firm one once we know more."
+        ],
+        [
+          "Fitted and tested",
+          "Ask us to show you which button does what."
+        ]
+      ],
+      "price": [
+        [
+          "How many lights",
+          "And how many switches work them."
+        ],
+        [
+          "The state of the wiring",
+          "Older wiring may need sorting before anything clever goes on it."
+        ],
+        [
+          "Walls or no walls",
+          "It’s easier before the plaster goes on."
+        ],
+        [
+          "What you pick",
+          "Dimmers, blinds and full systems are very different money."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-BxbIMDrSmOI.jpg",
+      "alt": "A white living room with a grey corner sofa",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "lights": {
+      "file": "u-6Rc6qfJraLI.jpg",
+      "alt": "A bright living room with a black floor lamp and a tall plant",
+      "sizes": "100vw"
+    },
+    "oven": {
+      "file": "u-rJe9rkOvBWY.jpg",
+      "alt": "A small white kitchen with a gas hob and a washing machine",
+      "sizes": "100vw"
+    },
+    "heat": {
+      "file": "u-3_nf1qKJGf4.jpg",
+      "alt": "Hand adjusting a wall thermostat",
+      "sizes": "100vw"
+    },
+    "wires": {
+      "file": "u-zmZR_8trbE0.jpg",
+      "alt": "Cables coming out of a plaster wall, ready to connect",
+      "sizes": "100vw"
+    },
+    "car": {
+      "file": "u-DqkqZkS3wdc.jpg",
+      "alt": "A car plugged in on a drive",
+      "sizes": "100vw"
+    },
+    "cosy": {
+      "file": "u-cQeZDBoQrgs.jpg",
+      "alt": "Armchairs beside a lit fire",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-4XV2hztTNxE.jpg",
+      "alt": "A wide village street with a timber-framed house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-39Npb2siceI.jpg",
+      "alt": "Electrician fitting a wall switch",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-Vl0QaoLmHNE.jpg",
+      "alt": "A brick cottage with white windows and a white front door",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 12,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=TDB%20Electrical%20Services%20Ltd&query_place_id=ChIJgcsUcgvxcEgRNc6TC08gJrY",
+    "short": "Google",
+    "quotes": [
+      [
+        "I reached out to TDB Electrical Services as I needed an electrician I could trust to install my Smart heating system that involved connecting it to my boiler. Pricing was competitive and he scheduled the work quickly. Excellent customer service, HIGH quality job and went above and beyond.",
+        "Kara H. From their website"
+      ],
+      [
+        "So Chuffed with these guys, We needed a replacement oven installed and they worked so quickly, gave me advice and were quick to install and very tidy. Would recommend and will be using them again soon !",
+        "Sarah C. From their website"
+      ],
+      [
+        "The team at TDB Electrical Services were extremely professional and easy to work with. They helped us make good, informed decisions during our renovation.",
+        "Emma W. From their website"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Based in Droitwich, Blackpole Trading Estate East, Worcester; 01905 671685; domestic, commercial and industrial; new builds from first fix to testing and certification; renovations; maintenance and repairs; Lutron Pro installers, lighting, blinds and curtain control, scenes; EV chargers, solar and battery storage: design, supply, installation, ongoing maintenance; defibrillators installed completely free of charge, including all labour and installation materials; send photos for a more accurate quote; customer comments from Emma W, Stan F, Abigail A, Sarah C and Kara H (seen 24 Dec 2026)",
+      "source": "https://tdb-services.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 12 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=TDB%20Electrical%20Services%20Ltd&query_place_id=ChIJgcsUcgvxcEgRNc6TC08gJrY"
+    },
+    {
+      "text": "Active company 08863139",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/08863139"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:46"
+}

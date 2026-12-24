@@ -1,0 +1,318 @@
+{
+  "slug": "gk-joinery-ltd",
+  "design": "pinned",
+  "email": "info@gkjoinery.com",
+  "company_number": "05337502",
+  "mobile": false,
+  "trade": "Joiners",
+  "name": "GK Joinery",
+  "legal_name": "GK Joinery Ltd",
+  "first_name": "John",
+  "phone": "01453755007",
+  "phone_display": "01453 755007",
+  "base": "Stroud, Gloucestershire",
+  "headline": "The right window. Joiners in Stroud.",
+  "intro": "Joiners in Stroud. We make timber windows and doors to match the house, and help with listed building consent.",
+  "summary": "Timber windows, doors and stairs, made in our own Stroud workshop since 1978.",
+  "areas": [
+    "Stroud",
+    "Gloucestershire",
+    "The Cotswolds"
+  ],
+  "area_note": "Come and see us at the workshop on Wallbridge.",
+  "services": [
+    [
+      "Windows",
+      "Sash or casement, made one at a time to fit the hole that’s there.",
+      "window",
+      [
+        "Up to a 10-year guarantee"
+      ]
+    ],
+    [
+      "Doors",
+      "Front, back, stable or French, in oak and other timbers.",
+      "door",
+      []
+    ],
+    [
+      "Bi-folds",
+      "When you want the whole wall to open.",
+      "bifold",
+      []
+    ],
+    [
+      "Stairs",
+      "Drawn, made and fitted.",
+      "stairs",
+      []
+    ],
+    [
+      "Oak floors",
+      "Solid oak on top, layered underneath so it stays flat.",
+      "floor",
+      []
+    ]
+  ],
+  "topics": [
+    "Windows",
+    "A door",
+    "Bi-folds",
+    "Stairs",
+    "An oak floor",
+    "A listed building",
+    "Something else"
+  ],
+  "form_hint": "How many, how old is the house, and is it listed?",
+  "ask_title": "Tell John about the house",
+  "ask_text": "Send the form, or bring a photo to the workshop and see how they’re made.",
+  "about": {
+    "title": "Made in Stroud since 1978",
+    "text": [
+      "We’re a small family firm. John comes out to see your house and measure. Laura will talk you through the choices.",
+      "Danielle’s had a lot of joinery from us, and calls us “genuine craftsmen”."
+    ],
+    "facts": [
+      [
+        "1978",
+        "When we started"
+      ],
+      [
+        "Stroud",
+        "Where it’s all made"
+      ],
+      [
+        "Up to 10 years",
+        "Guarantee"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#D07A35",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Tap a part of the window.",
+      "kind": "pick",
+      "options": [
+        [
+          "The glass",
+          "glass",
+          "It can keep the sun out too",
+          "Annette had solar glass on our advice. She says it’s made “a big difference to the heat in the rooms”."
+        ],
+        [
+          "The frame",
+          "window",
+          "Shaped like the old one",
+          "John looks at what’s there first, so the new one suits the house and its neighbours."
+        ],
+        [
+          "The sill",
+          "door",
+          "Rot often starts here",
+          "Push it gently with a thumb. If it’s soft, the rest of the frame needs a look as well."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Everything here starts as a plank",
+      "lead": "We make it, bring it and fit it."
+    },
+    "moment": [
+      "moment",
+      "Listed? We’ve done that",
+      "Johnny had help from us with the listed building consent, as well as with the design and the fitting."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The cottage is Grade II.",
+          "Right. Are you changing all the windows?"
+        ]
+      ],
+      "more": [
+        [
+          "Will I be allowed to change them?",
+          "If it’s listed, you need consent from the council first. We’ve helped people through it, so ask before you order."
+        ],
+        [
+          "Can I see one before I buy?",
+          "Yes. Come to the workshop on Wallbridge and have a look. Ring first, so somebody’s free."
+        ],
+        [
+          "Will they match the old ones?",
+          "That’s the idea. Ask John about the thickness of the bars and the shape of the mouldings."
+        ],
+        [
+          "How long is the guarantee?",
+          "Up to 10 years. It depends what you choose, so get it in writing with the quote."
+        ],
+        [
+          "Will fitting them make a mess?",
+          "Some. Cara says our fitters kept damage to the render and plaster to an absolute minimum."
+        ],
+        [
+          "Which wood is best?",
+          "It depends on the weather side, and if you’re painting it. Laura and John can show you the difference."
+        ]
+      ]
+    },
+    "open": {
+      "big": "The right\nwindow.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Stroud joiners, 5.0 on Google",
+      "deep": "#38352F",
+      "ground": "#F3EFE7",
+      "on": "#FDF9F0",
+      "vars": "--iw:max(21vw,15rem);--ratio:1.4995;--hx:4.2vw;--hy:20%;--hs:7.8cqw;--mw:190vw;--mx:58%;--mhx:30%;--mhy:14%;--mhs:16.5vw;--mwash:.78;--mw1:10%;--mw2:46%;--wash:linear-gradient(104deg,rgb(44 38 30/.86),rgb(44 38 30/.6) 30%,transparent 48%),radial-gradient(38rem 26rem at 0 90%,rgb(40 35 28/.9),rgb(40 35 28/.7) 50%,transparent);--fade:linear-gradient(transparent,transparent);--mpad:8.4rem;--mfade:3rem;--wall:#4a4138",
+      "front": [],
+      "pins": {
+        "The glass": [
+          "r",
+          "--x:55%;--y:46%;--dl:5.8rem;--ml:5rem;--mpx:55%;--mpy:46%"
+        ],
+        "The frame": [
+          "r",
+          "--x:60%;--y:34%;--dl:6.2rem;--ml:5.4rem;--mpx:60%;--mpy:34%"
+        ],
+        "The sill": [
+          "l",
+          "--x:46%;--y:69%;--dl:5.4rem;--ml:4.6rem;--mpx:46%;--mpy:76%"
+        ]
+      }
+    },
+    "job": {
+      "title": "Seen, made, fitted",
+      "steps": [
+        [
+          "John comes to the house",
+          "He measures, and looks at what’s there already."
+        ],
+        [
+          "We make it in Stroud",
+          "Yours is made for that one opening."
+        ],
+        [
+          "Our fitters put it in",
+          "And tidy up after themselves."
+        ]
+      ],
+      "price": [
+        [
+          "How many",
+          "Several at once usually works out better than one at a time."
+        ],
+        [
+          "The timber",
+          "Oak, hardwood and softwood all cost different amounts."
+        ],
+        [
+          "The detail",
+          "Curves, thin bars and sliding sashes take longer to make."
+        ],
+        [
+          "The old opening",
+          "Stone walls are rarely square."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-bAQ248uoPaU.jpg",
+      "alt": "A small wooden window in a honey-coloured stone wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "window": {
+      "file": "u-HnLAepQTDxg.jpg",
+      "alt": "White sash-style windows in a stone cottage",
+      "sizes": "100vw"
+    },
+    "door": {
+      "file": "u-ap3n3KnB5H4.jpg",
+      "alt": "A planked wooden door and leaded window in a stone wall",
+      "sizes": "100vw"
+    },
+    "bifold": {
+      "file": "u-SV_9qWNh0Es.jpg",
+      "alt": "A white extension with a flat roof behind a house",
+      "sizes": "100vw"
+    },
+    "stairs": {
+      "file": "u-n0Hc77iyEAI.jpg",
+      "alt": "A wooden staircase with turned spindles",
+      "sizes": "100vw"
+    },
+    "floor": {
+      "file": "u-HVjcYmo40nQ.jpg",
+      "alt": "A new wooden floor in an empty white room",
+      "sizes": "100vw"
+    },
+    "glass": {
+      "file": "u-50-IpOq3NMQ.jpg",
+      "alt": "Dark-framed windows in a stone wall",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-Q6idntPxHdE.jpg",
+      "alt": "A honey-coloured stone house behind a garden wall and gate",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-NGGkGzslIaM.jpg",
+      "alt": "Tape measure held against a length of timber",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-K4kSMF4aljk.jpg",
+      "alt": "Honey-coloured stone houses along a village street",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 49,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=G%20K%20Joinery%20Ltd&query_place_id=ChIJ6TMTekQMcUgRDUG6s8AcAnw",
+    "short": "Google",
+    "quotes": [
+      [
+        "The team at G.K. Joinery were fantastic throughout - from design, help with listed buildings consent and the fitting of the new windows. We’re delighted with the end result!",
+        "Johnny H",
+        5
+      ],
+      [
+        "Beautiful windows and door. Expertly crafted and fitted - inclusion of suggested solar glass has made a big difference to the heat in the rooms too. We are absolutely delighted and they perfectly complement the style of the building.",
+        "Annette S",
+        5
+      ],
+      [
+        "GK Joinery were recommended to us by a friend, who had used them to supply and fit their new windows. They were ultra professional and took immense care to ensure that we purchased the right windows for our cottage. John and Laura were great and that carried on to the window fitters, who took great care to fit our new windows. Highly recommended.",
+        "Steve B",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Established 1978, family run; windows, box sliding sash, doors, stairs, bi-folds, engineered oak flooring with solid oak top layer on a plywood core; all joinery individually made; up to a 10 year guarantee; Unit 3, Wallbridge Industrial Estate, Stroud; workshop visits; 01453 755007; reviews name John at site visits and Laura; review from a listed building owner guided through the steps (seen 24 Dec 2026)",
+      "source": "https://www.gkjoinery.com/"
+    },
+    {
+      "text": "Google: 5.0 from 49 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=G%20K%20Joinery%20Ltd&query_place_id=ChIJ6TMTekQMcUgRDUG6s8AcAnw"
+    },
+    {
+      "text": "Active company 05337502",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05337502"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:53"
+}

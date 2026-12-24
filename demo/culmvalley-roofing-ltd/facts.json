@@ -1,0 +1,321 @@
+{
+  "slug": "culmvalley-roofing-ltd",
+  "design": "pinned",
+  "email": "culmvalleyroofing@gmail.com",
+  "company_number": "17481701",
+  "mobile": false,
+  "trade": "Roofers",
+  "name": "Culmvalley Roofing",
+  "legal_name": "Culmvalley Roofing Ltd",
+  "first_name": "us",
+  "phone": "01823617963",
+  "phone_display": "01823 617963",
+  "base": "Taunton",
+  "headline": "What have you noticed? Roofers in Somerset and Devon.",
+  "intro": "Roofers in Taunton, for all of Somerset and Devon. You don’t have to know what’s wrong. Just tell us what you’ve seen.",
+  "summary": "A family-run roofing firm for Somerset and Devon. Repairs, new roofs, gutters, chimneys and spray foam removal.",
+  "areas": [
+    "Taunton",
+    "Somerset",
+    "Devon"
+  ],
+  "area_note": "All of both counties. Give us your postcode when you ring.",
+  "services": [
+    [
+      "Repairs",
+      "Leaks, missing tiles, loose ridges and storm damage.",
+      "slates",
+      []
+    ],
+    [
+      "New roofs",
+      "In slate or tile, to suit the house.",
+      "roof",
+      []
+    ],
+    [
+      "Chimneys and lead",
+      "Pointing, flashing and the valleys where two roofs meet.",
+      "chimney",
+      []
+    ],
+    [
+      "Gutters and boards",
+      "Gutters, and the boards behind and under them.",
+      "gutter",
+      []
+    ],
+    [
+      "Flat roofs and roof windows",
+      "Garages, extensions, and more light in the loft.",
+      "window",
+      []
+    ],
+    [
+      "Spray foam taken out",
+      "If someone’s sprayed foam under your roof, we can take it off again.",
+      "loft",
+      []
+    ]
+  ],
+  "topics": [
+    "A leak",
+    "Missing or loose tiles",
+    "A new roof",
+    "Gutters",
+    "Chimney or lead",
+    "Spray foam",
+    "Not sure yet"
+  ],
+  "form_hint": "What have you noticed, and when did you first see it?",
+  "ask_title": "Tell us what you’ve seen",
+  "ask_text": "Your postcode, the kind of house, and what you noticed. That’s plenty to start with.",
+  "about": {
+    "title": "Edward and Matthew explain it first",
+    "text": [
+      "We’re a family firm. We look at the roof, tell you what we’ve found, and give you time to ask about it.",
+      "Craig says both were “explanatory and very polite”. Courtney says everything was left clean and tidy."
+    ],
+    "facts": [
+      [
+        "Family-run",
+        "Edward and Matthew"
+      ],
+      [
+        "Slate and tile",
+        "And flat roofs"
+      ],
+      [
+        "In writing",
+        "The job, materials and dates"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#E2B007",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "Tap what looks wrong.",
+      "kind": "pick",
+      "options": [
+        [
+          "A loose tile",
+          "slates",
+          "One gap can let in a lot",
+          "Look at it from the ground, and note which side it’s on. Please don’t go up there."
+        ],
+        [
+          "The chimney",
+          "chimney",
+          "Look at the bottom of it",
+          "Lifted lead or crumbling mortar is worth a look. Damp near a chimney breast is another clue."
+        ],
+        [
+          "A full gutter",
+          "gutter",
+          "Watch it in the rain",
+          "Water pouring over the front, or a green streak down the wall, both mean it’s blocked or leaking."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From the ridge to the gutter",
+      "lead": "And what’s been sprayed underneath."
+    },
+    "moment": [
+      "moment",
+      "Extra care for a listed house",
+      "William’s is Grade II listed, and needed more attention than most. “Tidy, Professional, communicative”, the review says."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "There’s a brown patch upstairs.",
+          "When did you first see it?"
+        ]
+      ],
+      "more": [
+        [
+          "Does it need mending or replacing?",
+          "We can’t say till we’ve looked. It might be one spot, or the whole roof might be near its end."
+        ],
+        [
+          "There’s spray foam in my loft. Does it matter?",
+          "Some lenders ask about it when you sell or remortgage, so check with yours. If you want it gone, we can take it out."
+        ],
+        [
+          "Should I take photos?",
+          "Yes, if you can do it from the ground. Please don’t climb up for one."
+        ],
+        [
+          "Do you work on listed houses?",
+          "Yes, William’s is one. You may need permission from the council before anything changes, so ask them first."
+        ],
+        [
+          "What will it cost?",
+          "It depends on the size, the state of the roof and how we reach it. You get the job agreed in writing before we start."
+        ],
+        [
+          "How long will it take?",
+          "That depends on the job and the weather. We’ll talk through dates once we’ve seen it."
+        ]
+      ]
+    },
+    "open": {
+      "big": "What have\nyou noticed?",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Taunton roofers, 5.0 on Google",
+      "deep": "#33361F",
+      "ground": "#F2F1E8",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.4939;--hx:27vw;--hy:20%;--hs:7.4cqw;--mw:185vw;--mx:58%;--mhx:29%;--mhy:15%;--mhs:14vw;--mwash:.4;--mw1:8%;--mw2:30%;--wash:radial-gradient(38rem 24rem at 0 84%,rgb(44 46 24/.93),rgb(44 46 24/.74) 48%,transparent);--fade:linear-gradient(transparent 14rem,rgb(44 46 24/.3) 34rem);--mpad:8.2rem;--mfade:3rem;--wall:#d3d8e6",
+      "front": [],
+      "pins": {
+        "The chimney": [
+          "l",
+          "--x:42%;--y:43%;--dl:6.8rem;--ml:6rem;--mpx:43%;--mpy:43%"
+        ],
+        "A loose tile": [
+          "r",
+          "--x:53%;--y:47.5%;--dl:6.6rem;--ml:6rem;--mpx:58%;--mpy:48.5%"
+        ],
+        "A full gutter": [
+          "l",
+          "--x:54%;--y:57%;--dl:6.8rem;--ml:6rem;--mpx:56%;--mpy:57%"
+        ]
+      }
+    },
+    "job": {
+      "title": "You notice, we look",
+      "steps": [
+        [
+          "Tell us what you’ve seen",
+          "A drip, a gap, a patch, or a tile in the flower bed."
+        ],
+        [
+          "We inspect the roof",
+          "Then talk you through what we’ve found."
+        ],
+        [
+          "Agreed in writing",
+          "The job, the materials and the dates, before we start."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "And how steep it is."
+        ],
+        [
+          "The state it’s in",
+          "A few slates, or the timber under them as well."
+        ],
+        [
+          "What it’s made of",
+          "Real slate costs more than concrete tile."
+        ],
+        [
+          "Getting to it",
+          "A bungalow’s quicker to reach than a tall house."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-i7H_Bzy1dfA.jpg",
+      "alt": "White boarded cottages behind yellow gorse",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "slates": {
+      "file": "u-OqAK43_YXIQ.jpg",
+      "alt": "Stone chimneys on a slate roof above a valley",
+      "sizes": "100vw"
+    },
+    "roof": {
+      "file": "u-OnwxQNEbPco.jpg",
+      "alt": "Two roofers passing tiles on a half-finished roof",
+      "sizes": "100vw"
+    },
+    "chimney": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots",
+      "sizes": "100vw"
+    },
+    "gutter": {
+      "file": "u-kBc9SXXjezA.jpg",
+      "alt": "A gutter running along the edge of a tiled roof",
+      "sizes": "100vw"
+    },
+    "window": {
+      "file": "u-nmw1IO9CCno.jpg",
+      "alt": "Two roof windows letting light into a white room",
+      "sizes": "100vw"
+    },
+    "loft": {
+      "file": "u-wEcXRsOd0HE.jpg",
+      "alt": "A bright loft room with a window in the roof",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-LRTVPRmMXi0.jpg",
+      "alt": "Stone cottages with timber windows and a porch",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-t7XtmgozucU.jpg",
+      "alt": "Grey slates on a pitched roof",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-K4kSMF4aljk.jpg",
+      "alt": "Honey-coloured stone houses along a village street",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 11,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Culmvalley%20Roofing%20Limited&query_place_id=ChIJV9s6tKqLbUgRDC-gzYHjvSI",
+    "short": "Google",
+    "quotes": [
+      [
+        "Absolutely outstanding service. Edward & Matthew were extremely professional, explanatory and very polite.  We could not be happier with the service provided.  Will be recommending to all family and friends.",
+        "Craig B",
+        5
+      ],
+      [
+        "Tidy , Professional, communicative & Friendly work for the amazing team  that is CulmValley Roofing. My property need extra can and attention as it is a grade 2 listed building.  Once again thank you very much would highly recommend.",
+        "William M",
+        5
+      ],
+      [
+        "Excellent service from start to finish. The workmanship was fantastic, and the team were professional, friendly, and clearly took pride in their work. Everything was left clean and tidy once the job was finished, which was really appreciated.  I couldn’t recommend them highly enough and would definitely use them again. A first-class job!",
+        "Courtney S",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Family-run; all of Somerset and Devon; 01823 617963; roof repairs, new roofs in slate or tile, flat roofing, gutters fascias and soffits, chimneys and leadwork, roof windows, spray foam removal; you don’t need to know what’s wrong, just tell us what you’ve noticed; an inspection, then scope, materials and timing agreed in writing before any work starts; stay on the ground (seen 24 Dec 2026)",
+      "source": "https://www.culmvalleyroofing.com/"
+    },
+    {
+      "text": "Google: 5.0 from 11 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Culmvalley%20Roofing%20Limited&query_place_id=ChIJV9s6tKqLbUgRDC-gzYHjvSI"
+    },
+    {
+      "text": "Active company 17481701",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/17481701"
+    }
+  ],
+  "built_at": "2026-12-24T01:23:38"
+}

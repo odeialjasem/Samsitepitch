@@ -1,0 +1,318 @@
+{
+  "slug": "barker-s-tree-surgery-ltd",
+  "design": "pinned",
+  "email": "matt@barkerstreesurgery.co.uk",
+  "company_number": "14566306",
+  "mobile": true,
+  "trade": "Tree surgeons",
+  "name": "Barker’s Tree Surgery",
+  "legal_name": "Barker’s Tree Surgery Ltd",
+  "first_name": "Matt",
+  "phone": "07970838356",
+  "phone_display": "07970 838356",
+  "base": "Shrewsbury",
+  "headline": "One price, and that’s it. Tree surgeons in Shrewsbury.",
+  "intro": "Martin says when Matt gives you a price, that’s what you’ll pay.",
+  "summary": "Tree surgeons for Shropshire, North Wales and Cheshire.",
+  "areas": [
+    "Shrewsbury",
+    "Oswestry",
+    "Wrexham",
+    "Chester",
+    "Shropshire",
+    "North Wales",
+    "Cheshire"
+  ],
+  "area_note": "We’re on Battlefield Enterprise Park in Shrewsbury.",
+  "services": [
+    [
+      "Trees taken down",
+      "In sections, when there’s no room to fell them.",
+      "tree",
+      [
+        "Fully insured"
+      ]
+    ],
+    [
+      "Pruning and reducing",
+      "So it’s safer, lighter and still a good shape.",
+      "plot",
+      []
+    ],
+    [
+      "Storm damage",
+      "Ring us, and keep everybody away from it.",
+      "",
+      []
+    ],
+    [
+      "Hedges",
+      "Brought back down to a height you can manage.",
+      "hedge",
+      []
+    ],
+    [
+      "Stumps and site clearance",
+      "Ready to plant, turf or build on.",
+      "stump",
+      []
+    ]
+  ],
+  "topics": [
+    "A tree",
+    "A hedge",
+    "A stump",
+    "Storm damage",
+    "Clearing a plot",
+    "A protected tree"
+  ],
+  "form_hint": "How tall is it, and what’s near it?",
+  "ask_title": "Ask Matt for a price",
+  "ask_text": "Send photos and he’ll arrange to come and see it.",
+  "about": {
+    "title": "Matt and the crew",
+    "text": [
+      "Matt quotes the work, and he won’t push you. Martin calls him completely honest, and says he clearly loves his job.",
+      "Emma’s was a big one, in bad weather, and we still finished when we’d said."
+    ],
+    "facts": [
+      [
+        "Fully insured",
+        "And trained"
+      ],
+      [
+        "One price",
+        "Agreed first"
+      ],
+      [
+        "5.0 on Google",
+        "From 15 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-cWIu6fYY1l8.jpg",
+      "alt": "A trunk being cut into logs",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "tree": {
+      "file": "u-ChgvIm7GtzU.jpg",
+      "alt": "A tree surgeon on ropes beside a brick house",
+      "sizes": "100vw"
+    },
+    "hedge": {
+      "file": "u-rBY5Ek86oOI.jpg",
+      "alt": "A hedge trimmer cutting the side of a hedge",
+      "sizes": "100vw"
+    },
+    "stump": {
+      "file": "u-LHT0kvj188w.jpg",
+      "alt": "A tall stump at the edge of a lawn",
+      "sizes": "100vw"
+    },
+    "plot": {
+      "file": "u-jmDOAIgSMSY.jpg",
+      "alt": "A cherry picker reaching into tall greenery",
+      "sizes": "100vw"
+    },
+    "logs": {
+      "file": "u-GSCoe7Uk8A8.jpg",
+      "alt": "A stack of split logs",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-sNt9xYxAd5o.jpg",
+      "alt": "Tall trees over the roof of a house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-IT5LnGO4PCU.jpg",
+      "alt": "Bare branches above a thick hedge",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-dvjWB4uN25c.jpg",
+      "alt": "A cottage garden with trees and a hedge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E0A050",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What’s in the way?",
+      "kind": "pick",
+      "options": [
+        [
+          "A tree",
+          "tree",
+          "Two photos will help",
+          "One from far back, one of what’s underneath. Then Matt can come and price it."
+        ],
+        [
+          "A hedge",
+          "hedge",
+          "How tall, how long?",
+          "Pace it out. Tell us if there’s a road or a neighbour on the other side."
+        ],
+        [
+          "A stump",
+          "stump",
+          "Measure across the top",
+          "And tell us how wide your gate is, for the grinder."
+        ],
+        [
+          "A whole plot",
+          "plot",
+          "We’ll walk it with you",
+          "You can hire our wood chipper as well, and somebody comes with it to run it."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Trees, hedges and what’s left",
+      "lead": "Everyone’s trained, and we’re fully insured."
+    },
+    "moment": [
+      "moment",
+      "Three big ash trees, three days",
+      "They came out of Nick’s daughter’s garden safely. We took all the wood away too."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "How much is it going to creep up?",
+          "It won’t. That’s the price."
+        ]
+      ],
+      "more": [
+        [
+          "Is my tree protected?",
+          "Your council can tell you. If it is, we can help with the application."
+        ],
+        [
+          "Are you insured?",
+          "Yes, fully. And trained to NPTC or LANTRA standards."
+        ],
+        [
+          "Is it ash dieback?",
+          "Thin tops and dead branches can be a sign. Get it looked at soon, because ash turns brittle."
+        ],
+        [
+          "Can you come quickly?",
+          "We squeezed Clive in at really short notice. Ring and ask."
+        ],
+        [
+          "Do you take the wood?",
+          "Yes, unless you’d like to keep it."
+        ],
+        [
+          "When do you work?",
+          "Monday to Friday, 8am to 6pm."
+        ]
+      ]
+    },
+    "job": {
+      "title": "A price, a date, a tidy garden",
+      "steps": [
+        [
+          "Matt comes to see it",
+          "And tells you if it needs doing at all."
+        ],
+        [
+          "You get one price",
+          "Martin had no extra charges added on later."
+        ],
+        [
+          "The crew does it",
+          "Clive, Nick, Emma and John all mention how tidy it was left."
+        ]
+      ],
+      "price": [
+        [
+          "The height",
+          "And how much of it has to be climbed."
+        ],
+        [
+          "What it could hit",
+          "Roofs, cables and greenhouses slow the work down."
+        ],
+        [
+          "How we get in",
+          "Can the chipper reach it?"
+        ],
+        [
+          "The stump",
+          "Leave it in, or grind it out."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "One price,\nand that’s it.",
+      "lead": "Shrewsbury tree surgeons, 5.0 on Google",
+      "deep": "#33271C",
+      "ground": "#F2EEE7",
+      "on": "#FFF6E6",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:19%;--hs:6.6cqw;--mw:178vw;--mx:58%;--mhx:28.2%;--mhy:21%;--mhs:12.4vw;--wash:linear-gradient(115deg,rgb(36 27 19/.8),rgb(36 27 19/.4) 34%,transparent 58%),radial-gradient(40rem 25rem at 0 72%,rgb(51 39 28/.94),rgb(51 39 28/.7) 48%,transparent);--mpad:5.6rem;--wall:#2b2117;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#33271C 88%,transparent) 25rem);--mfade:4rem;--mwash:.7;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 15,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Barker's%20Tree%20Surgery%20Ltd&query_place_id=ChIJIxpzF_KfekgR2qG9trlmCeo",
+    "short": "Google",
+    "quotes": [
+      [
+        "My wife and I can heartily recommend Matt and his crew from Barker's Tree Surgery Ltd. When Matt gives you a price, then that's what you will pay. No \"whoops\" extra charges added on later.  And there are no high pressure sales techniques, if Matt tells you need something done, believe him, as Matt is 100% honest and 100% reliable.  Also a friendly, warm person who clearly loves his work.  The job will be done in a timely yet safe manner. And no matter what job is done, Matt will ensure that everything is cleared up, cleaned away and left tidy.",
+        "Martin S",
+        5
+      ],
+      [
+        "Great service from Matt and the team, squeezed us in at really short notice. Trustworthy and reliable, the job was completed as expected and left really tidy at the end. Thanks again and will definitely recommend you to others.",
+        "Clive C",
+        5
+      ],
+      [
+        "Matt and his team were excellent from day one removing 3 very large ash trees from my daughters garden safely. They were there 3 full days were very professional in everything they did even removing all the wood and tidying up afterwards. Highly recommend 👍",
+        "Nick G",
+        5
+      ],
+      [
+        "Excellent service from start to finish! Matt and the whole team were all very friendly and helpful. It was a big job but was completed in the timeframe despite the weather and everything was left tidy. Really couldn’t fault anything. Highly recommended!",
+        "Emma P",
+        5
+      ],
+      [
+        "Thanks Matt and Dave for a fantastic job. Very professional from the first contact to completion. They worked very hard non stop and also did a great job of cleaning up behind them. I would definitely recommend them - thanks guys 👍",
+        "John",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Reductions, pruning, removal, storm damage, stumps, site clearance, hedges, help with TPO applications, wood chipper hire with operator; fully qualified and fully insured; trained to NPTC or LANTRA standards; Monday to Friday 8am to 6pm; Shrewsbury, Shropshire, Wrexham, Oswestry, Chester, North Wales, Cheshire; Battlefield Enterprise Park, SY1 3GA (seen 24 Dec 2026)",
+      "source": "https://www.barkerstreesurgery.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 15 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Barker's%20Tree%20Surgery%20Ltd&query_place_id=ChIJIxpzF_KfekgR2qG9trlmCeo"
+    },
+    {
+      "text": "Active company 14566306, incorporated 3 January 2023",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14566306"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:42"
+}

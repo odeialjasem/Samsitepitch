@@ -1,0 +1,319 @@
+{
+  "slug": "axholme-fencing-ltd",
+  "design": "pinned",
+  "email": "info@axholmefencingltd.co.uk",
+  "company_number": "14662685",
+  "mobile": true,
+  "trade": "Fence makers and fitters",
+  "name": "Axholme Fencing",
+  "legal_name": "Axholme Fencing Ltd",
+  "first_name": "Peter",
+  "phone": "07809499945",
+  "phone_display": "07809 499945",
+  "base": "Doncaster",
+  "headline": "Made by Peter, fitted by Peter. Fencing around Doncaster.",
+  "intro": "We build the panels ourselves, so they fit your gap. Then the same people come and put them up.",
+  "summary": "Fence panels and gazebos, made, measured and fitted within 25 miles of Doncaster.",
+  "areas": [
+    "Doncaster",
+    "Rotherham",
+    "Retford",
+    "Gainsborough",
+    "Goole",
+    "Scunthorpe",
+    "Barnsley"
+  ],
+  "area_note": "We cover about 25 miles.",
+  "services": [
+    [
+      "Fence panels",
+      "Made to your sizes.",
+      "gap",
+      []
+    ],
+    [
+      "Fences fitted",
+      "Measured, delivered and put up by us.",
+      "all",
+      []
+    ],
+    [
+      "Repairs",
+      "When some of it’s still sound.",
+      "broke",
+      []
+    ],
+    [
+      "The old one taken away",
+      "So you’re not left with a heap.",
+      "away",
+      []
+    ],
+    [
+      "Gazebos",
+      "We build those as well.",
+      "gaz",
+      []
+    ]
+  ],
+  "topics": [
+    "A panel or two",
+    "A whole fence",
+    "An odd-sized gap",
+    "Loose posts",
+    "A gazebo"
+  ],
+  "form_hint": "How long is the gap, and are the posts sound?",
+  "ask_title": "Send Peter your sizes",
+  "ask_text": "Rough ones are fine. He’ll measure it properly.",
+  "about": {
+    "title": "Peter, Caroline and Glen",
+    "text": [
+      "Peter Finch designs the fences and builds them. Caroline Finch looks after the orders. Peter and Glen come and fit.",
+      "Deborah was so pleased with her panels that she’s booked them for some other jobs."
+    ],
+    "facts": [
+      [
+        "Every day",
+        "8.30am to 9pm"
+      ],
+      [
+        "25 miles",
+        "Around Doncaster"
+      ],
+      [
+        "5.0 on Google",
+        "From 12 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-oco8piip-Bk.jpg",
+      "alt": "A red brick house behind a white picket fence",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "broke": {
+      "file": "u-wHvrpU8hs4U.jpg",
+      "alt": "Overlapping timber fence panels",
+      "sizes": "100vw"
+    },
+    "gap": {
+      "file": "u-SgNvZ0NowoY.jpg",
+      "alt": "A tall timber fence, new and evenly spaced",
+      "sizes": "100vw"
+    },
+    "posts": {
+      "file": "u-K5j6ougg7Jg.jpg",
+      "alt": "A dark wooden gatepost in the sun",
+      "sizes": "100vw"
+    },
+    "all": {
+      "file": "u-EE2R5Mh9Dro.jpg",
+      "alt": "Wooden garden fence with trellis along the top",
+      "sizes": "100vw"
+    },
+    "gaz": {
+      "file": "u-95qt6si3oTc.jpg",
+      "alt": "A sandstone patio with wooden seats",
+      "sizes": "100vw"
+    },
+    "away": {
+      "file": "u-hQYGBi01P74.jpg",
+      "alt": "Wheelbarrow and rubble outside a house being altered",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-pRqefviqxHQ.jpg",
+      "alt": "Climbing plants covering a wooden fence",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-Onty3BSYdGU.jpg",
+      "alt": "Lengths of timber stacked in a workshop",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-RXbHwJJR1Tk.jpg",
+      "alt": "Yellow flowers spilling over a wooden fence",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E9B44C",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What does yours need?",
+      "kind": "pick",
+      "options": [
+        [
+          "One or two panels",
+          "broke",
+          "Measure between the posts",
+          "Width at the top and bottom, then the height. Old gaps are hardly ever standard sizes, and we don’t mind."
+        ],
+        [
+          "An odd gap",
+          "gap",
+          "We’ll make one to fit",
+          "Karen’s went between brick pillars, double sided. She says it’s strong and well made."
+        ],
+        [
+          "Wobbly posts",
+          "posts",
+          "Push one and see",
+          "If it moves at the bottom, the post’s going. Tell Peter how many do it."
+        ],
+        [
+          "The whole lot",
+          "all",
+          "Mend it or replace it?",
+          "Peter worked through both with Barrie: how long, how much, and what he’d do."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Built to fit, not off a shelf",
+      "lead": "You can have it supplied, or supplied and fitted."
+    },
+    "moment": [
+      "moment",
+      "They moved the diary round",
+      "High winds made Barrie’s fence worse while he was waiting. The team shuffled their jobs and got his finished."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s blown down again.",
+          "Did the posts go, or only the panels?"
+        ]
+      ],
+      "more": [
+        [
+          "Whose fence is it?",
+          "Check your deeds, then have a word next door before you order."
+        ],
+        [
+          "How high can I go?",
+          "Up to 2 metres usually needs no permission, or 1 metre beside a road. Check with your council."
+        ],
+        [
+          "How soon can you do it?",
+          "We finish most garden fences within one to two weeks. Ring and Peter will tell you."
+        ],
+        [
+          "Do I need to be in?",
+          "Only if we can’t get round the side. We’ll ring to say when we’re coming."
+        ],
+        [
+          "Can I just buy the panels?",
+          "Yes. Give us your sizes."
+        ],
+        [
+          "When can I ring?",
+          "Any day, 8.30 in the morning to 9 at night."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a tape measure to a fence",
+      "steps": [
+        [
+          "Peter measures up",
+          "He’ll talk you through mending it or starting again."
+        ],
+        [
+          "We build the panels",
+          "Most garden fences are done within a week or two."
+        ],
+        [
+          "We put it up",
+          "Karen got a call to say what time they’d be there. They came on time and left it clean."
+        ]
+      ],
+      "price": [
+        [
+          "How long it is",
+          "Pace it out for a rough idea."
+        ],
+        [
+          "How it’s built",
+          "Deborah paid a bit more than other quotes for better panels, and she’s glad she did."
+        ],
+        [
+          "The posts",
+          "New ones, or are the old ones sound?"
+        ],
+        [
+          "The ground",
+          "Concrete, roots and slopes all slow it down."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Peter makes it.\nPeter fits it.",
+      "lead": "Doncaster fencing, 5.0 on Google",
+      "deep": "#3B211B",
+      "ground": "#F3EEEA",
+      "on": "#FFF8EE",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20%;--hs:6.4cqw;--mw:172vw;--mx:58%;--mhx:27.4%;--mhy:19%;--mhs:11.6vw;--wash:linear-gradient(112deg,rgb(52 27 21/.84),rgb(52 27 21/.46) 34%,transparent 60%),radial-gradient(40rem 25rem at 0 72%,rgb(52 27 21/.94),rgb(52 27 21/.7) 48%,transparent);--mpad:6rem;--wall:#5b2b20;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#3B211B 88%,transparent) 25rem);--mfade:4rem;--mwash:.6;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 12,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Axholme%20Fencing%20Ltd&query_place_id=ChIJgxZtI7H9eEgR9amd6rczDcg",
+    "short": "Google",
+    "quotes": [
+      [
+        "Very happy with our new fencing installed this week. Excellent quality product built by Peter himself and fitted by him and his team. Efficient, polite and friendly service and all work to a high standard. We have no hesitation in recommending his company.",
+        "Andy K. Google review shown on their website"
+      ],
+      [
+        "Seriously impressed with the quality of fencing panels made by Peter. Turned up in plenty of time and Peter and his team were pleasant and courteous throughout. Had a few issues with my old fencing but they worked through it and resolved all of these when erecting the new fencing. Though slightly higher than a couple of other quotes I had the quality of fencing panels made me opt for them and I am so glad I did! Highly recommend and have in fact booked them to do some other jobs I need doing.",
+        "Deborah K. Google review shown on their website"
+      ],
+      [
+        "Absolutely brilliant. James and Joe came to replace double sided fence between brick pillars. Phoned me to say what time they were arriving. Arrived on time and worked hard. The fencing is strong and well made to fit. They left everything clean. Thank you very much.",
+        "Karen N. Google review shown on their website"
+      ],
+      [
+        "Axholme Fencing came and supplied and fitted the fencing to our requirements friendly staff so happy with the work absolutely love it can not fault them at all once again so happy with the work",
+        "Robert L. Bark review shown on their website"
+      ],
+      [
+        "I have just shook hands and congratulated the garden fence team from Axholme Fencing who have completed the repair/replacement of my sizeable garden fence. The Company were excellent in all aspects as I negotiated the process of the repairs I required: A prompt and professional response to my initial enquiry The survey and quotation followed with all due urgency. Peter explored my options, provided proposals covering timescales, the repair vs replacement balance, cost and his recommendations. Whilst the repair lead time for commencing the repair was initially a few weeks, when high winds caused a marked deterioration in the fence stability, the Company was able to reschedule the programme and complete the work. On the day: the team arrived, on time, they were professional in all aspects of the work, presentation, planning, standards of equipment, vehicles, tools, well planned and well executed, the work was finished on time. The “good housekeeping” standards could not be bettered. And finally, the help and friendliness completed a job Well Done. Thank you to all the Axholme team, I made the right choice.",
+        "Barrie W. Review shown on their website"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Makes its own fence panels and gazebos; measures, supplies and fits within 25 miles; Monday to Sunday 8.30am to 9pm; areas; takes the old fence away; most garden fences within 1 to 2 weeks; 07809 499945 (seen 24 Dec 2026)",
+      "source": "https://axholmefencingltd.co.uk/"
+    },
+    {
+      "text": "Caroline Finch runs sales, Peter Finch designs, Peter and Glen fit (seen 24 Dec 2026)",
+      "source": "https://axholmefencingltd.co.uk/contact"
+    },
+    {
+      "text": "Google: 5.0 from 12 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Axholme%20Fencing%20Ltd&query_place_id=ChIJgxZtI7H9eEgR9amd6rczDcg"
+    },
+    {
+      "text": "Active company 14662685, incorporated 14 February 2023",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14662685"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:27"
+}

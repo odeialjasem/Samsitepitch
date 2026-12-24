@@ -1,0 +1,318 @@
+{
+  "slug": "easyglaze-lincoln-ltd",
+  "design": "pinned",
+  "email": "info@easyglazeuk.net",
+  "company_number": "06496578",
+  "mobile": false,
+  "trade": "Windows and doors",
+  "name": "Easyglaze",
+  "legal_name": "Easyglaze (Lincoln) Ltd",
+  "first_name": "us",
+  "phone": "01522500007",
+  "phone_display": "01522 500007",
+  "base": "Lincoln",
+  "headline": "Can’t pick a door? Windows and doors in Lincoln.",
+  "intro": "Beccy sent us a lot of designs before she settled on one. Josie and John didn’t mind a bit.",
+  "summary": "Front doors, windows, conservatories and verandas from a family firm in Lincoln.",
+  "areas": [
+    "Lincoln",
+    "Lincolnshire"
+  ],
+  "area_note": "The showroom’s at Wainer Close, Lincoln LN6 3RY.",
+  "services": [
+    [
+      "Front and back doors",
+      "Colours, glass and handles, all mixed as you like.",
+      "colour",
+      []
+    ],
+    [
+      "Windows",
+      "One, or every one in the house.",
+      "win",
+      []
+    ],
+    [
+      "Conservatories and orangeries",
+      "More room, and more light in the middle of the house.",
+      "cons",
+      []
+    ],
+    [
+      "Verandas and wide doors",
+      "So you can sit out when it’s drizzling.",
+      "back",
+      []
+    ]
+  ],
+  "topics": [
+    "A front door",
+    "A back door",
+    "Windows",
+    "A conservatory or orangery",
+    "A veranda",
+    "Just looking"
+  ],
+  "form_hint": "What have you got now, and what don’t you like about it?",
+  "ask_title": "Show us your front door",
+  "ask_text": "Stand by the gate and get the whole front of the house in.",
+  "about": {
+    "title": "Josie, John and the fitters",
+    "text": [
+      "We’re a family firm in Lincoln. Josie answers your questions, and John comes to measure.",
+      "Then it’s fitters like Tony and his son, or Rob and Paul."
+    ],
+    "facts": [
+      [
+        "Showroom",
+        "Wainer Close, LN6 3RY"
+      ],
+      [
+        "No salespeople",
+        "And no pressure"
+      ],
+      [
+        "5.0 on Google",
+        "From 29 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-62i3OP2TwNw.jpg",
+      "alt": "Pale blue front doors on a stone house with pots of flowers",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "colour": {
+      "file": "u-3K7wi898TWU.jpg",
+      "alt": "Two painted front doors, one pale green and one yellow, in a brick house",
+      "sizes": "100vw"
+    },
+    "style": {
+      "file": "u-7KV_RNLorTk.jpg",
+      "alt": "Black front door beside a white window on a brick house",
+      "sizes": "100vw"
+    },
+    "light": {
+      "file": "u-LYdXESrw4dY.jpg",
+      "alt": "A glazed front door with a wreath, set in red brick",
+      "sizes": "100vw"
+    },
+    "win": {
+      "file": "u-hl28XNw7UEw.jpg",
+      "alt": "Red-brick houses with gutters and white windows",
+      "sizes": "100vw"
+    },
+    "cons": {
+      "file": "u-ljX2si20Vek.jpg",
+      "alt": "A glass-roofed sunroom with wicker sofas",
+      "sizes": "100vw"
+    },
+    "back": {
+      "file": "u-NwW0XgGjDks.jpg",
+      "alt": "Wide glass doors opening onto a garden",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-I-ETHBuiSgg.jpg",
+      "alt": "Flowers on a sunny windowsill above a radiator",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-TxLy7xHiBSo.jpg",
+      "alt": "A black front door in a white stone surround on a brick house",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-ufvBway5zos.jpg",
+      "alt": "A blue front door with a bicycle and flower pots outside",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E86F5C",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What are you stuck on?",
+      "kind": "pick",
+      "options": [
+        [
+          "The colour",
+          "colour",
+          "Stand across the road",
+          "Look at the brick, the roof and next door. Take a photo and bring it with you."
+        ],
+        [
+          "The style",
+          "style",
+          "How old’s the house?",
+          "John brought samples to Veronica’s and helped her choose what suits it."
+        ],
+        [
+          "The glass",
+          "light",
+          "Dark hall, or nosy street?",
+          "Clear glass lets in most light. Patterned glass stops people seeing in."
+        ],
+        [
+          "The windows",
+          "win",
+          "Count them up",
+          "Josie gave Peter a rough price for nine. Then John came to measure."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What you can come and see",
+      "lead": "No salespeople, and nobody rushing you."
+    },
+    "moment": [
+      "moment",
+      "They hoovered",
+      "Tony and his son cleaned up after every one of Marilyn’s windows, and hoovered the floor inside."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "We can’t agree on a colour.",
+          "Bring them both in. What have you got now?"
+        ]
+      ],
+      "more": [
+        [
+          "Will I get the hard sell?",
+          "No. We haven’t got salespeople."
+        ],
+        [
+          "Can I change my mind?",
+          "Yes, until it’s ordered. Beccy sent us a lot of designs."
+        ],
+        [
+          "Do I need permission?",
+          "Most new windows and doors don’t need any. Listed houses and conservation areas can, so ask the council."
+        ],
+        [
+          "What if I don’t know the difference?",
+          "Ask Josie. She explained the choices to Janine when she wasn’t sure."
+        ],
+        [
+          "Do you clean up?",
+          "Yes. Marilyn’s fitters hoovered."
+        ],
+        [
+          "When are you open?",
+          "Monday to Friday, 8am to 5pm."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From a rough price to a finished door",
+      "steps": [
+        [
+          "Ring or call in",
+          "Tell Josie what you’re after. She can give you an idea of the price."
+        ],
+        [
+          "John comes to measure",
+          "He’ll bring samples. After that, the price is firm."
+        ],
+        [
+          "The fitters come",
+          "Rob and Paul did Peter’s nine. He says they kept the place clean and tidy."
+        ]
+      ],
+      "price": [
+        [
+          "How many",
+          "Two or three windows, or the whole house."
+        ],
+        [
+          "The glass",
+          "Marilyn paid extra for hers, and says it’s well worth it."
+        ],
+        [
+          "The shape",
+          "Arches and bays cost more than squares."
+        ],
+        [
+          "What’s round it",
+          "Rotten frames or loose brick need putting right first."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Can’t pick\na door?",
+      "lead": "Lincoln windows and doors, 5.0 on Google",
+      "deep": "#24414F",
+      "ground": "#EDF2F4",
+      "on": "#FFFFFF",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20%;--hs:7.2cqw;--mw:166vw;--mx:44%;--mhx:21.4%;--mhy:20.8%;--mhs:13.4vw;--wash:linear-gradient(112deg,rgb(27 50 62/.86),rgb(27 50 62/.42) 34%,transparent 56%),radial-gradient(40rem 25rem at 0 72%,rgb(36 65 79/.94),rgb(36 65 79/.7) 48%,transparent);--mpad:6rem;--wall:#33505d;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#24414F 88%,transparent) 25rem);--mfade:4rem;--mwash:.62;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 29,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Easyglaze%20Lincoln%20Ltd&query_place_id=ChIJ0aLAwvdPeEgRt1SoYgf4PQw",
+    "short": "Google",
+    "quotes": [
+      [
+        "Josie and John were fantastic to deal with, I sent a lot of designs until I finally settled on one. The communication was brilliant, the fitters were lovely and have done an amazing job. We absolutely love our new door. I will be recommending Easyglaze to anybody wishing for a new door. Thanks so much!",
+        "Beccy T",
+        5
+      ],
+      [
+        "We had our back windows replaced by Easyglaze shortly after moving into our property. Josie was fabulous with helping us decide on what to have, and explained the differences in the products when we were not sure. From the initial contact with the staff, to the fitting of the windows, nothing was too much trouble. Highly recommended, thanks Easyglaze!",
+        "Janine A",
+        5
+      ],
+      [
+        "The service was  excellent .Prompt efficient and polite. Tony and his son cleaned up after every window, even hoovering the floor inside. The R9 and R7 windows might be more expensive, but well worth the extra. Will certainly go back to Easyglaze in the future. Thank you John and your team.",
+        "Marilyn G",
+        5
+      ],
+      [
+        "When we decided to change our doors we wanted to support a local business who had been highly recommended to us. We have not been disappointed from the initial consultation with John through to the final fitting the customer service and attention to detail has been superb. John took the time to come out and show us samples and advise on what would best suite our property and supported us in creating two beautifully bespoke doors. The admin team in the office responded to any queries quickly and efficiently. The door fitter Gav and his co-worker were polite , hardworking and respected our property keeping everything clean and tidy. We are absolutely delighted with the final result and we can highly recommend John and his team if you are looking for quality supply and fitting of new doors.",
+        "Veronica C",
+        5
+      ],
+      [
+        "What an amazing experience. From the initial contact with Josie who gave an indication of price for nine windows to John coming out to measure all our windows and to have a price firmed up, which was very competitive, such great service and customer care. The window fitters Rob and Paul were superb with such attention to detail, care for the property and worked non stop throughout the installation. They kept the property clean and tidy and the finishing was immaculate. They were both very polite and informative all the way through a three day installation. From measure to installation was only 3 weeks which for us was brilliant and they worked to our timescales. We can honestly say we would have no hesitation in recommending Easyglaze Lincoln Ltd to provide and install replacdement windows.",
+        "Peter H",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Windows, doors, conservatories, orangeries, verandas; showroom at Units 1-3 Wainer Close, Lincoln LN6 3RY; 01522 500007 (seen 24 Dec 2026)",
+      "source": "https://easyglazeuk.net/"
+    },
+    {
+      "text": "Local, family run; no salespeople and no pressure (seen 24 Dec 2026)",
+      "source": "https://easyglazeuk.net/about-us"
+    },
+    {
+      "text": "Monday to Friday 8am to 5pm; WhatsApp (seen 24 Dec 2026)",
+      "source": "https://easyglazeuk.net/contact"
+    },
+    {
+      "text": "Google: 5.0 from 29 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Easyglaze%20Lincoln%20Ltd&query_place_id=ChIJ0aLAwvdPeEgRt1SoYgf4PQw"
+    },
+    {
+      "text": "Active company 06496578, incorporated 7 February 2008",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/06496578"
+    }
+  ],
+  "built_at": "2026-12-24T01:37:59"
+}

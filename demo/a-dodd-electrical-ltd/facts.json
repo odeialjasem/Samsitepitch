@@ -1,0 +1,314 @@
+{
+  "slug": "a-dodd-electrical-ltd",
+  "design": "pinned",
+  "email": "a.dodd.electrical@gmail.com",
+  "company_number": "13579481",
+  "mobile": true,
+  "trade": "Electricians",
+  "name": "A Dodd Electrical",
+  "legal_name": "A Dodd Electrical Ltd",
+  "first_name": "Andy",
+  "phone": "07818422102",
+  "phone_display": "07818 422102",
+  "base": "Rushall, Walsall",
+  "headline": "One tidy cable. Electricians near Walsall and Cannock.",
+  "intro": "Electricians in Rushall, for homes across the West Midlands. Andy does what’s needed and tells you what isn’t.",
+  "summary": "A family-run electrician in Rushall. Car chargers, fuse boxes, rewires, sockets and lights.",
+  "areas": [
+    "Rushall",
+    "West Midlands"
+  ],
+  "area_note": "Ring Andy if you’re not sure he reaches you.",
+  "services": [
+    [
+      "Car chargers",
+      "With the cable run where you’ll notice it least.",
+      "charger",
+      []
+    ],
+    [
+      "Fuse boxes",
+      "An old one swapped for a new one that cuts out faster.",
+      "board",
+      []
+    ],
+    [
+      "Rewires",
+      "The whole house, or just the part that needs it.",
+      "wires",
+      []
+    ],
+    [
+      "Sockets, lights and switches",
+      "One more where you want it, or a new one in the same place.",
+      "light",
+      []
+    ],
+    [
+      "Extensions and new builds",
+      "Wired before the plasterer comes.",
+      "plaster",
+      []
+    ]
+  ],
+  "topics": [
+    "A car charger",
+    "A fuse box",
+    "A rewire",
+    "Sockets or lights",
+    "Something keeps tripping",
+    "An extension",
+    "Something else"
+  ],
+  "form_hint": "What would you like done, and roughly how old is the wiring?",
+  "ask_title": "Show Andy the job",
+  "ask_text": "A photo of your fuse box, with the lid up if it opens by hand, tells him a lot.",
+  "about": {
+    "title": "Andy won’t sell you what you don’t need",
+    "text": [
+      "One customer has had him at their own home and their parents’. They say Andy only does what’s “genuinely needed”.",
+      "It’s a family business. Andy’s been an electrician for over 25 years."
+    ],
+    "facts": [
+      [
+        "25 years",
+        "And more, on the tools"
+      ],
+      [
+        "12 months",
+        "Guarantee on all work"
+      ],
+      [
+        "No extras",
+        "Clear quotes and invoices"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E0A526",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s it about?",
+      "kind": "pick",
+      "options": [
+        [
+          "Car charger",
+          "charger",
+          "Where do you park?",
+          "Text Andy a photo of the drive and one of your fuse box. The route between them is most of the job."
+        ],
+        [
+          "Fuse box",
+          "board",
+          "Got the old wired sort?",
+          "If yours has fuse wire in it, it may be due a change. Text a photo and Andy will tell you."
+        ],
+        [
+          "More sockets",
+          "light",
+          "Count them up first",
+          "Go round every room and write a list. It’s one visit, so think of them all."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one socket to a whole house",
+      "lead": "Andy will tell you if it can wait."
+    },
+    "moment": [
+      "moment",
+      "Hardly a cable to be seen",
+      "One customer asked for as little cable as possible on the outside walls. Andy found the best route for it, then left the place clean."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The charger’s for the front.",
+          "Where’s your fuse box?"
+        ]
+      ],
+      "more": [
+        [
+          "Will there be cable all over the wall?",
+          "As little as we can manage. Tell Andy where you don’t want to see it, and he’ll plan the route with you."
+        ],
+        [
+          "Do I need a new fuse box for a car charger?",
+          "Sometimes. It depends on how old yours is and what’s spare in it. Send a photo first."
+        ],
+        [
+          "Will you find other things to charge me for?",
+          "No hidden charges. If something does need doing, Andy will explain why."
+        ],
+        [
+          "Can you fit me in quickly?",
+          "Ring and ask. One customer was let down by other electricians, and Andy fitted them in at short notice."
+        ],
+        [
+          "Are you registered?",
+          "Work’s done by a NICEIC and Part P registered installer. Ask Andy for the details, so you can look it up."
+        ],
+        [
+          "What if something stops working later?",
+          "All our work’s guaranteed for 12 months. Ring Andy."
+        ]
+      ]
+    },
+    "open": {
+      "big": "One tidy\ncable.",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "5.0 on Google",
+      "deep": "#25272B",
+      "ground": "#F1F0EE",
+      "on": "#FBF8F1",
+      "vars": "--iw:max(20vw,15rem);--ratio:1.4995;--hx:75.5vw;--hy:20%;--hs:5.5cqw;--mw:190vw;--mx:50%;--mhx:26.5%;--mhy:15%;--mhs:17vw;--mwash:.86;--mw1:18%;--mw2:44%;--wash:linear-gradient(rgb(37 39 43/.6),transparent 18%),radial-gradient(46rem 27rem at 0 88%,rgb(30 31 35/.95),rgb(30 31 35/.86) 52%,transparent);--fade:linear-gradient(transparent 22rem,rgb(37 39 43/.4) 38rem);--mpad:8.4rem;--mfade:3rem;--wall:#33302f",
+      "front": [],
+      "pins": {
+        "Car charger": [
+          "r",
+          "--x:55%;--y:56%;--dl:7rem;--ml:6.2rem;--mpx:55%;--mpy:56%"
+        ],
+        "Fuse box": [
+          "r",
+          "--x:37%;--y:27%;--dl:5.6rem;--ml:5rem;--mpx:37%;--mpy:45%"
+        ],
+        "More sockets": [
+          "r",
+          "--x:9%;--y:46%;--dl:7.4rem;--ml:6.4rem;--mpx:29%;--mpy:72%"
+        ]
+      }
+    },
+    "job": {
+      "title": "Photo, price, done",
+      "steps": [
+        [
+          "Text Andy a photo",
+          "The fuse box, and where you want the new thing to go."
+        ],
+        [
+          "You get a clear quote",
+          "It says what’s in it, so there’s nothing extra at the end."
+        ],
+        [
+          "Fitted and explained",
+          "Ask him to show you how it works before he goes."
+        ]
+      ],
+      "price": [
+        [
+          "How far it runs",
+          "A charger next to the fuse box needs less cable than one at the end of the drive."
+        ],
+        [
+          "What’s there now",
+          "Old wiring might need putting right first."
+        ],
+        [
+          "Hidden or not",
+          "Cable inside a wall takes longer, and needs plastering."
+        ],
+        [
+          "How many",
+          "Three sockets in one visit cost less than three visits."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-ifOMhw1s0mY.jpg",
+      "alt": "Someone in a coat plugging a cable into a charger on a brick wall",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "charger": {
+      "file": "u-A0L8U-GTL-8.jpg",
+      "alt": "An electric car charging on a drive",
+      "sizes": "100vw"
+    },
+    "board": {
+      "file": "u-oj1zW_PNI4k.jpg",
+      "alt": "Breakers and wiring inside an open fuse board",
+      "sizes": "100vw"
+    },
+    "wires": {
+      "file": "u-zmZR_8trbE0.jpg",
+      "alt": "Cables coming out of a plaster wall, ready to connect",
+      "sizes": "100vw"
+    },
+    "light": {
+      "file": "u-c318EdSUtK4.jpg",
+      "alt": "Glass pendant lights over a kitchen island",
+      "sizes": "100vw"
+    },
+    "plaster": {
+      "file": "u-_UZddLgqz5M.jpg",
+      "alt": "A freshly finished room with a wooden floor",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-W9_OfuYmF4E.jpg",
+      "alt": "Brick houses with tiled roofs, chimneys and white windows",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-39Npb2siceI.jpg",
+      "alt": "Electrician fitting a wall switch",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-ApnrxGVFBfA.jpg",
+      "alt": "A red brick house with a white front door, on the corner of a street",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 57,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=A%20Dodd%20Electrical%20Ltd&query_place_id=ChIJY6MeCYOhcEgReClyLQbCvGY",
+    "short": "Google",
+    "quotes": [
+      [
+        "Great service from Andy. We had Andy Install a New Fuse Box/Consumer Unit and EV Charger. He turned up and give ourselves the best route for the EV Cable ensuring my request to have minimal cable exposure on the outside walls which he managed to do very well. We are Very happy with the work he did leaving the area clean and tidy after install. I would definitely recommend A Dodd Electrical Ltd if you need electrical work done.",
+        "Google review",
+        5
+      ],
+      [
+        "Absolutely fantastic electrician. They always arrive on time, work thoroughly and take real pride in doing the job properly. One thing I really appreciate is that they never carry out unnecessary work. They explain everything clearly and only do whats genuinely needed. Their prices are very reasonable and the quality of their work is consistently excellent. I've used them several times now, both at my own home and my parents. The service has been faultless every time  They are reliable, trustworthy and clearly very skilled. I'll continue to use them for any future electrical work, and I would highly recommend them to anyone looking for a dependable electrician.",
+        "Google review",
+        5
+      ],
+      [
+        "Andy was brilliant from start to finish.  He really helped me out by fitting in some work at short notice after I’d been let down by other electricians.  He was friendly, punctual and completed everything to a really high standard.  The price was very reasonable too.  Couldn’t fault the service and wouldn’t hesitate to recommend him.  Thanks again, Andy!",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Family run business within the West Midlands; full and part rewires, replacement consumer units, extension and new build electrics, sockets, light fittings and switches, PAT testing; no hidden charges, clear quotes and invoices; all work guaranteed for 12 months; work completed by a NICEIC and part P registered installer; 07818 422102; company number 13579481 (seen 24 Dec 2026)",
+      "source": "https://adoddelectricalltd.co.uk/"
+    },
+    {
+      "text": "Andy: time served, fully qualified electrician with over 25 years’ experience; family run, based in Rushall (seen 24 Dec 2026)",
+      "source": "https://adoddelectricalltd.co.uk/about-us"
+    },
+    {
+      "text": "Google: 5.0 from 57 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=A%20Dodd%20Electrical%20Ltd&query_place_id=ChIJY6MeCYOhcEgReClyLQbCvGY"
+    },
+    {
+      "text": "Active company 13579481",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/13579481"
+    }
+  ],
+  "built_at": "2026-12-24T01:26:43"
+}

@@ -1,0 +1,310 @@
+{
+  "slug": "j-j-scaffolding-contractors-ltd",
+  "design": "pinned",
+  "email": "john@jnjscaffolding.co.uk",
+  "company_number": "04500838",
+  "mobile": true,
+  "trade": "Scaffolders",
+  "name": "J&J Scaffolding",
+  "legal_name": "J&J Scaffolding Contractors Ltd",
+  "first_name": "John",
+  "phone": "07885296668",
+  "phone_display": "07885 296668",
+  "base": "Longdon, Tewkesbury",
+  "headline": "Let down? Ring John. Scaffolders near Tewkesbury.",
+  "intro": "One customer rang us after another firm let them down. We were there at very short notice.",
+  "summary": "Family-run scaffolders for homes and businesses in three counties.",
+  "areas": [
+    "Tewkesbury",
+    "Gloucestershire",
+    "Worcestershire",
+    "Herefordshire"
+  ],
+  "area_note": "We’re based at Longdon, just outside Tewkesbury.",
+  "services": [
+    [
+      "Roofs and chimneys",
+      "So the roofer can work safely, all the way round.",
+      "chimney",
+      []
+    ],
+    [
+      "Painting and windows",
+      "Boards at the height your decorator needs.",
+      "paint",
+      []
+    ],
+    [
+      "Old and awkward houses",
+      "Beams, porches and no two walls the same.",
+      "home",
+      []
+    ],
+    [
+      "For the trade",
+      "Up when you need it, moved when you’ve finished that side.",
+      "trade",
+      []
+    ]
+  ],
+  "topics": [
+    "My house",
+    "A trade job",
+    "For a relative",
+    "Another firm let me down",
+    "Something else"
+  ],
+  "form_hint": "What’s the work, and when does it start?",
+  "ask_title": "Tell John what’s going on",
+  "ask_text": "A photo of the house helps, front and side.",
+  "about": {
+    "title": "John and his gang",
+    "text": [
+      "We’re a family firm. We work for homeowners, builders and businesses, and we know a scaffold outside the bedroom window isn’t much fun.",
+      "Customers say we talk to them, turn up when we said, and are careful about safety."
+    ],
+    "facts": [
+      [
+        "Family run",
+        "From Longdon"
+      ],
+      [
+        "CISRS and CITB",
+        "Accredited scaffolders"
+      ],
+      [
+        "5.0 on Google",
+        "From 25 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-9PPRYHTkpTw.jpg",
+      "alt": "A scaffold tower with someone on it",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "home": {
+      "file": "u-etsk_xv8pQ8.jpg",
+      "alt": "A row of timbered brick cottages behind a wall",
+      "sizes": "100vw"
+    },
+    "trade": {
+      "file": "u-zZza888FSKg.jpg",
+      "alt": "A scaffolder in an orange vest and helmet among the poles",
+      "sizes": "100vw"
+    },
+    "alone": {
+      "file": "u-VdT0JXy630A.jpg",
+      "alt": "A cottage with a bow window on each side of the door",
+      "sizes": "100vw"
+    },
+    "chimney": {
+      "file": "u-82iGblefU9w.jpg",
+      "alt": "A brick chimney with five clay pots",
+      "sizes": "100vw"
+    },
+    "paint": {
+      "file": "u-Hw67HuisCtU.jpg",
+      "alt": "A red-brick house with white windows",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-wsY_cS4k-ko.jpg",
+      "alt": "Scaffolding along the edge of a slate roof",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-pE9fOOJy5rA.jpg",
+      "alt": "Scaffolding boards round a new block wall",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-Ohac9uCXB8g.jpg",
+      "alt": "Brick cottages with climbing plants",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E98B4A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Who’s it for?",
+      "kind": "pick",
+      "options": [
+        [
+          "My own house",
+          "home",
+          "Tell us the job, not the scaffold",
+          "A gutter, a chimney, a coat of paint. We’ll work out what has to go up."
+        ],
+        [
+          "I’m in the trade",
+          "trade",
+          "Ring with your dates",
+          "A decorating firm has used John and his gang for many years, on many jobs."
+        ],
+        [
+          "Mum or Dad’s",
+          "alone",
+          "We’ll say who’s coming, and when",
+          "Some of our customers live alone. Tell us, and we’ll make sure they know what’s happening."
+        ],
+        [
+          "We’ve been let down",
+          "chimney",
+          "Ring, don’t email",
+          "Tell John what was booked and when your builder starts. He’ll tell you straight if he can do it."
+        ]
+      ]
+    },
+    "work": {
+      "title": "What we put up",
+      "lead": "For a day’s job or a whole roof."
+    },
+    "moment": [
+      "moment",
+      "Up on the day, down on time",
+      "One customer calls it as stress free as it could be, and says the lads are really nice as well."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Our scaffolder hasn’t turned up.",
+          "When does the roofer start?"
+        ]
+      ],
+      "more": [
+        [
+          "Can I go up on it?",
+          "Please don’t. It’s for the people doing the work, once it’s been checked."
+        ],
+        [
+          "Will it mark my walls?",
+          "We’re careful, and we’ll talk through any ties before we fix them."
+        ],
+        [
+          "Does my insurer need to know?",
+          "It’s worth a call. Some house insurers ask you to tell them."
+        ],
+        [
+          "Are you qualified?",
+          "Yes. Our scaffolders hold CITB and CISRS accreditation."
+        ],
+        [
+          "Do I need to be in?",
+          "Only if we can’t get round the side. We’ll ask you first."
+        ],
+        [
+          "How far do you go?",
+          "All over Gloucestershire, Worcestershire and Herefordshire."
+        ]
+      ]
+    },
+    "job": {
+      "title": "What happens, start to finish",
+      "steps": [
+        [
+          "Ring John",
+          "Tell him what the work is and when it starts."
+        ],
+        [
+          "We look and give you a price",
+          "And check what’s underneath, like a porch or a glass roof."
+        ],
+        [
+          "Up, then down",
+          "You’ll know both days. Tell us as soon as the work’s finished."
+        ]
+      ],
+      "price": [
+        [
+          "How high, how wide",
+          "One side of a house or all four."
+        ],
+        [
+          "How long it’s up",
+          "Ask what happens if your builder runs late."
+        ],
+        [
+          "What’s in the way",
+          "Going over a conservatory takes more."
+        ],
+        [
+          "The pavement",
+          "If it stands on one, the council may want a licence."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Let down?\nRing John.",
+      "lead": "Tewkesbury scaffolders, 5.0 on Google",
+      "deep": "#2B3037",
+      "ground": "#EDEFF1",
+      "on": "#FFF7EC",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20.6%;--hs:7.4cqw;--mw:176vw;--mx:74%;--mhx:34.5%;--mhy:21%;--mhs:13vw;--wash:linear-gradient(112deg,rgb(34 40 48/.82),rgb(34 40 48/.46) 34%,transparent 58%),radial-gradient(40rem 25rem at 0 72%,rgb(43 48 55/.94),rgb(43 48 55/.7) 48%,transparent);--mpad:5.8rem;--wall:#4c5762;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#2B3037 88%,transparent) 25rem);--mfade:4rem;--mwash:.7;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 25,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=J%26J%20Scaffolding%20Contractors%20Ltd&query_place_id=ChIJbfiHGaFxoi8RiLVK5cAumGQ",
+    "short": "Google",
+    "quotes": [
+      [
+        "Reliable, friendly and a good quality of service.  I am happy to recommend J&J Scaffolding.  They also came at very short notice after we were let down by another company.",
+        "Google review",
+        5
+      ],
+      [
+        "J&J Scaffolding are an excellent company. Their communication is prompt , timings always reliable, meticulous with health and safety requirements, price very competitive and always offer a friendly and helpful approach. They would certainly be my first choice for scaffolding.",
+        "Google review",
+        5
+      ],
+      [
+        "We have used John and his gang for many yrs on many jobs for our decorating business and would highly recommend them as they do an awsome job and always sufficient and very competive prices.",
+        "Google review",
+        5
+      ],
+      [
+        "As stress free as it could be. Installed on the scheduled day and removed promptly. Really nice guys as well.",
+        "Google review",
+        5
+      ],
+      [
+        "Super professional company. Great to deal with and arrived when they said they were going to. Very trustworthy too",
+        "Google review",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Family-run; homes and businesses in Gloucestershire, Worcestershire and Herefordshire; Glendale, Bear Lane, Longdon, near Tewkesbury (seen 24 Dec 2026)",
+      "source": "https://www.jandjscaffolding.co.uk/"
+    },
+    {
+      "text": "Scaffolders hold CITB and CISRS accreditation; understands the needs of those living alone or the elderly (seen 24 Dec 2026)",
+      "source": "https://www.jandjscaffolding.co.uk/about-us"
+    },
+    {
+      "text": "Google: 5.0 from 25 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=J%26J%20Scaffolding%20Contractors%20Ltd&query_place_id=ChIJbfiHGaFxoi8RiLVK5cAumGQ"
+    },
+    {
+      "text": "Active company 04500838, incorporated 1 August 2002",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/04500838"
+    }
+  ],
+  "built_at": "2026-12-24T01:03:48"
+}

@@ -1,0 +1,320 @@
+{
+  "slug": "landywood-landscapes-ltd",
+  "design": "pinned",
+  "email": "ask@landywood.co.uk",
+  "company_number": "05722699",
+  "mobile": false,
+  "trade": "Trees, hedges and grounds",
+  "name": "Landywood Landscapes",
+  "legal_name": "Landywood Landscapes Ltd",
+  "first_name": "us",
+  "phone": "01543462327",
+  "phone_display": "01543 462327",
+  "base": "Staffordshire",
+  "headline": "Lost the view? Trees and hedges cut back in Staffordshire.",
+  "intro": "Karen had about 30 metres of conifers. Mike, Jamie and the team got them back to a size she can manage.",
+  "summary": "Trees, hedges, landscaping and fencing for homes and businesses across the Midlands.",
+  "areas": [
+    "Staffordshire",
+    "The Midlands"
+  ],
+  "area_note": "We work across the Midlands. Ring with your postcode.",
+  "services": [
+    [
+      "Hedges and conifers",
+      "Down to a height you can manage yourself.",
+      "row",
+      []
+    ],
+    [
+      "Trees",
+      "Made smaller, thinned or taken out.",
+      "down",
+      []
+    ],
+    [
+      "Landscaping",
+      "For homes, businesses and new housing.",
+      "patio",
+      []
+    ],
+    [
+      "Fencing",
+      "Round a garden or round a site.",
+      "fence",
+      []
+    ],
+    [
+      "Grounds",
+      "Looked after through the year.",
+      "site",
+      []
+    ]
+  ],
+  "topics": [
+    "A hedge or conifers",
+    "A tree",
+    "A protected tree",
+    "Landscaping or fencing",
+    "A business or a site"
+  ],
+  "form_hint": "How long, how tall, and what’s next to it?",
+  "ask_title": "Show us what’s got too big",
+  "ask_text": "Stand well back, so we can see the top of it.",
+  "about": {
+    "title": "Neil’s firm, and the people who turn up",
+    "text": [
+      "Neil Wild owns it and runs it. Mike, Jamie and Matt are the names customers remember.",
+      "We look after big sites, and we still like a job where someone gets their garden back."
+    ],
+    "facts": [
+      [
+        "Since 2006",
+        "As a company"
+      ],
+      [
+        "Homes and businesses",
+        "Across the Midlands"
+      ],
+      [
+        "5.0 on Google",
+        "From 23 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-dvjWB4uN25c.jpg",
+      "alt": "A cottage garden with trees and a hedge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "row": {
+      "file": "u-IJa036KWLNw.jpg",
+      "alt": "A tall hedge along the road in front of a white house",
+      "sizes": "100vw"
+    },
+    "mature": {
+      "file": "u-1uhpg8wq-po.jpg",
+      "alt": "A brick cottage beside a lawn and tall trees",
+      "sizes": "100vw"
+    },
+    "tpo": {
+      "file": "u-sNt9xYxAd5o.jpg",
+      "alt": "Tall trees over the roof of a house",
+      "sizes": "100vw"
+    },
+    "site": {
+      "file": "u-I9C_ZBNeC8s.jpg",
+      "alt": "A red-brick house behind a hedge, with a grass verge, a kerb and the road in front",
+      "sizes": "100vw"
+    },
+    "down": {
+      "file": "u-Whc7yVd45wA.jpg",
+      "alt": "Gloved hands cutting a stump low with a chainsaw",
+      "sizes": "100vw"
+    },
+    "fence": {
+      "file": "u-wHvrpU8hs4U.jpg",
+      "alt": "Overlapping timber fence panels",
+      "sizes": "100vw"
+    },
+    "patio": {
+      "file": "u-IFKgs02kdQ0.jpg",
+      "alt": "A paved garden with raised beds and decking",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-rBY5Ek86oOI.jpg",
+      "alt": "A hedge trimmer cutting the side of a hedge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-w54MZIcFb5o.jpg",
+      "alt": "The cut face of a tree stump among ivy",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-IT5LnGO4PCU.jpg",
+      "alt": "Bare branches above a thick hedge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E58A7B",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What’s got too big?",
+      "kind": "pick",
+      "options": [
+        [
+          "A row of conifers",
+          "row",
+          "How long, and how tall?",
+          "Most conifers won’t grow back from bare brown wood. So how far you can cut them matters. We’ll look first."
+        ],
+        [
+          "An old tree",
+          "mature",
+          "It can often be smaller",
+          "Julie’s had got right out of hand. A team of three got them back under control."
+        ],
+        [
+          "It’s protected",
+          "tpo",
+          "We can ask the council",
+          "Angela’s trees had preservation orders. We applied for permission for her before we cut anything."
+        ],
+        [
+          "It’s a whole site",
+          "site",
+          "We do those as well",
+          "Grounds, landscaping and fencing for businesses and housebuilders."
+        ]
+      ]
+    },
+    "work": {
+      "title": "In your garden, or round your building",
+      "lead": "Small jobs get a quote too. Angela says so."
+    },
+    "moment": [
+      "moment",
+      "Thirty metres of conifers",
+      "Karen says they were punctual, worked extremely hard and left it totally clear."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "Is it too late to cut it back?",
+          "How long is it since it was last done?"
+        ]
+      ],
+      "more": [
+        [
+          "Will my conifers recover?",
+          "If there’s green left on them, usually. If you cut into bare wood, most won’t shoot again. We’ll show you where that line is."
+        ],
+        [
+          "When can hedges be cut?",
+          "Birds nest from about March to August, so we check first. Autumn and winter are easier."
+        ],
+        [
+          "Do you do ordinary gardens?",
+          "Yes. Karen, Kim, Julie and James are all people with gardens."
+        ],
+        [
+          "Is my tree protected?",
+          "Your council can tell you. If it is, we can apply for you."
+        ],
+        [
+          "Do you take it all away?",
+          "Yes. Say so if you’d like to keep the logs."
+        ],
+        [
+          "Whose hedge is it?",
+          "Check who owns it before you cut the top. If it’s next door’s, talk to them first."
+        ]
+      ]
+    },
+    "job": {
+      "title": "From too big to just right",
+      "steps": [
+        [
+          "Ring us",
+          "Tell us what it is and roughly how tall."
+        ],
+        [
+          "Somebody comes to plan it",
+          "Matt went to James’s house to work it all out with him."
+        ],
+        [
+          "The team does it",
+          "Kim had several trees out. She says everything was cleaned away."
+        ]
+      ],
+      "price": [
+        [
+          "Height and length",
+          "A long row takes longer, and makes more to cart away."
+        ],
+        [
+          "What’s round it",
+          "Greenhouses, sheds and next door’s garden."
+        ],
+        [
+          "Getting in",
+          "Is there room for a chipper?"
+        ],
+        [
+          "Permission",
+          "Protected trees need the council’s yes, and that takes some weeks."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Hedge got\ntoo big?",
+      "lead": "Staffordshire tree work, 5.0 on Google",
+      "deep": "#22381F",
+      "ground": "#EFF3EA",
+      "on": "#FFFFFF",
+      "vars": "--ratio:1.4953;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20%;--hs:7cqw;--mw:172vw;--mx:62%;--mhx:29%;--mhy:19%;--mhs:13vw;--wash:linear-gradient(112deg,rgb(27 45 25/.84),rgb(27 45 25/.46) 34%,transparent 60%),radial-gradient(40rem 25rem at 0 72%,rgb(27 45 25/.94),rgb(27 45 25/.7) 48%,transparent);--mpad:6rem;--wall:#3f6f96;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#22381F 88%,transparent) 25rem);--mfade:4rem;--mwash:.5;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 23,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Landywood%20Landscapes%20Limited&query_place_id=ChIJh8vlG_R3ekgRRLFfzKe0I7c",
+    "short": "Google",
+    "quotes": [
+      [
+        "A very big thank you to Mike, Jamie and team for the fantastic job they did in lopping about 30m of conifers to a manageable size. They were punctual, extremely hard working and left the area totally clear of all debris. I wouldn’t hesitate to recommend such a highly professional company.",
+        "Karen R",
+        5
+      ],
+      [
+        "The team were very professional and friendly. They were very knowledgeable about how best to cut down several trees at the back of our house. They did not interrupt us during their work and everything was cleaned away. Highly recommend and will certainly use them again",
+        "Kim M",
+        5
+      ],
+      [
+        "We have been dealing with Landywood Landscapes for about a year now and have always had excellent service from them. They are happy to quote from small jobs to the larger jobs. We have some TPO’s and they even applied for the necessary sign off from the council in order to frail some large trees. Would thoroughly recommend this company for all landscaping and gardening jobs.",
+        "Angela B",
+        5
+      ],
+      [
+        "Would definitely recommend Landywood landscapes for garden works.  We had mature trees that were really overgrown and needed lots of attention to get them back under control. Lovely team of 3 made easy work of it and left garden looking good.  Pleased with price charged too.  Thank you.  Will use again.",
+        "Julie B",
+        5
+      ],
+      [
+        "Matt and his staff were absolutely 10/10.   Matt came out to my house to help plan the work, and the communication throughout was second to none. They went above and beyond to ensure I was happy with the final result and the quality of work performed is fantastic. I wouldn't hesitate to use them again. Thankyou!",
+        "James R",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Grounds, trees, landscaping and fencing across the Midlands, mainly for businesses and housebuilders; Neil Wild is managing director and owner; 01543 462327 (seen 24 Dec 2026)",
+      "source": "https://www.landywoodlandscapes.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 23 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Landywood%20Landscapes%20Limited&query_place_id=ChIJh8vlG_R3ekgRRLFfzKe0I7c"
+    },
+    {
+      "text": "Active company 05722699, incorporated 27 February 2006",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/05722699"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:08"
+}

@@ -1,0 +1,318 @@
+{
+  "slug": "fossil-heating-and-plumbing-services-ltd",
+  "design": "pinned",
+  "email": "fossilheatingservices@gmail.com",
+  "company_number": "11787691",
+  "mobile": false,
+  "trade": "Heating engineers",
+  "name": "Fossil Heating",
+  "legal_name": "Fossil Heating And Plumbing Services Ltd",
+  "first_name": "Chris",
+  "phone": "01723800128",
+  "phone_display": "01723 800128",
+  "base": "Scarborough",
+  "headline": "Not on the gas main? Oil, LPG and range cookers near Scarborough.",
+  "intro": "Heating engineers in Scarborough. We look after oil, LPG and range cookers, and ordinary gas boilers too.",
+  "summary": "Oil, LPG and gas heating around Scarborough. Boilers, tanks, Agas and Rayburns, and bathrooms.",
+  "areas": [
+    "Scarborough",
+    "Whitby",
+    "Filey",
+    "Bridlington",
+    "Driffield",
+    "Malton",
+    "Pickering",
+    "Beverley",
+    "York"
+  ],
+  "area_note": "And the villages in between. Ring if you’re not sure.",
+  "services": [
+    [
+      "Oil boilers",
+      "Serviced, mended, or a new one put in.",
+      "oil",
+      [
+        "Service it once a year"
+      ]
+    ],
+    [
+      "Agas and Rayburns",
+      "Serviced and repaired, on oil, gas or LPG.",
+      "range",
+      []
+    ],
+    [
+      "Oil tanks",
+      "Fitted, cleaned out or replaced. Our own engineers clean the oil as well.",
+      "tank",
+      []
+    ],
+    [
+      "Gas and LPG boilers",
+      "Repairs, yearly services and new ones. Landlord checks too.",
+      "gas",
+      []
+    ],
+    [
+      "Bathrooms and wet rooms",
+      "With a flat, step-free shower if you need one.",
+      "wet",
+      []
+    ]
+  ],
+  "topics": [
+    "Oil boiler",
+    "Aga or Rayburn",
+    "Oil tank",
+    "Gas or LPG boiler",
+    "Bathroom or wet room",
+    "Landlord check",
+    "Something else"
+  ],
+  "form_hint": "What’s it doing, or not doing?",
+  "ask_title": "Tell Chris what you’ve got",
+  "ask_text": "The make and rough age help, if you know them. If you don’t, that’s fine.",
+  "about": {
+    "title": "The fault first. Then the price",
+    "text": [
+      "We find out what’s gone wrong before we talk about money. If it can be mended, we’ll look at that before a new one.",
+      "Callum serviced Andy’s oil boiler and fixed the hot water, and took the time to explain both."
+    ],
+    "facts": [
+      [
+        "623545",
+        "Our Gas Safe number"
+      ],
+      [
+        "102856",
+        "Our OFTEC number, for oil"
+      ],
+      [
+        "Free quotes",
+        "On anything new we fit"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "light",
+    "accent": "#A9502F",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "What keeps you warm?",
+      "kind": "pick",
+      "options": [
+        [
+          "Oil",
+          "oil",
+          "Boiler and tank, both",
+          "We service the boiler, mend it, and clean out the tank. Same firm for the lot."
+        ],
+        [
+          "Aga or Rayburn",
+          "range",
+          "Yes, we do those",
+          "Serviced and repaired, whether yours runs on oil, gas or LPG. Tell us which when you ring."
+        ],
+        [
+          "LPG",
+          "lpg",
+          "Bottles or a tank",
+          "We service, repair and fit LPG boilers. We look after LPG range cookers as well."
+        ],
+        [
+          "Mains gas",
+          "gas",
+          "That too",
+          "Repairs, a yearly service, or a new boiler. Landlord checks as well."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Oil first, and everything else too",
+      "lead": "For homes, landlords and businesses."
+    },
+    "moment": [
+      "moment",
+      "Whitby to Bridlington, and inland to York",
+      "And the villages in between, where the gas main often stops."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "The Rayburn’s gone cold.",
+          "Is it on oil, or gas?"
+        ]
+      ],
+      "more": [
+        [
+          "How often should an oil boiler be serviced?",
+          "Once a year. It’s the best chance of finding a worn part before it stops the boiler."
+        ],
+        [
+          "Why would a tank need cleaning?",
+          "Water and sludge can settle at the bottom, and that can block the boiler. We can clean the oil without throwing it away."
+        ],
+        [
+          "Do you still do ordinary gas boilers?",
+          "Yes. Repairs, services and new ones."
+        ],
+        [
+          "Will you try to sell me a new boiler?",
+          "We look at mending it first. If it isn’t worth it, we’ll tell you why."
+        ],
+        [
+          "Is a quote free?",
+          "Yes, for a new boiler, tank or bathroom. For a repair, ask about the call-out when you ring."
+        ],
+        [
+          "What if I smell gas?",
+          "Turn it off at the meter if you can, open the windows and ring 0800 111 999. Then ring us."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Not on the\ngas main?",
+      "rest": "",
+      "kind": "strip",
+      "lead": "Scarborough heating, 4.9 on Google",
+      "deep": "#3B3541",
+      "ground": "#F3F0E8",
+      "vars": "--ratio:1.4995;--hx:53vw;--hy:17%;--hs:7.4cqw;--wash:radial-gradient(34rem 9rem at 0 0,rgb(238 240 248/.96),rgb(238 240 248/.82) 40%,transparent),linear-gradient(rgb(240 241 248/.55),transparent 45%);--mw:190vw;--mx:100%;--mhx:51.6%;--mhy:15%;--mhs:14vw;--mwash:.2;--fade:linear-gradient(transparent 14rem,rgb(59 53 65/.4) 32rem);--mpad:8.2rem;--mfade:3rem;--wall:#c9cde0",
+      "front": []
+    },
+    "job": {
+      "title": "From cold to warm",
+      "steps": [
+        [
+          "Tell us what it’s doing",
+          "Banging, dripping, locking out, or nothing at all."
+        ],
+        [
+          "We find the fault",
+          "Then you hear what it costs to put right."
+        ],
+        [
+          "Mended, or replaced",
+          "You choose, once you know both."
+        ]
+      ],
+      "price": [
+        [
+          "What it runs on",
+          "Oil, LPG and mains gas use different parts."
+        ],
+        [
+          "How old it is",
+          "Parts for an old range cooker can take some finding."
+        ],
+        [
+          "The tank",
+          "It might need a clean, or it might need changing."
+        ],
+        [
+          "Getting to you",
+          "Tell us the village when you ring."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-cHxUQv2ZC3s.jpg",
+      "alt": "A cream farmhouse with brick chimneys above fields",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "oil": {
+      "file": "u-iQnlS6SdeUI.jpg",
+      "alt": "A stone country house behind a wild garden",
+      "sizes": "100vw"
+    },
+    "range": {
+      "file": "u-WVqhA4SQUBw.jpg",
+      "alt": "An old range cooker with white tiles and iron doors",
+      "sizes": "100vw"
+    },
+    "tank": {
+      "file": "u-LRTVPRmMXi0.jpg",
+      "alt": "Stone cottages with timber windows and a porch",
+      "sizes": "100vw"
+    },
+    "gas": {
+      "file": "u-7cNw5DZAVkc.jpg",
+      "alt": "Boiler room pipework, valves and a gas meter",
+      "sizes": "100vw"
+    },
+    "wet": {
+      "file": "u-3utObo8pdZ8.jpg",
+      "alt": "A shower room with a dark tiled floor",
+      "sizes": "100vw"
+    },
+    "lpg": {
+      "file": "u-NqeB4q6KOFg.jpg",
+      "alt": "A white thatched cottage on a country lane",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-IzA3D7ZyTXk.jpg",
+      "alt": "A harbour town, a long beach and a big blue sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-ihx1LdtnGXw.jpg",
+      "alt": "White column radiator under a window",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-QzgRj39yhRs.jpg",
+      "alt": "Stone houses with climbing plants and a grassy verge",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "4.9",
+    "count": 29,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Fossil%20Heating%20And%20Plumbing%20Services%20Limited&query_place_id=ChIJX7Rmteg5f0gR177cIVqqzVE",
+    "short": "Google",
+    "quotes": [
+      [
+        "Fossil Heating provide a superb quality service.  Callum serviced my oil fired boiler and fixed my hot water heater.  He took the time to explain to me what the issues were and how he would fix them.  Always arrived when he said he would and worked quickly and efficiently.  I wouldn't use anyone else.",
+        "Andy B",
+        5
+      ],
+      [
+        "I have been using fossil for over a year now on many different jobs across our properties in Yorkshire. They have always been great to work with,from gas safe checks to fitting out wetrooms. Chris and his team constantly help us, very reactive, quick to respond and have always done a high quality job. I hope to continue using their services for many years to come.",
+        "Max W",
+        5
+      ],
+      [
+        "I'm extremely happy with my new bathroom. Chris was helpful from start to finish, taking the time to explain the options and helping me choose what I wanted while making sure everything would fit properly and work within my budget. The quality of the work is excellent, and the whole process was smooth and stress-free. I wouldn't hesitate to recommend him to anyone looking for a reliable and professional plumber.",
+        "Megan S",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Oil, gas and LPG heating and plumbing; Gas Safe registered 623545 and OFTEC registered 102856; service and repair Aga and Rayburn range cookers on oil, gas and LPG; install, replace, clean and maintain oil tanks; fuel polishing done in-house by own engineers; bathrooms and wet rooms with level-access drainage; landlord checks; service plans; service once a year; free quotations on installations; areas; 01723 800128 (seen 24 Dec 2026)",
+      "source": "https://www.fossilservices.co.uk/"
+    },
+    {
+      "text": "Find out exactly what has gone wrong first and only then talk about cost: fault first; repair before replacement (seen 24 Dec 2026)",
+      "source": "https://www.fossilservices.co.uk/boiler-repairs"
+    },
+    {
+      "text": "Google: 4.9 from 29 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Fossil%20Heating%20And%20Plumbing%20Services%20Limited&query_place_id=ChIJX7Rmteg5f0gR177cIVqqzVE"
+    },
+    {
+      "text": "Active company 11787691",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/11787691"
+    }
+  ],
+  "built_at": "2026-12-24T01:26:34"
+}

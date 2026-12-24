@@ -1,0 +1,330 @@
+{
+  "slug": "wyre-tree-services-ltd",
+  "design": "pinned",
+  "email": "wyretreeservices@gmail.com",
+  "company_number": "16811318",
+  "mobile": true,
+  "trade": "Tree surgeons",
+  "name": "Wyre Tree Services",
+  "legal_name": "Wyre Tree Services Ltd",
+  "first_name": "Stefan",
+  "phone": "07527787125",
+  "phone_display": "07527 787125",
+  "base": "Far Forest, near Bewdley",
+  "headline": "Been putting it off? Tree surgeons near Bewdley.",
+  "intro": "Clair had put her big tree off for years. She says Stefan made it so easy.",
+  "summary": "Trees, hedges and stumps in Bewdley, Kidderminster and across Worcestershire.",
+  "areas": [
+    "Far Forest",
+    "Bewdley",
+    "Kidderminster",
+    "Stourport",
+    "Worcester",
+    "Tenbury Wells",
+    "Bridgnorth"
+  ],
+  "area_note": "We’re at Far Forest, about four miles from Bewdley.",
+  "services": [
+    [
+      "Making trees smaller",
+      "Lighter and safer, and still a tree.",
+      "big",
+      []
+    ],
+    [
+      "Taking trees down",
+      "Mia had some big dead-looking ash trees out from beside her drive.",
+      "dead",
+      [
+        "Proof of insurance if you ask"
+      ]
+    ],
+    [
+      "Hedges",
+      "Back to a sensible height.",
+      "hedge",
+      []
+    ],
+    [
+      "Stumps",
+      "Ground out, so you can plant or turf.",
+      "stump",
+      []
+    ],
+    [
+      "Garden clearance and logs",
+      "Paul only needed some logs splitting. That was fine too.",
+      "logs",
+      []
+    ]
+  ],
+  "topics": [
+    "A big tree",
+    "A dead tree",
+    "A hedge",
+    "A stump",
+    "Clearing a garden",
+    "It’s urgent"
+  ],
+  "form_hint": "What is it, and what’s underneath?",
+  "ask_title": "Get it off your list",
+  "ask_text": "A photo and your postcode is plenty.",
+  "about": {
+    "title": "Stefan, Joe and the team",
+    "text": [
+      "Stefan runs it from Far Forest. He’s qualified and insured, and he’ll climb it himself.",
+      "Mia would have given them more than five stars if she could."
+    ],
+    "facts": [
+      [
+        "NPTC",
+        "City & Guilds qualified"
+      ],
+      [
+        "Day or night",
+        "For emergencies"
+      ],
+      [
+        "5.0 on Google",
+        "From 97 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-C-g9MSA8dZ8.jpg",
+      "alt": "A tree surgeon on ropes in a big tree over a garden",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "big": {
+      "file": "u-1uhpg8wq-po.jpg",
+      "alt": "A brick cottage beside a lawn and tall trees",
+      "sizes": "100vw"
+    },
+    "dead": {
+      "file": "u-IT5LnGO4PCU.jpg",
+      "alt": "Bare branches above a thick hedge",
+      "sizes": "100vw"
+    },
+    "hedge": {
+      "file": "u-rBY5Ek86oOI.jpg",
+      "alt": "A hedge trimmer cutting the side of a hedge",
+      "sizes": "100vw"
+    },
+    "stump": {
+      "file": "u-LHT0kvj188w.jpg",
+      "alt": "A tall stump at the edge of a lawn",
+      "sizes": "100vw"
+    },
+    "logs": {
+      "file": "u-GSCoe7Uk8A8.jpg",
+      "alt": "A stack of split logs",
+      "sizes": "100vw"
+    },
+    "clear": {
+      "file": "u-hMnON34Y-yo.jpg",
+      "alt": "A small paved garden with a shed, fence and seats",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-2D7ywn_iBv0.jpg",
+      "alt": "A tree surgeon in a helmet roped into a bare tree",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-6b2-LdRN72s.jpg",
+      "alt": "Cut logs lying on a sunny lawn",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-ChgvIm7GtzU.jpg",
+      "alt": "A tree surgeon on ropes beside a brick house",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#A6D25A",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What have you been putting off?",
+      "kind": "pick",
+      "options": [
+        [
+          "A big tree",
+          "big",
+          "It doesn’t have to come down",
+          "Clair’s was made smaller. Send Stefan a photo from as far back as you can get."
+        ],
+        [
+          "A dead one",
+          "dead",
+          "Don’t leave this one",
+          "Dead ash turns brittle. Don’t park under it, and ring us."
+        ],
+        [
+          "The hedge",
+          "hedge",
+          "Even if it’s swallowed the fence",
+          "Mary’s was well overgrown. It was cut back while we were there for her trees."
+        ],
+        [
+          "A stump",
+          "stump",
+          "We grind them out",
+          "Measure across the top, and tell us how wide your gate is."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Trees, and what they leave behind",
+      "lead": "City & Guilds NPTC qualified, and insured."
+    },
+    "moment": [
+      "moment",
+      "The branches over the boundary",
+      "Stefan climbed several of Bob’s trees to take off the ones hanging over."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s been like it for years.",
+          "That’s all right. What’s underneath?"
+        ]
+      ],
+      "more": [
+        [
+          "Will you leave a mess?",
+          "Clair and Mary both say how clean it was afterwards."
+        ],
+        [
+          "Is my tree protected?",
+          "Your council can tell you. Check before anybody cuts it."
+        ],
+        [
+          "Are you insured?",
+          "Yes. Ask and we’ll show you the proof."
+        ],
+        [
+          "A branch has come down tonight.",
+          "Ring. We take emergency calls day or night. If it’s on a cable, keep away and ring 105."
+        ],
+        [
+          "Is it a small job?",
+          "We don’t mind. Paul’s was splitting logs."
+        ],
+        [
+          "Can I keep the wood?",
+          "Yes, tell Stefan before we start."
+        ]
+      ]
+    },
+    "job": {
+      "title": "The day you finally get it done",
+      "steps": [
+        [
+          "Ring or send a photo",
+          "Tell Stefan how long it’s been bothering you."
+        ],
+        [
+          "He looks and prices it",
+          "He’ll advise you on the other trees while he’s there. He did for Mary."
+        ],
+        [
+          "It’s done and tidied",
+          "Clair says the area was left immaculate."
+        ]
+      ],
+      "price": [
+        [
+          "The size",
+          "Height, spread and how thick the trunk is."
+        ],
+        [
+          "What’s under it",
+          "Sheds, cables and roofs mean lowering each piece."
+        ],
+        [
+          "Getting in",
+          "Can we get the chipper near?"
+        ],
+        [
+          "The stump",
+          "It can stay, or we’ll grind it out."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Been putting\nit off?",
+      "lead": "Bewdley tree surgeons, 5.0 on Google",
+      "deep": "#352A1E",
+      "ground": "#F1EEE6",
+      "on": "#FFF8E8",
+      "vars": "--ratio:1.4995;--iw:min(23vw,25rem);--hx:4.4vw;--hy:20%;--hs:7cqw;--mw:188vw;--mx:46%;--mhx:24.8%;--mhy:19%;--mhs:13vw;--wash:linear-gradient(112deg,rgb(44 34 24/.84),rgb(44 34 24/.46) 34%,transparent 60%),radial-gradient(40rem 25rem at 0 72%,rgb(44 34 24/.94),rgb(44 34 24/.7) 48%,transparent);--mpad:6rem;--wall:#5a4a35;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#352A1E 88%,transparent) 25rem);--mfade:4rem;--mwash:.76;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 97,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Wyre%20Tree%20Services%20Ltd&query_place_id=ChIJ56wf-DduBSsRUft70dTlpdE",
+    "short": "Google",
+    "quotes": [
+      [
+        "Stefan and his team did an excellent job in reducing a large tree in our garden. We’ve been putting it off for years but Stefan made the process so easy and the whole process was effortless. Would highly recommend Stefan and his team who also left the area immaculate. Very happy customer",
+        "Clair L. Google review shown on their website"
+      ],
+      [
+        "If I could give more than 5 stars to Stefan and Joe I would. We had some rather large and dead looking ash trees we needed removing on my driveway: from our initial enquiry to the final tidy up they were excellent and very knowledgable. Will definitely be recommending to friends and family.",
+        "Mia J. Google review shown on their website"
+      ],
+      [
+        "Stefan removed and stump ground some dead trees and a shrub plus cut back all over grown hedging. He did an excellent job plus giving me advice about the mature trees in the garden. Clean, tidy, punctual and polite, highly recommended.",
+        "Mary C. Google review shown on their website"
+      ],
+      [
+        "Stefan and his colleague did a great job of pruning our overgrown shrubs and trees. Such a big improvement on our own previous efforts. They worked hard all day and took away all the surplus pruning. Stefan also climbed up several trees on our border to remove overhanging branches.",
+        "Bob B. Google review shown on their website"
+      ],
+      [
+        "Wyre Tree Services undertook a log splitting job with the courtesy, efficiency and competitiveness that would be expected for a much larger project. This attitude exemplifies a company that can be trusted, which should the need arise, I shall be pleased to experience again.",
+        "Paul M. Google review shown on their website"
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Run by Stefan, a fully qualified and insured tree surgeon; City & Guilds NPTC; proof of insurance on request (seen 24 Dec 2026)",
+      "source": "https://wyretreeservices.co.uk/about"
+    },
+    {
+      "text": "Far Forest, about 4 miles from Bewdley; emergency call-outs day or night (seen 24 Dec 2026)",
+      "source": "https://wyretreeservices.co.uk/tree-surgeon-bewdley"
+    },
+    {
+      "text": "Tree surgery, stump grinding, hedges, garden clearance, felling, safety surveys, emergency work (seen 24 Dec 2026)",
+      "source": "https://wyretreeservices.co.uk/services"
+    },
+    {
+      "text": "Areas (seen 24 Dec 2026)",
+      "source": "https://wyretreeservices.co.uk/areas-we-serve"
+    },
+    {
+      "text": "Google: 5.0 from 97 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Wyre%20Tree%20Services%20Ltd&query_place_id=ChIJ56wf-DduBSsRUft70dTlpdE"
+    },
+    {
+      "text": "Active company 16811318, incorporated 27 October 2025",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16811318"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:16"
+}

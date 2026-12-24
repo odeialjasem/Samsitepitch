@@ -1,0 +1,328 @@
+{
+  "slug": "cumbria-building-ltd",
+  "design": "pinned",
+  "email": "contact@cumbriabuildingltd.com",
+  "company_number": "14300956",
+  "mobile": true,
+  "trade": "Builders",
+  "name": "Cumbria Building",
+  "legal_name": "Cumbria Building Ltd",
+  "first_name": "Nathan",
+  "phone": "07375633604",
+  "phone_display": "07375 633604",
+  "base": "Hincaster, near Kendal",
+  "headline": "Old walls, looked after. Builders near Kendal.",
+  "intro": "Alan’s cottage is from 1760. He says Nathan’s a builder who answers his phone when you call.",
+  "summary": "Stonework, bricklaying, new openings and new builds from Hincaster, near Kendal.",
+  "areas": [
+    "Hincaster",
+    "Kendal",
+    "Milnthorpe",
+    "Cumbria"
+  ],
+  "area_note": "We’re at Hincaster, between Kendal and Milnthorpe.",
+  "services": [
+    [
+      "Stonework and pointing",
+      "Cottages, garden walls and barns.",
+      "gaps",
+      []
+    ],
+    [
+      "New openings",
+      "Doors, French doors, a wall out or a chimney stack in.",
+      "open",
+      []
+    ],
+    [
+      "Windows",
+      "Kelly says hers have changed the look of the whole house.",
+      "windows",
+      []
+    ],
+    [
+      "New builds and renovations",
+      "Groundwork, drains and brickwork as well.",
+      "new",
+      []
+    ],
+    [
+      "Plant hire",
+      "Ring and ask what’s free.",
+      "",
+      []
+    ]
+  ],
+  "topics": [
+    "Pointing or stonework",
+    "A new opening",
+    "Windows or doors",
+    "An extension or new build",
+    "Hiring plant",
+    "Something else"
+  ],
+  "form_hint": "How old’s the house, and what’s the wall doing?",
+  "ask_title": "Ask Nathan about your house",
+  "ask_text": "One photo close up, and one from across the road.",
+  "about": {
+    "title": "Nathan and the team",
+    "text": [
+      "We’re a family-run firm that started in 2022. We’re backed by the Federation of Master Builders.",
+      "Customers keep saying the same things. He’s patient, he’s polite, and he picks up the phone."
+    ],
+    "facts": [
+      [
+        "£2 million cover",
+        "Public liability"
+      ],
+      [
+        "Federation of Master Builders",
+        "Backing us"
+      ],
+      [
+        "5.0 on Google",
+        "From 21 customers"
+      ]
+    ]
+  },
+  "photos": {
+    "hero": {
+      "file": "u-AcyQ8jtHkRs.jpg",
+      "alt": "A stone cottage under a green fell",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "gaps": {
+      "file": "u-Xd3emCNvkSw.jpg",
+      "alt": "Two old wooden windows in a pink stone wall",
+      "sizes": "100vw"
+    },
+    "open": {
+      "file": "u-cKZrChL0G5A.jpg",
+      "alt": "Glazed doors opening into a dining room",
+      "sizes": "100vw"
+    },
+    "bulge": {
+      "file": "u-yZMZCoEwhUo.jpg",
+      "alt": "A stone barn in a green valley with dry stone walls",
+      "sizes": "100vw"
+    },
+    "new": {
+      "file": "u-jEP4vsHrSM8.jpg",
+      "alt": "A brick house with an upper storey being built behind scaffolding",
+      "sizes": "100vw"
+    },
+    "windows": {
+      "file": "u-b68RTMes38M.jpg",
+      "alt": "Oak framed windows looking out on a garden",
+      "sizes": "100vw"
+    },
+    "stack": {
+      "file": "u-9oUf_RxKMPo.jpg",
+      "alt": "A white chimney against a blue sky",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-Z25_izWJl3U.jpg",
+      "alt": "Stone houses in a Scottish town with hills behind",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-XxsVlMQ_ukc.jpg",
+      "alt": "A row of stone houses with rows of chimney pots",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-K4kSMF4aljk.jpg",
+      "alt": "Honey-coloured stone houses along a village street",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#7FB2D9",
+    "fonts": "hanken",
+    "order": "pair",
+    "tool": {
+      "title": "What’s the wall doing?",
+      "kind": "pick",
+      "options": [
+        [
+          "Losing its mortar",
+          "gaps",
+          "What was used last time?",
+          "Old stone usually wants lime. Hard cement can trap the damp in. Send Nathan a close-up of the joints."
+        ],
+        [
+          "Bulging or cracked",
+          "bulge",
+          "Don’t leave it",
+          "Mark the ends of the crack in pencil, with the date. If it’s growing or leaning, keep clear and ring."
+        ],
+        [
+          "In the way",
+          "open",
+          "Is it holding something up?",
+          "Don’t knock anything out to see. Richard had a main wall opened up and a new doorway made."
+        ],
+        [
+          "Not built yet",
+          "new",
+          "Send the drawings",
+          "Even a sketch. Nathan can price it and tell you what to sort out first."
+        ]
+      ]
+    },
+    "work": {
+      "title": "Stone, brick and new openings",
+      "lead": "Old houses, and new ones too."
+    },
+    "moment": [
+      "moment",
+      "After a landslip",
+      "Nathan repaired a pub building and its terrace. It was hard to get to, and it was still done in good time."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s an old cottage. Do you mind?",
+          "No. We like those."
+        ]
+      ],
+      "more": [
+        [
+          "Do you use lime?",
+          "Ask Nathan about your wall. On old stone it’s often the right thing, because it lets the wall dry out."
+        ],
+        [
+          "Do I need permission?",
+          "Ask the council first if the house is listed, in a conservation area or in the National Park. Taking out a main wall needs building control."
+        ],
+        [
+          "Will you tell me if it doesn’t need doing?",
+          "Yes. Richard L says Nathan explained what he’d do, and how it would solve the problem."
+        ],
+        [
+          "Are you insured?",
+          "Yes, we have £2 million public liability cover."
+        ],
+        [
+          "Will I get the paperwork?",
+          "Yes. Richard L had all of his handed over at the end."
+        ],
+        [
+          "Do you clear up?",
+          "Kelly says the area was left clean and tidy."
+        ]
+      ]
+    },
+    "job": {
+      "title": "A price, a plan, progress every day",
+      "steps": [
+        [
+          "Ring Nathan",
+          "He’ll come and look, and tell you what he thinks it needs."
+        ],
+        [
+          "He explains it",
+          "Alan changed his plans a bit after Nathan’s advice, and was glad he did."
+        ],
+        [
+          "You see it move",
+          "Paul could see real progress at the end of each day, through a heatwave."
+        ]
+      ],
+      "price": [
+        [
+          "What’s behind it",
+          "Old walls can hide a surprise. Ask what happens if they do."
+        ],
+        [
+          "Getting to it",
+          "Steep, narrow or up high all takes longer."
+        ],
+        [
+          "The materials",
+          "Matching old stone and mortar costs more than new block."
+        ],
+        [
+          "Who buys them",
+          "Paul ordered his own, and we collected them for him."
+        ]
+      ]
+    },
+    "open": {
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "front": [],
+      "big": "Old walls,\nlooked after.",
+      "lead": "Kendal builders, 5.0 on Google",
+      "deep": "#26362B",
+      "ground": "#EFF1EE",
+      "on": "#FFFFFF",
+      "vars": "--ratio:1.3333;--iw:min(23vw,25rem);--hx:4.4vw;--hy:18.5%;--hs:6.8cqw;--mw:176vw;--mx:78%;--mhx:35.6%;--mhy:18%;--mhs:12.6vw;--wash:linear-gradient(112deg,rgb(34 50 38/.84),rgb(34 50 38/.46) 34%,transparent 60%),radial-gradient(40rem 25rem at 0 72%,rgb(34 50 38/.94),rgb(34 50 38/.7) 48%,transparent);--mpad:6rem;--wall:#2f432e;--fade:linear-gradient(transparent 9rem,color-mix(in srgb,#26362B 88%,transparent) 25rem);--mfade:4rem;--mwash:.5;"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 21,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Cumbria%20Building%20Ltd&query_place_id=ChIJVw5IudDxSasRVDQU58qyuzs",
+    "short": "Google",
+    "quotes": [
+      [
+        "From our first contact with Nathan he was prompt to respond with an initial assessment of the job and quote. After advice from Nathan we changed our plans a bit and we were glad we did as we were very pleased with the outcome. Our newly pointed wall of our 1760 cottage looks as it should, very tidy. Nathan and his team were all very personable and polite. This is a builder who answers his phone when you call!",
+        "Alan R",
+        5
+      ],
+      [
+        "⭐️⭐️⭐️⭐️⭐️ We are absolutely delighted with our new windows and couldn’t recommend Nathan at Cumbria Building highly enough! From the very first conversation through to the finished job, Nathan was fantastic. He was professional, friendly, reliable and incredibly helpful throughout. The quality of his workmanship is outstanding, and he clearly takes great pride in what he does. The windows look amazing and have completely transformed the look of our home. Everything was finished beautifully, with great attention to detail, and the work area was left clean and tidy. It’s refreshing to find someone who genuinely cares about doing a great job and making sure their customers are happy. Nathan made the whole process so easy and stress-free, and we’re absolutely thrilled with the result. Thank you so much, Nathan — we wouldn’t hesitate to use Cumbria Building again or recommend you to friends and family! ⭐️⭐️⭐️⭐️⭐️",
+        "Kelly D",
+        5
+      ],
+      [
+        "Amazing how quick and efficient Nathan and his team were at knocking a main wall through, making a new door opening, blocking the old door up, turning a window area into french door opening and knocking a chimney stack in and up. Nice team and great service for a reasonable price. Wouldn't hesitate to get them back for future work.",
+        "Richard K",
+        5
+      ],
+      [
+        "Happy to recommend Nathan and team! They were very professional completing work for us. They all worked hard during the heatwave days this summer, cracked on with what needed to be done meaning that at the end of each day you could see real progress. They arranged collection of all materials that I’d ordered, they were always polite and considerate, I’d have them back. We’re happy with a good job done!",
+        "Paul L",
+        5
+      ],
+      [
+        "I had a five star experience with Nathan and the crew. After nearly 150 years, the wall in my cottage needed some attention! Having met with various builders, I decided to go with Cumbria Ltd and I’m very pleased I did. Nathan was patient in his communication and explained what work he would do and how it would solve the problem. The work was finished within the promised timescale and all the paperwork was delivered. Big thumbs up from me!",
+        "Richard L",
+        5
+      ],
+      [
+        "Nathan completed a large repair job on one of our pub buildings and its terrace after a landslip. The access was tricky but the team weren't phased, the whole job was done in good time and to an excellent standard. We wouldn't hesitate to recommend.",
+        "Lancaster Brewery",
+        5
+      ],
+      [
+        "Nathan and his team have done a number of jobs on my build. Anything related to brickwork, groundwork, stonework and even some complex drainage has been done efficiently, reasonably priced and with a great finish. I will use him again.",
+        "Laurence W",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "Founded 2022; bricklaying, new builds, renovations, stonework and plant hire; family run; backed by the Federation of Master Builders; £2 million public liability insurance; Hincaster House, Hincaster, Milnthorpe; 07375 633604 and WhatsApp (seen 24 Dec 2026)",
+      "source": "https://cumbriabuildingltd.com/"
+    },
+    {
+      "text": "Google: 5.0 from 21 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Cumbria%20Building%20Ltd&query_place_id=ChIJVw5IudDxSasRVDQU58qyuzs"
+    },
+    {
+      "text": "Active company 14300956, incorporated 17 August 2022",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/14300956"
+    }
+  ],
+  "built_at": "2026-12-24T01:30:04"
+}

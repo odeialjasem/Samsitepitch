@@ -1,0 +1,325 @@
+{
+  "slug": "bespoke-roofing-developments-ltd",
+  "design": "pinned",
+  "email": "info@bespokeroofinganddevelopmentsltd.co.uk",
+  "company_number": "16689137",
+  "mobile": true,
+  "trade": "Roofers",
+  "name": "Bespoke Roofing",
+  "legal_name": "Bespoke Roofing & Developments Ltd",
+  "first_name": "Daniel",
+  "phone": "07821004866",
+  "phone_display": "07821 004866",
+  "base": "Durham",
+  "headline": "Where’s the leak? Roofers in Durham.",
+  "intro": "Roofers in Durham. Tell Daniel where the wet patch is, and we’ll come and find out why.",
+  "summary": "Roof repairs, new roofs, flat roofs, chimneys and gutters across County Durham.",
+  "areas": [
+    "Durham",
+    "Darlington",
+    "County Durham",
+    "The North East"
+  ],
+  "area_note": "Ring if you’re not sure we reach you.",
+  "services": [
+    [
+      "Leaks and repairs",
+      "Slipped slates, cracked tiles, worn-out lead.",
+      "slates",
+      []
+    ],
+    [
+      "New roofs",
+      "The old one off, and the new one felted, battened and tiled.",
+      "roof",
+      [
+        "Guaranteed"
+      ]
+    ],
+    [
+      "Flat roofs",
+      "For garages, porches and extensions.",
+      "flat",
+      []
+    ],
+    [
+      "Chimneys",
+      "Small fixes, or taken down and rebuilt.",
+      "chimney",
+      []
+    ],
+    [
+      "Gutters",
+      "Cleared, mended or replaced.",
+      "gutter",
+      []
+    ],
+    [
+      "Outside walls and fences",
+      "We painted the outside of Chantelle’s house. We put up fences too.",
+      "wall",
+      []
+    ]
+  ],
+  "topics": [
+    "A leak",
+    "A new roof",
+    "A flat roof",
+    "The chimney",
+    "Gutters",
+    "Painting or fencing",
+    "Something else"
+  ],
+  "form_hint": "Where’s the damp, and when does it get worse?",
+  "ask_title": "Tell Daniel where it’s wet",
+  "ask_text": "A photo of the damp helps. So does one of the roof, taken from the road.",
+  "about": {
+    "title": "Daniel writes it all down for you",
+    "text": [
+      "Jo had a full roof done. Daniel explained the job first, then wrote it all down, so there was a copy to keep.",
+      "Our work’s guaranteed. Ask how long for before you say yes."
+    ],
+    "facts": [
+      [
+        "Every day",
+        "Nine to five, weekends too"
+      ],
+      [
+        "Free quotes",
+        "And no obligation"
+      ],
+      [
+        "Drone surveys",
+        "For a look from above"
+      ]
+    ]
+  },
+  "scene": {
+    "look": "dark",
+    "accent": "#E5813A",
+    "fonts": "hanken",
+    "order": "wide",
+    "tool": {
+      "title": "Tap the nearest spot.",
+      "kind": "pick",
+      "options": [
+        [
+          "By the chimney",
+          "chimney",
+          "Often it’s the lead",
+          "The lead round the bottom can lift or split. Text Daniel a photo of the damp, and one of the chimney from the road."
+        ],
+        [
+          "Along the edge",
+          "gutter",
+          "Try the gutter first",
+          "A blocked one spills over and soaks the wall. Please don’t climb up. A photo from the ground will do."
+        ],
+        [
+          "Bedroom ceiling",
+          "slates",
+          "It may start somewhere else",
+          "Water can run along the timbers before it drips. Put a bucket under it, and note when it gets worse."
+        ]
+      ]
+    },
+    "work": {
+      "title": "From one slipped slate to a new roof",
+      "lead": "And the chimney, the gutters and the walls, while we’re there."
+    },
+    "moment": [
+      "moment",
+      "He came back after the wind",
+      "Carol’s new roof was already finished. Daniel went back to check it was all right after the strong winds."
+    ],
+    "talk": {
+      "title": "How a call might go",
+      "lead": "Tap a question.",
+      "photo": "talk",
+      "open": [
+        [
+          "It’s dripping in the back bedroom.",
+          "Is that under the chimney?"
+        ]
+      ],
+      "more": [
+        [
+          "How soon can you come?",
+          "Ring and ask. For Barry, we came straight away and fixed the leak the very next day."
+        ],
+        [
+          "Do I need a whole new roof?",
+          "Not always. One slipped slate can cause a lot of damp. Ask for the price of a repair as well."
+        ],
+        [
+          "Can you look without going up there?",
+          "Yes, with a drone. It’s good for a steep roof, or a chimney nobody can reach."
+        ],
+        [
+          "Will I need scaffolding?",
+          "For a full roof, usually. For a small repair, maybe not. Ask if it’s in the price."
+        ],
+        [
+          "What’s in the quote?",
+          "What we’ll do and what it costs, written down. It’s free, and there’s no obligation."
+        ],
+        [
+          "Is the work guaranteed?",
+          "Yes. Ask Daniel how long the guarantee is for your job, and keep the paperwork."
+        ]
+      ]
+    },
+    "open": {
+      "big": "Where’s\nthe leak?",
+      "rest": "",
+      "kind": "roof",
+      "card": true,
+      "lead": "Durham roofers, 5.0 on Google",
+      "deep": "#1B2C4F",
+      "ground": "#ECEFF4",
+      "on": "#FBF9F4",
+      "vars": "--iw:max(21vw,15rem);--ratio:1.2698;--hx:30vw;--hy:20.5%;--hs:8.2cqw;--mw:178vw;--mx:88%;--mhx:42%;--mhy:17%;--mhs:18vw;--mwash:.5;--mw1:12%;--mw2:46%;--wash:linear-gradient(200deg,rgb(20 52 108/.62),rgb(20 52 108/.3) 26%,transparent 44%),radial-gradient(38rem 26rem at 0 80%,rgb(24 36 66/.92),rgb(24 36 66/.72) 45%,transparent);--fade:linear-gradient(transparent 10rem,rgb(24 36 66/.55) 28rem);--mpad:8.6rem;--mfade:3rem;--wall:#15508f",
+      "front": [],
+      "pins": {
+        "By the chimney": [
+          "r",
+          "--x:47.6%;--y:46%;--dl:9rem;--ml:8rem;--mpx:58.4%;--mpy:49%"
+        ],
+        "Along the edge": [
+          "l",
+          "--x:53%;--y:58.6%;--dl:8.8rem;--ml:7.8rem;--mpx:66%;--mpy:63%"
+        ],
+        "Bedroom ceiling": [
+          "l",
+          "--x:38%;--y:57%;--dl:9.4rem;--ml:8.6rem;--mpx:74%;--mpy:74%"
+        ]
+      }
+    },
+    "job": {
+      "title": "Found, written down, fixed",
+      "steps": [
+        [
+          "Show us the damp",
+          "Text a photo, and say when it’s worst."
+        ],
+        [
+          "We find where it starts",
+          "Then you get the job and the price in writing."
+        ],
+        [
+          "Fixed, then checked",
+          "Daniel’s been known to come back after a windy night."
+        ]
+      ],
+      "price": [
+        [
+          "Where it is",
+          "A chimney takes longer to get to than a gutter."
+        ],
+        [
+          "What’s underneath",
+          "Wet timber or old felt may need changing too."
+        ],
+        [
+          "Slate or tile",
+          "Matching an old roof can mean finding old slates."
+        ],
+        [
+          "Getting up there",
+          "Ladders for a small job, scaffolding for a big one."
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hero": {
+      "file": "u-fFUBw5bF38s.jpg",
+      "alt": "A red-brick terrace with a row of chimneys",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "slates": {
+      "file": "u-t7XtmgozucU.jpg",
+      "alt": "Grey slates on a pitched roof",
+      "sizes": "100vw"
+    },
+    "roof": {
+      "file": "u-OnwxQNEbPco.jpg",
+      "alt": "Two roofers passing tiles on a half-finished roof",
+      "sizes": "100vw"
+    },
+    "flat": {
+      "file": "u-SV_9qWNh0Es.jpg",
+      "alt": "A white extension with a flat roof behind a house",
+      "sizes": "100vw"
+    },
+    "chimney": {
+      "file": "u-I5Hpq6cL2yc.jpg",
+      "alt": "A gull on a brick chimney above a town",
+      "sizes": "100vw"
+    },
+    "gutter": {
+      "file": "u-uLFLi2fjhQk.jpg",
+      "alt": "White plastic soffit, gutter and downpipe",
+      "sizes": "100vw"
+    },
+    "wall": {
+      "file": "u-64G9ZIBJzTY.jpg",
+      "alt": "White cottages beside a rough stone wall",
+      "sizes": "100vw"
+    },
+    "moment": {
+      "file": "u-k_VtoXP61wk.jpg",
+      "alt": "A long tiled roof with chimneys under a clear blue sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    },
+    "talk": {
+      "file": "u-ZLJm6wZfV4I.jpg",
+      "alt": "A black downpipe on a stone wall",
+      "sizes": "100vw"
+    },
+    "end": {
+      "file": "u-greuiGHn-OE.jpg",
+      "alt": "Terraced houses on a hill under a blue sky",
+      "sizes": "(max-width:60rem) 170vw, 100vw"
+    }
+  },
+  "reviews": {
+    "score": "5.0",
+    "count": 26,
+    "source": "Google",
+    "url": "https://www.google.com/maps/search/?api=1&query=Bespoke%20Roofing%20and%20Developments%20Ltd&query_place_id=ChIJFdjku6bn4YERcgQ0oausy7c",
+    "short": "Google",
+    "quotes": [
+      [
+        "Had a roof repair done on one of my properties in Ferryhill after discovering a leak. The team came out straight away, quickly found where the leak was coming from and had it fixed the very next day. Really efficient service, reasonably priced, and great communication throughout. Would definitely recommend them to anyone needing roofing work.",
+        "Barry R",
+        5
+      ],
+      [
+        "Daniel and his team did a fantastic job painting the exterior render on our house. They were punctual, polite and professional throughout, and the communication was excellent from start to finish. We’re extremely happy with the results and would highly recommend them to anyone.We’ll definitely be returning customers!",
+        "Chantelle R",
+        5
+      ],
+      [
+        "Really pleased with the roofing work carried out at my home. The service was excellent from start to finish, the work was completed to a high standard and the price was very reasonable. Would definitely recommend to anyone looking for reliable, professional roofing services. Thank you for a great job!",
+        "Rachel B",
+        5
+      ]
+    ]
+  },
+  "claims": [
+    {
+      "text": "New roofs, flat roofs, repairs, guttering, chimney repairs from minor fixes to full rebuilds, fencing, drone surveys; County Durham, Darlington and the North; free no-obligation quote; all work backed by a guarantee; Monday to Sunday 09:00 to 17:00; mobile 07821 004866 and 0191 367 2342; company number 16689137; Jo S: Daniel wrote everything down so there was a copy; Carol H: Daniel returned to make sure everything was OK after strong winds (seen 24 Dec 2026)",
+      "source": "https://bespokeroofinganddevelopmentsltd.co.uk/"
+    },
+    {
+      "text": "Google: 5.0 from 26 reviews, comments copied word for word (seen 22 Dec 2026)",
+      "source": "https://www.google.com/maps/search/?api=1&query=Bespoke%20Roofing%20and%20Developments%20Ltd&query_place_id=ChIJFdjku6bn4YERcgQ0oausy7c"
+    },
+    {
+      "text": "Active company 16689137",
+      "source": "https://find-and-update.company-information.service.gov.uk/company/16689137"
+    }
+  ],
+  "built_at": "2026-12-24T01:23:13"
+}
